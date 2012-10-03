@@ -34,3 +34,19 @@ The example above shows a way to realize a context object with name _myObj_ with
 # Privacy 
 
 The language JavaScript itself does not provide any support for private values (**ES5 Specs**). We've decided to use a common pattern for private values. Every private value will marked with a `_` character at the end. Every private variable is only allowed to access directly from the same document where it was defined. 
+
+# Comments and Documentation
+
+Documentation and comments are written in english. The javascript source documentation is written to fit the jsDoc 2 specifications. Comments are written in capital letters to have a good contrast. Unlike source code documentation, comments may not have a layout or special syntax. 
+
+    /** 
+     * I'm a nice function to make ....
+     **/
+    cwt.niceFn = function(){
+      
+      // HERE WE DO SOMETHING
+      ...do something...
+    }
+
+    /** @private */
+    cwt.privateVar_ = ...
