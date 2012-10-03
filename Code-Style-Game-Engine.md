@@ -13,4 +13,4 @@ The example above shows a way to realize a context object with name _myObj_ with
 
 # Privacy 
 
-The language JavaScript itself does not provide any support for private values (**ES5 Specs**). We've decided to use a common pattern for private values. Every private value will marked with a `_` character at the end. Every private variable is only allowed to access directly from the same document where it is defined. 
+The language JavaScript itself does not provide any support for private values (**ES5 Specs**). We've decided to use a common pattern for private values. Every private value will marked with a `_` character at the end. Every private variable is only allowed to access directly from the same document where it was defined. 
