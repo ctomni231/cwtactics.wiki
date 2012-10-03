@@ -1,5 +1,24 @@
 This document describes the style of the source code and program design of the game engine. 
 
+# Folder Structure
+
+    srcGameEngine\
+      controller\*.js
+      system\*.js
+      main.js
+
+### Main
+
+Main is the start entry of the complete game engine. It contains the basic structure of custom wars tactics and some basic utility functions.
+
+### System
+
+The system scripts contains the backend logic of the game engine. This stuff has nothing to do with the game logic. System modules solves things like logging, persistence, tags and so on. This scripts will be loaded before any controller modules are loaded.
+
+### Controller
+
+The sum of the controller modules realizes the game. Every action or logic that stands in a relationship to game content will be stored here.
+
 # Namspaces
 
 The game engine is the whole number of objects and values in the root level object _cwt_. All logic of the game engine is stored in this object. It is the _cwt namespace_. Objects normally wraps variables of the same context. Regardless of this common used practice we use try to use a one level deep _cwt namespace_. This means you cannot go deeper than `cwt[varName]`. We use the privacy pattern ( see chapter Privacy ) to combine many variables to one context visually.
