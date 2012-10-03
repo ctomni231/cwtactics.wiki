@@ -2,7 +2,7 @@ This document describes the style of the source code and program design of the g
 
 # Namspaces
 
-The game engine is the whole number of objects and values in the root level object _cwt_. All logic of the game engine is stored in this object. It is the _cwt namespace_. Objects normally wraps variables of the same context. Regardless of this common used practice we use try to use a one level deep _cwt namespace_. This means you cannot go deeper than `cwt[varName]`. We use the privacy pattern ( see chapter Privacy ) to combine many variables to one context **visually**.
+The game engine is the whole number of objects and values in the root level object _cwt_. All logic of the game engine is stored in this object. It is the _cwt namespace_. Objects normally wraps variables of the same context. Regardless of this common used practice we use try to use a one level deep _cwt namespace_. This means you cannot go deeper than `cwt[varName]`. We use the privacy pattern ( see chapter Privacy ) to combine many variables to one context visually.
 
     cwt.myObj_var1 = 0;
     cwt.myObj_var2 = 1;
