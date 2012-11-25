@@ -1,7 +1,7 @@
 # Milestone 2 + 3 Release Plan
 
-|||
-|--|--|
+| |  |
+|------:|:--------|
 | **Moderators** | JakeSamiRulez, BlackCat |
 | **Version** | 24.11.12 |
 | **Release Date** | first quarter of 2013 |
