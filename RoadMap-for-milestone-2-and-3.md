@@ -33,7 +33,7 @@ Important for all peoples who wants to create maps and mods for custom wars tact
 |:---|:----------|:----:|
 |Replacer API|API that allows to replace every part of the program. Maybe this should be limited to a set of safe objects like `game` |0%| 
 |Mod Object|The active game modification is available as javascript object... this allows easy editing of game stuff |75%|
-|Tag Scripts in Maps|Map creators should be able to place tag scripts ( _that creates tag objects_ ) in their map files (_Depends on Tag Engine_)|0%|
+|Tag Scripts in Maps|Map creators should be able to place tag scripts ( _that creates tag objects_ ) in their map files ( _Depends on Tag Engine_ )|0%|
 
 Game Features
 -------------
