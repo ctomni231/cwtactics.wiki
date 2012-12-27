@@ -3,7 +3,7 @@
 | |  |
 |------:|:--------|
 | **Moderators** | JakeSamiRulez, BlackCat |
-| **Version** | 24.11.12 |
+| **Version** | 27.12.12 |
 | **Release Date** | first quarter of 2013 |
 | **Notes** | This is the release plan for milestone two and three. We decide when we have enough features for milestone two and release it directly after that. The left features and tasks will be for milestone three. |
 
