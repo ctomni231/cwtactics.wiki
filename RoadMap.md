@@ -38,7 +38,7 @@ Milestone 2
 |The client should show visually that the turn has ended|0%|
 |Show explosion if an object will be destroyed|0%|
 |Show launch and fly animation for the rocket silo|0%|
-|Unloading animation|Render move animation for unloading units|0%|
+|Render move animation for unloading units|0%|
 |Refactor status icons for units|25%|
 |Use icons for tile information box|0%|
 |Tile info box position that reacts on cursor change|0%|
