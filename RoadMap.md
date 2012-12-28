@@ -19,7 +19,9 @@ Milestone 2
 |Template object to hold data from the active menu process|100%|
 |API that allows to replace every part of the program. Maybe this should be limited to a set of safe objects like `game` |REJECTED| 
 |Animations should be more flexible with more timers and image movers in a controller rather than the screen drawer|100%|
-||**FINISHED**|
+|Check capture property command, a player looses all his stuff after his HQTR is captured by an other player|0%|
+|Implement all weapon sheets with correct values (brute force allowed :P)|0%|
+||**ON FINISH**|
 
 |Improvements & Bugfixes (WebClient)|Status|
 |:----------|:----:|
