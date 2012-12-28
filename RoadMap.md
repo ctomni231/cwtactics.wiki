@@ -80,7 +80,7 @@ Milestone 3
 |Controls how the tag modifies the tagged value ( _ADD,MULTIPLY,SET,CUTSET_ )|0%|
 |Invokes a special game action ( _ROCKETFIRE,TURNEND,PLAYERLOOSE_ )|0%|
 |Any data that is needed for the action ( _only if Action is set_ )|0%|
-|**PLANNED**||
+||**PLANNED**|
 
 Milestone 4
 -----------
