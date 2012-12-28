@@ -44,31 +44,31 @@ Milestone 2
 |Tile info box position that reacts on cursor change|0%|
 | **Sum: GUI Features (WebClient)** |**STARTED**|
 
-|Description|Status|
+|Game Features|Status|
 |:----------|:----:|
 |Platform dependent controller setup. The available input types will be initialized by a special factory... in the end no libraries for unusable input methods should be loaded|100%|
 |Set unloading range to 1|100%|
 |Factory recognizes players gold limit while buying an unit|0%|
 |The active game modification is available as javascript object... this allows easy editing of game stuff |100%|
 |A silo marked with the tag `RELOADABLE` will regenerate itself after a period of time from type `EMPTY_SILO` to `SILO` | 0% |
-| **Sum: Game Features** |**STARTED**|
+|**STARTED**||
 
 Milestone 3
 -----------
 
-|Description|Status|
+|Game Features|Status|
 |:----------|:----:|
 |Map creators should be able to place tag scripts ( _that creates tag objects_ ) in their map files ( _Depends on Tag Engine_ )|0%|
 |Every player will have a commander that gives him some abilities to his or enemy objects ( _day to day_ )|0%|
-| **Sum: Game Features** |**PLANNED**|
+|**PLANNED**||
 
-|Description|Status|
+|Network Features|Status|
 |:----------|:----:|
 |Ajax Mode as a beta version of the ajax based html network mode for the html web client|25%|
 |Alpha Websocket Mode as an alpha version of a web socket pased network mode|0%|
-| **Sum: Network Features** |**PLANNED**|
+|**PLANNED**||
 
-|Description|Status|
+|Tag API|Status|
 |:----------|:----:|
 |A tag controller is an holder object that holds a number of tag types|0%|
 |A tag defines a type and a value that objects can be connected to|0%|
@@ -80,7 +80,7 @@ Milestone 3
 |Controls how the tag modifies the tagged value ( _ADD,MULTIPLY,SET,CUTSET_ )|0%|
 |Invokes a special game action ( _ROCKETFIRE,TURNEND,PLAYERLOOSE_ )|0%|
 |Any data that is needed for the action ( _only if Action is set_ )|0%|
-| **Sum: Tag API** |**PLANNED**|
+|**PLANNED**||
 
 Milestone 4
 -----------
