@@ -4,7 +4,7 @@
 |------:|:--------|
 | **Moderators** | JakeSamiRulez, BlackCat |
 | **Version** | 28.12.12 |
-| **Release Date** | first quarter of 2013 |
+| **Next Release Date** | Milestone 2 => First quarter of 2013 |
 | **Notes** | ... |
 
 ----
