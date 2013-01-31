@@ -1,0 +1,236 @@
+![Custom Wars](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/cwtactics.png)
+***
+# AI Development
+**Author: JakeSamiRulz (ctomni231)**
+***
+## Introduction
+
+In the tile-based game genre, there has always been compelling stories, engaging game play, and stress on developing tactical prowess through perfect management of the unit objects. However, these types of games never had a need for a strong or developed AI due to map design playing a distinct role in game difficulty. It is due to this fact why campaigns were the focus of these games completely. Multiplayer AI didn't have the need to be developed past a certain point as long as the map design was good enough to overcome the weaknesses of the AI. 
+
+## Purpose
+
+This development page is an attempt to break the spell of designing lazy AI for tile-based games. Unlike in other iterations, campaigns will not be cared for by a central group. There is no guarantee that an AI will have the advantage in every map. This means that AI will have to be able to hold its own in a great number of maps with or without the aid of map design. 
+
+## Goals
+
+Our goal in this document is to answer this question...
+*"What do we need to make a successful yet difficult AI?"*
+
+The goal of this development document is to compile as many ideas about AI Development as possible into one page. 
+
+## Syntax
+
+Unlike other documents, this one is made specifically for expansion. I highly recommend we compile as much ideas as we can into one place so we can further our research for AI and AI development for all tile-based games. This is the current syntax I recommend for contributions on this page...
+
+<Header 2: Title>
+<Bold: Author>
+<Message Text>
+
+***
+
+# AI Planning 101
+
+## Introduction
+
+This is my take on AI implementation. All stated here are ideas and inquiries that have been done overtime. I am putting this up as a reference for ideas regarding an AI that'll be able to pass along to anyone. But also as a reference for myself.
+
+### Disclaimer
+
+This is a opinionated essay. I'm writing this as a brainstorming draft instead of a research document because, they are much more fun to read. I ask that you only take these ideas with a grain of salt, and only take things which are important to you.
+
+## The Focus
+
+For tile based games, I decided to look for ideas from its closest neighbor, Real-time strategy games. Unlike tile based games, there is a wide array of AI algorithms for RTS that tile based games can learn from.
+
+Below is some relevant articles regarding the subject...
+
+* [Broken Link](http://www.eecs.umich.edu/~swinterm/papers/AIIDE07-SORTS.pdf)
+* [Combining AI Methods](http://www.hindawi.com/journals/ijcgt/2009/129075.html)
+
+and a prototype engine...
+
+* [Adaptive AI Engine](http://rtsairesearch.wordpress.com/)
+
+plus there are also some great books on the subject...
+
+* [AI for Game Developers](http://www.oreillymedia.de/catalog/9780596005559/inx.pdf)
+
+However vast the information, tile based AI isn't easily accomplished. The main problem being that not only does the AI have to deal with the enemy human player, but changing environments, positioning, and management of all units and funding.
+
+In order to keep things easy to absorb. I'm splitting the AI into parts that we must focus on. Micro-mangement, Positioning & Adaptivity, and Important Units.
+
+## Micro-Management
+
+Underneath current implementation of most computer controlled AI the basis of attack was done by damage. Even though this is good for the short term, units usually have a mind of their own and don't strive to protect other units.
+
+In other tile based games, The AI would ususally target your weakest unit. This is also bad because the weakest unit can be put in a arbitrary location causing the units to fall quickly in line.
+
+The last main implementation is the AI heading for specific part or building in the map. Similar to targeting the weakest unit, it causes the computer to make a steady decision and lose all the units quickly.
+
+It is okay for campaigns because difficulty is decided by the map. These methods are not going to cut it for an AI that'll take on a human player.
+
+The main difference between people and AI is the ability to change strategies depending on the situation. The current AI implementations do not try to adapt, but instead try to force the issue.
+
+On a 1-on-1 game, the AI needs a deeper meaning... let's go back in time...
+
+## History
+
+When it comes to dealing with a horde of units, we usually would turn to micromanagement. When it comes down to micromanagement, I think nothing better states this than Sun Tsu's Art of War...
+
+* [SunTzu's Art of War](http://www.chinapage.com/sunzi-e.html)
+
+The key to an AI being able to do well against a human player completely depends on how well each and every unit is managed. The difference between a basic AI and a smarter AI is the ability to be able to maximize the potential of each unit. If each unit is maximizing its potential, then the AI will have a lot more power.
+
+### Final Statement: Resources
+
+And what is the power behind a game, what else but the resources you collect. In CW, there is only one way to measure how well an AI is doing, and that is through the amount of funding the computer has in comparison to the amount of funding his enemies have.
+
+AI has to put a strong basis within the resources. It should always try to emulate strategies based on the amount of resources it has. Each unit and building has to react to a situation based on funding.
+
+So, resources is the best way to measure the effectiveness of an AI. The better the AI manages its units, the more resources it'll have. Also, the more resources the AI has at the end of a battle, it'll show how good or bad an AI is during a particular situation.
+
+## Positioning & Adaptivity
+
+Of course, in the current implementations of AI. Positioning takes a back step to brute force. The AI is a lot more concerned about the health of each individual unit and striking against yours than trying to position itself.
+
+This is the main thing missing in AI. No one focuses on positioning, therefore... the AI has no way to adapt.
+
+In chess, winning is always guaranteed by how the user positions himself on the board. Good early decisions make strong end games.
+CW is very similar to chess in that effect in where the AI has to focus on a strong early game. 
+
+Regardless the map, we must try and give the computer as much information about the map as possible so it has a greater chance of making a good decision. Coupled with an AI that focuses on keeping it's funding managed, it'll make a very difficult contender.
+
+## Data Manipulation
+
+Everything that has to do with positioning has to do with data. The AI has to get as much data from the map as it can. That includes everything and anything about the map you can think of. Location of sea patches, the current path to the nearest base, the current path to the Enemy HQ. etc.
+
+The more information you feed to the AI, the better off it'll be in the long run. We can then base algorithms on those bits of data in order for the AI to make a smarter decision. Enemy Units, Neutral Units, and Even friendlies should be accounted for. Not to mention the map demographics.
+
+But, not only do we have to focus on the map. But the units that make them up as well. Each unit has a strength and a weakness. It is time to take the focus to them...
+
+## Important Units
+
+In the current implementation of AI, there is a different AI for each unit type. In CW... there is essentially four types of units. Direct Attacker, Indirect Attacker, Capturer, and Transport.
+
+Each one of these units are ran differently from each other and follows its own rules. Also, the priorities of these units is also structured not only for building, but the movement order and striking order as well.
+
+The movement striking order usually goes... 
+
+* Indirect -> Direct -> Transports -> Capturers
+
+In this game, each unit is important in order to achieve victory. By following Sun Tsu's reference. The best units are the ones that can strike without retaliation, followed by ones that can strike, followed by civilians.
+
+* Indirect -> Direct -> Capturers -> Transports 
+
+However, in terms of units that get the most bank for the buck, the order changes. 
+
+* Capturers -> Indirect -> Directs -> Transports
+
+## What does this mean?
+
+Basically, it means the AI has to not only deal with unit movement & striking, but also how, what, and where to build units. It is a lot of small things the AI must focus on, and there is no easy way to deal with it.
+
+So, it all boils down to this. 
+
+* AI needs a lot of data in order to adapt to situations. 
+* The more data the AI gets from all elements in the map, the better the algorithms for planning will be.
+* AI must focus on maximizing the funding potential of all elements it owns at all times.
+
+In order to focus more on the third point, the buildings and units need to be able to maximize thier potential as well.
+
+## AI for Structures
+
+In current implementations, the computer tries its best to build from all bases, but save the strongest units for the closest base. Or, it'll try to maximize the funds for all the bases.
+
+This is the hardest part of the AI development circle, because decisions made in the building process are even more important than the movement of those units.
+
+If I were to give advice... I'd say the best way to handle it.
+
+* Have a separate AI controller for each building that'll try and prioritize which structure has the most pressure.
+* Always try and build from each structure whenever possible, especially from every base
+* Keep the focus on building a percentage of each group rather than anything else.
+
+Each unit has its own effect on the map and the decision the opponent will make to it. An AI should not try and be reactive, but instead adaptive. It should always be trying to maximize potential instead of reacting to the opponents actions, unless that action will cause dramatic funding loss to the AI.
+
+## AI for units
+
+Each unit has a basic influence on the map, but instead of the focus being on just creating an AI for each specific unit type, it should be focused on the jobs instead. Each unit can multi-task and has the ability to do different jobs depending on the situation. So, my idea is the AI base its AI off of the actions it can perform, rather than the type of unit it is.
+
+So... instead of a generic AI for lets say...
+
+* Capturers
+* Indirect
+* Directs
+* Transports
+
+We'll have one for...
+
+* Attack
+* Wait
+* Capture 
+* Load 
+* Unload 
+* etc..
+
+To further define jobs, we can append sub-types to the jobs.
+
+* Attack - Defender
+* Attack - Assualt
+* Attack - General
+* Attack - Striker
+
+That way, the AI will have a choice of how it'll deal with a unit based on the options available rather than the type that it is. It is not every time an infantry should try to capture, or a Tank should try to fire. Priorities can be good for determining how the unit reacts to data.
+
+## Adaptiveness
+
+We have a whole host of information, but sometimes the AI would need a booster. By having the save files as portable replay systems, we can read off of them to figure out which moves and actions caused players to win more.
+
+This is a very rough approach to AI, but those willing to contribute to the research would help create better priorities for AI. The AI can adapt forever in this way and make smarter decisions every single time it plays a map.
+
+However, this'll probably take longer to implement than just to write a straight AI.
+
+## Conclusion
+
+Anyway, these are very generalized. But I hope it'll get your head juices flowing for a smarter AI. There is little out there for Tile based AI, but I think a smarter AI is possible as long as you put your minds to it.
+
+***
+## Contributions - Websites/Links
+*Author: JakeSamiRulz*
+
+* [Adaptive Spatial Reasoning for TBS](http://www.aaai.org/Papers/AIIDE/2008/AIIDE08-027.pdf)
+
+This very complicated research about AI development actually is very simple. AI is contained within each unit type, and behaviors are given to each type of unit. It then compares the rock/paper/scissors nature of using this method to control unit AI. One of the only documents so far which references dealing with tile-based AW game play.
+
+* [AI for Game Developers](http://www.oreillymedia.de/catalog/9780596005559/inx.pdf)
+
+Some small topics of interest is contained in this book. Some of those smaller topics can be searched for more information.
+
+* [Artifical Intelligence: A Modern Approach](http://aima.cs.berkeley.edu/)
+
+This is a site for one of the most popular books in AI Development.
+
+* [OpenNero](http://code.google.com/p/opennero/)
+
+This is OpenNero, a testing program for Artificial Intelligence and its many forms.
+
+* [IBM Watson](http://www-03.ibm.com/innovation/us/watson/)
+
+This is Watson, a super AI made to play against humans using humans native language. It has a lot of videos pertaining to advnaced AI topics, and how to produce AI based on a loosely based connection of facts.
+
+* [AI Game Development](http://aigamedev.com/)
+
+The site in general is indispensable for AI questions in general. Lots can be found out about AI from real game developers articles on this page. 
+
+* [Behavior Trees - Part I](http://aigamedev.com/open/articles/behavior-trees-part1/)
+* [Behavior Trees - Part II](http://aigamedev.com/open/articles/behavior-trees-part2/)
+* [Behavior Trees - Part III](http://aigamedev.com/open/articles/behavior-trees-part3/)
+
+This video (split into 3 parts) speaks about behavior trees used in next-gen gaming. This video breaks down AI building to its core and gives a practical solution for building AI algorithms. All 3 parts are very insightful and recommended.
+
+* [Hierarchical Path-Finding](http://webdocs.cs.ualberta.ca/~mmueller/ps/hpastar.pdf)
+
+This document goes a bit more into hierarchical trees in AI building. The concept is very similar to behavior trees.
+
+* [Pathfinding (Broken)](http://www.cokeandcode.com/pathfinding)
+
+*Pathfinding: Link by chom-chom (appletvdesign)*
