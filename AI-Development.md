@@ -234,3 +234,7 @@ This document goes a bit more into hierarchical trees in AI building. The concep
 * [Pathfinding (Broken)](http://www.cokeandcode.com/pathfinding)
 
 *Pathfinding: Link by chom-chom (appletvdesign)*
+
+* [AI Development - Rising Empires](http://www.risingempires.com/netherlords/?p=470)
+
+This game, called Rising Empires, is also a turn-based strategy game written in Java. It has a good laid out plan for how to write an AI, and though it is not too smart yet. It implements a lot of interesting features.
