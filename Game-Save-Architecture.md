@@ -168,6 +168,22 @@ The first place it can apply it is the map save file. Depending on the "action t
 For unlimited actions, the "action queue" will append any data to the end of the save file. 
 
 * `action:0`
-For no actions, map data is directly appended...
+For no actions, only the position data is saved. Every popped action will change the positions and data on the top part of the save file. (Making it act like an "Object Save").
+
+* `action:5` For limited actions, the action queue and the map object data is stored on RAM. When actions are popped of the action queue, they are updated on the temporary "object save" storage area on RAM. When the game is exited or finished, then the save file is overwritten in memory. (This save method is the most expensive, and will only be used in cases where people need partial replays.)
+
+** PERL SERVER **
+
+The second place the "action queue" will apply the data is to the Perl Server. Data popped from the action queue will attempt to be pushed to the server action by action. The server will then append those actions to the end of a save file located on the server. (It acts similar to unlimited actions on a MAP SAVE FILE above).
+
+** TEMPORARY ACTIONS **
+
+In case that the system fails, either by disconnect or by a premature exit. The action queue will save all data into a temporary file on the system. The file will just contain one full action list of the actions stored in the "action queue".
+
+When the game is re-started, the action queue will load from those specific actions and attempt to either apply them to the save file, or the server. All of this will be done before the game is allowed to continue.
+
+## Action Queue - Data Flow Architecture
+
+![Asynchronous Data Flow](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/DataFlow2_zpsc46e86b9.png)
 
 _To be continued..._
