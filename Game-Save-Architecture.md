@@ -43,7 +43,107 @@ The goal of this document is to try and make the Action Save System carry the en
 
 In order to understand the direction of the game save system, you have to target what all architectures have in common. This journey starts at the memory, but no memory is more important than Random Access Memory. Using this memory as a regulator, I decided to build the entire game save system from the ground up. RAM is used at the catalyst, the framework, that helped me mold this system architecture into the shape it has.
 
-From this point on, we move away from introduction. I'll describe the save system part-by-part and describe how each system will use its memory to make the action system work.
+From this point on, we move away from introduction. I'll describe the save system part-by-part and describe how each system will use its memory to make the action save system viable.
+
+## Game Save Architecture - Building Blocks
+
+The gave save is split into 3 parts. I will list and explain the parts in greater detail below... 
+_(All syntax stated is guideline syntax, and may not represent the syntax of the final product.)_
+
+### _Version Number_
+
+The version exists just in case we decide to change how save files are done in the future.
+
+`version:0`
+
+### _The Key_
+
+The key is the beginning of the save file. The key responsibility is to take all the object types used on the map and attach a number key to each object. ("BYTE NUMBER":"TAG")
+* `0:PLIN 1:FRST 2:BASE 3:APRT 4:CITY 5:INFT 6:MECH`
+
+Each object term represents an array of terms, and the position is the number in the list. However, this can be shortened into a smaller list. (Useful for compression and saving). ("TAG")
+* `PLIN FRST BASE APRT CITY INFT MECH`
+
+The map data can then be shortened to bytes. This will allow 255 different object types per map. That should be enough for a wide variety of maps, without sacrificing memory. The 4-letter characters are also able to be compressed if more space is needed.
+
+### _Object Save_
+
+**MAP**
+
+In the middle of the save document, we will have the map save data. Maps are saved first with the length, width, and version of the map, followed by the data in left-to-right, top-to-bottom order. 
+
+* `length:10 width:10` 
+* `00000001001001000100010001001000011100010010001...`
+
+The data would be compressed into byte code to save more memory. Terrain and property data can be saved within the map data. Properties and units are stored differently.
+
+_Normal Property_
+* `[BASE: X=0, Y=0, OWNER=1, CAPT=20]`
+
+_Invention Property_
+* `[CANN: X=1, Y=1, OWNER=1, HP=99]`
+
+_Normal Unit_
+* `[APCR: X=0, Y=0, OWNER=1, HP=10, FUEL=99]`
+
+_Loaded Unit: Units which share the same X & Y are loaded into above_
+* `[INFT: X=0, Y=0, OWNER=1, HP=10, FUEL=99]`
+
+**GAME RULES**
+
+This section saves the game rules in action format. In the future, the plan is that this same section will be used to store CO rules, player data, weather, force skills, campaign, and any other rules stated at the beginning of the game.
+
+* `[P1 current funds: 3500]`
+* `[P2 current funds: 4000]`
+* `[P1 power meter: 2.3]`
+* `[Weather: Clear]`
+* `[Unit Ban: INFT]`
+* `[Daily Funds: 1000]`
+
+### _Action Save_
+
+This section of the list stores all actions done to the objects. It uses the data above as a starting point and logs all the actions in an ordered list as denoted by the "action threshold".
+
+**ACTION THRESHOLD**
+
+This is used to limit the amount of actions allowed within a save file. This method will allow us to choose exactly how many action items are allowed inside a save file. It can be unlimited, none, or a specific number of items.
+
+_This denotes that a save file can have unlimited actions_
+* `action:`
+
+_This denotes that a save file can have no action list_
+* `action:0`
+
+_This denotes that a save file can have 5 items in the action list_
+* `action:5`
+
+**ACTION LIST**
+
+This is the list of action items. As you can see it is optional to the processor whether it would be stored.
+
+* `[P1: Attack X:10, Y:5]`
+* `[P1: End Turn]`
+* `[P2: CO Power Activate]`
+
+## Game Save Architecture - Example File
+
+* `version:0`
+* `0:PLIN 1:FRST 2:BASE 3:APRT 4:CITY 5:INFT 6:MECH`
+* `length:10 width:10`
+* `00000001001001000100010001001000011100010010001...`
+* `[BASE: X=0, Y=0, OWNER=1, CAPT=20]`
+* `[CANN: X=1, Y=1, OWNER=1, HP=99]`
+* `[APCR: X=0, Y=0, OWNER=1, HP=10, FUEL=99]`
+* `[INFT: X=0, Y=0, OWNER=1, HP=10, FUEL=99]`
+* `[P1 current funds: 3500]`
+* `[P2 current funds: 4000]`
+* `[P1 power meter: 2.3]`
+* `[Weather: Clear]`
+* `[Unit Ban: INFT]`
+* `[Daily Funds: 1000]`
+* `action:`
+* `[P1: Attack X:10, Y:5]`
+* `[P1: End Turn]`
+* `[P2: CO Power Activate]`
 
 _To be continued..._
-
