@@ -146,4 +146,28 @@ This is the list of action items. As you can see it is optional to the processor
 * `[P1: End Turn]`
 * `[P2: CO Power Activate]`
 
+## Game Save Architecture - Handling the Save
+
+This save format offers a lot more flexibility than many other save file formats allow. In order to fully take advantage of this though, each platform has to handle save data differently depending on whether it is online or offline, and what platform it is.
+
+### _Action Queue - RAM_
+
+What all platforms will have in common is an action queue. The action queue is located in RAM and holds a list of actions performed on the map. The number of actions an action queue is allowed to hold is fully dependent on the platform it is on. It follows a similar convention to the "action list" in a save file.
+
+* `[P1: Attack X:10, Y:5]`
+* `[P1: End Turn]`
+* `[P2: CO Power Activate]`
+
+The action queue's main job is to handle how action data is passed throughout the system. The data is fed to the system in a FIFO (First in, First out) method. (The first data in the list, first data popped out of the list). Data popped out of the list on controlled intervals in the program, or when the "action queue" is full. When data is popped out of the list, the action queue has 3 main places where it will try to apply it's action data.
+
+**MAP SAVE FILE**
+
+The first place it can apply it is the map save file. Depending on the "action threshold", it will change how the action queue handles the data.
+
+* `action:`
+For unlimited actions, the "action queue" will append any data to the end of the save file. 
+
+* `action:0`
+For no actions, map data is directly appended...
+
 _To be continued..._
