@@ -13,7 +13,7 @@ This document will try to focus on each different architecture separately. It wi
 
 I personally want to thank BlackCat, Urusan, mgb2625, I Blame Video Games, DarthAttix, and the various other members who helped me expand my knowledge on this topic. I want to personally thank all of you for your time and emphasis on guiding this document. All of your input has been greatly considered and put heavy weight on the writing style and direction of this document.
 
-## The Custom Wars Tactics Mainframe - A brief overview.
+## The Custom Wars Tactics Mainframe - A brief overview...
 
 In the Custom Wars Tactics mainframe, we have 3 concurrent systems that will need to interact with each other to create a seamless experience.
 
@@ -39,7 +39,11 @@ _This save system saves the starting position of all the objects, then saves all
 
 The goal of this document is to try and make the Action Save System carry the entire structure. It will use the advantages the Object Save System provides to allow it to deal with fitting within tight spaces. Also, I will use the Object Save to increase the speed of the Action Save where possible. The goal is to try and keep as much functionality as possible between all the platforms.
  
-## Random Access Memory - Where it all begins.
+## Random Access Memory - Where it all begins...
+
+In order to understand the direction of the game save system, you have to target what all architectures have in common. This journey starts at the memory, but no memory is more important than Random Access Memory. Using this memory as a regulator, I decided to build the entire game save system from the ground up. RAM is used at the catalyst, the framework, that helped me mold this system architecture into the shape it has.
+
+From this point on, we move away from introduction. I'll describe the save system part-by-part and describe how each system will use its memory to make the action system work.
 
 _To be continued..._
 
