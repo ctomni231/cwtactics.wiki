@@ -109,13 +109,10 @@ This section of the list stores all actions done to the objects. It uses the dat
 This is used to limit the amount of actions allowed within a save file. This method will allow us to choose exactly how many action items are allowed inside a save file. It can be unlimited, none, or a specific number of items.
 
 _This denotes that a save file can have unlimited actions_
-* `action:`
+* `action:true`
 
 _This denotes that a save file can have no action list_
-* `action:0`
-
-_This denotes that a save file can have 5 items in the action list_
-* `action:5`
+* `action:false`
 
 **ACTION LIST**
 
@@ -141,7 +138,7 @@ This is the list of action items. As you can see it is optional to the processor
 * `[Weather: Clear]`
 * `[Unit Ban: INFT]`
 * `[Daily Funds: 1000]`
-* `action:`
+* `action:true`
 * `[P1: Attack X:10, Y:5]`
 * `[P1: End Turn]`
 * `[P2: CO Power Activate]`
@@ -152,7 +149,7 @@ This save format offers a lot more flexibility than many other save file formats
 
 ### _Action Queue - RAM_
 
-What all platforms will have in common is an action queue. The action queue is located in RAM and holds a list of actions performed on the map. The number of actions an action queue is allowed to hold is fully dependent on the platform it is on. It follows a similar convention to the "action list" in a save file.
+What all platforms will have in common is an action queue. The action queue is located in RAM and holds a list of actions performed on the map. The number of actions an action queue is allowed to hold is fully dependent on the platform it is on. (The number of actions allowed is controlled by the programmers). It follows a similar convention to the "action list" in a save file.
 
 * `[P1: Attack X:10, Y:5]`
 * `[P1: End Turn]`
@@ -164,26 +161,140 @@ The action queue's main job is to handle how action data is passed throughout th
 
 The first place it can apply it is the map save file. Depending on the "action threshold", it will change how the action queue handles the data.
 
-* `action:`
+* `action:true`
 For unlimited actions, the "action queue" will append any data to the end of the save file. 
 
-* `action:0`
+* `action:false`
 For no actions, only the position data is saved. Every popped action will change the positions and data on the top part of the save file. (Making it act like an "Object Save").
 
-* `action:5` For limited actions, the action queue and the map object data is stored on RAM. When actions are popped of the action queue, they are updated on the temporary "object save" storage area on RAM. When the game is exited or finished, then the save file is overwritten in memory. (This save method is the most expensive, and will only be used in cases where people need partial replays.)
-
-** PERL SERVER **
+**PERL SERVER**
 
 The second place the "action queue" will apply the data is to the Perl Server. Data popped from the action queue will attempt to be pushed to the server action by action. The server will then append those actions to the end of a save file located on the server. (It acts similar to unlimited actions on a MAP SAVE FILE above).
 
-** TEMPORARY ACTIONS **
+**TEMPORARY ACTIONS**
 
 In case that the system fails, either by disconnect or by a premature exit. The action queue will save all data into a temporary file on the system. The file will just contain one full action list of the actions stored in the "action queue".
+
+A combination of the temporary action save and the object locations can be used to create a partial history. This functionality will probably not get used, but it is a small way to be able to see the enemy turn prior to the turn currently being played.
 
 When the game is re-started, the action queue will load from those specific actions and attempt to either apply them to the save file, or the server. All of this will be done before the game is allowed to continue.
 
 ## Action Queue - Data Flow Architecture
 
+There are 4 major architecture data flow points within the program. The image below gives a basic picture overview of how data is handled between all 4 different architectures (Java Client Online, Java Client Offline, Web Client Online, Web Client Offline).
+
 ![Asynchronous Data Flow](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/DataFlow2_zpsc46e86b9.png)
+
+### _Java Client Offline_
+
+* This includes all desktop clients on Windows, Mac, and Linux. 
+* It also handles any case where games will be hosted via LAN between two Java Clients. 
+
+* Action Queue data is stored on the Client within a local save file. 
+* Game save data on Java Client is saved as an "Action Save". 
+
+### _Java Client Online_
+
+* This includes all desktop clients on Windows, Mac, and Linux. 
+* This handles instances where the Java Client interacts with the Perl Server.
+
+* Action Queue data is stored on the Client within a local save file.
+* Game Save data on Perl Client is saved as an "Action Save".
+
+### _Web Client Offline_
+
+* This includes all web systems (iOS, Android, Chrome, Firefox, IE)
+* This handles player vs. player on AJAX, and local games on the web client.
+
+* Action Queue data is stored on the Client within a local save file.
+* Game Save data is saved on Client as "Object Save". No actions are stored.
+
+### _Web Client Online_
+
+* This includes all web systems (iOS, Android, Chrome, Firefox, IE)
+* This handles all instances where Web Client interacts with Perl Server.
+
+* Action Queue data is stored on the Client within a local save file.
+* Game Save data on Perl Client is saved as an "Action Save".
+
+## Server Architecture Handling
+
+This covers all aspects of dealing with server games peer-to-peer. It will briefly cover how most events will be handled and which architecture will be responsible for handling them.
+
+### _Disconnect, Error, and Quit Handling_
+
+This covers very briefly how to handle a disconnect, error, or premature quit for each system in the middle of data transfer. 
+
+* Any turn currently in progress will continue until the turn ends.
+* Data in "Action Queue" will be quickly transferred to a data file ("Temporary Actions").
+* In the worst case, the user will have to replay all actions that were not saved on disk.
+
+### _Re-connect Handling_
+
+All re-connect handling is done by... 
+
+* Loading the game directly from the data source. 
+* Then, loading all the actions to the action queue from the temporary action save file.
+* Each client will have a temporary action save file with pre-determined size.
+
+* Server save files take precedence over all other save files. 
+* Hosts have full precedence over all client save files.
+
+### _Timed Game Handling_
+
+Timed games are handled on the respective client. Any issues with the timed game sessions will be treated similar to normal games.
+
+* The moment time is up, all game actions should be disabled with the exception of End Turn and Menu Options.
+
+### _Spectator Handling_
+
+Spectators will be able to achieve two functions. They can host games others can join, and can also look at games that others are playing. Spectator games will only be present within the Perl Server, and can't be done on LAN or AJAX played games.
+
+* This system is only handled by the Perl Server and Java Client. (The Web Client is not required to have this functionality.)
+* Fog of War games can't be watched by spectators, but everyone will have visibility options in replay saves.
+* Spectators can start games and watch players within those games, but can't interrupt the game in any way.
+
+## Replays and Asynchronous Play
+
+This section will very briefly describe which systems are designed to handle replays and asynchronous play. Each client will step through a save file action list in order to give the illusion of real-time enemy actions. This same system will be used to create replays within the clients. Below is the support list and limitations on which features are supported... 
+
+### _Java Client Offline_
+
+* This includes all desktop clients on Windows, Mac, and Linux. 
+* It also handles any case where games will be hosted via LAN between two Java Clients. 
+
+* Replay data will be taken from any game save on the Java Client.
+* Asynchronous Play is **only** featured on LAN games between two or more clients.
+
+### _Java Client Online_
+
+* This includes all desktop clients on Windows, Mac, and Linux. 
+* This handles instances where the Java Client interacts with the Perl Server.
+
+* Replay data will be taken from any game save on the Perl Client.
+* Asynchronous Play is **only** featured on games between two or more clients. 
+
+### _Web Client Offline_
+
+* This includes all web systems (iOS, Android, Chrome, Firefox, IE)
+* This handles player vs. player on AJAX, and local games on the web client.
+
+* There is **no** replay data available for Web Client offline.
+* There is **no** asynchronous data available for Web Client offline.
+* Game saves will **not** use "action save" system.
+
+### _Web Client Online_
+
+* This includes all web systems (iOS, Android, Chrome, Firefox, IE)
+* This handles all instances where Web Client interacts with Perl Server.
+
+* Replay data will be taken from any game save on the Perl Client.
+* Asynchronous Play is **only** featured on games between two or more clients. 
+* "Actions" from Perl server for both replays and asynchronous play are stored in local "Action Queue".
+  * Progress will be slower than watching it on a normal client due to limitations.
+
+## Conclusion
+
+
 
 _To be continued..._
