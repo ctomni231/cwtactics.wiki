@@ -301,5 +301,4 @@ I hope that the document here gives a lot of insight on the plan for the archite
 
 I thank everyone who took the time to look through and read this essay of Game Save Architecture. I hope it'll give enough information that will allow us to build the rest of the server system with relative ease.
 
-JakeSamiRulz (ctomni231)
-Custom Wars Programming Team Lead
+**JakeSamiRulz (ctomni231) - Custom Wars Programming Team Lead**
