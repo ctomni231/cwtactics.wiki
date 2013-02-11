@@ -31,23 +31,23 @@ The two proposed save systems for the project was the Object Position Save Syste
 
 ### _Snapshot/"Object" Position Save System_
 
-_This save system saves all the game object locations at the current state in the map. The greatest feature about this type of save is that the size is always going to be small and manageable. Also, it does not take much work to create the save. It is the fastest way of storing a save file._
+_This save system saves all the game object locations for the current state in the map. The greatest feature about this type of save is that the size is always going to be small and manageable. Also, it does not take much work to create the save, and is the fastest way of storing a save file._
 
 ### _Turn Replay/"Action" Save System_
 
-_This save system saves the starting position of all the objects, then saves all the changes made to the objects during the course of the game by turns. The features that this save system will allow is the addition of asynchronous game play, and the ability to view any save as a replay file. The weakness is that the save architecture will have to be built around this concept. Game saving and loading times will probably take a little bit longer as well._
+_This save system saves the starting position of all the objects, then saves all the action changes made to the objects during the course of the game. The features that this save system will allow is the addition of asynchronous game play, and the ability to view any save as a replay file. The weakness is that the save architecture will have to be built around this concept. Game saving and loading times will probably take a little bit longer as well._
 
 The goal of this document is to try and make the Action Save System carry the entire structure. It will use the advantages the Object Save System provides to allow it to deal with fitting within tight spaces. Also, I will use the Object Save to increase the speed of the Action Save where possible. The goal is to try and keep as much functionality as possible between all the platforms.
  
 ## Random Access Memory - Where it all begins...
 
-In order to understand the direction of the game save system, you have to target what all architectures have in common. This journey starts at the memory, but no memory is more important than Random Access Memory. Using this memory as a regulator, I decided to build the entire game save system from the ground up. RAM is used at the catalyst, the framework, that helped me mold this system architecture into the shape it has.
+In order to understand the direction of the game save system, you have to target what all architectures have in common. This journey starts at the memory, but no memory is more important than Random Access Memory. Using this memory as a regulator, I decided to build the entire game save system from the ground up. RAM is used at the catalyst (or framework) that helped me mold this system architecture into the shape it has.
 
 From this point on, we move away from introduction. I'll describe the save system part-by-part and describe how each system will use its memory to make the action save system viable.
 
 ## Game Save Architecture - Building Blocks
 
-The gave save is split into 3 parts. I will list and explain the parts in greater detail below... 
+The gave save is split into 4 parts. I will list and explain the parts in greater detail below... 
 _(All syntax stated is guideline syntax, and may not represent the syntax of the final product.)_
 
 ### _Version Number_
@@ -64,13 +64,13 @@ The key is the beginning of the save file. The key responsibility is to take all
 Each object term represents an array of terms, and the position is the number in the list. However, this can be shortened into a smaller list. (Useful for compression and saving). ("TAG")
 * `PLIN FRST BASE APRT CITY INFT MECH`
 
-The map data can then be shortened to bytes. This will allow 255 different object types per map. That should be enough for a wide variety of maps, without sacrificing memory. The 4-letter characters are also able to be compressed if more space is needed.
+The map data can then be shortened to bytes. This will allow 255 different object types per map. That should be enough for a wide variety of maps,without sacrificing memory. The 4-letter characters are also able to be compressed if more space is needed.
 
 ### _Object Save_
 
 **MAP**
 
-In the middle of the save document, we will have the map save data. Maps are saved first with the length, width, and version of the map, followed by the data in left-to-right, top-to-bottom order. 
+In the middle of the save document, we will have the map save data. Maps are saved first with the length and width, followed by the data in left-to-right, top-to-bottom order. 
 
 * `length:10 width:10` 
 * `00000001001001000100010001001000011100010010001...`
@@ -106,7 +106,7 @@ This section of the list stores all actions done to the objects. It uses the dat
 
 **ACTION THRESHOLD**
 
-This is used to limit the amount of actions allowed within a save file. This method will allow us to choose exactly how many action items are allowed inside a save file. It can be unlimited, none, or a specific number of items.
+This is used to limit the amount of actions allowed within a save file. This method will allow us to choose exactly how many action items are allowed inside a save file. It can be unlimited or none.
 
 _This denotes that a save file can have unlimited actions_
 * `action:true`
@@ -155,7 +155,7 @@ What all platforms will have in common is an action queue. The action queue is l
 * `[P1: End Turn]`
 * `[P2: CO Power Activate]`
 
-The action queue's main job is to handle how action data is passed throughout the system. The data is fed to the system in a FIFO (First in, First out) method. (The first data in the list, first data popped out of the list). Data popped out of the list on controlled intervals in the program, or when the "action queue" is full. When data is popped out of the list, the action queue has 3 main places where it will try to apply it's action data.
+The action queue's main job is to handle how action data is passed throughout the system. The data is fed to the system in a FIFO (First in, First out) method. (The first data in the list is also first data popped out of the list). Data is popped out of the list on controlled intervals in the program, or when the "action queue" is full. When data is popped out of the list, the action queue has 3 main places where it will try to apply it's action data.
 
 **MAP SAVE FILE**
 
@@ -173,11 +173,11 @@ The second place the "action queue" will apply the data is to the Perl Server. D
 
 **TEMPORARY ACTIONS**
 
-In case that the system fails, either by disconnect or by a premature exit. The action queue will save all data into a temporary file on the system. The file will just contain one full action list of the actions stored in the "action queue".
+In case any of the above systems fail, (either by disconnect or by a premature exit,) the action queue will save all data into a temporary file on the system. The file will just contain one full action list of the actions stored in the "action queue".
 
 A combination of the temporary action save and the object locations can be used to create a partial history. This functionality will probably not get used, but it is a small way to be able to see the enemy turn prior to the turn currently being played.
 
-When the game is re-started, the action queue will load from those specific actions and attempt to either apply them to the save file, or the server. All of this will be done before the game is allowed to continue.
+When the game is re-started, the action queue will load from the "Temporary actions" in memory. It will then attempt to either apply them to the save file, or the server. All of this will be done before the game is allowed to continue.
 
 ## Action Queue - Data Flow Architecture
 
@@ -295,6 +295,11 @@ This section will very briefly describe which systems are designed to handle rep
 
 ## Conclusion
 
+This concludes the server handling for basic server interaction between all the systems we have currently. This idea was created to use as little memory time stamp as possible, but still allow plenty of flexibility in the future for features we may add to the system. The most important thing to note is that this system can be very lightweight in comparison to many other systems mostly sue to the fact that the "tag" system was a great success.
 
+I hope that the document here gives a lot of insight on the plan for the architecture. Any system similar or close bound to this will be certain to have a clear advantage of dealing with handling saves over all these different architectures. Feel free to edit or add any additions to the code base that may help this system become better
 
-_To be continued..._
+I thank everyone who took the time to look through and read this essay of Game Save Architecture. I hope it'll give enough information that will allow us to build the rest of the server system with relative ease.
+
+JakeSamiRulz (ctomni231)
+Custom Wars Programming Team Lead
