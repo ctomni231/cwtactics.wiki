@@ -5,7 +5,7 @@ We should use plain Javascript because we already using it to describe data. In 
     co:{
       name:"test",
       cop:{
-        afterWait: function( uid ){
+        after_wait: function( ... ){
           if( model.units[uid].type === "INFT" ){
              action.giveMoney( model.units[uid].owner, 100 );
           }
@@ -18,10 +18,15 @@ We should use plain Javascript because we already using it to describe data. In 
 
 The biggest problem is how to connect the scripts to the game. But thanks to the action structure we simply can wrap every action. My idea is to allow the injection of the scripts before and after the action.
 
-    // FIRE BEFORE SCRIPTS
-    stack.doAction( ... );
-    // FIRE AFTER SCRIPTS
+```
+var actionKey;
 
+scriptEngine.event( "before_"+actionKey, ... );
+
+stack.doAction( ... );
+
+scriptEngine.event( "after_"+actionKey, ... );
+```
 
 ### Script owners
 
@@ -73,6 +78,12 @@ function createTimer(){
   
   return timer;
 }
+
+// ?? 
+scriptEngine.connectTimer = function(){ ... }
+
+// ?? 
+scriptEngine.disconnectTimer = function(){ ... }
 ```
 
 ### Script Memory
