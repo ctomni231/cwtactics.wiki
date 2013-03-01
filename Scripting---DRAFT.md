@@ -28,6 +28,15 @@ The biggest problem is how to connect the scripts to the game. But thanks to the
 
 ### Lifecycle of scripts
 
+Some scripts remain on the field. Some scripts are only active for one day. Another approach of JSR is that script are only active after given intervalls. The main time unit of scripts will be turns and time. You can control the turn timing with the following values:
+
+```
+n = 2 active for two days
+n = 1 active for one day
+n = 0 active for this turn
+n = -1 activates for one day every day ( aka forever active )
+n = -2 activates for one day every second day
+```
 
 ### Script Memory
 
