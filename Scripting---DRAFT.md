@@ -38,6 +38,23 @@ n = -1 activates for one day every day ( aka forever active )
 n = -2 activates for one day every second day
 ```
 
+A timer activates after a given time. The start of the time check is the start of the game round. This is important for missile missions. 
+
+To summarize, the engine has two time units. The first is called a `tick` and second one the `time`. Both counters will be ticked by the engine. A turn is usually a tick in `Custom Wars Tactics`. That means the above measure must be multiplied. 
+
+```
+if n > 0
+   ticks = n*numberOfPlayers
+
+if n = 0
+   tick = 1
+
+if n < 0
+   tick = numberOfPlayers
+   add tick again after being called
+```
+
+
 ### Script Memory
 
 The script memory gives the ability to persist data between the events. This storage will be saved along with the save file. We need to divide it into a set of sub scopes to ensure that scripts do not overwrite values of other scripts ( specially when two different owners has the same scripts ). Every script owner should run its scripts in its own scope. 
