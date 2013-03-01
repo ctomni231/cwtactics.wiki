@@ -54,6 +54,26 @@ if n < 0
    add tick again after being called
 ```
 
+May this implementation could work...
+
+```
+function createTimer(){
+  var timer = {};
+
+  timer._connected = [];
+  timer._ticks = 0;
+
+  timer.ticks = function( n ){
+    timer._ticks += n;
+  }
+
+  timer.clean = function(){
+    timer._ticks = 0;
+  }
+  
+  return timer;
+}
+```
 
 ### Script Memory
 
