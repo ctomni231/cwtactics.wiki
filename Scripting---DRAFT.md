@@ -97,3 +97,31 @@ A context is the object that will be called along with the function. The context
 1. script memory as ```memory```
 2. script owner as ```owner```
 3. script object ( that invokes the script ) as ```invoker```
+
+----
+
+# 5.3.13
+
+### No runtime compiling
+
+After some benchmarks we saw that compiling may harm performance and ram. In an unrealistic test case we was able to bring Chrome into a non-responsable state. This scenario may was unrealistic but shows that a compiling of a lot of scripts to functions in a short time with `eval`. May further tests shows that these problems was a result of the test case (BTW. we used 10 million rules --> 10 million function objects). This was the approach...
+
+```
+function parseRule( content ){
+  "use strict";
+
+  var fn;
+  eval("fn = function(){"+content+"}");
+
+  return fn;
+}
+
+ram = { x:0 };
+
+myRule = parseRule("ram.x++");
+
+myRule();
+
+assert( ram.x === 1 );
+
+```
