@@ -1,5 +1,5 @@
 |Environment|Bottom Limit|Top Limit|Description|
-|-----------|------------|---------|:----------|
+|----------:|------------|---------|:----------|
 |minrange| 1 | 14 | minimum range of fire of an indirect unit. |
 |maxrange| minrange+1 | 15 | maximum range of fire of an indirect unit. |
 |moverange| 1 | 15 | range in tiles that an object can move. |
