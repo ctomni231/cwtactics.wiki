@@ -1,3 +1,5 @@
+## Attributes
+
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
 |minrange| 1 | 14 | minimum range of fire of an indirect unit. |
@@ -19,3 +21,11 @@
 |comtowerbonus| 1 | 100 | bonus in percent given by communication towers. **UNDER REVIEW** |
 |+terraindefense| 0 | 12 | terrain defense in stars |
 |*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
+
+
+## Object Tags
+
+|Tag|Meaning|When it adds to the tags|
+|--------:|:----------:|:----------|
+|DIRECT|Direct attacking unit|when a unit attacks directly with it's main weapon|
+|INDIRECT|Indirect attacking unit|when a unit attacks indirectly with it's main weapon|
