@@ -9,11 +9,13 @@
 |counteratt| 50 | 400 | counter attack rate in percent. |
 |def| 50 | 400 | defenser rate in percent. |
 |luck| -50 | 50 | **UNDER REVIEW** |
-|captureRate| 50 | 99999 | capture rate in percent. |
+|+captureRate| 1 | 50 | capture rate in absolute. |
+|*captureRate| 50 | 200 | capture rate in percent. |
 |neutralizeWeather| 0 | 1 | if 1 then the weather will be neutralized for a player. |
 |firstcounter| 0 | 1 | if 1 then the defender attacks first and then the attacker (swappes attacker and defender ). |
 |funds| 1 | 99999 | funds given by properties at turn start (default is 1000).  |
-|fuelDrain| 1 | 1 | **UNDER REVIEW** |
+|+fuelDrain| 1 | 1 | **UNDER REVIEW** |
+|*fuelDrain| 50 | 200 | **UNDER REVIEW** |
 |comtowerbonus| 1 | 100 | bonus in percent given by communication towers. **UNDER REVIEW** |
-|terraindefense| 0 | 12 | terrain defense in stars |
-|terraindefensemodifier| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
+|+terraindefense| 0 | 12 | terrain defense in stars |
+|*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
