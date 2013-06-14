@@ -1,4 +1,4 @@
-## Day to Day Attributes
+#### D2D/Map Attributes
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
@@ -24,6 +24,8 @@
 
 ## CO Power Actions
 
+#### Type Legend
+
 |Type|Description|
 |---:|:----------|
 |**targetType**||
@@ -37,6 +39,8 @@
 |mostValues|searches the spot where the most value is in relation to a given target mode and range|
 |mostDamage|searches the spot where the most damage will be possible in relation to a given target mode, range and damage|
 |mostUnits|searches the spot where the most units are in relation to a given target mode and range|
+
+#### Instant Power Attributes
 
 |Attribute|Parameter|Values|Description|
 |--------:|:-------:|:----:|:----------|
