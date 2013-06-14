@@ -1,4 +1,4 @@
-## Attributes
+## Day to Day Attributes
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
@@ -21,6 +21,36 @@
 |comtowerbonus| 1 | 100 | bonus in percent given by communication towers. **UNDER REVIEW** |
 |+terraindefense| 0 | 12 | terrain defense in stars |
 |*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
+
+---
+
+## CO Power Actions
+
+|Attribute|Parameter|Description|
+|--------:|:-------:|:----------|
+|HealUnits| Target (own/allied/team/enemy) | Controls which fraction units will be healed |
+|  | Amount (in HP points) | How much HP points will be added (it never goes beyond 10) |
+|  | | This CO action heals units on the battlefield |
+|DamageUnits| Target (own/allied/team/enemy) | Controls which fraction units will be damaged |
+|  | Amount (in HP points) | How much HP points will be lost |
+|  | MinAmount | This controls how much HP will be left in every case (0-9 while 0 means destroyable) |
+|  | | This CO action damages units on the battlefield |
+
+---
+
+## Object Tags
+
+|Tag|Meaning|When it adds to the tags|
+|--------:|:----------:|:----------|
+|DIRECT|Direct attacking unit|when a unit attacks directly with it's main weapon|
+|INDIRECT|Indirect attacking unit|when a unit attacks indirectly with it's main weapon|
+
+---
+
+## Under Review 
+
+The following attributes are under review!
+
 
 ### Health Attributes
 
@@ -73,12 +103,5 @@
 |*unitMinRange| ? | ? | Changes the current minimum range of a unit (by percentage) |
 |+unitMaxRange| ? | ? | Changes the current maximum range of a unit (by addition) |
 |*unitMaxRange| ? | ? | Changes the current maximum range of a unit (by percentage) |
-
-## Object Tags
-
-|Tag|Meaning|When it adds to the tags|
-|--------:|:----------:|:----------|
-|DIRECT|Direct attacking unit|when a unit attacks directly with it's main weapon|
-|INDIRECT|Indirect attacking unit|when a unit attacks indirectly with it's main weapon|
 
 
