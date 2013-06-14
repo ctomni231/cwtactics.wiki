@@ -22,6 +22,57 @@
 |+terraindefense| 0 | 12 | terrain defense in stars |
 |*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
 
+### Health Attributes
+
+|Attribute|Bottom Limit|Top Limit|Description|
+|--------:|:----------:|:-------:|:----------|
+|+unitHP| ? | ? | The current health of a unit (addition) |
+|*unitHP| ? | ? | The current health of a unit (percentage) |
+|+unitMaxHP| ? | ? | The maximum health of a unit (addition) |
+|*unitMaxHP| ? | ? | The maximum health of a unit (percentage) |
+
+### Fuel Attributes
+
+|Attribute|Bottom Limit|Top Limit|Description|
+|--------:|:----------:|:-------:|:----------|
+|+unitAmmo| ? | ? | The current ammo of a unit (addition) |
+|*unitAmmo| ? | ? | The current ammo of a unit (percentage) |
+|+unitMaxAmmo| ? | ? | The maximum ammo of a unit (addition) |
+|*unitMaxAmmo| ? | ? | The maximum ammo of a unit (percentage) |
+
+### Ammo Attributes
+
+|Attribute|Bottom Limit|Top Limit|Description|
+|--------:|:----------:|:-------:|:----------|
+|+unitFuel| ? | ? | Changes the current fuel of a unit (by addition) |
+|*unitFuel| ? | ? | Changes the current fuel of a unit (by percentage) |
+|+unitMaxFuel| ? | ? | Changes the maximum fuel of a unit (by addition) |
+|*unitMaxFuel| ? | ? | Changes the maximum fuel of a unit (by percentage) |
+
+### Vision Attributes
+
+|Attribute|Bottom Limit|Top Limit|Description|
+|--------:|:----------:|:-------:|:----------|
+|+unitVision| ? | ? | Changes the current vision of a unit (by addition) |
+|*unitVision| ? | ? | Changes the current vision of a unit (by percentage) |
+
+### Material Attributes (AWDoR)
+
+|Attribute|Bottom Limit|Top Limit|Description|
+|--------:|:----------:|:-------:|:----------|
+|+unitMaterial| ? | ? | Changes the current material of a unit (by addition) |
+|*unitMaterial| ? | ? | Changes the current material of a unit (by percentage) |
+|+unitMaxMaterial| ? | ? | Changes the maximum material of a unit (by addition) |
+|*unitMaxMaterial| ? | ? | Changes the maximum material of a unit (by percentage) |
+
+### Range Attributes
+
+|Attribute|Bottom Limit|Top Limit|Description|
+|--------:|:----------:|:-------:|:----------|
+|+unitMinRange| ? | ? | Changes the current minimum range of a unit (by addition) |
+|*unitMinRange| ? | ? | Changes the current minimum range of a unit (by percentage) |
+|+unitMaxRange| ? | ? | Changes the current maximum range of a unit (by addition) |
+|*unitMaxRange| ? | ? | Changes the current maximum range of a unit (by percentage) |
 
 ## Object Tags
 
@@ -29,3 +80,5 @@
 |--------:|:----------:|:----------|
 |DIRECT|Direct attacking unit|when a unit attacks directly with it's main weapon|
 |INDIRECT|Indirect attacking unit|when a unit attacks indirectly with it's main weapon|
+
+
