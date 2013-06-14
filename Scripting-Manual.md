@@ -29,7 +29,6 @@
 |HealUnits| Target (own/allied/team/enemy) | Controls which fraction units will be healed |
 |  | Amount (in HP points) | How much HP points will be added (it never goes beyond 10) |
 |  | | This CO action heals units on the battlefield |
-| | | |
 |DamageUnits| Target (own/allied/team/enemy) | Controls which fraction units will be damaged |
 |  | Amount (in HP points) | How much HP points will be lost |
 |  | MinAmountLeft (in HP points) | This controls how much HP will be left in every case (0-9 while 0 means destroyable) |
