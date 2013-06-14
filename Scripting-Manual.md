@@ -22,8 +22,6 @@
 |+terraindefense| 0 | 12 | terrain defense in stars |
 |*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
 
----
-
 ## CO Power Actions
 
 |Attribute|Parameter|Description|
@@ -35,8 +33,6 @@
 |  | Amount (in HP points) | How much HP points will be lost |
 |  | MinAmount | This controls how much HP will be left in every case (0-9 while 0 means destroyable) |
 |  | | This CO action damages units on the battlefield |
-
----
 
 ## Object Tags
 
