@@ -1,4 +1,6 @@
-#### D2D/Map Attributes
+#### Map Specific Attributes
+
+###### Attributes
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
@@ -22,9 +24,9 @@
 |+terraindefense| 0 | 12 | terrain defense in stars |
 |*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
 
-## CO Power Actions
+#### CO Specific Attributes ( aka. CO Instant Actions )
 
-#### Type Legend
+###### Type Legend
 
 |Type|Description|
 |---:|:----------|
@@ -40,7 +42,7 @@
 |mostDamage|searches the spot where the most damage will be possible in relation to a given target mode, range and damage|
 |mostUnits|searches the spot where the most units are in relation to a given target mode and range|
 
-#### Instant Power Attributes
+###### Instant Power Attributes
 
 |Attribute|Parameter|Values|Description|
 |--------:|:-------:|:----:|:----------|
@@ -56,7 +58,7 @@
 |  | impactTarget | **scanType** | type of the spot |
 |  |  |  | This CO action damages units on the battlefield |
 
-## Object Tags
+#### Object Tags
 
 |Tag|Meaning|When it adds to the tags|
 |--------:|:----------:|:----------|
