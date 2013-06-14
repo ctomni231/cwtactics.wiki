@@ -25,12 +25,14 @@
 ## CO Power Actions
 
 |Type|Description|
-|---:|.----------|
+|---:|:----------|
+|**targetType**||
 |own|Targets only objects that have the same owner as the invoker|
 |allied|Targets only objects that are allied to the invoker|
 |team|Targets only objects that are in the same team as the invoker|
 |enemy|Targets only objects that aren't in the same team as the invoker|
 |all|Targets all objects regardless of their owner |
+|**scanType**||
 |wholeMap|scans the whole map|
 |mostValues|searches the spot where the most value is in relation to a given target mode and range|
 |mostDamage|searches the spot where the most damage will be possible in relation to a given target mode, range and damage|
@@ -38,16 +40,16 @@
 
 |Attribute|Parameter|Values|Description|
 |--------:|:-------:|:----:|:----------|
-|HealUnits| target|own,allied,team,enemy,all| Controls which fraction units will be healed |
+|HealUnits| target| **targetType** | Controls which fraction units will be healed |
 |  | amount | 0 to 9 | How much HP points will be added (it never goes beyond 10) |
 |  | impact | 1 to 10 | The range where the targets will be scanned |
-|  | impactTarget | wholeMap,mostValues,mostDamage,mostUnits | type of the spot |
+|  | impactTarget | **scanType** | type of the spot |
 |  |  |  | This CO action heals units on the battlefield |
-|DamageUnits| target | own,allied,team,enemy,all| | Controls which fraction units will be damaged |
+|DamageUnits| target | **targetType** | Controls which fraction units will be damaged |
 |  | amount | 0 to 9 | How much HP points will be lost |
 |  | minAmountLeft | 0 to 9 | This controls how much HP will be left in every case (0-9 while 0 means destroyable) |
 |  | impact | 1 to 10 | The range where the targets will be scanned |
-|  | impactTarget | wholeMap,mostValues,mostDamage,mostUnits | type of the spot |
+|  | impactTarget | **scanType** | type of the spot |
 |  |  |  | This CO action damages units on the battlefield |
 
 ## Object Tags
