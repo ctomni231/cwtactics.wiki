@@ -7,9 +7,10 @@ As development IDE for the engine and the mobile client we are using *Brackets* 
 
 * BracketLESS (*for automatic convert xx.less to xx.css*)
 * brackets-autoindent-extension
-* brackets-caniuse (*simple inline GUI for caniuse.com*)
 * brackets-xunit (*for automatic testing*)
 * brackets-minifier
+* brackets-ImageToData (*live convert from image to base64*)
+* themes-for-brackets
 
 #### Desktop Client
 
