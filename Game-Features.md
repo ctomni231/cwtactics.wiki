@@ -38,7 +38,6 @@ This list is primarily for the designers to know what features are currently ava
 |**Not Started**| `repair` | Unit with healing ability |A unit chooses one other unit of the same ownership surrounding it. It restores **n** HP and performs a `supply` command on that unit. Causes `wait`.|
 |**Not Started**| `detachCO` | Every unit            | *A unit must be sitting on an allied HQTR, BASE, or equivalent to perform this command.* A unit will load a CO causing a CO Zone to appear surrounding the unit. Causes `wait`. |
 |**Started**    | `activatePower` | Map action       | ... | 
-|**Under Review**| `autoCapture` | HQ property action| All capturing soldiers doing a `capture` action. |
 |**Complete**   | `buildUnit` | Factory properties   | A factory can build units. The price of an unit will be determined by its `costs` property. After a unit being build a `wait` command on it will caused. |
 |**Nearly Complete**| `sendProperty` | Every Property except the HQ | Sends a property to an other player. *Balance: A property can be send only one time during the complete game round?* |
 |**Complete**   | `sendMoney` | HQ property action   | Send your money to other players. |
@@ -48,9 +47,6 @@ This list is primarily for the designers to know what features are currently ava
 |**Not Started**| `flareShoot`| Flare 					     | Flares can shoot into a given tile in a range and reveals fog in a given range for a duration of one day. [Example](http://cdn.wikimg.net/strategywiki/images/thumb/9/9b/AWDoR_Chapter_4_Flare.png/120px-AWDoR_Chapter_4_Flare.png) |
 |**Not Started**| `setFireMod` | Cannon Properties   | Sets the fire mode of battle properties. Possible modes are **1.** Most expensive unit and **2.** Most possible damage |
 |**Not Started**| `setFireTarget` | Cannon Properties | Sets the target mode of battle properties. Possible modes are **1.** Soldiers, **2.** Vehicles, **3.** Tanks, **4.** Copters, **5.** Air, **6.** Naval, **7.** Direct attacking units and **8.** Indirect attacking units. |
-|**Not Started**| ` ` |  |  |
-|**Not Started**| ` ` |  |  |
-|**Not Started**| ` ` |  |  |
 
 # Game Mechanics
 
@@ -71,8 +67,9 @@ Some of the available game mechanics.
 |**Not Started**| `Property Repair` | Properties | Some properties can repair units of a given class at turn start in exchange of a part of it's costs. |
 |**Not Started**| `Attribute Medals` | Campaigns and VS/Net Games | A player can increase it's status values by using some medals which are obtainable by playing the campaign or solving war room stuff. |
 |**Not Started**| `Achievements` |  | Do missions in special ways to get achievement medals. Furthermore some achievements should unlock special attribute medals. |
-|**Not Started**| ` ` |  |  |
-|**Not Started**| ` ` |  |  |
+|**Not Started**| `Auto-Capture` | Automatic Action | All capturing soldiers doing a `capture` action at the end of the turn if they're able to act. |
+|**Not Started**| `Game Time-Limit` | Automatic Action | The game round gets a timer, when the timer is up then the host player loose the game (campaign/war room stuff). |
+|**Under Review**| `Factory-Spot` | Automatic Action | A factory spot automatically builds units in a random manner *(may solved by rules)*. |
 
 # Game Round Configuration Rules
 
@@ -86,7 +83,7 @@ This variables will be configurable at map selection by the host of a game room.
 |**Started**    | `dayLimit`| 0-9999 (0) | Limit in days ( one day is n turns while n is the number of active players ) before the game automatically ends. *Default value is 0 which means no limit.* |
 |**Started**    | `turnTimeLimit` | 0-60 (0) | Time in minutes that a turn can durate. If the limit is broken then a `nextTurn` action will be invoked. *Default value is 0 which means no limit.* |
 |**Not Started**| `propertyLimit` | 0-n (0) | Limit in properties that a player needs to own to win the game. The variable `n` is the number of properties on the map. *Default value is 0 which means no limit.* |
-|**Not Started**| `coMode` | | Controls the way how the CO mechanic is used. |
+|**Not Started**| `coMode` | 0-xxx | Controls the way how the CO mechanic is used. |
 
 # Data Flow Attributes 
 
