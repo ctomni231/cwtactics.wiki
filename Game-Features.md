@@ -41,6 +41,12 @@ This list is primarily for the designers to know what features are currently ava
 |**Complete**   | `nextTurn` | Map action            | Ends your turn. |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
 
 # Game Mechanics
 
@@ -53,8 +59,7 @@ Some of the available game mechanics.
 |**Not Started**| `Ranks` | Every Unit | If a unit destroys a lot of enemy units or survives enough battles then it gets a rank. *Available Ranks* are **1)** Skilled, **2)** Veteran and **3)** Elite. |
 |**Complete**| `Counter Attack` | Direct Units | If a direct unit will be attacked by an other direct unit then it counter attacks it with its direct or secondary weapon. |
 |**Complete**| `Property Capture` | Soldiers | A unit can change the ownership of a property by lowering it's capture points to zero. If the property is an HQ then the old owner of the HQ will loose the game. |
-|**Not Started**| ` ` |  |  |
-|**Not Started**| ` ` |  |  |
+|**Not Started + Under Review**| `Auto Supply Loads` | Loaded units | If units are loaded in transporters which owns a `supply` ability then the load should be refilled at turn start too even if it isn't placed on the game board. |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
