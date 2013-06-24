@@ -30,7 +30,7 @@ This list is primarily for the designers to know what features are currently ava
 |**Complete** | `unhideUnit` | Hidden Subs, Stealths | Removes the `hidden` status of hidden units. Causes `wait`. *The fuel consumption goes back to normal by this action.* | 
 |**Not Started**| `ambush` | Carriers in AWDoR       | ... | 
 |**Not Started**| `create` | Carriers in AWDoR       |A unit is able to create a unit in an unoccupied load slot. The unit built inside must be one that can be loaded into the unit normally. Building a unit causes the unit inside to invoke the `wait` command. Causes `wait`. |
-|**Not Started**| `buildBase` | Build-Transporters   |An allied unit is able to build temporary buildings depending on the terrain type it is currently on. The APC must remain on the spot and select build until all the capture points are filled. Failure to remain on the spot (either by death or movement) causes the building to be destroyed if capture points are not at max. Causes `wait`. _This is normally on the APCR and costs materials. It allowed the APC to build a Temporary Airport if sitting on a PLIN tile, and a Temporary Seaport if sitting on a SHOA tile._|
+|**Not Started**| `buildBase` | Build-Transporters   |An allied unit is able to build temporary buildings depending on the terrain type it is currently on. The APC must remain on the spot and select build until all the capture points are filled. Failure to remain on the spot (either by death or movement) causes the building to be destroyed if capture points are not at max. Causes `wait`. *This is normally on the APCR and costs materials. It allowed the APC to build a Temporary Airport if sitting on a PLIN tile, and a Temporary Seaport if sitting on a SHOA tile.* [Example](http://cdn02.nintendo-europe.com/media/images/migration/games_7/screenshots/nintendo_ds_13/advance_wars_dark_conflict/Advance_Wars_DC_s4.jpg) |
 |**Not Started**| `repair` | Unit with healing ability |A unit chooses one other unit of the same ownership surrounding it. It restores **n** HP and performs a `supply` command on that unit. Causes `wait`.|
 |**Not Started**| `detachCO` | Every unit            | *A unit must be sitting on an allied HQTR, BASE, or equivalent to perform this command.* A unit will load a CO causing a CO Zone to appear surrounding the unit. Causes `wait`. |
 |**Started**    | `activatePower` | Map action       | ... | 
@@ -41,7 +41,7 @@ This list is primarily for the designers to know what features are currently ava
 |**Complete**   | `nextTurn`  | Map action           | Ends your turn. |
 |**Complete**   | `yield`     | HQ property action   | When invoked by a player then the player looses the game. |
 |**Not Started**| `disband`   | Every Unit           | Disbands an unit and frees a unit slot. |
-|**Not Started**| `ballisticShoot` | Ballistic Units | Units that contains a ballistic weapon like flares can shoot at a given tile in a given range with a given effect. |
+|**Not Started**| `flareShoot`| Flare 					     | Flares can shoot into a given tile in a range and reveals fog in a given range for a duration of one day. [Example](http://cdn.wikimg.net/strategywiki/images/thumb/9/9b/AWDoR_Chapter_4_Flare.png/120px-AWDoR_Chapter_4_Flare.png) |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
@@ -59,7 +59,7 @@ Some of the available game mechanics.
 |**Not Started**| `Ranks` | Every Unit | If a unit destroys a lot of enemy units or survives enough battles then it gets a rank. *Available Ranks* are **1)** Skilled, **2)** Veteran and **3)** Elite. |
 |**Complete**| `Direct Weapons` | Battle Units | Have a range of 1-1 and can fire after move. |
 |**Complete**| `Artillery Weapons` | Battle Units | Have a range of n-m and cannot fire after move. Furthermore the minimum range (n) must be smaller than m. |
-|**Not Started**| `Howitzer Weapons` | Battle Units | Have a range of n-m and cannot fire after move. Furthermore the minimum range (n) must be smaller than m. Unlike the artillery weapons a howitzer weapon can counter attacks if the enemy is at a distance of one tile. |
+|**Not Started**| `Howitzer Weapons` | Battle Units | Have a range of n-m and cannot fire after move. Furthermore the minimum range (n) must be smaller than m. Unlike the artillery weapons a howitzer weapon can counter attacks if the enemy is at a distance of one tile. [Example](http://dsmedia.ign.com/ds/image/article/844/844298/advance-wars-days-of-ruin-20080108032336688.jpg) |
 |**Nearly Complete**| `Counter Attack` | Direct+Howitzer Units | If a direct unit will be attacked by an other direct unit then it counter attacks it with its direct or secondary weapon. |
 |**Complete**| `Property Capture` | Soldiers | A unit can change the ownership of a property by lowering it's capture points to zero. If the property is an HQ then the old owner of the HQ will loose the game. |
 |**Not Started + Under Review**| `Auto Supply Loads` | Loaded units | If units are loaded in transporters which owns a `supply` ability then the load should be refilled at turn start too even if it isn't placed on the game board. |
