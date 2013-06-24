@@ -38,10 +38,10 @@ This list is primarily for the designers to know what features are currently ava
 |**Complete**   | `buildUnit` | Factory properties   | A factory can build units. The price of an unit will be determined by its `costs` property. After a unit being build a `wait` command on it will caused. |
 |**Nearly Complete**| `sendProperty` | Every Property except the HQ | Sends a property to an other player. **Balance Problem** is possible because you can share all properties at the end of the turn to simply allow maximum income for you team members. |
 |**Complete**   | `sendMoney` | HQ property action   | Send your money to other players. |
-|**Complete**   | `nextTurn` | Map action            | Ends your turn. |
-|**Not Started**| ` ` |  |  |
-|**Not Started**| ` ` |  |  |
-|**Not Started**| ` ` |  |  |
+|**Complete**   | `nextTurn`  | Map action           | Ends your turn. |
+|**Complete**   | `yield`     | HQ property action   | When invoked by a player then the player looses the game. |
+|**Not Started**| `disband`   | Every Unit           | Disbands an unit and frees a unit slot. |
+|**Not Started**| `ballisticShoot` | Ballistic Units | Units that contains a ballistic weapon like flares can shoot at a given tile in a given range with a given effect. |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
@@ -55,12 +55,14 @@ Some of the available game mechanics.
 |Progress   |Action     |Target Object               |Description|
 |:---------:|:---------:|:--------------------------:|:----------|
 |**Started + Under Review**| `Suppressed`|Every defending unit|If a unit looses a lot of health then they try to retreat to a neighbor tile to create a distance of 2 (in relation to the attacker). Furthermore the unit is stunned in the next turn. *Balancing:* Should only retreating enemy indirect/ballistic attacks or every kind of attack type? |
-|**Started**| `Man Power` | Build Unit | If a unit will be builded then the available man power of a player will be lowered by 1. If the man power of a player is 0 then he is no longer able to build units. |
+|**Started**| `Man Power` | Build Unit | If a unit will be builded then the available man power of a player will be lowered by 1. If the man power of a player is 0 then he is no longer able to build units. *Balancing:* Disbanded units should increase the man power of a player by one. |
 |**Not Started**| `Ranks` | Every Unit | If a unit destroys a lot of enemy units or survives enough battles then it gets a rank. *Available Ranks* are **1)** Skilled, **2)** Veteran and **3)** Elite. |
-|**Complete**| `Counter Attack` | Direct Units | If a direct unit will be attacked by an other direct unit then it counter attacks it with its direct or secondary weapon. |
+|**Complete**| `Direct Weapons` | Battle Units | Have a range of 1-1 and can fire after move. |
+|**Complete**| `Artillery Weapons` | Battle Units | Have a range of n-m and cannot fire after move. Furthermore the minimum range (n) must be smaller than m. |
+|**Not Started**| `Howitzer Weapons` | Battle Units | Have a range of n-m and cannot fire after move. Furthermore the minimum range (n) must be smaller than m. Unlike the artillery weapons a howitzer weapon can counter attacks if the enemy is at a distance of one tile. |
+|**Nearly Complete**| `Counter Attack` | Direct+Howitzer Units | If a direct unit will be attacked by an other direct unit then it counter attacks it with its direct or secondary weapon. |
 |**Complete**| `Property Capture` | Soldiers | A unit can change the ownership of a property by lowering it's capture points to zero. If the property is an HQ then the old owner of the HQ will loose the game. |
 |**Not Started + Under Review**| `Auto Supply Loads` | Loaded units | If units are loaded in transporters which owns a `supply` ability then the load should be refilled at turn start too even if it isn't placed on the game board. |
-|**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
