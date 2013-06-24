@@ -36,7 +36,7 @@ This list is primarily for the designers to know what features are currently ava
 |**Started**    | `activatePower` | Map action       | ... | 
 |**Under Review**| `autoCapture` | HQ property action| All capturing soldiers doing a `capture` action. |
 |**Complete**   | `buildUnit` | Factory properties   | A factory can build units. The price of an unit will be determined by its `costs` property. After a unit being build a `wait` command on it will caused. |
-|**Nearly Complete**| `sendProperty`                 | Every Property except the HQ | Sends a property to an other player. **Balance Problem** is possible because you can share all properties at the end of the turn to simply allow maximum income for you team members. |
+|**Nearly Complete**| `sendProperty` | Every Property except the HQ | Sends a property to an other player. **Balance Problem** is possible because you can share all properties at the end of the turn to simply allow maximum income for you team members. |
 |**Complete**   | `sendMoney` | HQ property action   | Send your money to other players. |
 |**Complete**   | `nextTurn` | Map action            | Ends your turn. |
 |**Not Started**| ` ` |  |  |
@@ -52,6 +52,14 @@ Some of the available game mechanics.
 |**Started**| `Man Power` | Build Unit | If a unit will be builded then the available man power of a player will be lowered by 1. If the man power of a player is 0 then he is no longer able to build units. |
 |**Not Started**| `Ranks` | Every Unit | If a unit destroys a lot of enemy units or survives enough battles then it gets a rank. *Available Ranks* are **1)** Skilled, **2)** Veteran and **3)** Elite. |
 |**Complete**| `Counter Attack` | Direct Units | If a direct unit will be attacked by an other direct unit then it counter attacks it with its direct or secondary weapon. |
+|**Complete**| `Property Capture` | Soldiers | A unit can change the ownership of a property by lowering it's capture points to zero. If the property is an HQ then the old owner of the HQ will loose the game. |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
+|**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
 |**Not Started**| ` ` |  |  |
 
