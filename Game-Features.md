@@ -70,7 +70,7 @@ Some of the available game mechanics.
 |**Not Started**| `Auto-Capture` | Automatic Action | All capturing soldiers doing a `capture` action at the end of the turn if they're able to act. |
 |**Not Started**| `Game Time-Limit` | Automatic Action | The game round gets a timer, when the timer is up then the host player loose the game (campaign/war room stuff). |
 |**Under Review**| `Factory-Spot` | Automatic Action | A factory spot automatically builds units in a random manner *(may solved by rules)*. |
-|**Not Started| `Unit Classes`| | Every unit belongs to a class and much stuff will be bound to unit classes. The available classes are **1.** Soldiers, **2.** Vehicles, **3.** Tanks, **4.** Copters, **5.** Air and **6.** Naval. |
+|**Not Started**| `Unit Classes`| | Every unit belongs to a class and much stuff will be bound to unit classes. The available classes are **1.** Soldiers, **2.** Vehicles, **3.** Tanks, **4.** Copters, **5.** Air and **6.** Naval. |
 
 # Game Round Configuration Rules
 
