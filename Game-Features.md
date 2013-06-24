@@ -63,10 +63,10 @@ This variables will be configurable at map selection by the host of a game room.
 |:-------------:|:---------------:|:--------------------------:|:----------|
 |**Started**    | `fogEnabled`    | 0-1 (0)                    | Controls the fog system. If 0 then the fog does not used in the game. 
 |**Not Started**| `weather`       | Off or one Weather ID (Off)| If a weather ID is set then the weather will be set to the given ID and never change during the game round. *Except by a CO effect.* |
-|**Started**    | `unitLimit`     | 0-MAX\_UNITS (0) | Controls the amount of units that can be under control at the same time by a faction. *Default value is 0 which means no limit.* |
+|**Started**    | `unitLimit`     | 0-n (0) | Controls the amount of units that can be under control at the same time by a faction. The variable `n` is the number of max. units per player which is controlled by the engine constants. *Default value is 0 which means no limit.* |
 |**Started**    | `dayLimit`      | 0-9999 (0) | Limit in days ( one day is n turns while n is the number of active players ) before the game automatically ends. *Default value is 0 which means no limit.* |
 |**Started**    | `turnTimeLimit` | 0-60 (0) | Time in minutes that a turn can durate. If the limit is broken then a `nextTurn` action will be invoked. *Default value is 0 which means no limit.* |
-|**Not Started**| `propertyLimit` | 0-MAX\_PROPERTIES (0) | Limit in properties that a player needs to own to win the game. *Default value is 0 which means no limit.* |
+|**Not Started**| `propertyLimit` | 0-n (0) | Limit in properties that a player needs to own to win the game. The variable `n` is the number of properties on the map. *Default value is 0 which means no limit.* |
 
 # Data Flow Attributes 
 
