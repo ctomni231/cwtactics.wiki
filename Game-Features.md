@@ -88,4 +88,4 @@ This variables will be configurable at map selection by the host of a game room.
 
 # Data Flow Attributes 
 
-See [Scripting-Attributes](https://github.com/ctomni231/cwtactics/wiki/Scripting-Attributes)
+See [Scripting-Attributes](https://github.com/ctomni231/cwtactics/wiki/Scripting)
