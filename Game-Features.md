@@ -2,7 +2,7 @@
 
 ----
 
-# Custom Wars: Tactics - Game Features
+## Custom Wars: Tactics - Game Features
 
 **Authors: JakeSamiRulz (ctomni231) and BlackCat (tapsi)**  
 **Version: 1.1 (23.06.2013)**
@@ -11,7 +11,7 @@ This sheet contains all game features of the game. Unlike the most believes CW:T
 the Advance Wars series because it will add many new actions and mechanics into the game. The target of
 CW:T is to increase the depth of the game without overcomplicating it.
 
-# Object Actions
+## Object Actions
 
 This is a feature list for unit actions that are planned for the release of Custom Wars Tactics. The goal of this page is to write a full list of actions which units can perform in the game. These actions will also be included in the customization part allowing these attributes to be appended onto different units as the become available. (However, this list will not go into detail on how attaching these elements to custom units is achieved.)
 
@@ -48,7 +48,7 @@ This list is primarily for the designers to know what features are currently ava
 |**Not Started**| `setFireMod` | Cannon Properties   | Sets the fire mode of battle properties. Possible modes are **1.** Most expensive unit and **2.** Most possible damage |
 |**Not Started**| `setFireTarget` | Cannon Properties | Sets the target mode of battle properties. Possible modes are **1.** Soldiers, **2.** Vehicles, **3.** Tanks, **4.** Copters, **5.** Air, **6.** Naval, **7.** Direct attacking units and **8.** Indirect attacking units. |
 
-# Game Mechanics
+## Game Mechanics
 
 Some of the available game mechanics.
 
@@ -72,7 +72,7 @@ Some of the available game mechanics.
 |**Under Review**| `Factory-Spot` | Automatic Action | A factory spot automatically builds units in a random manner *(may solved by rules)*. |
 |**Not Started**| `Unit Classes`| | Every unit belongs to a class and much stuff will be bound to unit classes. The available classes are **1.** Soldiers, **2.** Vehicles, **3.** Tanks, **4.** Copters, **5.** Air and **6.** Naval. |
 
-# Game Round Configuration Rules
+## Game Round Configuration Rules
 
 This variables will be configurable at map selection by the host of a game room.
 
@@ -86,6 +86,6 @@ This variables will be configurable at map selection by the host of a game room.
 |**Not Started**| `propertyLimit` | 0-n (0) | Limit in properties that a player needs to own to win the game. The variable `n` is the number of properties on the map. *Default value is 0 which means no limit.* |
 |**Not Started**| `coMode` | 0-xxx | Controls the way how the CO mechanic is used. |
 
-# Data Flow Attributes 
+## Data Flow Attributes 
 
 See [Scripting-Attributes](https://github.com/ctomni231/cwtactics/wiki/Scripting)
