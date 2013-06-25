@@ -5,9 +5,9 @@ Supported by: JSR
 
 As development IDE for the engine and the mobile client we are using *Brackets* from Adobe. The current used version is the milestone 26 with the following extensions:
 
-* BracketLESS (*for automatic convert xx.less to xx.css*)
+* BracketLESS (for automatic convert xx.less to xx.css)
 * brackets-autoindent-extension
-* brackets-xunit (*for automatic testing*)
+* brackets-xunit (for automatic testing)
 * themes-for-brackets
 
 #### Desktop Client
