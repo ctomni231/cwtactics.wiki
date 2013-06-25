@@ -11,7 +11,7 @@ This sheet contains all game features of the game. Unlike the most believes CW:T
 the Advance Wars series because it will add many new actions and mechanics into the game. The target of
 CW:T is to increase the depth of the game without overcomplicating it.
 
-## Object Actions
+## Game Actions
 
 This is a feature list for unit actions that are planned for the release of Custom Wars Tactics. The goal of this page is to write a full list of actions which units can perform in the game. These actions will also be included in the customization part allowing these attributes to be appended onto different units as the become available. (However, this list will not go into detail on how attaching these elements to custom units is achieved.)
 
