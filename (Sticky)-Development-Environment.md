@@ -14,3 +14,10 @@ As development IDE for the engine and the mobile client we are using [Brackets](
 
 Maintained by: JSR  
 Supported by: Blackcat
+
+
+#### Wiki
+
+Maintained by: Blackcat  and JSR
+
+Most of the times we’re using the Web Interface of GitHub to edit the wiki pages. BlackCat uses a cloned repository on his machine alongside with [ByWord](bywordapp.com) as markdown editor.
