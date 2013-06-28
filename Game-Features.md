@@ -5,7 +5,7 @@
 ## Custom Wars: Tactics - Game Features
 
 **Authors: JakeSamiRulz (ctomni231) and BlackCat (tapsi)**  
-**Version: 1.1 (23.06.2013)**
+**Version: 1.2 (28.06.2013)**
 
 This sheet contains all game features of the game. Unlike the most believes CW:T won't be an exact copy of 
 the Advance Wars series because it will add many new actions and mechanics into the game. The target of
