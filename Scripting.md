@@ -21,10 +21,10 @@
 |firstcounter| 0 | 1 | if 1 then the defender attacks first and then the attacker (swappes attacker and defender ). |
 |funds| 1 | 99999 | funds given by properties at turn start (default is 1000).  |
 |+fuelDrain| 1 | 1 | **UNDER REVIEW** |
-|*fuelDrain| 50 | 200 | **UNDER REVIEW** |
+|\*fuelDrain| 50 | 200 | **UNDER REVIEW** |
 |comtowerbonus| 1 | 100 | bonus in percent given by communication towers. **UNDER REVIEW** |
 |+terraindefense| 0 | 12 | terrain defense in stars |
-|*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
+|\*terraindefense| 10 | 300 | Changes the terrain defense by a percentual value (default is 100). |
 
 #### CO Specific Attributes ( aka. CO Instant Actions )
 
@@ -32,13 +32,13 @@
 
 |Type|Description|
 |---:|:----------|
-|**targetType**||
+|**targetType**| |
 |own|Targets only objects that have the same owner as the invoker|
 |allied|Targets only objects that are allied to the invoker|
 |team|Targets only objects that are in the same team as the invoker|
 |enemy|Targets only objects that aren't in the same team as the invoker|
 |all|Targets all objects regardless of their owner |
-|**scanType**||
+|**scanType**| |
 |wholeMap|scans the whole map|
 |mostValues|searches the spot where the most value is in relation to a given target mode and range|
 |mostDamage|searches the spot where the most damage will be possible in relation to a given target mode, range and damage|
@@ -79,51 +79,51 @@ The following attributes are under review!
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
 |+unitHP| ? | ? | The current health of a unit (addition) |
-|*unitHP| ? | ? | The current health of a unit (percentage) |
+|\*unitHP| ? | ? | The current health of a unit (percentage) |
 |+unitMaxHP| ? | ? | The maximum health of a unit (addition) |
-|*unitMaxHP| ? | ? | The maximum health of a unit (percentage) |
+|\*unitMaxHP| ? | ? | The maximum health of a unit (percentage) |
 
 ### Fuel Attributes
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
 |+unitAmmo| ? | ? | The current ammo of a unit (addition) |
-|*unitAmmo| ? | ? | The current ammo of a unit (percentage) |
+|\*unitAmmo| ? | ? | The current ammo of a unit (percentage) |
 |+unitMaxAmmo| ? | ? | The maximum ammo of a unit (addition) |
-|*unitMaxAmmo| ? | ? | The maximum ammo of a unit (percentage) |
+|\*unitMaxAmmo| ? | ? | The maximum ammo of a unit (percentage) |
 
 ### Ammo Attributes
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
 |+unitFuel| ? | ? | Changes the current fuel of a unit (by addition) |
-|*unitFuel| ? | ? | Changes the current fuel of a unit (by percentage) |
+|\*unitFuel| ? | ? | Changes the current fuel of a unit (by percentage) |
 |+unitMaxFuel| ? | ? | Changes the maximum fuel of a unit (by addition) |
-|*unitMaxFuel| ? | ? | Changes the maximum fuel of a unit (by percentage) |
+|\*unitMaxFuel| ? | ? | Changes the maximum fuel of a unit (by percentage) |
 
 ### Vision Attributes
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
 |+unitVision| ? | ? | Changes the current vision of a unit (by addition) |
-|*unitVision| ? | ? | Changes the current vision of a unit (by percentage) |
+|\*unitVision| ? | ? | Changes the current vision of a unit (by percentage) |
 
 ### Material Attributes (AWDoR)
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
 |+unitMaterial| ? | ? | Changes the current material of a unit (by addition) |
-|*unitMaterial| ? | ? | Changes the current material of a unit (by percentage) |
+|\*unitMaterial| ? | ? | Changes the current material of a unit (by percentage) |
 |+unitMaxMaterial| ? | ? | Changes the maximum material of a unit (by addition) |
-|*unitMaxMaterial| ? | ? | Changes the maximum material of a unit (by percentage) |
+|\*unitMaxMaterial| ? | ? | Changes the maximum material of a unit (by percentage) |
 
 ### Range Attributes
 
 |Attribute|Bottom Limit|Top Limit|Description|
 |--------:|:----------:|:-------:|:----------|
 |+unitMinRange| ? | ? | Changes the current minimum range of a unit (by addition) |
-|*unitMinRange| ? | ? | Changes the current minimum range of a unit (by percentage) |
+|\*unitMinRange| ? | ? | Changes the current minimum range of a unit (by percentage) |
 |+unitMaxRange| ? | ? | Changes the current maximum range of a unit (by addition) |
-|*unitMaxRange| ? | ? | Changes the current maximum range of a unit (by percentage) |
+|\*unitMaxRange| ? | ? | Changes the current maximum range of a unit (by percentage) |
 
 
