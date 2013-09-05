@@ -239,7 +239,7 @@ This document goes a bit more into hierarchical trees in AI building. The concep
 
 This game, called Rising Empires, is also a turn-based strategy game written in Java. It has a good laid out plan for how to write an AI, and though it is not too smart yet. It implements a lot of interesting features.
 
-* [AI Development - AI Wars](http://www.arcengames.com/mediawiki/index.php?title=AI_War_-_AI_Design)
+* [AI Development - AI War: Fleet Command](http://www.arcengames.com/mediawiki/index.php?title=AI_War_-_AI_Design)
 
 This game, called AI Wars, is a game that takes a different approach to AI and building AI. They are not looking into the design of books, but rather using basic concepts to create great results. A great amount of information can be found on the page and his blog (located within that link). 
 
