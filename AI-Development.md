@@ -242,3 +242,5 @@ This game, called Rising Empires, is also a turn-based strategy game written in 
 * [AI Development - AI Wars](http://www.arcengames.com/mediawiki/index.php?title=AI_War_-_AI_Design)
 
 This game, called AI Wars, is a game that takes a different approach to AI and building AI. They are not looking into the design of books, but rather using basic concepts to create great results. A great amount of information can be found on the page and his blog (located within that link). 
+
+*Link by MaraSargon*
