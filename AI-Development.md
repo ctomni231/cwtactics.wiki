@@ -244,3 +244,44 @@ This game, called Rising Empires, is also a turn-based strategy game written in 
 This game, called AI War, is a game that takes a different approach to AI and building AI. They are not looking into the design of books, but rather using basic concepts to create great results. A great amount of information can be found on the page and his blog (located within that link). 
 
 *Link by MaraSargon*
+
+
+---
+
+## DumbBoy 0.1
+
+### Phases 
+
+1. Prepare
+2. Move and *Capture,Attack or Wait*
+4. Build Units
+5. End Turn
+
+### Phase 1
+
+Prepare AI stuff.
+
+### Phase 2
+
+Every unit of the AI player will make a move. The type of the move will be decided by the following order:
+
+1. If you're an infantry 
+     1. If a city is nearby and neutral or enemy controlled then capture it
+     2. If a enemy is nearby, then attack it
+     3. Else move to next near city neutral or enemy controlled city
+2. If you're an indirect unit
+     1. If enemy is in sigth then attack directly without move
+     2. If enemy is not in sigth but near, then move onto a tile where you can attack next turn
+     3. Else move a bit to the next neutral or enemy controlled city
+3. Else 
+     1. If enemy is in sigth then attack directly without move
+     2. If enemy is not in sigth but near, then move onto a tile where your distance is lower, but defense possible very high
+     3. Else move a bit to the next neutral or enemy controlled city
+
+### Phase 3
+
+The AI should analyse the situation. If ther're still some uncaptured cities then it should produce infantries. On top of that the AI should calc how many enemy power exists and react to that. E.g. enemy has a lot of tanks, then build tanks and artilleries.
+
+### Phase 4
+
+Simply invokes a shared next turn call.
