@@ -245,7 +245,12 @@ This game, called AI War, is a game that takes a different approach to AI and bu
 
 *Link by MaraSargon*
 
+* [AI Concept - MiniMax](http://en.wikipedia.org/wiki/Minimax)
+* [AI Concept - Alpha-Beta Pruning](http://en.wikipedia.org/wiki/Alpha-beta_pruning)
 
+These concepts are commonly used to make AI easier to handle. They can get pretty bulky in terms of size, but the key would be to use the concepts to make the AI process a bit smoother.
+
+*Links by urusan*
 ---
 
 ## DumbBoy 0.1
@@ -270,17 +275,17 @@ Every unit of the AI player will make a move. The type of the move will be decid
      2. If a enemy is nearby, then attack it
      3. Else move to next near city neutral or enemy controlled city
 2. If you're an indirect unit
-     1. If enemy is in sigth then attack directly without move
-     2. If enemy is not in sigth but near, then move onto a tile where you can attack next turn
+     1. If enemy is in sight then attack directly without move
+     2. If enemy is not in sight but near, then move onto a tile where you can attack next turn
      3. Else move a bit to the next neutral or enemy controlled city
 3. Else 
-     1. If enemy is in sigth then attack directly without move
-     2. If enemy is not in sigth but near, then move onto a tile where your distance is lower, but defense possible very high
+     1. If enemy is in sight then attack directly without move
+     2. If enemy is not in sight but near, then move onto a tile where your distance is lower, but defense possible very high
      3. Else move a bit to the next neutral or enemy controlled city
 
 ### Phase 3
 
-The AI should analyse the situation. If ther're still some uncaptured cities then it should produce infantries. On top of that the AI should calc how many enemy power exists and react to that. E.g. enemy has a lot of tanks, then build tanks and artilleries.
+The AI should analyse the situation. If there's still some uncaptured cities then it should produce infantries. On top of that the AI should calc how many enemy power exists and react to that. E.g. enemy has a lot of tanks, then build tanks and artilleries.
 
 ### Phase 4
 
