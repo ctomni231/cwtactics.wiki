@@ -251,6 +251,7 @@ This game, called AI War, is a game that takes a different approach to AI and bu
 These concepts are commonly used to make AI easier to handle. They can get pretty bulky in terms of size, but the key would be to use the concepts to make the AI process a bit smoother.
 
 *Links by urusan*
+
 ---
 
 ## DumbBoy 0.1
