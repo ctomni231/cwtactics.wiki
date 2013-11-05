@@ -197,6 +197,10 @@ Anyway, these are very generalized. But I hope it'll get your head juices flowin
 ## Contributions - Websites/Links
 *Author: JakeSamiRulz*
 
+* [AI Development - Introduction to AI Porgramming](http://www.raywenderlich.com/24824)
+
+This is a very generalized basic document covering the basics of AI programming. Nothing extremely useful here, but could help beginning programmers understand the concepts behind AI programming.
+
 * [Adaptive Spatial Reasoning for TBS](http://www.aaai.org/Papers/AIIDE/2008/AIIDE08-027.pdf)
 
 This very complicated research about AI development actually is very simple. AI is contained within each unit type, and behaviors are given to each type of unit. It then compares the rock/paper/scissors nature of using this method to control unit AI. One of the only documents so far which references dealing with tile-based AW game play.
