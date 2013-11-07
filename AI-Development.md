@@ -258,6 +258,69 @@ These concepts are commonly used to make AI easier to handle. They can get prett
 
 ---
 
+# Artificial Intelligence Discussion - Building an effective prototype
+_By: JakeSamiRulz_
+
+## Introduction
+
+This section of the AI development goes a little bit deeper than the previous document, outlining some discrete planning about how to create a more competitive AI. These concepts happened during a string of discussions regarding the subject of making the AI, and I will share a lot of the concepts here.
+
+## Milling Data
+
+The most important part of the Custom Wars AI is the ability to mill data from the map. For this current version of AI, we will provide tag functions that'll let the AI gather more information from the map. It should give the AI a stronger basis for making decisions. The goal of the Custom Wars Tactics AI is to be able to adapt to the situation on the turn it is moving, without having the need to look too far ahead, but still remain competitive. Some of the higher end milling tags will be documented below.
+
+### Unit Path Algorithms
+
+These tags focus on checking to see how a unit can reach a current destination. These particular tags can greatly affect how the AI controls its units, and what production facilities it will prioritize.
+  
+* **Land Path to HQ** Checks to see if there is a land path to the HQTR by land from production factory.
+* **Sea Path to HQ** Checks to see if there is a dock and/or shoal path to HQTR from production factory.
+* **Air Path to HQ** Checks to see if there is an accessible airport (APRT) on the map.
+* **Nearest Neutral Factory** Checks the path to the nearest neutral factory (BASE).
+* **Nearest Neutral Airport** Checks the path to the nearest neutral airport (APRT).
+* **Nearest Neutral Seaport** Checks the path to the nearest neutral seaport (SPRT).
+* **Nearest Enemy Factory** Checks the path to the nearest enemy factory (BASE).
+* **Nearest Enemy Airport** Checks the path to the nearest enemy airport (APRT).
+* **Nearest Enemy Seaport** Checks the path to the nearest enemy seaport (SPRT).
+
+### Unit Quantity Algorithms
+
+These tags focus on telling a unit exactly how much of an object is within its range. These tags can help units figure out whether it is effective to move within a certain spot, or if it needs to rethink the order in which it proceeds with its units.
+
+* **Number of Neutral Props** Checks to see how many neutral properties are in ? x ? range of a unit.
+* **Number of Enemy Props** Checks to see how many enemy properties are in ? x ? range of a unit.
+* **Number of Enemy Indirects** Checks to see how many indirect units are in ? x ? range of unit.
+* **Number of Enemy Capturers** Checks to see how many capturing units are in ? x ? range of unit.
+* **Number of Enemy Directs** Checks to see how many direct units are in ? x ? range of unit.
+* **Number of Land Units** Checks to see how many land units are in ? x ? range of unit.
+* **Etc**
+
+### Unit Range Algorithms
+
+These tags focus on whether a object is within range of a specific unit or building. It can be useful for unit positioning as well as whether a unit should perform fight or flight in a certain situation.
+
+* **Within move range of HQ** Checks to see if an object is within move range of an HQTR.
+* **Within range of enemy indirect** Checks to see if an object is within attack range of indirect.
+* **Within range of enemy direct** Checks to see if an object is within attack range of direct.
+
+### Monetary Metrics
+
+These tags focus on getting the monetary value of items in the map. It can be useful for looking into whether a battle is worth taking, or exactly which units should be built in a location.
+
+* **Income percentage** How much of the map income the AI is making (Enemy vs. Allied)
+* **Total Funding Percentage** How much total funds the AI owns (Enemy vs. Allied)
+* **Total Damage** How much monetary damage total the AI took (Enemy vs. Allied)
+
+### Statistic Metrics
+
+These tags focus on getting statistics of objects in the map. It can be useful for looking into whether a battle is worth taking, or exactly which units should be built in a location.
+
+* **Object HP** How much HP an object has
+* **Object Fuel** How much fuel an object has
+
+To be continued... (need to speak about priorities and complete the data milling)
+---
+
 ## DumbBoy 0.1
 
 ### Phases 
