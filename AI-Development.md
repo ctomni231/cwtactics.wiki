@@ -256,6 +256,10 @@ These concepts are commonly used to make AI easier to handle. They can get prett
 
 *Links by urusan*
 
+* [AI Concepts - UC Berkeley AI Speech](http://www.youtube.com/watch?v=Unh51VnD-hA&list=PLBB2FC97598A3B254)
+
+Or you can learn about both the Minimax and Alpha-Beta pruning algorithms by just watching this hour long presentation on the matter. Pretty informative if you do not like to read, or if you are more of a visual learner.
+
 ---
 
 # Artificial Intelligence Discussion - Building an effective prototype
@@ -318,7 +322,37 @@ These tags focus on getting statistics of objects in the map. It can be useful f
 * **Object HP** How much HP an object has
 * **Object Fuel** How much fuel an object has
 
-To be continued... (need to speak about priorities and complete the data milling)
+## Priorities
+
+The second part of strengthening Custom Wars AI is to speak about the aspect of prioritization. Basically, it is a way of choosing a decision if both decisions have an equal weight on the system. Using this system will improve the pruning cycle, make it easier to implement behaviors, and overall make the AI even faster to implement decisions.
+
+### What is the system?
+
+In short, using the advanced tags, we can set a priority to which action has more prevalence in a certain situation. The best time to do this is after a decision tree has reached two or more decisions that are equally in the AI's favor. (Right after the MiniMax and Alpha-Beta Pruning has been reached.) There are a few ways that priorities can be decided.
+
+* *Unit Behavior*: How the AI unit is programmed to react to a situation (aggressive, passive, etc.)
+* *Monetary Benefits*: How much monetary loss/gain is in the given situation.
+* *Overcrowding*: How important the enemy feels a position is important in the map.
+
+In short, the only time a behavioral tree or behavior pattern becomes used is if the first method of pruning fails to get an exact decision. We can always make sure the AI will be producing the best moves for each unit.
+
+### Unit and Build Order Usage
+
+Another use for this system is to choose the order in which units are moved and units from properties are built. We can use the strategy above to choose the order of how the computer deals with actions of each group of units before they are done.
+
+## Final Thoughts
+
+Using these techniques will improve the speed in which the AI can make decisions. It can also help influence much more powerful AI algorithms. In terms of raw suggestion, I believe we should have separate AI controllers for the menu, and also for the individual unit decisions.
+
+### Unit AI
+
+This AI is for the units, it counts very highly on MiniMax and Alpha-Beta Pruning to make decisions. In the event of a tie, it should consult the behavioral trees for further instruction to help decide the best action.
+
+### Menu AI
+
+This AI controls the build order and movement order for units, as well as when to activate a CO power or end the turn. Decisions for this AI is strongly dependent on behavior trees and using the advanced tags to make decisions.
+
+To be continued... (need to complete the data milling)
 ---
 
 ## DumbBoy 0.1
