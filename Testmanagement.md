@@ -12,4 +12,11 @@
 * Soft game start on iOS in `Safari`
 * Soft game start on iOS in `Google Chrome`
 
- 
+### Input Checks
+
+* Check touch controls on iOS
+* Check touch controls on Android
+* Check keyboard controls in `Google Chrome`
+* Check mouse controls in `Google Chrome`
+* Check mouse controls in `Mozilla Firefox`
+* Check gamepad controls in `Google Chrome`
