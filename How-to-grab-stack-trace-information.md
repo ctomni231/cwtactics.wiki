@@ -1,5 +1,5 @@
-# 1. Open developer console
+### 1. Open developer console
 
-# 2. Open the latest error stacks
+### 2. Open the latest error stacks
 
-# 3. Copy all log and stack trace information
+### 3. Copy all log and stack trace information
