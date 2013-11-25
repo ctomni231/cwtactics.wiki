@@ -277,50 +277,61 @@ The most important part of the Custom Wars AI is the ability to mill data from t
 
 These tags focus on checking to see how a unit can reach a current destination. These particular tags can greatly affect how the AI controls its units, and what production facilities it will prioritize.
   
-* **Land Path to HQ** Checks to see if there is a land path to the HQTR by land from production factory.
-* **Sea Path to HQ** Checks to see if there is a dock and/or shoal path to HQTR from production factory.
-* **Air Path to HQ** Checks to see if there is an accessible airport (APRT) on the map.
-* **Nearest Neutral Factory** Checks the path to the nearest neutral factory (BASE).
-* **Nearest Neutral Airport** Checks the path to the nearest neutral airport (APRT).
-* **Nearest Neutral Seaport** Checks the path to the nearest neutral seaport (SPRT).
-* **Nearest Enemy Factory** Checks the path to the nearest enemy factory (BASE).
-* **Nearest Enemy Airport** Checks the path to the nearest enemy airport (APRT).
-* **Nearest Enemy Seaport** Checks the path to the nearest enemy seaport (SPRT).
+* **Land Path to HQ** - Checks to see if there is a land path to the HQTR by land from production factory.
+* **Sea Path to HQ** - Checks to see if there is a dock and/or shoal path to HQTR from production factory.
+* **Air Path to HQ** - Checks to see if there is an accessible airport (APRT) on the map.
+* **Nearest Neutral Factory** - Checks the path to the nearest neutral factory (BASE).
+* **Nearest Neutral Airport** - Checks the path to the nearest neutral airport (APRT).
+* **Nearest Neutral Seaport** - Checks the path to the nearest neutral seaport (SPRT).
+* **Nearest Enemy Factory** - Checks the path to the nearest enemy factory (BASE).
+* **Nearest Enemy Airport** - Checks the path to the nearest enemy airport (APRT).
+* **Nearest Enemy Seaport** - Checks the path to the nearest enemy seaport (SPRT).
 
 ### Unit Quantity Algorithms
 
 These tags focus on telling a unit exactly how much of an object is within its range. These tags can help units figure out whether it is effective to move within a certain spot, or if it needs to rethink the order in which it proceeds with its units.
 
-* **Number of Neutral Props** Checks to see how many neutral properties are in ? x ? range of a unit.
-* **Number of Enemy Props** Checks to see how many enemy properties are in ? x ? range of a unit.
-* **Number of Enemy Indirects** Checks to see how many indirect units are in ? x ? range of unit.
-* **Number of Enemy Capturers** Checks to see how many capturing units are in ? x ? range of unit.
-* **Number of Enemy Directs** Checks to see how many direct units are in ? x ? range of unit.
-* **Number of Land Units** Checks to see how many land units are in ? x ? range of unit.
+* **Number of Neutral Props** - Checks to see how many neutral properties are in ? x ? range of a unit.
+* **Number of Enemy Props** - Checks to see how many enemy properties are in ? x ? range of a unit.
+* **Number of Enemy Indirects** - Checks to see how many indirect units are in ? x ? range of unit.
+* **Number of Enemy Capturers** - Checks to see how many capturing units are in ? x ? range of unit.
+* **Number of Enemy Directs** - Checks to see how many direct units are in ? x ? range of unit.
+* **Number of Land Units** - Checks to see how many land units are in ? x ? range of unit.
 * **Etc**
 
 ### Unit Range Algorithms
 
 These tags focus on whether a object is within range of a specific unit or building. It can be useful for unit positioning as well as whether a unit should perform fight or flight in a certain situation.
 
-* **Within move range of HQ** Checks to see if an object is within move range of an HQTR.
-* **Within range of enemy indirect** Checks to see if an object is within attack range of indirect.
-* **Within range of enemy direct** Checks to see if an object is within attack range of direct.
+* **Within move range of HQ** - Checks to see if an object is within move range of an HQTR.
+* **Within range of enemy indirect** - Checks to see if an object is within attack range of indirect.
+* **Within range of enemy direct** - Checks to see if an object is within attack range of direct.
+* **Etc**
 
 ### Monetary Metrics
 
 These tags focus on getting the monetary value of items in the map. It can be useful for looking into whether a battle is worth taking, or exactly which units should be built in a location.
 
-* **Income percentage** How much of the map income the AI is making (Enemy vs. Allied)
-* **Total Funding Percentage** How much total funds the AI owns (Enemy vs. Allied)
-* **Total Damage** How much monetary damage total the AI took (Enemy vs. Allied)
+* **Income percentage** - How much of the map income the AI is making (Enemy vs. Allied)
+* **Total Funding Percentage** - How much total funds the AI owns (Enemy vs. Allied)
+* **Total Damage** - How much monetary damage total the AI took (Enemy vs. Allied)
 
 ### Statistic Metrics
 
 These tags focus on getting statistics of objects in the map. It can be useful for looking into whether a battle is worth taking, or exactly which units should be built in a location.
 
-* **Object HP** How much HP an object has
-* **Object Fuel** How much fuel an object has
+* **Object HP** - How much HP an object has
+* **Object Fuel** - How much fuel an object has
+* **Object Ammo** - How much ammo an object has
+* **Object Capture** - How far an object captures a property
+* **Etc**
+
+### Commanding Officer Metrics
+
+These tags focus on tracking the metrics of the Commanding Officers and their effects on the battlefield for both the allied and opponent units. It can be useful for figuring out when exactly would be the right time to use a specific power, or also used to delay an opponents CO power.
+
+* **Enemy Morale Metric** - How many power an enemy CO morale bar has stored up
+* **Allied Morale Metric** - How much power an allied CO morale bar has stored up
 
 ## Priorities
 
@@ -340,6 +351,14 @@ In short, the only time a behavioral tree or behavior pattern becomes used is if
 
 Another use for this system is to choose the order in which units are moved and units from properties are built. We can use the strategy above to choose the order of how the computer deals with actions of each group of units before they are done.
 
+### Detailing Priority and the Weight System
+
+* Priority is given from the list of options currently available. 
+* Each option is given a weight value based on the number of positive tags given (0 - 10)
+* If the weight is tied for two or more items, then the action is randomly chosen.
+
+The AI will always try to do the best course of action, but we can structure the priorities do the AI doesn't act in the same way every time due to random actions. The weight system can essentially keep the AI fresh and allow it to perform different actions during the course of the game. It isn't truly adapting, but it will be close.
+
 ## Final Thoughts
 
 Using these techniques will improve the speed in which the AI can make decisions. It can also help influence much more powerful AI algorithms. In terms of raw suggestion, I believe we should have separate AI controllers for the menu, and also for the individual unit decisions.
@@ -352,10 +371,23 @@ This AI is for the units, it counts very highly on MiniMax and Alpha-Beta Prunin
 
 This AI controls the build order and movement order for units, as well as when to activate a CO power or end the turn. Decisions for this AI is strongly dependent on behavior trees and using the advanced tags to make decisions.
 
-To be continued... (need to complete the data milling)
+## Learning AI
+
+This section will be very short as learning AI would probably be out-of-scope, but here it goes. It is a running idea that a learning AI can be made using the metrics from the users online. These metrics can be taken in tags, like above, and be used to help the AI make a better weighted decision.
+
+This system can be complicated, but the base of it is that you can use user actions to decide how much weight any decision a AI makes has. You can store the decisions made that a particular user is having for each type of unit and use it within the AI.
+
+The AI will adapt and make better decisions mimicking the best players, and will pretty soon be able to make better decisions itself. However, it needs to work in full conjunction with the metrics listed above in order to work.
+
+## Conclusion
+
+This concludes the Advanced AI construction excerpt. Most of this information comes from stories and experience working with little robots, as well as studying a bit about Chess AI. Thanks for taking the time to read this excerpt.
+
 ---
 
 ## DumbBoy 0.1
+
+Test AI in Javascript.
 
 ### Phases 
 
