@@ -6,6 +6,8 @@
 **Tapsi (BlackCat)**  
 ***
 
+## DICLAIMER: THIS SECTION IS UNDER CONSTRUCTION AT THE MOMENT. 
+
 # Introduction
 
 The regression tests serve as a way of making sure certain parts of the program work version to version. The point of these tests mostly serve programmers as a way to make sure the system isn't breaking the core features as we move from update to update. Because of this, the list is going to remain small, but it'll ensure that the game is functional as more and more updates are added.
