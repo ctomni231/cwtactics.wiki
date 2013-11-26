@@ -196,7 +196,13 @@ Anyway, these are very generalized. But I hope it'll get your head juices flowin
 ***
 # Words From A Chess Enthusiast 
 *Author: eazar001*
-As mentioned above, strategy games are not only dependent on micromanagement of resources and maximization of unit potential, but also heavily contingent upon positional play as well. As a matter of fact, micromanagement of short-term unit power and movement is commonly referred to in Chess as "tactics." On the other end of the spectrum is broader, more strategic play, that is geared towards long-term acquisition of space, resources, and the eventual procurement of the desired victory. Hence, sometimes the best overall strategic move can be to sacrifice a piece, in order to accelerate acquisition of resources, or a large step towards checkmating the opponent. Micromanagement is important, but grasping the entire portrait of long-term victory is equally important. Modern Chess engines such as Houdini, have been observed to employ 3-pawn gambits in exchange for hyperaccelerated development and piece quality! This kind of AI behavior was unheard of in the days of brute-force analysis engines. Brute-force is only as good as your hardware allows it to be. An optimal algorithm unites tactics with position; this means sometimes making counter-intuitive moves. Victory cannot be attained without a careful balance between these two concepts. One of the greatest Chess Grandmasters, Gary Kasparov has agreed in his book "How Life Imitates Chess" with Sun Tzu's wise maxim: "Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat." 
+***
+
+As mentioned above, strategy games are not only dependent on micromanagement of resources and maximization of unit potential, but also heavily contingent upon positional play as well. As a matter of fact, micromanagement of short-term unit power and movement is commonly referred to in Chess as "tactics." On the other end of the spectrum is broader, more strategic play, that is geared towards long-term acquisition of space, resources, and the eventual procurement of the desired victory. Hence, sometimes the best overall strategic move can be to sacrifice a piece, in order to accelerate acquisition of resources, or a large step towards checkmating the opponent. Micromanagement is important, but grasping the entire portrait of long-term victory is equally important. 
+
+[Houdini Chess Engine](http://www.cruxis.com/chess/houdini.htm)
+
+Modern Chess engines such as Houdini (link above), have been observed to employ 3-pawn gambits in exchange for hyper-accelerated development and piece quality! This kind of AI behavior was unheard of in the days of brute-force analysis engines. Brute-force is only as good as your hardware allows it to be. An optimal algorithm unites tactics with position; this means sometimes making counter-intuitive moves. Victory cannot be attained without a careful balance between these two concepts. One of the greatest Chess Grand Masters, Gary Kasparov has agreed in his book "How Life Imitates Chess" with Sun Tzu's wise maxim: "Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat." 
 
 ***
 ## Contributions - Websites/Links
@@ -268,7 +274,7 @@ Or you can learn about both the Minimax and Alpha-Beta pruning algorithms by jus
 ---
 
 # Artificial Intelligence Discussion - Building an effective prototype
-_By: JakeSamiRulz_
+**By: JakeSamiRulz**
 
 ## Introduction
 
