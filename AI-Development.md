@@ -197,7 +197,7 @@ Anyway, these are very generalized. But I hope it'll get your head juices flowin
 ## Contributions - Websites/Links
 *Author: JakeSamiRulz*
 
-* [AI Development - Introduction to AI Porgramming](http://www.raywenderlich.com/24824)
+* [AI Development - Introduction to AI Programming](http://www.raywenderlich.com/24824)
 
 This is a very generalized basic document covering the basics of AI programming. Nothing extremely useful here, but could help beginning programmers understand the concepts behind AI programming.
 
