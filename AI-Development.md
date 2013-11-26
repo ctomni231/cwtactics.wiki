@@ -202,7 +202,7 @@ As mentioned above, strategy games are not only dependent on micromanagement of 
 
 [Houdini Chess Engine](http://www.cruxis.com/chess/houdini.htm)
 
-Modern Chess engines such as Houdini (link above), have been observed to employ 3-pawn gambits in exchange for hyper-accelerated development and piece quality! This kind of AI behavior was unheard of in the days of brute-force analysis engines. Brute-force is only as good as your hardware allows it to be. An optimal algorithm unites tactics with position; this means sometimes making counter-intuitive moves. Victory cannot be attained without a careful balance between these two concepts. One of the greatest Chess Grand Masters, Gary Kasparov has agreed in his book "How Life Imitates Chess" with Sun Tzu's wise maxim: "Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat." 
+Modern Chess engines such as Houdini (link above), have been observed to employ 3-pawn gambits in exchange for hyper-accelerated development and piece quality! This kind of AI behavior was unheard of in the days of brute-force analysis engines. Brute-force is only as good as your hardware allows it to be. An optimal algorithm unites tactics with position; this means sometimes making counter-intuitive moves. Victory cannot be attained without a careful balance between these two concepts. One of the greatest Chess Grand Masters Gary Kasparov, has agreed in his book "How Life Imitates Chess" with Sun Tzu's wise maxim: "Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat." 
 
 ***
 ## Contributions - Websites/Links
