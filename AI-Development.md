@@ -194,6 +194,11 @@ However, this'll probably take longer to implement than just to write a straight
 Anyway, these are very generalized. But I hope it'll get your head juices flowing for a smarter AI. There is little out there for Tile based AI, but I think a smarter AI is possible as long as you put your minds to it.
 
 ***
+# Words From A Chess Enthusiast 
+*Author: eazar001*
+
+
+***
 ## Contributions - Websites/Links
 *Author: JakeSamiRulz*
 
