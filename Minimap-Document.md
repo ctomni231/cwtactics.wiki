@@ -2,8 +2,6 @@
 **By: JakeSamiRulz**
 ***
 
-![Minimap Image](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/Minimap_zpsff417bc4.png)
-
 This is a very quick document to describe the tile sets and which objects will be using those specific sets. The mini-map icons will follow the same coloring conventions as the properties.
 
 Units:
@@ -14,6 +12,10 @@ Properties:
 
 * Neutral properties are depicted by a gray square. 
 * Properties owned by players are depicted by a colored square depending on the army faction chosen. 
+
+Image Key:
+
+![Minimap Image](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/Minimap_zpsff417bc4.png)
 
 |Tile Type| Minimap Symbol| Extra Information |
 |:--:|:--|:----------|
