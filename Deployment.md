@@ -5,15 +5,17 @@
 ## Custom Wars: Tactics - Deployment
 
 **Authors: Cesar Ramirez and JakeSamiRulz (ctomni231)** 
-**Version: 1.0 (26.01.2014)**
+**Version: 1.1 (28.04.2014)**
 
-Custom Wars Tactics can run on any system that supports nodeJS and python. This are the platforms where CWT has been deployed and tested:
+Custom Wars Tactics can run on any system that supports NodeJS(0.3.5) and Python. This are the platforms where CWT has been deployed and tested: NodeJS is not a requirement for Version 0.4.
 
 ### Linux:
 * Arch Linux(x86)
 
-***
+### Windows
+* Windows 7
 
+***
 ## Requirements (Version 0.3.5):
 * nodeJS (latest version)
 * npm (latest version)
@@ -21,7 +23,7 @@ Custom Wars Tactics can run on any system that supports nodeJS and python. This 
 * uglifyJS (installed by npm)
   - To uglifyJS will be installed via npm, the command to do it is "npm install uglify-js -g". Given certain environments and permissions you may need to change this command.
 
-## Build the environment (0.3.5):
+## Build the environment (Version 0.3.5):
 - Go to the home directory for the game using command prompt or terminal.
 - Crete the folder "dist" and "dist/nightly".
 - Run the command "node jsBin/buildGame.js".
@@ -33,8 +35,7 @@ Custom Wars Tactics can run on any system that supports nodeJS and python. This 
 - If game does not run, then open up Developer console and type "controller.screenStateMachine.event( 'start' );"
 
 ***
-
-## Build the environment (0.4):
+## Build the environment (Version 0.4):
 
 - Start the python server with the command "python -m SimpleHTTPServer 8000".
 
