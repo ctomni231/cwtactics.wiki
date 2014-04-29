@@ -16,6 +16,20 @@ Custom Wars Tactics can run on any system that supports NodeJS(0.3.5) and Python
 * Windows 7
 
 ***
+## Requirements (Version 0.4):
+
+* python2 (not version 3)
+
+## Build the environment (Version 0.4):
+
+- Go to the home directory for the game using command prompt or terminal.
+- Start the python server with the command "python -m SimpleHTTPServer 8000".
+
+## Running the Game (Version 0.4)
+
+- http://localhost:8000/gameSrc/html/body.html
+
+***
 ## Requirements (Version 0.3.5):
 * nodeJS (latest version)
 * npm (latest version)
@@ -33,12 +47,3 @@ Custom Wars Tactics can run on any system that supports NodeJS(0.3.5) and Python
 ## Running the Game (Version 0.3.5)
 - Go to link "http://localhost:8000/dist/nightly/game_dev/game.html"
 - If game does not run, then open up Developer console and type "controller.screenStateMachine.event( 'start' );"
-
-***
-## Build the environment (Version 0.4):
-
-- Start the python server with the command "python -m SimpleHTTPServer 8000".
-
-## Running the Game (Version 0.4)
-
-- http://localhost:8000/gameSrc/html/body.html
