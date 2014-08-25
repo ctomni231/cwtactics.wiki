@@ -9,20 +9,25 @@
 
 Custom Wars Tactics can run on any system that supports NodeJS(0.3.5) and Python. This are the platforms where CWT has been deployed and tested: NodeJS is not a requirement for Version 0.4.
 
-### Linux:
+### Linux (0.35):
 * Arch Linux(x86)
 
-### Windows
+### Windows (0.35 - 0.38)
 * Windows 7
 
 ***
 ## Requirements (Version 0.38):
 
+* nodeJS (latest version)
 * python2 (not version 3)
+* npm (latest version)
 
 ## Build the environment (Version 0.38):
 
 - Go to the home directory for the game using command prompt or terminal.
+- Run the command "npm install"
+- Run the command "npm -g install grunt-cli"
+- Run the command "grunt dev"
 - Start the python server with the command "python -m SimpleHTTPServer 8000".
 
 ## Running the Game (Version 0.38)
