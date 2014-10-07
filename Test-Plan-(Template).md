@@ -1,11 +1,9 @@
 **...under construction...**
 
-# Plan
-
-# Map Actions
+## Map Actions
 
 |Test Name|Actions|Note|Status|
 |:-------:|:-----:|:---|:----:|
-|xxxxxxxxx|1. xxxx| xxxxxxxxx xxxxxxxxx xxxxxxxxx xxxxxxxxx xxxxxxxxx xxxxxxxxx xxxxxxxxx   | **NOT CHECKED** |
-|         |2. xxxx|||
-|         |3. xxxx|||
+|Next Turn|1. Start a game ||  |
+|         |2. Click on an empty tile | *There should be a "End Turn" action in the menu* ||
+|         |3. Click on "End Turn" | *The turn should be ended* | **NOT CHECKED** |
