@@ -4,7 +4,7 @@ Every version of Custom Wars will be tested by evaluating all test cases of the 
 
 After that we release the last build as pre version _(e.g. 0.38-p1)_. Unlike before, all test cases will be re-evaluated in this version to make sure that already completed tests aren't affected by the bugfixes done in the phases before. If some tests fails in the pre version, then another development build will be released. The behaviour from the last paragraph will be repeated. The release happens when all test cases of a pre version can be evaluated with the status _Fine_. This build will be release version then.
 
-**Note:** The first development build can be directly used as release version if all test cases can be evaluated with the status _Fine_ _(normally this will not happen)_.
+**Note:** The first development build can be directly used as release version if all test cases can be evaluated with the status _Fine_ _(this will not happen in a normal case)_.
 
 # Custom Wars: Tactics 0.3
 
