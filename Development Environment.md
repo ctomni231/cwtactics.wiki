@@ -3,12 +3,10 @@
 Maintained by: Blackcat  
 Supported by: JSR
 
-As development IDE for the engine and the mobile client we are using [Brackets](http://brackets.io/index_de.html) from Adobe. The current used version is **Sprint 26** with the following extensions:
-
-* BracketLESS (for automatic convert xx.less to xx.css)
-* brackets-autoindent-extension
-* brackets-xunit (for automatic testing)
-* themes-for-brackets
+* JetBrains WebStorm 8
+* Sublime Text 3
+* Simple HTTP Server
+* Terminal :P 
 
 #### Desktop Client
 
