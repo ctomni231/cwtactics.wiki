@@ -26,6 +26,9 @@ Custom Wars Tactics can run on any system that supports NodeJS and Python. This 
 - Go to the home directory for the game using command prompt or terminal.
 - Run the command "npm install"
 - Run the command "npm -g install grunt-cli"
+
+#### Build the game
+
 - Run the command "grunt dev"
 - Start the python server with the command "python -m SimpleHTTPServer 8000".
 
