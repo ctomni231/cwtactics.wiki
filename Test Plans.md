@@ -2,6 +2,8 @@
 
 * [**Template**](https://docs.google.com/spreadsheets/d/1S4fBImbD09PDPAAlhMTn6Lab-AekiY_HRGGPHwLvl0I/pubhtml)
 
+---
+
 #### Custom Wars: Tactics 0.3
 
 * 0.3799 DEV BUILD 1 _(coming soon)_
