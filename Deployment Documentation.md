@@ -7,10 +7,10 @@
 
 Custom Wars Tactics can run on any system that supports NodeJS(0.3.5) and Python. This are the platforms where CWT has been deployed and tested: NodeJS is not a requirement for Version 0.4.
 
-#### Linux (0.35):
+##### Linux (0.35):
 * Arch Linux(x86)
 
-#### Windows (0.35 - 0.38)
+##### Windows (0.35 - 0.38)
 * Windows 7
 
 # Version 0.38
