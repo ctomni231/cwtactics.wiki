@@ -1,6 +1,6 @@
-[**Template**](https://docs.google.com/spreadsheets/d/1S4fBImbD09PDPAAlhMTn6Lab-AekiY_HRGGPHwLvl0I/pubhtml)
+#### General
 
----
+* [**Template**](https://docs.google.com/spreadsheets/d/1S4fBImbD09PDPAAlhMTn6Lab-AekiY_HRGGPHwLvl0I/pubhtml)
 
 #### Custom Wars: Tactics 0.3
 
