@@ -4,8 +4,8 @@
 
 # Custom Wars: Tactics 0.3
 
-* 0.3799 DEV BUILD 1 _(coming soon)_
-* 0.38 RELEASE _(coming soon)_
+* 0.3799_build1 _(coming soon)_
+* 0.38 _(coming soon)_
 
 # Custom Wars: Tactics 0.4
 
