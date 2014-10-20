@@ -31,7 +31,7 @@ Custom Wars Tactics can run on any system that supports NodeJS and Python. This 
 
 #### Running the game
 
-- http://localhost:8000/build/0.3.6/body.html
+- http://localhost:8000/build/BUILD_NUMBER/body.html
 
 # Version 0.3.5
 
