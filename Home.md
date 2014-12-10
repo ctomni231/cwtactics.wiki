@@ -7,3 +7,8 @@ Welcome to the CWTactics wiki! Here you will find content directly slated toward
 **JSRulz (ctomni231)**
 
 **CWT Team Lead**
+
+
+### Pages
+
+[AI-Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
