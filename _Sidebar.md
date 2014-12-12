@@ -1,3 +1,5 @@
+* Manual
+  * *Stuff is coming soon..*
 * Development 
   * [AI Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
   * [Game Features](https://github.com/ctomni231/cwtactics/wiki/Game-Features)
@@ -8,4 +10,3 @@
 * Design Documents
   * [Minimap](https://github.com/ctomni231/cwtactics/wiki/Minimap-Document)
   * [User Content Manifesto](https://github.com/ctomni231/cwtactics/wiki/User-Content-Manifesto-(Unofficial))
-* Manual *(coming soon..)*
