@@ -1,5 +1,3 @@
-![Custom Wars](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/cwtactics.png)
-***
 # User Content Manifesto
 **Author: JakeSamiRulz (ctomni231)**
 ***
