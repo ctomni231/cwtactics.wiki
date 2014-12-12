@@ -6,4 +6,7 @@ Welcome to the CWTactics wiki! Here you will find content directly slated toward
 
 #### Pages
 
-[AI-Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
+* Development 
+  * [AI-Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
+* Organization
+* Plans
