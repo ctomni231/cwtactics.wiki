@@ -1,4 +1,4 @@
-# General
+### General
 
 Every version of Custom Wars will be tested by evaluating all test cases of the actual [**Test-Plan**](https://docs.google.com/spreadsheets/d/1S4fBImbD09PDPAAlhMTn6Lab-AekiY_HRGGPHwLvl0I/pubhtml) template. The first phase before release is the devolopment phase _(e.g. 0.3799-b1 as development version for the release 0.38)_ which implements the features of the next release. The build one _(b1)_ will be created after all features of the next version are implemented. This version will be tested by evaluating all test cases. All failed tests leads into a bugfixing phase. A new build will be created after all bugs are fixed _(e.g. 0.3799-b2)_. In this build we only re-test the failed test cases. This behaviour will be repeated until all test cases are completed with status _Fine_. 
 
@@ -6,15 +6,11 @@ After that we release the last build as pre version _(e.g. 0.38-p1)_. Unlike bef
 
 **Note:** The first development build can be directly used as release version if all test cases can be evaluated with the status _Fine_ _(this will not happen in a normal case)_.
 
-# Custom Wars: Tactics 0.3
+### Custom Wars: Tactics 0.38
 
 * 0.3799-b1 _(coming soon)_
 * 0.38-p1 _(coming soon)_
 
-# Custom Wars: Tactics 0.4
+### Custom Wars: Tactics 0.39
 
-# Custom Wars: Tactics 0.5
-
-# Custom Wars: Tactics 0.6
-
-# Custom Wars: Tactics 1.0
+### Custom Wars: Tactics 0.40
