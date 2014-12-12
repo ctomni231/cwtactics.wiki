@@ -4,7 +4,7 @@
 
 Welcome to the CWTactics wiki! Here you will find content directly slated toward the development end of Custom Wars Tactics! Feel free to browse around. A lot of this area is under construction, so tread softly...
 
-#### Pages
+### Pages
 
 * Development 
   * [AI Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
