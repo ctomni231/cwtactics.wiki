@@ -1,59 +1,77 @@
-![Custom Wars](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/cwtactics.png)
-
 # Custom Wars: Tactics - Deployment
 
-**Authors: Cesar Ramirez and JakeSamiRulz (ctomni231)** 
-**Version: 1.1 (28.04.2014)**
+**Authors: Cesar Ramirez, JakeSamiRulz (ctomni231) and BlackCat (Tapsi)** 
+**Version: 14.12.2014**
 
-Custom Wars Tactics can run on any system that supports NodeJS and Python. This are the platforms where CWT has been deployed and tested: NodeJS is not a requirement for Version 0.4.
+Custom Wars Tactics can run on any system that supports Eclipse, Git and Maven.
 
-##### Linux (0.35):
-* Arch Linux(x86)
 
-##### Windows (0.35 - 0.38)
-* Windows 7
+### CustomWars:Tactics game engine
 
-# Version 0.38
+This section decribes how you can build the game engine from source.
 
 #### Requirements
 
-* nodeJS (latest version)
-* python2 (not version 3)
-* npm (latest version)
+* Eclipse 4.4.1
+* Git
+* Maven (Should be included in Eclipse)
 
-#### Build the environment
+#### Setup the development environment
 
-- Go to the home directory for the game using command prompt or terminal.
-- Run the command "npm install"
-- Run the command "npm -g install grunt-cli"
+1. Download and install Eclipse 4.4.1
+2. Make sure that *Maven Integration for Eclipse* is installed from the *Eclipse Marketplace*
+3. Checkout the web page source from our github repository and select the *master* branch
+4. Import the folder as java project
+5. Convert the project to a maven project by selecting the following in the context menu: *Configure => Convert to maven project*
+6. Create a new *Maven build* starter in the *Run => Run Configurations..* dialog with the name *BUILD GAME ENGINE JS*
+  6.1. Set the working directory to the folder of the web page project
+  6.2. Add *compile org.st-js:maven-plugin:generate* as maven goal
+  6.3. *EMBEDDED 3.x.y.z* should be selected as maven runtime
+  
 
 #### Build the game
 
-- Run the command "grunt dev"
-- Start the python server with the command "python -m SimpleHTTPServer 8000".
+*..Under construction..*
+
 
 #### Running the game
 
-- http://localhost:8000/build/BUILD_NUMBER/body.html
+*..Under construction..*
 
-# Version 0.3.5
+
+### CustomWars:Tactics web page
+
+This section describes how you can build the web page from source.
 
 #### Requirements
 
-* nodeJS (latest version)
-* npm (latest version)
-* python2 (not version 3)
-* uglifyJS (installed by npm)
-  - To uglifyJS will be installed via npm, the command to do it is "npm install uglify-js -g". Given certain environments and permissions you may need to change this command.
+* Eclipse 4.4.1
+* Git
+* Maven (Should be included in Eclipse)
 
-#### Build the environment
+#### Setup the development environment
 
-- Go to the home directory for the game using command prompt or terminal.
-- Crete the folder "dist" and "dist/nightly".
-- Run the command "node jsBin/buildGame.js".
-- The game should build properly.
-- Start the python server with the command "python -m SimpleHTTPServer 8000".
+1. Download and install Eclipse 4.4.1
+2. Make sure that *Maven Integration for Eclipse* is installed from the *Eclipse Marketplace*
+3. Checkout the web page source from our github repository and select the *gh-pages* branch
+4. Import the folder as java project
+5. Convert the project to a maven project by selecting the following in the context menu: *Configure => Convert to maven project*
+6. Create a new *Maven build* starter in the *Run => Run Configurations..* dialog with the name *BUILD WEBPAGE JS*
+  6.1. Set the working directory to the folder of the web page project
+  6.2. Add *compile org.st-js:maven-plugin:generate org.apache.maven.plugins:maven-antrun-plugin:run* as maven goal
+  6.3. *EMBEDDED 3.x.y.z* should be selected as maven runtime
 
-#### Running the Game
-- Go to link "http://localhost:8000/dist/nightly/game_dev/game.html"
-- If game does not run, then open up Developer console and type "controller.screenStateMachine.event( 'start' );"
+
+#### Build the web page
+
+1. Run the *BUILD WEBPAGE JS* starter to generate the javascript file *(There should be a **BUILD SUCCESS** in your console when the build was successful)*
+2. Start a http server which uses your project folder as document root
+3. Open *localhost/index.html* in your web browser
+
+#### Publish the web page
+
+1. Check the web page by doing everything in *Build the web page*
+2. Commit your changes
+3. Publish your committed stuff to the repository
+
+The changes should be visible on *ctomni231.github.io/cwtactics* in some minutes.
