@@ -1,5 +1,3 @@
-## Custom Wars: Tactics - Game Features
-
 **Authors: JakeSamiRulz (ctomni231) and BlackCat (tapsi)**  
 **Version: 1.2 (28.06.2013)**
 
