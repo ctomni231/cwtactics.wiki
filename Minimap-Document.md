@@ -1,6 +1,4 @@
-# Minimap Document
 **By: JakeSamiRulz**
-***
 
 This is a very quick document to describe the tile sets and which objects will be using those specific sets. The mini-map icons will follow the same coloring conventions as the properties.
 
