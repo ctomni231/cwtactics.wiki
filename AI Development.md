@@ -1,6 +1,7 @@
-# AI Development
 **Author: JakeSamiRulz (ctomni231)**
+
 ***
+
 ## Introduction
 
 In the tile-based game genre, there has always been compelling stories, engaging game play, and stress on developing tactical prowess through perfect management of the unit objects. However, these types of games never had a need for a strong or developed AI due to map design playing a distinct role in game difficulty. It is due to this fact why campaigns were the focus of these games completely. Multiplayer AI didn't have the need to be developed past a certain point as long as the map design was good enough to overcome the weaknesses of the AI. 
