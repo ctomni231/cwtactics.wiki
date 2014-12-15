@@ -1,7 +1,3 @@
-![Custom Wars](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/cwtactics.png)
-
-----
-
 ## Custom Wars: Tactics - Game Features
 
 **Authors: JakeSamiRulz (ctomni231) and BlackCat (tapsi)**  
