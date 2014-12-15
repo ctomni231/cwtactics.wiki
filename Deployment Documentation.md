@@ -1,5 +1,3 @@
-# Custom Wars: Tactics - Deployment
-
 **Authors: Cesar Ramirez, JakeSamiRulz (ctomni231) and BlackCat (Tapsi)** 
 **Version: 14.12.2014**
 
