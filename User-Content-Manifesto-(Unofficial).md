@@ -1,6 +1,5 @@
-# User Content Manifesto
 **Author: JakeSamiRulz (ctomni231)**
-***
+
 ## Preface
 
 Though not official, this document acts as a "break in case of emergency" in case we obtain an overwhelming amount of users that want to add content to the site. This document acts as a template to help alleviate tensions that may come between users and developers in terms of content. Developers only have a limited time to devote to features, and users are going to want to look out for their best interests at all times. What I hope is that this document can be used to give the best possible result to the whole community.
