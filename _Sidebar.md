@@ -2,6 +2,7 @@
   * *Stuff is coming soon..*
 * Development 
   * [AI Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
+  * [Documenting AI: Part I](https://github.com/ctomni231/cwtactics/wiki/Documenting-AI---Part-I)
   * [Game Features](https://github.com/ctomni231/cwtactics/wiki/Game-Features)
   * [Deployment Documentation](https://github.com/ctomni231/cwtactics/wiki/Deployment-Documentation)
   * [Browser Quirks and Solutions](https://github.com/ctomni231/cwtactics/wiki/Browser-Quirks-Solution)
