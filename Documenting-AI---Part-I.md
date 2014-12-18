@@ -39,7 +39,7 @@ In order to most properly set up idea charts, it is probably time to start looki
 
 Brainstorming is the first flurry of ideas, and literally, it is a mess. We have a bunch of things that we want to do, we have a bunch of ideas we want to say. So, we begin by writing them all down on a sheet of paper. The list is usually long, indistinct, and crazy. Some of the ideas jotted down don’t make any sense whatsoever.
 
-	What we learn from this step is easy. The first thing we need to do is create a list. Not just any list, but a list of tasks that the AI has to perform. You see, the AI has a broad goal of needing to capture an HQ or take down enemy units. However, there are many smaller goals that the AI has to do in order to reach the larger ones. Some examples of these goals are the following…
+What we learn from this step is easy. The first thing we need to do is create a list. Not just any list, but a list of tasks that the AI has to perform. You see, the AI has a broad goal of needing to capture an HQ or take down enemy units. However, there are many smaller goals that the AI has to do in order to reach the larger ones. Some examples of these goals are the following…
 
 * Capturing a neutral property
 * Attacking an enemy unit on a property
