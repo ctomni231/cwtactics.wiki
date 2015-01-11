@@ -22,9 +22,9 @@ This section decribes how you can build the game engine from source.
 4. Import the folder as java project
 5. Convert the project to a maven project by selecting the following in the context menu *Configure => Convert to maven project*
 6. Create a new *Maven build* starter in the *Run => Run Configurations..* dialog with the name *BUILD GAME ENGINE JS*
-  6.1. Set the working directory to the folder of the web page project
-  6.2. Add `compile org.st-js:maven-plugin:generate` as maven goal
-  6.3. *EMBEDDED 3.x.y.z* should be selected as maven runtime
+  * Set the working directory to the folder of the web page project
+  * Add `compile org.st-js:maven-plugin:generate` as maven goal
+  * *EMBEDDED 3.x.y.z* should be selected as maven runtime
   
 
 #### Build the game
