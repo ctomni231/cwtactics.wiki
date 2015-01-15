@@ -60,6 +60,8 @@ shiftX: int
 shiftY: int
 setPosition(x,y)
 shiftScreen(direction, amount)
+setScale(factor: int)
+getCurrentScale()
 ```
 
 ### Map
