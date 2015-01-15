@@ -67,11 +67,10 @@ getCurrentScale()
 ### Map
 
 ```
-width: int
-maxWidth: int
-height: int
-maxHeight: int
+set/get width: int
+set/get height: int
 getTile(x,y)
+getTileBase(): int
 ```
 
 ### Tile (extends LayerObject)
@@ -104,7 +103,7 @@ height
 width
 offsetX
 offsetY
-isOverlay(): boolean
+isOverlaySprite(): boolean
 drawIntoLayer(layer, x, y, scale): void
 drawStepIntoLayer(layer, x, y, scale, step): void
 ```
