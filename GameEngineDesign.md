@@ -27,6 +27,8 @@ getVolume(channel) : Gets the volume of the entire channel
 ### Renderer 
 
 ```
+renderScreen()
+shiftScreen(direction, amount)
 ```
 
 ### Storage
