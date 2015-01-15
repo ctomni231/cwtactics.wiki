@@ -79,6 +79,8 @@ getTile(x,y)
 ### Layer
 
 ```
+numberOfAnimationSteps(): int
+getContext(n): Canvas2dContext
 renderScreen(screen)
 renderScreenShift(direction, amount) _(maybe internal to prevent logic)_
 ```
@@ -103,19 +105,21 @@ width
 offsetX
 offsetY
 isOverlay(): boolean
+drawIntoLayer(layer, x, y, scale): void
 ```
 
 ### Input
 
 ```
+InputData(key,x,y): class
 INPUT_KEYBOARD
 INPUT_GAMEPAD
 INPUT_TOUCH
 INPUT_MOUSE
 enableInputType(type)
 disableInputType(type)
-grabCommand()
-hasCommands()
+grabCommand(): InputData
+hasCommands(): boolean
 ```
 
 ### StateMachine
@@ -123,13 +127,16 @@ hasCommands()
 ```
 setState(id: string)
 activeState()
+startGameloop()
+stopGameloop()
 ```
 
 ### ActionInvoker
 
 ```
-grabAction()
-hasActions()
+ActionData(id,p1,p2,p3,p4,p5,pStr): class
+grabAction(): ActionData
+hasActions(): boolean
 ```
 
 ### Network
