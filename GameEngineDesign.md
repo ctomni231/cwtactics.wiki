@@ -1,3 +1,14 @@
+### Storage
+
+```
+registerHandler(impl)
+setItem(key, value, cb)
+getItem(key, cb)
+removeItem(key, cb)
+keys(cb, regex?)
+clear(cb)
+``` 
+
 ### Assets
 
 ```
