@@ -14,14 +14,14 @@ solveKey(key): string|key
 ### Audio
 
 ```
-CHANNEL_SFX : The sound effects channel (int)
-CHANNEL_BG : The background music channel (int)
-CHANNEL_MASTER : The channel controlling both the music and sound effects (int)
-playSFX(key) : Plays the sound effect - key(int): effect number : returns null
-playBG(key) : plays background music - key (int): music number : returns null
-stopBG() : Stops Background music from playing : returns null
-setVolume(channel, volume) : Controls the volume of the entire channel 
-getVolume(channel) : Gets the volume of the entire channel
+CHANNEL_SFX - The sound effects channel (int)
+CHANNEL_BG - The background music channel (int)
+CHANNEL_MASTER - The channel controlling both the music and sound effects (int)
+playSFX(key: string) - Plays the sound effect 
+playBG(key: string) - plays background music
+stopBG() - Stops Background music from playing
+setVolume(channel: int, volume) - Controls the volume of the entire channel 
+getVolume(channel: int) - Gets the volume of the entire channel
 ```
 
 ### Renderer 
@@ -49,7 +49,7 @@ CATEGORY_MAPS
 CATEGORY_IMAGES
 CATEGORY_AUDIO
 CATEGORY_MODIFICATION
-onFinishedStep(cb(item, leftItems: int, category))
+listenOnLoadedItem(cb(item, leftItems: int, category))
 load()
 ```
 
