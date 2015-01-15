@@ -33,7 +33,8 @@ getTile(x,y)
 ### Layer
 
 ```
-render(screen)
+renderScreen(screen)
+renderScreenShift(direction, amount) _(maybe internal to prevent logic)_
 ```
 
 ### LayerObject
@@ -46,4 +47,13 @@ type
 
 ```
 sprite
+```
+
+### Sprite
+
+```
+height
+width
+offsetX
+offsetY
 ```
