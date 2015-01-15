@@ -14,14 +14,14 @@ solveKey(key): string|key
 ### Audio
 
 ```
-CHANNEL_SFX
-CHANNEL_BG
-CHANNEL_MASTER
-playSFX(key)
-playBG(key)
-stopBG()
-setVolume(channel, volume)
-getVolume(channel)
+CHANNEL_SFX : The sound effects channel (int)
+CHANNEL_BG : The background music channel (int)
+CHANNEL_MASTER : The channel controlling both the music and sound effects (int)
+playSFX(key) : Plays the sound effect - key(int): effect number : returns null
+playBG(key) : plays background music - key (int): music number : returns null
+stopBG() : Stops Background music from playing : returns null
+setVolume(channel, volume) : Controls the volume of the entire channel 
+getVolume(channel) : Gets the volume of the entire channel
 ```
 
 ### Renderer 
