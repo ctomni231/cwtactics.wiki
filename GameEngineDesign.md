@@ -106,6 +106,7 @@ offsetX
 offsetY
 isOverlay(): boolean
 drawIntoLayer(layer, x, y, scale): void
+drawStepIntoLayer(layer, x, y, scale, step): void
 ```
 
 ### Input
