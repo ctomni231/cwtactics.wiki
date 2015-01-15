@@ -1,3 +1,10 @@
+### Localization
+
+```
+selectLanguage(langKey?)
+solveKey(key): String|key
+```
+
 ### Audio
 
 ```
@@ -9,6 +16,11 @@ playBG(key)
 stopBG()
 setVolume(channel, volume)
 getVolume(channel)
+```
+
+### Renderer 
+
+```
 ```
 
 ### Storage
@@ -25,9 +37,11 @@ clear(cb)
 ### Assets
 
 ```
-onFinish(cb)
-onStepFinished(cb)
-onCategoryFinished(cb)
+CATEGORY_MAPS
+CATEGORY_IMAGES
+CATEGORY_AUDIO
+CATEGORY_MODIFICATION
+onFinishedStep(cb(item, leftItems: int, category))
 load()
 ```
 
