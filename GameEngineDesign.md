@@ -1,30 +1,40 @@
 ### Screen
 
-* height
-* width
-* shiftX
-* shiftY
-* setPosition(x,y)
-* shiftScreen(direction, amount)
+```
+height: int
+width: int
+shiftX: int
+shiftY: int
+setPosition(x,y)
+shiftScreen(direction, amount)
+```
 
 ### Map
 
-* width
-* maxWidth
-* height
-* maxHeight
-* getTile(x,y)
+```
+width: int
+maxWidth: int
+height: int
+maxHeight: int
+getTile(x,y)
+```
 
 ### Tile (extends LayerObject)
 
 ### Layer
 
-* render(screen)
+```
+render(screen)
+```
 
 ### LayerObject
 
-* type
+```
+type
+```
 
 ### ObjectType
 
-* sprite
+```
+sprite
+```
