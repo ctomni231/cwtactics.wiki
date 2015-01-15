@@ -1,3 +1,12 @@
+### Assets
+
+```
+onFinish(cb)
+onStepFinished(cb)
+onCategoryFinished(cb)
+load()
+```
+
 ### Screen
 
 ```
