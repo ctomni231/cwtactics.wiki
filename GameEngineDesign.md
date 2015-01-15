@@ -80,4 +80,5 @@ height
 width
 offsetX
 offsetY
+isOverlay(): boolean
 ```
