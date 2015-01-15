@@ -1,8 +1,30 @@
+### Screen
+
+* height
+* width
+* shiftX
+* shiftY
+* setPosition(x,y)
+* shiftScreen(direction, amount)
+
 ### Map
-xxx
+
+* width
+* maxWidth
+* height
+* maxHeight
+* getTile(x,y)
+
+### Tile (extends LayerObject)
 
 ### Layer
-xxx
+
+* render(screen)
 
 ### LayerObject
-xx
+
+* type
+
+### ObjectType
+
+* sprite
