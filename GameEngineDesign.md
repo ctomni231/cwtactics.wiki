@@ -1,8 +1,14 @@
+### Engine
+
+```
+initialize(namespaces: array<string>, cb)
+```
+
 ### Localization
 
 ```
-selectLanguage(langKey?)
-solveKey(key): String|key
+selectLanguage(language?:string)
+solveKey(key): string|key
 ```
 
 ### Audio
@@ -95,4 +101,40 @@ width
 offsetX
 offsetY
 isOverlay(): boolean
+```
+
+### Input
+
+```
+INPUT_KEYBOARD
+INPUT_GAMEPAD
+INPUT_TOUCH
+INPUT_MOUSE
+enableInputType(type)
+disableInputType(type)
+grabCommand()
+hasCommands()
+```
+
+### StateMachine
+
+```
+setState(id: string)
+activeState()
+```
+
+### ActionInvoker
+
+```
+grabAction()
+hasActions()
+```
+
+### Network
+
+```
+setImplementation(impl)
+parseMessage(msg)
+grabMessage()
+hasMessages()
 ```
