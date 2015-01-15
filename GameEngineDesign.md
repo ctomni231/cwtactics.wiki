@@ -1,3 +1,16 @@
+### Audio
+
+```
+CHANNEL_SFX
+CHANNEL_BG
+CHANNEL_MASTER
+playSFX(key)
+playBG(key)
+stopBG()
+setVolume(channel, volume)
+getVolume(channel)
+```
+
 ### Storage
 
 ```
