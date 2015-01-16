@@ -218,3 +218,7 @@ isGameHost(): boolean
 grabMessage(): ActionData
 hasMessages(): boolean
 ```
+
+#Logger
+
+
