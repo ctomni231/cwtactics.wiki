@@ -53,14 +53,20 @@ keys(cb<array<string>>, regex?)
 clear(cb<>)
 ``` 
 
-### Assets
+### AssetCategory (Enum)
 
 ```
 CATEGORY_MAPS
 CATEGORY_IMAGES
 CATEGORY_AUDIO
 CATEGORY_MODIFICATION
-listenOnLoadedItem(cb(item, leftItems: int, category))
+```
+
+### Assets
+
+```
+onItemLoaded(cb<item, leftItems: int, category>)
+onCacheItem(cb<item, category>: boolean)
 load()
 ```
 
