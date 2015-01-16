@@ -101,10 +101,14 @@ sprite
 ### Sprite
 
 ```
-height
-width
-offsetX
-offsetY
+graphic: Image|Canvas
+getNumberFrames(): int
+spriteHeight: int
+spriteWidth: int
+offsetX: int
+offsetY: int
+height: int
+width: int
 isOverlaySprite(): boolean
 drawIntoLayer(layer, x, y, scale): void
 drawStepIntoLayer(layer, x, y, scale, step): void
