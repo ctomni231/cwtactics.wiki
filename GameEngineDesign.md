@@ -10,9 +10,9 @@ inputBufferSize: int
 networkBufferSize: int
 disableImageSmooth: boolean
 screenSize: [width: int, height: int]
-onIncomingNetoworkMessage: function<messgage: string>: ActionData
+onIncomingNetworkMessage: function<messgage: string>: ActionData
 onItemLoaded: function<item, leftItems: int, category: AssetCategory>
-onCacheItem: function<item, category: AssetCategory>: boolean
+onTryToCacheItem: function<item, category: AssetCategory>: boolean
 ```
 
 ### Engine
