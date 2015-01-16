@@ -1,8 +1,8 @@
 ### Engine
 
 ```
-EngineOptions(namespace:string): class
-initialize(options: EngineOptions, cb)
+EngineOptions(namespace:string, callback:function): class
+initialize(options: EngineOptions)
 ```
 
 ### Localization
