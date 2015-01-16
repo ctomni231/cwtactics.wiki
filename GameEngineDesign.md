@@ -136,15 +136,20 @@ x
 y
 ```
 
-### Input
+### InputType (Enum)
 
 ```
 INPUT_KEYBOARD
 INPUT_GAMEPAD
 INPUT_TOUCH
 INPUT_MOUSE
-enableInputType(type)
-disableInputType(type)
+```
+
+### Input
+
+```
+enableInputType(type: InputType)
+disableInputType(type: InputType)
 hasCommands(): boolean
 grabCommand(): InputData
 dropBufferedCommands()
