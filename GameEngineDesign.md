@@ -114,10 +114,17 @@ drawIntoLayer(layer, x, y, scale): void
 drawStepIntoLayer(layer, x, y, scale, step): void
 ```
 
+### InputData
+
+```
+key
+x
+y
+```
+
 ### Input
 
 ```
-InputData(key,x,y): class
 INPUT_KEYBOARD
 INPUT_GAMEPAD
 INPUT_TOUCH
@@ -140,18 +147,19 @@ stopGameloop()
 ### ActionData
 
 ```
-id,
-p1,
-p2,
-p3,
-p4,
-p5,
+id
+p1
+p2
+p3
+p4
+p5
 pStr?
 ```
 
 ### Action
 
 ```
+invoke(data: ActionData)
 ```
 
 ### ActionInvoker
