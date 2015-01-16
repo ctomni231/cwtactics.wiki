@@ -43,11 +43,11 @@ shiftScreen(direction, amount)
 ### Storage
 
 ```
-setItem(key, value, cb)
-getItem(key, cb)
-removeItem(key, cb)
-keys(cb, regex?)
-clear(cb)
+setItem(key, value, cb<>)
+getItem(key, cb<key, value>)
+removeItem(key, cb<>)
+keys(cb<array<string>>, regex?)
+clear(cb<>)
 ``` 
 
 ### Assets
