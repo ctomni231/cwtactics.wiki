@@ -8,6 +8,11 @@ callback: function
 actionBufferSize: int
 inputBufferSize: int
 networkBufferSize: int
+disableImageSmooth: boolean
+screenSize: [width: int, height: int]
+onIncomingNetoworkMessage: function<messgage: string>: ActionData
+onItemLoaded: function<item, leftItems: int, category: AssetCategory>
+onCacheItem: function<item, category: AssetCategory>: boolean
 ```
 
 ### Engine
@@ -61,17 +66,15 @@ clear(cb<>)
 ### AssetCategory (Enum)
 
 ```
-CATEGORY_MAPS
-CATEGORY_IMAGES
-CATEGORY_AUDIO
-CATEGORY_MODIFICATION
+MAPS
+IMAGES
+AUDIO
+MODIFICATION
 ```
 
 ### Assets
 
 ```
-onItemLoaded(cb<item, leftItems: int, category: AssetCategory>)
-onCacheItem(cb<item, category: AssetCategory>: boolean)
 load()
 ```
 
@@ -150,10 +153,10 @@ y
 ### InputType (Enum)
 
 ```
-INPUT_KEYBOARD
-INPUT_GAMEPAD
-INPUT_TOUCH
-INPUT_MOUSE
+KEYBOARD
+GAMEPAD
+TOUCH
+MOUSE
 ```
 
 ### Input
@@ -207,7 +210,6 @@ connect(server: string)
 disconnect()
 isConnected(): boolean
 isGameHost(): boolean
-parseMessage(msg)
 grabMessage(): ActionData
 hasMessages(): boolean
 ```
