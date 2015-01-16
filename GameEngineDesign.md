@@ -1,7 +1,8 @@
 ### Engine
 
 ```
-initialize(namespaces: array<string>, cb)
+EngineOptions(namespace:string): class
+initialize(options: EngineOptions, cb)
 ```
 
 ### Localization
