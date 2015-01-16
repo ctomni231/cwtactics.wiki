@@ -1,7 +1,7 @@
 ### Engine
 
 ```
-EngineOptions(namespace:string, callback:function): class
+EngineOptions(namespace:string, gameDivId:string, callback:function): class
 initialize(options: EngineOptions)
 ```
 
