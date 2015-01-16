@@ -34,7 +34,6 @@ shiftScreen(direction, amount)
 ### Storage
 
 ```
-registerHandler(impl)
 setItem(key, value, cb)
 getItem(key, cb)
 removeItem(key, cb)
@@ -124,8 +123,8 @@ INPUT_TOUCH
 INPUT_MOUSE
 enableInputType(type)
 disableInputType(type)
-grabCommand(): InputData
 hasCommands(): boolean
+grabCommand(): InputData
 ```
 
 ### StateMachine
@@ -148,8 +147,7 @@ hasActions(): boolean
 ### Network
 
 ```
-setImplementation(impl)
 parseMessage(msg)
-grabMessage()
-hasMessages()
+grabMessage(): ActionData
+hasMessages(): boolean
 ```
