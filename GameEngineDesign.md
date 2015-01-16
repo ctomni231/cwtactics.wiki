@@ -23,17 +23,22 @@ selectLanguage(language?:string)
 solveKey(key): string|key
 ```
 
+### AudioChannel
+
+```
+CHANNEL_SFX - The sound effects channel
+CHANNEL_BG - The background music channel
+CHANNEL_MASTER - The channel controlling both the music and sound effects
+```
+
 ### Audio
 
 ```
-CHANNEL_SFX - The sound effects channel (int)
-CHANNEL_BG - The background music channel (int)
-CHANNEL_MASTER - The channel controlling both the music and sound effects (int)
 playSFX(key: string) - Plays the sound effect 
 playBG(key: string) - plays background music
 stopBG() - Stops Background music from playing
-setVolume(channel: int, volume) - Controls the volume of the entire channel 
-getVolume(channel: int) - Gets the volume of the entire channel
+setVolume(channel: AudioChannel, volume) - Controls the volume of the entire channel 
+getVolume(channel: AudioChannel) - Gets the volume of the entire channel
 ```
 
 ### Renderer 
@@ -65,8 +70,8 @@ CATEGORY_MODIFICATION
 ### Assets
 
 ```
-onItemLoaded(cb<item, leftItems: int, category>)
-onCacheItem(cb<item, category>: boolean)
+onItemLoaded(cb<item, leftItems: int, category: AssetCategory>)
+onCacheItem(cb<item, category: AssetCategory>: boolean)
 load()
 ```
 
