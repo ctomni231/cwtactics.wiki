@@ -1,7 +1,15 @@
+### EngineOptions
+
+```
+namespace: string
+gameDivId: string
+stateMachines: array<string> 
+callback: function
+```
+
 ### Engine
 
 ```
-EngineOptions(namespace:string, gameDivId:string, stateMachines:array<string> callback:function): class
 initialize(options: EngineOptions)
 ```
 
