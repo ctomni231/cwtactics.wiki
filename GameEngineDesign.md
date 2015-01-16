@@ -145,8 +145,8 @@ p1,
 p2,
 p3,
 p4,
-p5,pStr
-
+p5,
+pStr?
 ```
 
 ### Action
@@ -157,7 +157,6 @@ p5,pStr
 ### ActionInvoker
 
 ```
-ActionData(id,p1,p2,p3,p4,p5,pStr): class
 grabAction(): ActionData
 hasActions(): boolean
 ```
