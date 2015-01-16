@@ -19,6 +19,7 @@ onCacheItem: function<item, category: AssetCategory>: boolean
 
 ```
 initialize(options: EngineOptions)
+getBean(className: string): object
 ```
 
 ### Localization
