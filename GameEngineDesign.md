@@ -20,6 +20,7 @@ onTryToCacheItem: function<item, category: AssetCategory>: boolean
 ```
 initialize(options: EngineOptions)
 getBean(className: string): object
+getBeansOfType(class: function): array<object>
 ```
 
 ### Localization
@@ -109,6 +110,7 @@ getTileBase(): int
 ### Layer
 
 ```
+getIndex(): int
 numberOfAnimationSteps(): int
 getContext(n: int): Canvas2dContext
 renderScreen(screen: Screen)
@@ -141,6 +143,8 @@ width: int
 isOverlaySprite(): boolean
 drawIntoLayer(layer, x, y, scale): void
 drawStepIntoLayer(layer, x, y, scale, step): void
+hideLayer(index: int)
+showLayer(index: int)
 ```
 
 ### InputData
