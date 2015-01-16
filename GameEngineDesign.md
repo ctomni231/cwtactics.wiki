@@ -5,6 +5,9 @@ namespace: string
 gameDivId: string
 stateMachines: array<string> 
 callback: function
+actionBufferSize: int
+inputBufferSize: int
+networkBufferSize: int
 ```
 
 ### Engine
@@ -83,15 +86,18 @@ getTile(x,y)
 getTileBase(): int
 ```
 
-### Tile (extends LayerObject)
+### Tile extends LayerObject
+
+```
+```
 
 ### Layer
 
 ```
 numberOfAnimationSteps(): int
-getContext(n): Canvas2dContext
-renderScreen(screen)
-renderScreenShift(direction, amount) _(maybe internal to prevent logic)_
+getContext(n: int): Canvas2dContext
+renderScreen(screen: Screen)
+// renderScreenShift(direction, amount) 
 ```
 
 ### LayerObject
@@ -141,6 +147,7 @@ enableInputType(type)
 disableInputType(type)
 hasCommands(): boolean
 grabCommand(): InputData
+dropBufferedCommands()
 ```
 
 ### StateMachine
