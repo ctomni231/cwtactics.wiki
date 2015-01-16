@@ -1,7 +1,7 @@
 ### Engine
 
 ```
-EngineOptions(namespace:string, gameDivId:string, callback:function): class
+EngineOptions(namespace:string, gameDivId:string, stateMachines:array<string> callback:function): class
 initialize(options: EngineOptions)
 ```
 
@@ -63,7 +63,7 @@ shiftY: int
 setPosition(x,y)
 shiftScreen(direction, amount)
 setScale(factor: int)
-getCurrentScale()
+getCurrentScale(): int
 ```
 
 ### Map
@@ -135,6 +135,23 @@ setState(id: string)
 activeState()
 startGameloop()
 stopGameloop()
+```
+
+### ActionData
+
+```
+id,
+p1,
+p2,
+p3,
+p4,
+p5,pStr
+
+```
+
+### Action
+
+```
 ```
 
 ### ActionInvoker
