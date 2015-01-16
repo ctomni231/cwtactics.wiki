@@ -180,6 +180,10 @@ hasActions(): boolean
 ### Network
 
 ```
+connect(server: string)
+disconnect()
+isConnected(): boolean
+isGameHost(): boolean
 parseMessage(msg)
 grabMessage(): ActionData
 hasMessages(): boolean
