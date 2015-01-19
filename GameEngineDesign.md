@@ -23,6 +23,15 @@ getBean(className: string): object
 getBeansOfType(class: function): array<object>
 ```
 
+### Event
+
+```
+subscribe(signal, fn)
+unsubscribe(signal, fn)
+unsubscribeAll(signal)
+emit(signal, object...)
+```
+
 ### Localization
 
 ```
@@ -89,8 +98,7 @@ shiftX: int
 shiftY: int
 setPosition(x,y)
 shiftScreen(direction, amount)
-setScale(factor: int)
-getCurrentScale(): int
+scale: int (-> with setter)
 ```
 
 ### Map
