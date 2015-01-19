@@ -42,19 +42,19 @@ solveKey(key): string|key
 ### AudioChannel
 
 ```
-CHANNEL_SFX - The sound effects channel
-CHANNEL_BG - The background music channel
-CHANNEL_MASTER - The channel controlling both the music and sound effects
+CHANNEL_SFX
+CHANNEL_BG
+CHANNEL_MASTER
 ```
 
 ### Audio
 
 ```
-playSFX(key: string) - Plays the sound effect 
-playBG(key: string) - plays background music
-stopBG() - Stops Background music from playing
-setVolume(channel: AudioChannel, volume) - Controls the volume of the entire channel 
-getVolume(channel: AudioChannel) - Gets the volume of the entire channel
+playSFX(key: string) 
+playBG(key: string)
+stopBG()
+setVolume(channel: AudioChannel, volume) 
+getVolume(channel: AudioChannel)
 ```
 
 ### Renderer 
