@@ -16,4 +16,5 @@
   * [Minimap](https://github.com/ctomni231/cwtactics/wiki/Minimap-Document)
   * [User Content Manifesto](https://github.com/ctomni231/cwtactics/wiki/User-Content-Manifesto-(Unofficial))
 * Archive
-  * [Old Releases](https://github.com/ctomni231/cwtactics/wiki/Release-Archive)
+  * [Old Releases](http://battle.customwars.com/cwpages/)
+  * [Release Archive](https://github.com/ctomni231/cwtactics/wiki/Release-Archive)
