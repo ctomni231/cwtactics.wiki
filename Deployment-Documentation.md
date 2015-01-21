@@ -1,6 +1,3 @@
-**Authors: Cesar Ramirez, JakeSamiRulz (ctomni231) and BlackCat (Tapsi)** 
-**Version: 14.12.2014**
-
 Custom Wars Tactics can run on any system that supports Eclipse, Git and Maven.
 
 
