@@ -4,6 +4,9 @@
 Custom Wars Tactics can run on any system that supports Eclipse, Git and Maven.
 
 
+---
+
+
 ### Folder Setup
 
 
@@ -16,6 +19,10 @@ java.lang.ClassCastException: com.sun.tools.javac.code.Symbol$ClassSymbol cannot
 ```
 
 To solve this error you should prevent space characters in your folder names.
+
+
+---
+
 
 ### CustomWars:Tactics game engine
 
