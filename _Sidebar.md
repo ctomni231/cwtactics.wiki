@@ -1,5 +1,9 @@
 * Manual
   * *Stuff is coming soon..*
+* Tools
+  * [Issue Template Document](https://github.com/ctomni231/cwtactics/wiki/Issue-Template)
+  * [Issue Template](https://github.com/ctomni231/cwtactics/issues/406)
+  * [Bug Reporting](http://battle.customwars.com/report/index.php)
 * Development 
   * [AI Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
   * [Documenting AI: Part I](https://github.com/ctomni231/cwtactics/wiki/Documenting-AI---Part-I)
