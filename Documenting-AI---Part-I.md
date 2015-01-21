@@ -1,7 +1,4 @@
-# Documenting AI: Part I – Stating the Issues
-**By: ctomni231**
-
-***
+# Stating the Issues
 
 ## Introduction
 
