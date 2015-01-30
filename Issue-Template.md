@@ -2,8 +2,6 @@
 
 ## [Issue Template](https://github.com/ctomni231/cwtactics/issues/406)
 
-***
-
 # Description or a user story  
 
 _(only for user stories)_
