@@ -7,6 +7,7 @@ _The following rules and statements are oblige with the start of the Sprint 39. 
 As developer I **agree to fulfill the following statements** in my development process on CWT
 
   * BlackCat
+  * JakeSamiRulz
 
 # Bug-Tickets and User Stories
 
