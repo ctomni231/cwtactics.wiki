@@ -2,9 +2,9 @@
 
 Starting with 2015 we're going to use a Scrum based development philosophy. Our main plan is to produce more iterations per year to have a better progress instead of having big refactorings and per year releases. Our _Soft-_Scrum helps us to achieve that. 
 
-**The following rules and statements are oblige with the start of the Sprint 39. Sprint 38 is the start sprint to prepare the base for the future sprints and does not follow all of this statements.**
+_The following rules and statements are oblige with the start of the Sprint 39. Sprint 38 is the start sprint to prepare the base for the future sprints and does not follow all of this statements._
 
-As developer I agree to fulfill the following statements in my development process on CWT
+As developer I **agree to fulfill the following statements** in my development process on CWT
 
   * BlackCat
 
