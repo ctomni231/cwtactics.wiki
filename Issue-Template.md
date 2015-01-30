@@ -1,6 +1,6 @@
 ![Custom Wars](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/cwtactics.png)
 
-**[Issue Template](https://github.com/ctomni231/cwtactics/issues/406)**
+## [Issue Template](https://github.com/ctomni231/cwtactics/issues/406)
 
 ***
 
