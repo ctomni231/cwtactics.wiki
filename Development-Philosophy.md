@@ -4,7 +4,7 @@ Starting with 2015 we're going to use a Scrum based development philosophy. Our 
 
 **The following rules and statements are oblige with the start of the Sprint 39. Sprint 38 is the start sprint to prepare the base for the future sprints and does not follow all of this statements.**
 
-**As developer I agree to fulfill the following statements in my development process on CWT**
+As developer I agree to fulfill the following statements in my development process on CWT
 
   * BlackCat
 
