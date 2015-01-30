@@ -29,7 +29,7 @@ The **DoD** defines the acceptance criteria that has to be fulfilled to set a st
 
 1. All acceptance criterias of the story are realized
 2. The changes of the code is committed
-3. There is inline (java doc) documentation in new code
+3. There is inline _(e.g. java doc or comments)_ documentation in new code
 4. If the story introduces a new game feature then a test is defined in the test plan
 
 # Sprints
