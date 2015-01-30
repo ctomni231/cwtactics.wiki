@@ -1,13 +1,20 @@
 ![Custom Wars](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/cwtactics.png)
-# [Issue Template](https://github.com/ctomni231/cwtactics/issues/406)
+
+**[Issue Template](https://github.com/ctomni231/cwtactics/issues/406)**
 
 ***
 
-### Description
+# Description or a user story  
 
-This is the description of the issue.
+_(only for user stories)_
 
-### Steps to reproduce - _(only for bug issues)_
+As a _(Gamer or Developer)_ I want to _(Activity or Wish)_ because of _(Description)_.
+
+# Description or a bug ticket 
+
+_(only for bug issues)_
+
+**Steps to reproduce**
 
 1. A list
 2. that contains
@@ -23,7 +30,9 @@ This is what I expected to happen
 
 This is what actually happens
 
-### Affected environments - _(only if the bug happens on some machines/browsers/systems)_
+### Affected environments 
+
+_(only if the bug happens on some machines/browsers/systems)_
 
 Add the following table for every system where the error occurs or where the bug was reported and reproduced.
 
@@ -35,12 +44,12 @@ System Parameter | Value
 **Browser & Browser Version** | e.g. Google Chrome
 **Problem Urgency** | From 1 to 10
 
-### Links to other issues
+# Links to other issues
 
 - requires #... because of ...
-- affected by #...
+- affected by #... 
 
-### Tasks
+# Acceptance Criteria
 
 - [ ] This section contains a list
 - [ ] of tasks that holds different 
