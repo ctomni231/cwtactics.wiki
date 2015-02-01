@@ -15,6 +15,10 @@ There will be two types of tickets from now on. Bug tickets and user stories. A 
 
 Stories has an additional special label. The story points. Unlike scrum we want to use story points to show the size of a story. Story points does not mirror the amount of days or time we need to realize it. It shows the size of a story in comparison to other stories. E.g. a story with the 1 point is a lot smaller and probably easier to realize than a story with 5 points. In the end this enables us to guess the complexity of a story and (the important one) to guess how much story points we can realize in a sprint. The last statement will be better with later sprints. Furthermore story points may show that a story is far too big for one sprint and has to be splitted into smaller tasks.
 
+# Pause
+
+Following the same status as inProgress, this label is used to hold issues that a developer wants to work on, but is unable to work on at the moment. Therefore, it keeps other developers from working on it and doing double work. Developers are recommended to use the "Assigned To" tab to let developers know who initiated the pause and\or who is currently working on the issues. This system is used for bugs, information, and user "feature idea" stories.
+
 # Definition of Ready
 
 The **DoR** describes the acceptance criteria that must be fulfilled to create a user story for a sprint. if a story does not fulfill all criteria then it has to be moved into the development backlog.
