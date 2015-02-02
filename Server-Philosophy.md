@@ -1,5 +1,3 @@
-# Server Philosophy
-
 These are extensive brainstorm notes about the server system in general. Unlike all other documents, this one is completely opinionated and based off of my prior biases and learning. So, a lot of these ideas may not be correct, or even may change. It is placed here to show the general direction that the server is headed toward and possibly what limitations the server will have. I invite all to read with that in mind.
 
 ## Introduction
