@@ -5,7 +5,8 @@
   * [Issue Template](https://github.com/ctomni231/cwtactics/issues/406)
   * [Bug Reporting](http://battle.customwars.com/report/index.php)
 * Development 
-  * [Development Philosophy](https://github.com/ctomni231/cwtactics/wiki/Development-Philosophy)
+  * [Philosophy](https://github.com/ctomni231/cwtactics/wiki/Development-Philosophy)
+  * [Best Practices](https://github.com/ctomni231/cwtactics/wiki/Best-Practices)
   * [Server Philosophy](https://github.com/ctomni231/cwtactics/wiki/Server-Philosophy)
   * [AI Development](https://github.com/ctomni231/cwtactics/wiki/AI-Development)
   * [Documenting AI](https://github.com/ctomni231/cwtactics/wiki/Documenting-AI---Part-I)
