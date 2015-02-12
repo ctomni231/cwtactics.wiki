@@ -1,6 +1,6 @@
 ### Deprecated
 
-Due to the inclusion of gherkin tests, Test - Plan pages will no longer be needed. These pages will be removed at Version 0.38 release.
+*Due to the inclusion of gherkin tests, Test - Plan pages will no longer be needed. These pages will be removed at Version 0.38 release.*
 
 ### General
 
