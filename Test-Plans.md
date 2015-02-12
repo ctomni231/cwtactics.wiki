@@ -1,3 +1,7 @@
+### Deprecated
+
+Due to the inclusion of gherkin tests, Test - Plan pages will no longer be needed. These pages will be removed at Version 0.38 release.
+
 ### General
 
 Every version of Custom Wars will be tested by evaluating all test cases of the actual [**Test-Plan**](https://docs.google.com/spreadsheets/d/1S4fBImbD09PDPAAlhMTn6Lab-AekiY_HRGGPHwLvl0I/pubhtml) template. The first phase before release is the devolopment phase _(e.g. 0.3799-b1 as development version for the release 0.38)_ which implements the features of the next release. The build one _(b1)_ will be created after all features of the next version are implemented. This version will be tested by evaluating all test cases. All failed tests leads into a bugfixing phase. A new build will be created after all bugs are fixed _(e.g. 0.3799-b2)_. In this build we only re-test the failed test cases. This behaviour will be repeated until all test cases are completed with status _Fine_. 
