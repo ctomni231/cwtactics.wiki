@@ -1,9 +1,18 @@
 TBD
 
-### Using Beans
+### Source code structure
 
-### Using Annotations
+We use a two level structure. First by feature and then by layer.
 
-### Using Interfaces
-
-### Using Classes
+```
+gameSource\
+  featureA\
+    model\
+    beans\
+    annoations\
+  featureB\
+    model\
+  featureC\
+    model\
+    serializer\
+```
