@@ -11,6 +11,7 @@ Custom Wars Tactics can run on any system that supports Eclipse, Git and Maven.
 
 Related issues [#61](https://github.com/st-js/st-js/issues/61) and [#56](https://github.com/st-js/st-js/issues/56)
 
+---
 
 ### CustomWars:Tactics game engine
 
