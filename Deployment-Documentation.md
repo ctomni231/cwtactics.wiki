@@ -11,16 +11,6 @@ Custom Wars Tactics can run on any system that supports Eclipse, Git and Maven.
 
 Related issues [#61](https://github.com/st-js/st-js/issues/61) and [#56](https://github.com/st-js/st-js/issues/56)
 
-We discovered some errors with the ST-JS compiler when you have path to your project with a space character _(C:\My Projects\MyStjsTest)_. The compiler may fail to find symbols and throws an error like the following.
-
-```
-java.lang.ClassCastException: com.sun.tools.javac.code.Symbol$ClassSymbol cannot be cast to javax.lang.model.element.ExecutableElement
-```
-
-To solve this error you should prevent space characters in your folder names.
-
----
-
 
 ### CustomWars:Tactics game engine
 
