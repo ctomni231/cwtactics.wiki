@@ -7,7 +7,9 @@ Custom Wars Tactics can run on any system that supports Eclipse, Git and Maven.
 ### Folder Setup
 
 
-#### *Caution* error: cannot find symbol
+#### *Caution* error: cannot find symbol 
+
+**=>** [Official Issue](https://github.com/st-js/st-js/issues/61)
 
 We discovered some errors with the ST-JS compiler when you have path to your project with a space character _(C:\My Projects\MyStjsTest)_. The compiler may fail to find symbols and throws an error like the following.
 
@@ -16,7 +18,6 @@ java.lang.ClassCastException: com.sun.tools.javac.code.Symbol$ClassSymbol cannot
 ```
 
 To solve this error you should prevent space characters in your folder names.
-
 
 ---
 
