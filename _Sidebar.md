@@ -1,5 +1,5 @@
-* Manual
-  * *Stuff is coming soon..*
+* Resources
+  * [Custom Wars Tactics Official Wikia](https://cwt.wikia.com)
 * Tools
   * [Issue Template Document](https://github.com/ctomni231/cwtactics/wiki/Issue-Template)
   * [Issue Template](https://github.com/ctomni231/cwtactics/issues/406)
