@@ -85,3 +85,20 @@ This section describes how you can build the web page from source.
 3. Publish your committed stuff to the repository
 
 The changes should be visible on `ctomni231.github.io/cwtactics` in some minutes.
+
+---
+
+## Deprecated Information 
+
+The game files will be generated with the build system grunt. To download all dependencies manually you simply have to write **npm install** in your terminal while being in the root directory of the Custom Wars: Tactics repository. After that you can invoke the build process by typing the command **grunt** in your console.
+
+    grunt <Command>
+
+    Commands:
+
+     docs   = Generates the documentation of CustomWars:Tactics
+     report = Generates a mnarkdown file with all todo marks
+     live   = Builds the game and it's dependencies in live mode (uglified)
+     dev    = Builds the game and it's dependencies in debug mode
+     
+     default is dev
