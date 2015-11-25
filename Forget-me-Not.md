@@ -7,3 +7,6 @@ and
 localhost:8000/cwtactics/dest/start.html...
 
 http://www.pythonforbeginners.com/modules-in-python/how-to-use-simplehttpserver/
+
+Old AWBW webpage
+http://isndev.omgforum.net/f29-advance-wars-fire-emblem
