@@ -266,6 +266,23 @@ These concepts are commonly used to make AI easier to handle. They can get prett
 
 Or you can learn about both the Minimax and Alpha-Beta pruning algorithms by just watching this hour long presentation on the matter. Pretty informative if you do not like to read, or if you are more of a visual learner.
 
+*Checkmark Games - Building a Strategy Game AI Series - By Harvicus*
+
+* [Part I](http://www.checkmarkgames.com/2012/03/building-strategy-game-ai.html)
+* [Part II](http://www.checkmarkgames.com/2012/03/turn-based-strategy-ai-part-2.html)
+* [Part III](http://www.checkmarkgames.com/2012/04/turn-based-strategy-game-ai-part-3.html)
+* [Part IV](http://www.checkmarkgames.com/2012/04/turn-based-strategy-game-ai-part-4.html)
+* [Part V](http://www.checkmarkgames.com/2012/04/turn-based-strategy-game-ai-part-5.html)
+* [Part VI](http://www.checkmarkgames.com/2012/05/turn-based-strategy-game-ai-part-6.html)
+* [Part VII](http://www.checkmarkgames.com/2012/05/continued-from-part-6-syntaxhighlighter.html)
+* [Part VIII](http://www.checkmarkgames.com/2012/06/turn-based-strategy-game-ai-part-8.html)
+* [Part IX](http://www.checkmarkgames.com/2013/02/turn-based-strategy-game-ai-part-9.html)
+* [Part IX - B](http://www.checkmarkgames.com/2013/04/turn-based-strategy-game-ai-part-9b.html)
+* [Part X](http://www.checkmarkgames.com/2013/04/programming-turn-based-strategy-game-ai.html)
+* [Part XI](http://www.checkmarkgames.com/2013/04/programming-turn-based-strategy-game-ai_21.html)
+
+A pretty comprehensive look at Artificial Intelligence by someone who started from scratch trying to understand the concept. It is almost fully complete, and has a lot of source code to weave through to get to the good parts. Overall, it is a pretty extensive guide to understanding tile based AI.
+
 ---
 
 # Artificial Intelligence Discussion - Building an effective prototype
