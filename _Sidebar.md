@@ -1,6 +1,7 @@
 * Resources
   * [Custom Wars Tactics Official Wikia](https://cwt.wikia.com)
 * Tools
+  * [Defining Organization](https://github.com/ctomni231/cwtactics/wiki/Defining-Organization)
   * [Issue Template Document](https://github.com/ctomni231/cwtactics/wiki/Issue-Template)
   * [Issue Template](https://github.com/ctomni231/cwtactics/issues/406)
   * [Bug Reporting](http://battle.customwars.com/report/index.php)
