@@ -18,38 +18,40 @@ The big assurance is that we will brave the challenges of creating an interface 
 
 * This engine will first try to tackle multiplayer first, and once working build in single player experiences second
 
-The fact is that we need to make sure the base we are working on is actually as smooth and functional as possible before moving on to anything bigger. In order for that, the game has to work well, and all core features (such as basic game play, unit functionality, graphics, menus, networking) should be in the game before moving on to any bigger features (campaigns, in-game lobbies, war rooms, etc).
-
-## Damage Formulas
-
-### AW2 Damage Formula
-
-DMG% = {[(BASEDMG * ATK%) / 100] + RAND#} * (ATKHP / 10) * {[200 - (DEF% + DEFTERR * DEFHP) / 10] / 100}
-
-### AWDoR Damage Formula
-
-DMG% = [BASEDMG * (ATKHP / 10) * ATK%] / (DEF% + DEFTERR * DEFHP / 10) 
+The fact is that we need to make sure the base we are working on is actually as smooth and functional as possible before moving on to anything bigger. In order for that, the game has to work well, and all core features (such as basic game play, unit functionality, graphics, menus, networking) should be in the game before moving on to any bigger features (campaigns, in-game lobbies, war rooms, etc). 
 
 ## The Core Plans - Discussing how Advance Wars 5 would look like
 
 These are plans that have been repeated and are pretty significant. So I'm just noting the ones that I've heard repetitively and have actually stuck within my mind as things that sound like really strong ideas for what would probably happen if we were combining the AW2, AWDS, and AWDoR worlds.
 
-### Combined Damage Formula
+## Damage Formulas
+
+### Key
+
+* DMG% - Total Damage (expressed as a percentage)
+* B - Base Damage (in damage chart) [Default: 55%]
+* ATK% - Attacking CO attack value (130 for Kanbei) [Default: 100%]
+* R - Random percentage (0% - 9%) [Default: 0%]
+* ATKHP - HP of attacker - [Default: 10HP]
+* AW2DEF% - AW2 Defending CO Defense Value (80 for Grimm) - [Default: 100%]
+* AW2DTS - AW2 Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
+* AWDRDEF% - AWDoR Defending CO Defense Value (80 for Grimm) - [Default: 100%]
+* AWDRDTS - AWDoR Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
+* DEFHP - HP of defender - [Default: 10HP]
+
+### AW2 Damage Formula
+
+DMG% = {[B * ATK% / 100] + R%} * (ATKHP / 10) * {[200 - (DEF% + DTS * DEFHP) / 10] / 100}
+
+### AWDoR Damage Formula
+
+DMG% = [B * (ATKHP / 10) * ATK%] / (DEF% + DTS * DEFHP / 10)
+
+### Custom Wars Tactics - Combined Damage Formula
 
 DMG% = [(B * ATK% + R%) * ATKHP] * [200 - (AW2DEF% + AW2DTS * DEFHP)] / [1000 * (AWDRDEF% + AWDRDTS * DEFHP)]
 
-DMG% - Total Damage (expressed as a percentage)
-B - Base Damage (in damage chart) [Default: 55%]
-ATK% - Attacking CO attack value (130 for Kanbei) [Default: 100%]
-R - Random percentage (0% - 9%) [Default: 0%]
-ATKHP - HP of attacker - [Default: 10HP]
-AW2DEF% - AW2 Defending CO Defense Value (80 for Grimm) - [Default: 100%]
-AW2DTS - AW2 Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
-AWDRDEF% - AWDoR Defending CO Defense Value (80 for Grimm) - [Default: 100%]
-AWDRDTS - AWDoR Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
-DEFHP - HP of defender - [Default: 10HP]
-
-### Armor System
+## Armor System
 
 This engine should have a system that simplifies the damage charts in order to make way for a easier way to integrate new units, terrain, Commanding Officers, and properties into the game without having to write a massive chart.
 
