@@ -42,6 +42,11 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 
 * **Type [type]** (Optional) - Contains the type of file this is
 
+* **Modification [mod]** - Contains the game this map belongs to (AW1, AW2, AWDS, AWDR, CW, CWT)
+* **Tileset [tileset]** (Optional) - Contains the preferred starting tile set of the map
+
+* **Map Menu [menu]** (Optional - ?) - Preferred game menu you'd like this to appear on (2v2, Classic, FOW, Competitive)
+
 * **Map Name [name]** - Contains the debug name of the map (for organizational purposes)
 * **Type Map [typeMap]** - Used to determine how terrain ID's are organized in a map file
 * **Map [map]** - The map itself (uses Type Map for representation of tiles)
@@ -54,7 +59,11 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Display Name [disp]** (Optional) - Contains the display name of the map, will use the file name if not present
 * **Author [auth]** (Optional) - Contains the author of the map
 * **Description [desc]** (Optional) - Contains the description of the map
-* **War Room Speed [wrs]** (Optional) - Speed rating: How many days this map should take to complete in War Room for a perfect score
+
+* **Teams [team]** (Optional) - Contains the suggested teams (1v1, 2v2, 3v1)
+* **Victory [vict]** (Optional) - Suggested Rout or Capture
+* **Turn Limit [turn]** (Optional) - Suggested Turn Limit
+* **Fog of War [fow]** (Optional) - Suggested Fog of War
 
 * **Daily Events [dyev]** (Deprecated) - Contains the daily events for the map file
 * **Rules [rules]** (Deprecated) - Contains the game rules for a map
@@ -72,6 +81,12 @@ In this example:
 * 2 -> Forest (FRST)
 * 3 -> Seas [SEAS] (WATER)
 * 4 -> Road (ROAD)
+
+As an extension, the typeMap will also allow for [terrain file names](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#format):
+
+> AWDS(C)_PLIN(L)$~~~~~~~~
+
+This will allow users to hand pick the tiles that end up on the map, even if the connections do not make much sense. (I'm looking at you bottom left tiny rock in the middle of the sea of Spann Island. :P)
 
 ### Map [map]
 
@@ -116,11 +131,11 @@ In this case, Sami (and other non-Andy CO's) would get a Headquarter and not a B
 
 ### Units [units]
 
-> "units": [ [1, "RECN", 4, 8, 99, 0, 40, -1, 0, [] ], (...) ],
+> "units": [ [1, "RECN", 4, 8, 100, 0, 40, -1, 0, [] ], (...) ],
  
-This handles the ownership and position of [units](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#unit-types---direct-land) for a map. The data for a property is handled as follows:
+This handles the ownership and position of [units](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#unit-types---direct-land) for a map. The data for a unit is handled as follows:
 
-* **Unit ID** - The unique ID for a property or invention (used for units contained inside units)
+* **Unit ID** - The unique ID for a unit (used for units contained inside units)
 * **Property Type ID** - The 4-letter abbreviation for a [unit]
 * **X-Axis Location** - The x-axis tile location (in 0-index format)
 * **Y-Axis Location** - The y-axis tile location (in 0-index format)
@@ -131,13 +146,13 @@ This handles the ownership and position of [units](https://github.com/ctomni231/
 * **Ownership** - Player Team Faction # [0-index based] (-1 => Neutral Army)
 * **Commander Specific List** (Optional) - A list of Commanders that will get this specific unit (if blank or not present, it will default to all Commanders in the game)
 
-Items inside the unit list are defined as LIFO (Last In, First Out) if there are multiple of the same Property IDs. As an example:
+Items inside the unit list are defined as LIFO (Last In, First Out) if there are multiple of the same Unit IDs. As an example:
 
->  "units": [ [1, "RECN", 4, 8, 99, 0, 40, -1, 0], [1, "INFT", 6, 3, 99, 0, 15, -1, 0], (...) ]
+>  "units": [ [1, "RECN", 4, 8, 100, 0, 40, -1, 0], [1, "INFT", 6, 3, 100, 0, 15, -1, 0], (...) ]
 
 Only the Infantry will show up on the map here. The Recon will be overwritten and will not show up on this map. If there are Commanders involved however as an example:
 
->  "units": [ [1, "RECN", 4, 8, 99, 0, 40, -1, 0, [] ], [1, "INFT", 6, 3, 99, 0, 15, -1, 0, ['SAMI'] ], (...) ]
+>  "units": [ [1, "RECN", 4, 8, 100, 0, 40, -1, 0, [] ], [1, "INFT", 6, 3, 100, 0, 15, -1, 0, ['SAMI'] ], (...) ]
 
 In this case, Andy (and other non-Sami CO's) would get a Recon and not an Infantry. But, Sami will only get a Infantry because the Recon unit will get overwritten.
 
@@ -149,8 +164,18 @@ As stated above, this is massively under construction. A lot of the items here a
 
 * **Type [type]** (Optional) - Contains the type of file this is
 
+* **Modification [mod]** - Contains the game this mission belongs to (AW1, AW2, AWDS, AWDR, CW, CWT)
+
 * **Map List [list]** - A list of maps for this mission
 * **Actions [action]** - Contains the game triggers (timed, turn, positional) and actions caused by those triggers for a map
+
+* **War Room Speed [wrs]** (Optional) - Speed rating: How many days this scenario should take to complete in War Room for a perfect score
+* **Commanders [CO]** (Optional) - An multidimensional array describing the Commanders and their positions in this scenario (default is character select) (Partnered CO's can be defined as 1A, 1B, 2A, 2B)
+
+* **Teams [team]** (Optional) - Contains the suggested teams (1v1, 2v2, 3v1)
+* **Victory [vict]** (Optional) - Rout or Capture
+* **Turn Limit [turn]** (Optional) - Turn Limit
+* **Fog of War [fow]** (Optional) - Fog of War
 
 * **Mission Type [mtyp]** (?) - The kind of mission (dual strike, normal, multi-map)
 
@@ -167,6 +192,8 @@ This JSON file is used to organize a collection of mission scenarios into a full
 As stated above, this is massively under construction. A lot of the items here are just place holder until we get a better idea of what should be contained in these files and how it should be organized.
     
 * **Type [type]** (Optional) - Contains the type of file this is
+
+* **Modification [mod]** - Contains the game this campaign belongs to (AW1, AW2, AWDS, AWDR, CW, CWT)
 
 * **Mission List [list]** - A list of scenarios for this campaign, their connectivity to each other, and their place in the world map
 * **World Map File [wmf]** - Contains the path to the world map file
