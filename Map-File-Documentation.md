@@ -136,7 +136,7 @@ In this case, Sami (and other non-Andy CO's) would get a Headquarter and not a B
 This handles the ownership and position of [units](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#unit-types---direct-land) for a map. The data for a unit is handled as follows:
 
 * **Unit ID** - The unique ID for a unit (used for units contained inside units)
-* **Property Type ID** - The 4-letter abbreviation for a [unit]
+* **Unit Type ID** - The 4-letter abbreviation for a unit
 * **X-Axis Location** - The x-axis tile location (in 0-index format)
 * **Y-Axis Location** - The y-axis tile location (in 0-index format)
 (https://github.com/ctomni231/cwtactics/blob/master/image/README.md#unit-types---direct-land)
