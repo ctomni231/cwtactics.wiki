@@ -168,7 +168,7 @@ As stated above, this is massively under construction. A lot of the items here a
 * **Commanders [CO]** (Optional) - An multidimensional array describing the Commanders and their positions in this scenario (default is character select) (Partnered CO's can be defined as 1A, 1B, 2A, 2B)
 
 * **Mission Type [mtyp]** (?) - The kind of mission (dual strike, normal, multi-map)
-* **Teams [team]** (Optional) - Contains the suggested teams ([['A', 0, 1],['B', 2, 3, 4]] for OS+BM vs GE+YC+BH)
+* **Teams [team]** (Optional) - Contains the suggested teams ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
 * **Special Rules [rules]** (Optional) - Contains the game rules for a map like victory conditions, turn limits, and/or fog of war
 
 * **Daily Events [dyev]** (Optional - ?) - Contains the daily events for the map file
