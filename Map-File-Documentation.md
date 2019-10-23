@@ -20,7 +20,7 @@ JSON, though a bit verbose at times, is the most lightweight solution for this t
 
 # File Organization
 
-I realize there is a few ways we can handle organizing the files, so for now I'll document a few ways we can curate the data. Each way, of course, has pros and cons.
+I realize there is a few ways we can handle organizing the files, so for now I'll document a few ways we can curate the data. Each way, of course, has pros and cons. All data should be represented in hard values determined by the mod it was designed for to discourage percentage floats within the files.
 
 * Within each JSON file, each contains a 'type' attribute so we can tell them apart.
 
@@ -60,13 +60,9 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Author [auth]** (Optional) - Contains the author of the map
 * **Description [desc]** (Optional) - Contains the description of the map
 
-* **Teams [team]** (Optional) - Contains the suggested teams (1v1, 2v2, 3v1)
-* **Victory [vict]** (Optional) - Suggested Rout or Capture
-* **Turn Limit [turn]** (Optional) - Suggested Turn Limit
-* **Fog of War [fow]** (Optional) - Suggested Fog of War
+* **Suggested Rules [rules]** (Optional) - Contains the suggested rules for a map
 
 * **Daily Events [dyev]** (Deprecated) - Contains the daily events for the map file
-* **Rules [rules]** (Deprecated) - Contains the game rules for a map
 
 ### Type Map [typeMap]
 
@@ -115,7 +111,7 @@ This handles the ownership and position of [properties and inventions](https://g
 * **X-Axis Location** - The x-axis tile location (in 0-index format)
 * **Y-Axis Location** - The y-axis tile location (in 0-index format)
 * **Property Type ID** - The 4-letter abbreviation for a [property or invention](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types)
-* **Capture/Hit Points** - Positive # => Capture Points [negative# => Hit points] (percentage preferred)
+* **Capture/Hit Points** - Positive # => Capture Points [negative# => Hit points]
 * **Ownership** - Player Team Faction # [0-index based] (-1 => Neutral Army)
 * **Commander Specific List** (Optional) - A list of Commanders that will get this specific building (if blank or not present, it will default to all Commanders in the game)
 
@@ -136,13 +132,12 @@ In this case, Sami (and other non-Andy CO's) would get a Headquarter and not a B
 This handles the ownership and position of [units](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#unit-types---direct-land) for a map. The data for a unit is handled as follows:
 
 * **Unit ID** - The unique ID for a unit (used for units contained inside units)
-* **Unit Type ID** - The 4-letter abbreviation for a unit
+* **Unit Type ID** - The 4-letter abbreviation for a [unit](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#unit-types---direct-land)
 * **X-Axis Location** - The x-axis tile location (in 0-index format)
 * **Y-Axis Location** - The y-axis tile location (in 0-index format)
-(https://github.com/ctomni231/cwtactics/blob/master/image/README.md#unit-types---direct-land)
-* **Hit Points** - The amount of initial hit points of a unit (percentage preferred)
-* **Ammo** - The amount of initial ammo of a unit [negative => infinite] (percentage preferred)
-* **Fuel/Rations** - The amount of initial fuel of a unit [negative => infinite] (percentage preferred)
+* **Hit Points** - The amount of initial hit points of a unit
+* **Ammo** - The amount of initial ammo of a unit [negative => infinite]
+* **Fuel/Rations** - The amount of initial fuel of a unit [negative => infinite]
 * **Ownership** - Player Team Faction # [0-index based] (-1 => Neutral Army)
 * **Commander Specific List** (Optional) - A list of Commanders that will get this specific unit (if blank or not present, it will default to all Commanders in the game)
 
@@ -172,15 +167,11 @@ As stated above, this is massively under construction. A lot of the items here a
 * **War Room Speed [wrs]** (Optional) - Speed rating: How many days this scenario should take to complete in War Room for a perfect score
 * **Commanders [CO]** (Optional) - An multidimensional array describing the Commanders and their positions in this scenario (default is character select) (Partnered CO's can be defined as 1A, 1B, 2A, 2B)
 
-* **Teams [team]** (Optional) - Contains the suggested teams (1v1, 2v2, 3v1)
-* **Victory [vict]** (Optional) - Rout or Capture
-* **Turn Limit [turn]** (Optional) - Turn Limit
-* **Fog of War [fow]** (Optional) - Fog of War
-
 * **Mission Type [mtyp]** (?) - The kind of mission (dual strike, normal, multi-map)
+* **Teams [team]** (Optional) - Contains the suggested teams ([['A', 0, 1],['B', 2, 3, 4]] for OS+BM vs GE+YC+BH)
+* **Special Rules [rules]** (Optional) - Contains the game rules for a map like victory conditions, turn limits, and/or fog of war
 
 * **Daily Events [dyev]** (Optional - ?) - Contains the daily events for the map file
-* **Rules [rules]** (Optional - ?) - Contains the game rules for a map
 * **Dialogue [dia]** (Optional - ?) - Contains the game dialogue for a map
 
 A system for handling events in an elegant way is essential for this file type. One of the biggest challenges for this would be to have it easy to understand, while still allowing for many different kinds of events to happen within this file. There is a possibility that there will only be a list of triggers containing actions to perform, but this is totally something we should discuss in the future.
