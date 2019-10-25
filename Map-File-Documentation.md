@@ -45,7 +45,6 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Type [type]** (Optional) - Contains the type of file this is
 
 * **Modification [mod]** - Contains the game this map belongs to (AW1, AW2, AWDS, AWDR, CW, CWT)
-* **Tileset [tileset]** (Optional) - Contains the preferred starting tile set of the map
 
 * **Map Menu [menu]** (Optional - ?) - Preferred game menu you'd like this to appear on (2v2, Classic, FOW, Competitive)
 
@@ -62,7 +61,7 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Author [auth]** (Optional) - Contains the author of the map
 * **Description [desc]** (Optional) - Contains the description of the map
 
-* **Suggested Rules [rules]** (Optional) - Contains the suggested rules for a map
+* **Suggested Rules [rules]** (Optional) - Contains the suggested rules for a map like victory conditions, turn limits, tile sets, weather, and/or fog of war
 
 * **Daily Events [dyev]** (Deprecated) - Contains the daily events for the map file
 
@@ -105,29 +104,28 @@ Todo: Get a very simple picture of this map to drive the point home :P
 
 ### Properties [prps]
 
-> "prps": [ [0, 2, 1, "HQTR", 0, [[]], 0, [] ], (...) ],
+> "prps": [ [0, "HQTR", 2, 1, 0, [[]], 0, [] ], (...) ],
  
 This handles the ownership and position of [properties and inventions](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types) for a map. The data for a property is handled as follows:
 
 * **Property ID** - The unique ID for a property or invention
+* **Property Type ID** - The 4-letter abbreviation for a [property or invention]
 * **X-Axis Location** - The x-axis tile location (in 0-index format)
 * **Y-Axis Location** - The y-axis tile location (in 0-index format)
-* **Property Type ID** - The 4-letter abbreviation for a [property or invention](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types)
+(https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types)
 * **Ownership** - Player Team Faction # [0-index based] (-1 => Neutral Army)
 
 * **Attribute List** (Optional) - A list of numerical attributes describing a building [capt points, hit points] (if blank or not present, it will default to normal game play)
 * **Status List** (Optional) - A bit representation of status describing a building [disabled, empty] (if blank or not present, it will default to normal game play)
 * **Commander Specific List** (Optional) - A list of Commanders that will get this specific building (if blank or not present, it will default to normal game play a.k.a all commanders)
 
-* **Capture/Hit Points** - Positive # => Capture Points [negative# => Hit points]
-
 Items inside the property list are defined as LIFO (Last In, First Out) if there are multiple of the same Property IDs. As an example:
 
->  "prps": [ [1, 2, 1, "HQTR", 0], [1, 2, 4, "BASE", 0], (...) ]
+>  "prps": [ [1, "HQTR", 2, 1, 0], [1, "BASE", 2, 4, 0], (...) ]
 
 Only the BASE will show up on the map here. The Headquarter will be overwritten and will not show up on this map. If there are Commanders involved however as an example:
 
->  "prps": [ [1, 2, 1, "HQTR", 0], [1, 2, 4, "BASE", 0, ['ANDY']], (...) ]
+>  "prps": [ [1, "HQTR", 2, 1, 0], [1, "BASE", 2, 4, 0, ['ANDY']], (...) ]
 
 In this case, Sami (and other non-Andy CO's) would get a Headquarter and not a Base. But, Andy will only get a Base because the Headquarter will get overwritten.
 
@@ -225,7 +223,7 @@ As stated above, this is massively under construction. A lot of the items here a
 
 * **Mission Type [mtyp]** (?) - The kind of mission (dual strike, normal, multi-map)
 * **Teams [team]** (Optional) - Contains the suggested teams ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
-* **Special Rules [rules]** (Optional) - Contains the game rules for a map like victory conditions, turn limits, and/or fog of war
+* **Special Rules [rules]** (Optional) - Contains the game rules for a map like victory conditions, turn limits, tile sets, and/or fog of war
 
 * **Daily Events [dyev]** (Optional - ?) - Contains the daily events for the map file
 * **Dialogue [dia]** (Optional - ?) - Contains the game dialogue for a map
