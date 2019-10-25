@@ -109,10 +109,9 @@ Todo: Get a very simple picture of this map to drive the point home :P
 This handles the ownership and position of [properties and inventions](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types) for a map. The data for a property is handled as follows:
 
 * **Property ID** - The unique ID for a property or invention
-* **Property Type ID** - The 4-letter abbreviation for a [property or invention]
+* **Property Type ID** - The 4-letter abbreviation for a [property or invention](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types)
 * **X-Axis Location** - The x-axis tile location (in 0-index format)
 * **Y-Axis Location** - The y-axis tile location (in 0-index format)
-(https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types)
 * **Ownership** - Player Team Faction # [0-index based] (-1 => Neutral Army)
 
 * **Attribute List** (Optional) - A list of numerical attributes describing a building [capt points, hit points] (if blank or not present, it will default to normal game play)
