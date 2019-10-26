@@ -61,7 +61,7 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Author [auth]** (Optional) - Contains the author of the map
 * **Description [desc]** (Optional) - Contains the description of the map
 
-* **Suggested Rules [rules]** (Optional) - Contains the suggested rules for a map like victory conditions, turn limits, tile sets, weather, and/or fog of war
+* **Suggested Rules [rules]** (Optional) - Contains the [suggested rules](https://github.com/ctomni231/cwtactics/wiki/Map-File-Documentation/#suggestedspecial-rules-rules) for a map like victory conditions, turn limits, tile sets, weather, and/or fog of war
 
 * **Daily Events [dyev]** (Deprecated) - Contains the daily events for the map file
 
@@ -228,6 +228,24 @@ As stated above, this is massively under construction. A lot of the items here a
 * **Dialogue [dia]** (Optional - ?) - Contains the game dialogue for a map
 
 A system for handling events in an elegant way is essential for this file type. One of the biggest challenges for this would be to have it easy to understand, while still allowing for many different kinds of events to happen within this file. There is a possibility that there will only be a list of triggers containing actions to perform, but this is totally something we should discuss in the future.
+
+### Suggested/Special Rules [rules]
+
+Defined in both the map file and the mission file, these are the optional rules of the game that structure how the game play will play out. The whole point of rules like these is to create a custom experience, hopefully catered towards your needs so it hits a lot of people's overall likes. Here is a list of the majority of rules within the Advance Wars setting:
+
+* **Tile Set** - # - Which tile set this map should be using (CWT, AW2, AWDoR, etc...)
+* **Fog of War [FOW]** - # - Which Fog of War to use (None, AWDS, AWDoR)
+* **Weather (Start)** - [] - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
+* **Teams** - "" - Team composition for maps (1v1v1, 2v1, 2v2, 1v3, 0v3, 0v2)
+* **Time Limit** - "" - Defeat condition for the physical clock time ("00:10:00" - Defeat in ten minutes)
+* **Turn Limit** - # - Defeat condition for the amount of days
+* **Property Limit** - # - Defeat condition for the amount of captured properties
+* **Unit Limit** - # - Sets the unit limit for the game (because in CWT that's infinite due to no limitations)
+* **Starting Funds** - # - The number of Gold (G.) you start with in game
+* **Income** - # - The amount of Gold (G.) you get per owned property
+* **Powers** - (T/F) - Powers enabled (determined by mod)
+* **Rank** - (T/F) - Rank enabled (determined by mod)
+* **AI** - "" - Which AI variant to use, if multiple variants are available
 
 ## Campaign File (Under Construction)
 
