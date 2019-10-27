@@ -138,13 +138,14 @@ The Ranking System is tied to Commanding Officer Units, and regulates how much p
 
 **Leader Units**
 
-Leader Units are special units available for use when a Commanding Officer hits Veteran status. Once a Commander Unit hits Veteran, Leader units are always available for production or upgrades for the rest of the game.
+Leader Units are special units that are available when a Commanding Officer is loaded into a CO Unit. 
 
-Each leader unit has a unit that it upgrades from. (Example: Commandos upgrade from Mechs). To get and perform the upgrade:
+* Leader Units can be purchased at a factory, airport, or seaport for 150% base unit price
+
+Once a Commander Unit hits Veteran, Leader Units can then be upgraded from the CO Zone. Each leader unit has a base unit that it upgrades from. (Example: Commandos upgrade from Mechs). To perform the upgrade:
 
 * Unit has to be sitting in CO Zone of correct CO. (So, in a dual match of Max and Sami, Max can't get Commandos in Sami's CO Zone.)
 * It costs 1/2 of the unit's price to upgrade into a leader unit
-* Leader Units can also be purchased at a factory, airport, or seaport for 150% base unit price
 * No limitation on how many of these units can be built
 
 Leader Units are unique to each CO and have the following effects:
@@ -166,7 +167,8 @@ This happens when you either upgrade a CO Unit into a Leader, or place a CO Unit
 
 Commanding Officers in the CO Unit can amplify their influence by using resources of a Headquarters. Doing so will generate a flash that will increase their influence over the entire map for as long as they remain on the Headquarters. Stats on the ability are detailed below:
 
-* You can use this ability only if you are able to build Leader Units, locked behind Veteran Rank Commander
+* You can use this ability permanently after getting CO Unit to Veteran Rank
+* You can also use this ability if your CO is loaded into a Leader Unit
 * CO Units ending the day on a Headquarters will activate Flash on the start of their next day.
 
 * Flash spreads the CO Zone influence over the entire map, and remains on as long as the CO Unit stays on HQ.
