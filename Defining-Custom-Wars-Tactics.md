@@ -140,13 +140,13 @@ The Ranking System is tied to Commanding Officer Units, and regulates how much p
 
 Leader Units are special units that are available when a Commanding Officer is loaded into a CO Unit. 
 
-* Leader Units can be purchased at a factory, airport, or seaport for 150% base unit price
+* Leader Units can be purchased at a factory, airport, or seaport
 
-Once a Commander Unit hits Veteran, Leader Units can then be upgraded from the CO Zone. Each leader unit has a base unit that it upgrades from. (Example: Commandos upgrade from Mechs). To perform the upgrade:
+Veteran Commander Units can upgrade Base Units to Leader Units from the CO Zone. Each leader unit has a base unit that it upgrades from. (Example: Commandos upgrade from Mechs). To perform the upgrade:
 
 * Unit has to be sitting in CO Zone of correct CO. (So, in a dual match of Max and Sami, Max can't get Commandos in Sami's CO Zone.)
 * It costs 1/2 of the unit's price to upgrade into a leader unit
-* No limitation on how many of these units can be built
+* No limitation on how many of these units can be upgraded
 
 Leader Units are unique to each CO and have the following effects:
 
@@ -167,10 +167,7 @@ This happens when you either upgrade a CO Unit into a Leader, or place a CO Unit
 
 Commanding Officers in the CO Unit can amplify their influence by using resources of a Headquarters. Doing so will generate a flash that will increase their influence over the entire map for as long as they remain on the Headquarters. Stats on the ability are detailed below:
 
-* You can use this ability permanently after getting CO Unit to Veteran Rank
-* You can also use this ability if your CO is loaded into a Leader Unit
 * CO Units ending the day on a Headquarters will activate Flash on the start of their next day.
-
 * Flash spreads the CO Zone influence over the entire map, and remains on as long as the CO Unit stays on HQ.
 
 * Losing the CO Unit will immediately stop this ability.
@@ -181,13 +178,20 @@ This is mostly a defensive tactic for recovering after losing a lot of morale, b
 
 **Anomaly 'Gambit' Power**
 
-During Flash Power and if their super power is fully charged, Boss Commanders have a one time special ability that greatly enhances the potency of their Super Power for one turn. Doing this amplified version has the following effects:
+Boss Commander Units have a one time special ability that greatly enhances the potency of their Super Power for one turn called the anomaly power. To activate, the following conditions must be true:
 
-* Super charged super power, so Boss CO's get access to their true roots for a turn
+* CO Unit must be either Veteran, Ace, or Leader
+* Flash Power must be active
+* CO Super Power must be fully charged
+* Didn't do anomaly already
+ 
+Doing the anomaly has the following effects:
+
+* Super charged super power, so Boss CO's get access to their true roots for a turn (one time)
 * CO Zone Flash Power is permanent for the rest of the game (no longer tied to HQ)
-* CO Unit is upgraded to [Ace] status regardless of unit type
+* CO Unit is upgraded to [Ace] status regardless of unit type (one time)
 
-* Losing your CO Unit ends in defeat
+* Losing your CO Unit ends in defeat for the rest of the game
 
 ## Conclusion
 
