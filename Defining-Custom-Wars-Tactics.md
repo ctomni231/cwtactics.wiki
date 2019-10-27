@@ -112,6 +112,7 @@ The morale bar is still star based, like in AW2:
 * Increases 20% each use until 300% per star
 * Then after 10 uses, stays permanently at 200% per star
 * Within the CO Zone, it gets a star value multiplier attached based on AWDS
+* (+10 off/ +10 def) default boost
 
 The Morale bar is split into two sections, and for purposes of this document, each CO in the team manages their own morale bar. Below shows some effects of the abilities.
 
