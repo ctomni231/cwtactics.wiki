@@ -38,7 +38,7 @@ I realize there is a few ways we can handle organizing the files, so for now I'l
 
 Nothing is really stopping us from employing all of these methods, but I'm listing them all here so we can discuss which is the best way to handle it for our system.
 
-## Map File
+## Map File (Version 0.99 - Release Candidate 1 [RC1])
 
 This JSON file contains all the data required for starting a Versus Map. Listed below will be the main element (ex in bold -> **"name":** "value") of a map file:
 
@@ -221,7 +221,6 @@ As stated above, this is massively under construction. A lot of the items here a
 * **Commanders [CO]** (Optional) - An multidimensional array describing the Commanders and their positions in this scenario (default is character select) (Partnered CO's can be defined as 1A, 1B, 2A, 2B)
 
 * **Mission Type [mtyp]** (?) - The kind of mission (dual strike, normal, multi-map)
-* **Teams [team]** (Optional) - Contains the suggested teams ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
 * **Special Rules [rules]** (Optional) - Contains the game rules for a map like victory conditions, turn limits, tile sets, and/or fog of war
 
 * **Daily Events [dyev]** (Optional - ?) - Contains the daily events for the map file
@@ -233,10 +232,10 @@ A system for handling events in an elegant way is essential for this file type. 
 
 Defined in both the map file and the mission file, these are the optional rules of the game that structure how the game play will play out. The whole point of rules like these is to create a custom experience, hopefully catered towards your needs so it hits a lot of people's overall likes. Here is a list of the majority of rules within the Advance Wars setting:
 
-* **Tile Set** - # - Which tile set this map should be using (CWT, AW2, AWDoR, etc...)
+* **Tile Set** - "" - Which tile set this map should be using ([C]lear, [S]now, [D]esert, [A]pocalypse)
 * **Fog of War [FOW]** - # - Which Fog of War to use (None, AWDS, AWDoR)
 * **Weather (Start)** - [] - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
-* **Teams** - "" - Team composition for maps (1v1v1, 2v1, 2v2, 1v3, 0v3, 0v2)
+* **Teams** - Contains the team composition ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
 * **Time Limit** - "" - Defeat condition for the physical clock time ("00:10:00" - Defeat in ten minutes)
 * **Turn Limit** - # - Defeat condition for the amount of days
 * **Property Limit** - # - Defeat condition for the amount of captured properties
