@@ -165,22 +165,23 @@ This happens when you either upgrade a CO Unit into a Leader, or place a CO Unit
 
 **Flash Power**
 
-Commanding Officers in the CO Unit can amplify their influence by using resources of a Headquarters. Doing so will generate a flash that will increase their influence over the entire map for as long as they remain on the Headquarters. Stats on the ability are detailed below:
+Commanding Officers in a Ranked Up CO Unit can amplify their influence by using resources of a Headquarters. Doing so will generate a flash that will increase their influence over the entire map for as long as they remain on the Headquarters. However, it'll drains their ranking to keep this influence. Stats on the ability are detailed below:
 
 * CO Units ending the day on a Headquarters will activate Flash on the start of their next day.
-* Flash spreads the CO Zone influence over the entire map, and remains on as long as the CO Unit stays on HQ.
+* Flash spreads the CO Zone influence over the entire map.
+* This will absorb 1 rank from the CO per day, as long as the CO Unit stays on HQ.
 
 * Losing the CO Unit will immediately stop this ability.
-* Moving a CO Unit of the HQ will stop the ability at the end of the day.
+* Having no Rank will immediately stop this ability.
+* Moving a CO Unit off the HQ will stop the ability at the end of the day.
 * The Headquarters doesn't have to be allied to use this ability.
 
-This is mostly a defensive tactic for recovering after losing a lot of morale, but it can also be used offensively. It is a mid-to-late game tactic since most will try to not to let people get Veteran units easily.
+This is mostly a defensive tactic for recovering after losing a lot of morale, but it can also be used offensively. It can be used after the CO Unit hits Rank I or above.
 
 **Anomaly 'Gambit' Power**
 
 Boss Commander Units have a one time special ability that greatly enhances the potency of their Super Power for one turn called the anomaly power. To activate, the following conditions must be true:
 
-* CO Unit must be either Veteran, Ace, or Leader
 * Flash Power must be active
 * CO Super Power must be fully charged
 * Didn't do anomaly already
