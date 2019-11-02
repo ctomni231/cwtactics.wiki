@@ -100,7 +100,7 @@ The Commanding Officer Unit is a powered up unit with your CO's direct influence
 
 **CO Zone**
 
-A field around the CO Unit that gives extra daily abilities to the unit within the zone. Abilities are either activated start of day if they are static (like heal +2) or all the time if they are dynamic (+20% firepower). The default range for a Commanding Officer Zone is 2x2 (or a 9 square field surrounding the unit in a diamond shape).
+A field around the CO Unit that gives extra daily abilities to the unit within the zone. Abilities are either activated start of day if they are static (like heal +2) or all the time if they are dynamic (+20% firepower). The default range for a Commanding Officer Zone is 2x2 (or a 13 square field surrounding the unit in a diamond shape).
 
 Affinity is activated when Commanders are within CO Units, and the effectiveness of the Zone firepower, defense, and luck boosts are tied to it.
 
@@ -119,7 +119,7 @@ The Morale bar is split into two sections, and for purposes of this document, ea
 CO Power Charged - Access to CO Power, Commanding Officer Zone (+1 range)
 CO Super Charged - Access to CO Super, Commanding Officer Zone (+2 range)
 
-_**For Dual COs:**_
+_For Dual COs:_
 
 Both CO Power Bars Charged - Access to Merge Power (CO's without a Power can't access this, like Sturm)
 Both CO Super Bars Charged - Access to Tag Break
@@ -156,7 +156,7 @@ Leader Units are unique to each CO and have the following effects:
 
 * The Mega Tank is a non-upgradable honorary leader unit available to all Commanders in addition to their unique unit
 
-_**Leader CO Unit:**_
+_Leader CO Unit:_
 
 This happens when you either upgrade a CO Unit into a Leader, or place a CO Unit within a leader unit. This is the most powerful combination in the game, and gives even more effects:
 
