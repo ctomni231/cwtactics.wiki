@@ -46,7 +46,7 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 
 * **Modification [mod]** - Contains the game this map belongs to (AW1, AW2, AWDS, AWDR, CW, CWT)
 
-* **Map Menu [menu]** (Optional - ?) - Preferred game menu you'd like this to appear on (2v2, Classic, FOW, Competitive)
+* **Search Tags [tags]** (Optional - ?) - Preferred game menu filters you'd like this to appear on (2v2, Classic, FOW, Competitive)
 
 * **Map Name [name]** - Contains the debug name of the map (for organizational purposes)
 * **Type Map [typeMap]** - Used to determine how terrain ID's are organized in a map file
@@ -59,11 +59,9 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Units [units]** (Optional) - Contains information regarding units in the map
 * **Display Name [disp]** (Optional) - Contains the display name of the map, will use the file name if not present
 * **Author [auth]** (Optional) - Contains the author of the map
-* **Description [desc]** (Optional) - Contains the description of the map
+* **Description [desc]** (Optional) - Contains the description of the map, allows HTML markup for formatting
 
 * **Suggested Rules [rules]** (Optional) - Contains the [suggested rules](https://github.com/ctomni231/cwtactics/wiki/Map-File-Documentation/#suggestedspecial-rules-rules) for a map like victory conditions, turn limits, tile sets, weather, and/or fog of war
-
-* **Daily Events [dyev]** (Deprecated) - Contains the daily events for the map file
 
 ### Type Map [typeMap]
 
@@ -85,6 +83,10 @@ As an extension, the typeMap will also allow for [terrain file names](https://gi
 
 This will allow users to hand pick the tiles that end up on the map, even if the connections do not make much sense. (I'm looking at you bottom left tiny rock in the middle of the sea of Spann Island. :P)
 
+> [F]PLIN
+
+The 'F' connection is a special connector for Fire Tiles (specific for CWT) which will make a tile light aflame. This will be the notation to allow for special connections (a.k.a. Terrain Attributes)
+
 ### Map [map]
 
 Using the type map, map width, and map height, makes a 2 dimensional array of ID's corresponding to the map.
@@ -100,7 +102,7 @@ Using the Type Map in the previous section, the example above would be a 3x2 map
 * [1,1] Seas (SEAS)
 * [2,1] Road (ROAD)
 
-Todo: Get a very simple picture of this map to drive the point home :P
+Todo: Got the picture, have to post it now
 
 ### Properties [prps]
 
@@ -194,8 +196,6 @@ A bitwise representation of whether a status is True defined by a number. The or
 
 The string version allows you to omit values if you don't want to describe them, and will default to the external file to get the defaults if those values are omitted. In this case, in the external file written with (W - "Wait/Active"; H - "Hidden/Visible"; D - "Detected/Visible") it will cause the unit to wait and be hidden the first day, with D omitted, the units will not have a detected icon when the day starts.
 
-_It is possible to also describe multiple days of a status using this method with like "W2H3" for wait (2 days) and be forced hidden (3 days), but that seems more scenario-ish and it'll complicate the simple design._
-
 #### Commander List
 
 The attribute list for commanders **'must'** be a single array [] with legal values being determined by the Commanding Officer external file. This list is described as the following:
@@ -227,6 +227,8 @@ As stated above, this is massively under construction. A lot of the items here a
 * **Dialogue [dia]** (Optional - ?) - Contains the game dialogue for a map
 
 A system for handling events in an elegant way is essential for this file type. One of the biggest challenges for this would be to have it easy to understand, while still allowing for many different kinds of events to happen within this file. There is a possibility that there will only be a list of triggers containing actions to perform, but this is totally something we should discuss in the future.
+
+_[Status List](https://github.com/ctomni231/cwtactics/wiki/Map-File-Documentation/#status-list) Note for safekeeping: It is possible to also describe multiple days of a status using this method with like "W2H3" for wait (2 days) and be forced hidden (3 days), but that seems more scenario-ish and it'll complicate the simple design._
 
 ### Suggested/Special Rules [rules]
 
