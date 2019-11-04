@@ -165,7 +165,7 @@ The Unit Options where created to define an expansive way of handling attributes
 
 > "unit_status" : [ ["W", "Wait/Active"], ["H", "Hidden/Visible"], [...] ]
 
-This is a rough example, but there are a few things to note about this file
+[This is a rough example](https://github.com/ctomni231/cwtactics/blob/small_changes/mod/cwt/object_options.json), but there are a few things to note about this file
 
 * There will probably be a different file per modification
 * Negative values in this document will fall back to an external rule sheet defining the defaults
@@ -194,7 +194,7 @@ A bitwise representation of whether a status is True defined by a number. The or
 
 > "WH"
 
-The string version allows you to omit values if you don't want to describe them, and will default to the external file to get the defaults if those values are omitted. In this case, in the external file written with (W - "Wait/Active"; H - "Hidden/Visible"; D - "Detected/Visible") it will cause the unit to wait and be hidden the first day, with D omitted, the units will not have a detected icon when the day starts.
+The string version allows you to omit values if you don't want to describe them, and will default to the external file to get the defaults if those values are omitted. In this case, in the external file written with (W - "[W]ait/Active"; H - "[H]idden/Visible"; T - "De[t]ected/Visible") it will cause the unit to wait and be hidden the first day, with T omitted, the units will not have a detected icon when the day starts.
 
 #### Commander List
 
