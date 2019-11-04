@@ -95,14 +95,14 @@ Using the type map, map width, and map height, makes a 2 dimensional array of ID
 
 Using the Type Map in the previous section, the example above would be a 3x2 map containing (from left->right top->bottom):
 
+![MapExample.png](https://github.com/ctomni231/cwtactics/blob/small_changes/image/mapexample.png)
+
 * [0,0] Plain (PLIN)
 * [1,0] Plain (PLIN)
 * [2,0] Mountain (MNTN)
 * [0,1] Forest (FRST)
 * [1,1] Seas (SEAS)
 * [2,1] Road (ROAD)
-
-Todo: Got the picture, have to post it now
 
 ### Properties [prps]
 
