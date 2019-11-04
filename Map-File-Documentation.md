@@ -234,19 +234,19 @@ _[Status List](https://github.com/ctomni231/cwtactics/wiki/Map-File-Documentatio
 
 Defined in both the map file and the mission file, these are the optional rules of the game that structure how the game play will play out. The whole point of rules like these is to create a custom experience, hopefully catered towards your needs so it hits a lot of people's overall likes. Here is a list of the majority of rules within the Advance Wars setting:
 
-* **Tile Set** - "" - Which tile set this map should be using ([C]lear, [S]now, [D]esert, [A]pocalypse)
+* **Tile Set [tile]** - "" - Which tile set this map should be using ([C]lear, [S]now, [D]esert, [A]pocalypse)
 * **Fog of War [FOW]** - # - Which Fog of War to use (None, AWDS, AWDoR)
-* **Weather (Start)** - [] - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
-* **Teams** - Contains the team composition ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
-* **Time Limit** - "" - Defeat condition for the physical clock time ("00:10:00" - Defeat in ten minutes)
-* **Turn Limit** - # - Defeat condition for the amount of days
-* **Property Limit** - # - Defeat condition for the amount of captured properties
-* **Unit Limit** - # - Sets the unit limit for the game (because in CWT that's infinite due to no limitations)
-* **Starting Funds** - # - The number of Gold (G.) you start with in game
-* **Income** - # - The amount of Gold (G.) you get per owned property
-* **Powers** - (T/F) - Powers enabled (determined by mod)
-* **Rank** - (T/F) - Rank enabled (determined by mod)
-* **AI** - "" - Which AI variant to use, if multiple variants are available
+* **Weather (Start) [weat]** - [] - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
+* **Teams [team]** - Contains the team composition ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
+* **Time Limit [time]** - "" - Defeat condition for the physical clock time ("00:10:00" - Defeat in ten minutes)
+* **Turn Limit [turn]** - # - Defeat condition for the amount of days
+* **Property Limit [prop]** - # - Defeat condition for the amount of captured properties
+* **Unit Limit [unit]** - # - Sets the unit limit for the game (because in CWT that's infinite due to no limitations)
+* **Starting Funds [start]** - # - The number of Gold (G.) you start with in game
+* **Income [income]** - # - The amount of Gold (G.) you get per owned property
+* **Powers [pwrs]** - (T/F) - Powers enabled (determined by mod)
+* **Rank [rank]** - (T/F) - Rank enabled (determined by mod)
+* **AI [ai]** - "" - Which AI variant to use, if multiple variants are available
 
 ## Campaign File (Under Construction)
 
