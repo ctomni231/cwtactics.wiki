@@ -235,7 +235,7 @@ _[Status List](https://github.com/ctomni231/cwtactics/wiki/Map-File-Documentatio
 Defined in both the map file and the mission file, these are the optional rules of the game that structure how the game play will play out. The whole point of rules like these is to create a custom experience, hopefully catered towards your needs so it hits a lot of people's overall likes. Here is a list of the majority of rules within the Advance Wars setting:
 
 * **Tile Set [tile]** - "" - Which tile set this map should be using ([C]lear, [S]now, [D]esert, [A]pocalypse)
-* **Fog of War [FOW]** - # - Which Fog of War to use (None, AWDS, AWDoR)
+* **Fog of War [fow]** - # - Which Fog of War to use (None, AWDS, AWDoR)
 * **Weather (Start) [weat]** - [] - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
 * **Teams [team]** - Contains the team composition ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
 * **Time Limit [time]** - "" - Defeat condition for the physical clock time ("00:10:00" - Defeat in ten minutes)
