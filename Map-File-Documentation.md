@@ -55,7 +55,7 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Map Height [mph]** - Contains how many tiles on the y-axis
 * **Map Width [mpw]** - Contains how many tiles on the x-axis
 
-* **Properties [prps]** (Optional) - Contains information regarding the properties and inventions in the map
+* **Properties [props]** (Optional) - Contains information regarding the properties and inventions in the map
 * **Units [units]** (Optional) - Contains information regarding units in the map
 * **Display Name [disp]** (Optional) - Contains the display name of the map, will use the file name if not present
 * **Author [auth]** (Optional) - Contains the author of the map
@@ -79,7 +79,7 @@ In this example:
 
 As an extension, the typeMap will also allow for [terrain file names](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#format):
 
-> AWDS(C)_PLIN(L)$~~~~~~~~
+> AWDS(C)_PLIN$~~~~~~~~
 
 This will allow users to hand pick the tiles that end up on the map, even if the connections do not make much sense. (I'm looking at you bottom left tiny rock in the middle of the sea of Spann Island. :P)
 
@@ -104,9 +104,9 @@ Using the Type Map in the previous section, the example above would be a 3x2 map
 * [1,1] Seas (SEAS)
 * [2,1] Road (ROAD)
 
-### Properties [prps]
+### Properties [props]
 
-> "prps": [ [0, "HQTR", 2, 1, 0, [[]], 0, [] ], (...) ],
+> "props": [ [0, "HQTR", 2, 1, 0, [[]], 0, [] ], (...) ],
  
 This handles the ownership and position of [properties and inventions](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#property-types) for a map. The data for a property is handled as follows:
 
@@ -122,11 +122,11 @@ This handles the ownership and position of [properties and inventions](https://g
 
 Items inside the property list are defined as LIFO (Last In, First Out) if there are multiple of the same Property IDs. As an example:
 
->  "prps": [ [1, "HQTR", 2, 1, 0], [1, "BASE", 2, 4, 0], (...) ]
+>  "props": [ [1, "HQTR", 2, 1, 0], [1, "BASE", 2, 4, 0], (...) ]
 
 Only the BASE will show up on the map here. The Headquarter will be overwritten and will not show up on this map. If there are Commanders involved however as an example:
 
->  "prps": [ [1, "HQTR", 2, 1, 0], [1, "BASE", 2, 4, 0, ['ANDY']], (...) ]
+>  "props": [ [1, "HQTR", 2, 1, 0], [1, "BASE", 2, 4, 0, ['ANDY']], (...) ]
 
 In this case, Sami (and other non-Andy CO's) would get a Headquarter and not a Base. But, Andy will only get a Base because the Headquarter will get overwritten.
 
