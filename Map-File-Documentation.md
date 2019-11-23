@@ -206,7 +206,10 @@ If there is nothing in the list, it'll default to all Commanding Officers
 
 ## Scenario/Mission File (Under Construction)
 
-This JSON file is used to organize standalone versus maps into ones that can support scenarios for campaigns. They structure the maps used in a mission, control in game dialogue, and handle the in-game triggers for the maps. 
+This JSON file is used to organize standalone versus maps into ones that can support scenarios for campaigns. They structure the maps used in a mission, control in game dialogue, and handle the in-game triggers for the maps. Things to remember in this file for the future:
+
+* Units need to be able to be spawned in the scenario maps
+* New players need to be able to be spawned in the scenario maps (unsure about this, might be confusing for players)
 
 As stated above, this is massively under construction. A lot of the items here are just place holder until we get a better idea of what should be contained in these files and how it should be organized.
 
