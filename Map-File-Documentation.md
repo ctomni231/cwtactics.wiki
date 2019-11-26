@@ -20,6 +20,16 @@ JSON, though a bit verbose at times, is the most lightweight solution for this t
 
 _The above example is from Custom Wars Tactics - Version 0_3_5 and does not represent how a current map file looks. This will be updated when we get an official map_
 
+# File Layers
+
+In CWT, there are a few file layers which describe how the files relate to each other. There are four distinct layers of files for Custom Wars Tactics:
+
+* *Layer 1 - Object File* - This Layer handles initializing objects for modifications, and contains all the base stats for an object
+* *Layer 2 - Map File* - Handles positioning of an object within the map, and may alter the statistics and attributes of that object
+* *Layer 3 - Mission File* - Handles special rules and heavy alterations of objects within the world where almost all data entries can be altered
+
+* *Layer 4 - Campaign File* - This organizes groups of Mission Files together to create campaigns and other grouped events
+
 # File Organization
 
 I realize there is a few ways we can handle organizing the files, so for now I'll document a few ways we can curate the data. Each way, of course, has pros and cons. All data should be represented in hard values determined by the mod it was designed for to discourage percentage floats within the files.
