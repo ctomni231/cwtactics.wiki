@@ -48,7 +48,7 @@ I realize there is a few ways we can handle organizing the files, so for now I'l
 
 Nothing is really stopping us from employing all of these methods, but I'm listing them all here so we can discuss which is the best way to handle it for our system.
 
-## Map File (Version 0.99 - Release Candidate 1 [RC1])
+## Map File (Version 0.99 - Release Candidate 2 [RC2])
 
 This JSON file contains all the data required for starting a Versus Map. Listed below will be the main element (ex in bold -> **"name":** "value") of a map file:
 
@@ -56,7 +56,7 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 
 * **Modification [mod]** - Contains the game this map belongs to (AW1, AW2, AWDS, AWDR, CW, CWT)
 
-* **Search Tags [tags]** (Optional - ?) - Preferred game menu filters you'd like this to appear on (2v2, Classic, FOW, Competitive)
+* **Game Categories [folders]** (Optional - ?) - An array that contains the categories and sub-categories where this map will appear in the tabs ("Campaign/Hard", "War Room", "Survival/Turn")
 
 * **Map Name [name]** - Contains the debug name of the map (for organizational purposes)
 * **Type Map [typeMap]** - Used to determine how terrain ID's are organized in a map file
@@ -72,6 +72,8 @@ This JSON file contains all the data required for starting a Versus Map. Listed 
 * **Description [desc]** (Optional) - Contains the description of the map, allows HTML markup for formatting
 
 * **Suggested Rules [rules]** (Optional) - Contains the [suggested rules](https://github.com/ctomni231/cwtactics/wiki/Map-File-Documentation/#suggestedspecial-rules-rules) for a map like victory conditions, turn limits, tile sets, weather, and/or fog of war
+
+_* **Search Tags [tags]** (Optional - ?) [Deprecated] - Preferred game menu filters you'd like this to appear on (2v2, Classic, FOW, Competitive)_
 
 ### Type Map [typeMap]
 
