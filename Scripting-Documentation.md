@@ -1,4 +1,4 @@
-![Workflow](http://picload.org/image/awariaw/zeichnung1.png)
+Workflow (Image missing)
 
 #### Map Specific Attributes
 
