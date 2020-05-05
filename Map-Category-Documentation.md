@@ -2,6 +2,7 @@
 
 # Map Category Organization (Final - Version 1.0)
 **Authors:** JakeSamiRulz, MobiusReactor
+**Revision:** V
 
 ## [Flag Key] Map Creator Override - (*)
 Options that are suggested based on generated or user criteria, but map creator can override to include/exclude. 
