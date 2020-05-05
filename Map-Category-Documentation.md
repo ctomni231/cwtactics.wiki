@@ -1,6 +1,6 @@
 ![Custom Wars Tactics](https://github.com/ctomni231/cwtactics/blob/gh-pages/0_3_5/image/menu/cwTactics.png)
 
-# Map Category Organization (Version 5 - Final)
+# Map Category Organization (Final - Version 1.0)
 **Authors:** JakeSamiRulz, MobiusReactor
 
 ## [Flag Key] Map Creator Override - (*)
