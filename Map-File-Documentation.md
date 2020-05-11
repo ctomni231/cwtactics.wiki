@@ -253,7 +253,7 @@ Defined in both the map file and the mission file, these are the optional rules 
 * **Tile Set [tile]** - [] - Contains the tile ([C]lear, [S]now, [D]esert, [A]pocalypse) and an optional skin "Default"
 * **Fog of War [fow]** - # - Which Fog of War to use (None, AWDS, AWDoR)
 * **Weather (Start) [weat]** - [] - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
-* **Teams [team]** - Contains the team composition ( [ ['A', 0, 1], ['B', 2, 3, 4] ] for OS+BM vs GE+YC+BH)
+* **Teams [team]** - Contains the team composition ( [ [ ['A', 0, 1], ['B', 2, 3, 4] ], ... ] for OS+BM vs GE+YC+BH)
 * **Time Limit [time]** - "" - Defeat condition for the physical clock time ("00:10:00" - Defeat in ten minutes)
 * **Turn Limit [turn]** - # - Defeat condition for the amount of days
 * **Property Limit [prop]** - # - Defeat condition for the amount of captured properties
@@ -263,6 +263,7 @@ Defined in both the map file and the mission file, these are the optional rules 
 * **Powers [pwrs]** - (T/F) - Powers enabled (determined by mod)
 * **Rank [rank]** - (T/F) - Rank enabled (determined by mod)
 * **AI [ai]** - "" - Which AI variant to use, if multiple variants are available
+* **Facing [face]** - "" - "[L]eft or [R]ight, which way an army should face. A string in case we have to deal with hex
 
 ## Campaign File (Under Construction)
 
