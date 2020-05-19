@@ -112,17 +112,17 @@ The morale bar is still star based, like in AW2:
 * Increases 20% each use until 300% per star
 * Then after 10 uses, stays permanently at 200% per star
 * Within the CO Zone, it gets a star value multiplier attached based on AWDS
-* (+10 off/ +10 def) default boost
+* (+10 off/ +10 def) default boost during powers
 
 The Morale bar is split into two sections, and for purposes of this document, each CO in the team manages their own morale bar. Below shows some effects of the abilities.
 
-CO Power Charged - Access to CO Power, Commanding Officer Zone (+1 range)
-CO Super Charged - Access to CO Super, Commanding Officer Zone (+2 range)
+* CO Power Charged - Access to CO Power, Commanding Officer Zone (+1 range)
+* CO Super Charged - Access to CO Super, Commanding Officer Zone (+2 range)
 
 _For Dual COs:_
 
-Both CO Power Bars Charged - Access to Merge Power (CO's without a Power can't access this, like Sturm)
-Both CO Super Bars Charged - Access to Tag Break
+* Both CO Power Bars Charged - Access to Merge Power (CO's without a Power can't access this, like Sturm)
+* Both CO Super Bars Charged - Access to Tag Break
 
 Having a CO Unit will make Morale Bar charge faster within zone, but losing the CO Unit will also make you lose morale, so be careful.
 
