@@ -178,7 +178,7 @@ Commanding Officers in a Ranked Up CO Unit can amplify their influence by using 
 
 This is mostly a defensive tactic for recovering after losing a lot of morale, but it can also be used offensively. It can be used after the CO Unit hits Rank I or above.
 
-**Anomaly 'Gambit' Power**
+**Anomaly 'Gambit' Power** (This will probably not make it in the game do to many design flaws)
 
 Boss Commander Units have a one time special ability that greatly enhances the potency of their Super Power for one turn called the anomaly power. To activate, the following conditions must be true:
 
