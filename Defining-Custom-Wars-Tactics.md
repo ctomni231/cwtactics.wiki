@@ -88,7 +88,7 @@ This section goes into more detail regarding some of the concepts in Custom Wars
 
 The APC/Blackboat is allowed to build temporary buildings, but instead of costing materials, it'll be based solely on HP. Here are the rules regarding this:
 
-* APC must be full HP to start the structure
+* Unit must be full HP to start the structure
 * Once structure is built, Unit will lose some HP, but it will not kill the unit and leave it at 0.1 worst case
 
 Here is the cost after building for the temporary buildings:
