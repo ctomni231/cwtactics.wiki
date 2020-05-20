@@ -84,6 +84,20 @@ This is the general direction of things without trying to go into too much detai
 
 This section goes into more detail regarding some of the concepts in Custom Wars Tactics. This document is a lot less rigid than the design document, and is definitely not a representation of what will be in the game. So just use this document to understand the direction, and we can in the future use the concepts described here to craft the design document and the overall game.
 
+**No Materials**
+
+The APC/Blackboat is allowed to build temporary buildings, but instead of costing materials, it'll be based solely on HP. Here are the rules regarding this:
+
+* APC must be full HP to start the structure
+* Once structure is built, Unit will lose some HP, but it will not kill the unit and leave it at 0.1 worst case
+
+Here is the cost after building for the temporary buildings:
+
+* Temporary Airport - 50% of remaining health
+* Temporary Seaport - 50% of remaining health
+* Stronghold - 100% of remaining health (leaves unit at 0.1 HP)
+* Sea Fort - 100% of remaining health (leaves unit at 0.1 HP)
+
 **CO Unit**
 
 The Commanding Officer Unit is a powered up unit with your CO's direct influence:
