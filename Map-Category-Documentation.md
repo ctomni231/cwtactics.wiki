@@ -63,7 +63,8 @@ Options that are suggested based on generated or user criteria, but map creator 
 * **Inventions** -> Inventions present
 
 * **Gigantic** -> w*h > 1200
-* **Huge** -> 1200 >= w*h > 600
+* **Huge** -> 1200 >= w*h > 900
+* **Large** -> 900 >= w*h > 600
 * **Normal** -> 600 >= w*h > 300
 * **Small** -> 300 >= w*h > 150
 * **Tiny** -> 150 >= w*h 
