@@ -2,7 +2,7 @@
 
 # Map Category Organization (Final - Version 1.0)
 * **Authors:** JakeSamiRulz, MobiusReactor
-* **Revision:** V
+* **Revision:** VI
 
 ## [Flag Key] Map Creator Override - (*)
 Options that are suggested based on generated or user criteria, but map creator can override to include/exclude. 
@@ -60,6 +60,7 @@ Options that are suggested based on generated or user criteria, but map creator 
 * **Pre-Deployed** -> No base/airport/port
 * **Base Light (*)** -> 1:2 ratio of HQ:Base
 * **Teleport tile** -> Teleport tile present
+* **Inventions** -> Inventions present
 
 * **Gigantic** -> w*h > 1200
 * **Huge** -> 1200 >= w*h > 600
