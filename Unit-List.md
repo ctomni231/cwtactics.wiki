@@ -11,7 +11,7 @@
 * Movement: 3 (Foot - Infantry)
 * Fuel: 99
 * Vision: 2 (+3 on Mountain - MNTN)
-* Star Value: 20
+* Star Value: 20 {0.4}
 * Primary: None
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 * Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
@@ -22,7 +22,7 @@
 * Movement: 5 (Bike - Tire B)
 * Fuel: 70
 * Vision: 2
-* Star Value: [20]
+* Star Value: [20] {0.4}
 * Primary: None
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 * Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
@@ -33,7 +33,7 @@
 * Movement: 2 (Mech)
 * Fuel: 70
 * Vision: 2 (+3 on Mountain - MNTN)
-* Star Value: 20
+* Star Value: 20 {0.4}
 * Primary: {1~1} Bazooka [3 ammo] 
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 * Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
@@ -44,7 +44,7 @@
 * Movement: 8 (Tyre - Tire A)
 * Fuel: 80
 * Vision: 5
-* Star Value: 50
+* Star Value: 50 {1.0}
 * Primary: None
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -54,7 +54,7 @@
 * Movement: 5 (Tank - Treads)
 * Fuel: 60
 * Vision: 2
-* Star Value: [50]
+* Star Value: [50] {1.0}
 * Primary: _**Special - Flare Mortar (Below)**_
 * Secondary: {1~1} Flamethrower/Incendiary Gun [Infinite ammo]
 
@@ -69,7 +69,7 @@
 * Movement: 6 (Tank - Tread)
 * Fuel: 70
 * Vision: 1
-* Star Value: 40
+* Star Value: 40 {0.8}
 * Primary: None
 * Secondary: None
 * Ability - Supply: At start of turn and/or as command, restores fuel and ammo to owned units in a {1~1} range
@@ -91,7 +91,7 @@
 * Movement: 5 (Tank - Tread)
 * Fuel: 50
 * Vision: 1
-* Star Value: 50
+* Star Value: 50 {1.0}
 * Primary: {2~3} Cannon [9 ammo]
 * Secondary: None
 
@@ -101,7 +101,7 @@
 * Movement: 6 (Tank - Tread)
 * Fuel: 70
 * Vision: 3
-* Star Value: 50
+* Star Value: 50 {1.0}
 * Primary: {1~1} Cannon [9 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -111,7 +111,7 @@
 * Movement: 6 (Tank - Tread)
 * Fuel: 60
 * Vision: 2
-* Star Value: 50
+* Star Value: 50 {1.0}
 * Primary: {1~1} Vulcan [9 ammo]
 * Secondary: None
 
@@ -121,7 +121,7 @@
 * Movement: 4 (Bike - Tire B)
 * Fuel: 50
 * Vision: 2
-* Star Value: [50]
+* Star Value: [50] {1.0}
 * Primary: {1~3} Flak Cannon [6 ammo]
 * Secondary: None
 
@@ -131,7 +131,7 @@
 * Movement: 5 (Tank - Tread)
 * Fuel: 50
 * Vision: 1
-* Star Value: 80
+* Star Value: 80 {1.6}
 * Primary: {1~1} Cannon [8 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -141,7 +141,7 @@
 * Movement: 4 (Tyre - Tire A)
 * Fuel: 50
 * Vision: 5
-* Star Value: 70
+* Star Value: 70 {1.4}
 * Primary: {3~6} Missiles [6 ammo]
 * Secondary: None
 
@@ -151,7 +151,7 @@
 * Movement: 5 (Tyre - Tire A)
 * Fuel: 50
 * Vision: 1
-* Star Value: 70
+* Star Value: 70 {1.4}
 * Primary: {3~6} Rockets [6 ammo]
 * Secondary: None
 
@@ -161,7 +161,7 @@
 * Movement: 6 (Tank - Tread)
 * Fuel: 99
 * Vision: 1
-* Star Value: 90
+* Star Value: 90 {1.8}
 * Primary: {1~1} New Cannon [9 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -171,7 +171,7 @@
 * Movement: 9 (Pipeline - Pipe)
 * Fuel: 99
 * Vision: 4
-* Star Value: 100
+* Star Value: 100 {2.0}
 * Primary: {2~5} Pipe Cannon [9 ammo]
 * Secondary: None
 
@@ -181,7 +181,7 @@
 * Movement: 5 (Tank - Tread)
 * Fuel: 50
 * Vision: 2
-* Star Value: 100
+* Star Value: 100 {2.1}
 * Primary: {1~1} Battle Cannon [5 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -191,7 +191,7 @@
 * Movement: 4 (Tank - Tread)
 * Fuel: 50
 * Vision: 1
-* Star Value: 110
+* Star Value: 110 {2.2}
 * Primary: {1~1} Mega Cannon [3 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -203,7 +203,7 @@
 * Movement: 6 (Copter - Low Air)
 * Fuel: 99 (-2 Daily)
 * Vision: 2
-* Star Value: 50
+* Star Value: 50 {1.0}
 * Primary: None
 * Secondary: None
 * Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
@@ -215,7 +215,7 @@
 * Movement: 6 (Copter - Low Air)
 * Fuel: 99 (-2 Daily)
 * Vision: 3
-* Star Value: 60
+* Star Value: 60 {1.2}
 * Primary: {1~1} Missiles [6 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -225,7 +225,7 @@
 * Movement: 8 (Biplane - Mid Air)
 * Fuel: 99 (-5 Daily)
 * Vision: 4
-* Star Value: [70]
+* Star Value: [70] {1.4}
 * Primary: None
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
@@ -235,7 +235,7 @@
 * Movement: 7 (Biplane - Mid Air)
 * Fuel: 40 (-5 Daily)
 * Vision: 4
-* Star Value: [80]
+* Star Value: [80] {1.6}
 * Primary: {1~1} Mole Missiles [4 ammo]
 * Secondary: None
 * Ability: Can resupply on Seaports/Temporary Seaports
@@ -246,7 +246,7 @@
 * Movement: 9 (Jetplane - High Air)
 * Fuel: 99 (-5 Daily)
 * Vision: 2
-* Star Value: 90
+* Star Value: 90 {1.8}
 * Primary: {1~1} Missiles [9 ammo]
 * Secondary: None
 
@@ -256,7 +256,7 @@
 * Movement: 7 (Jetplane - High Air)
 * Fuel: 99 (-5 Daily)
 * Vision: 2
-* Star Value: 90
+* Star Value: 90 {1.8}
 * Primary: {1~1} Bombs [9 ammo]
 * Secondary: None
 
@@ -266,7 +266,7 @@
 * Movement: 6 (Jetplane - High Air)
 * Fuel: 60 (-5 Daily [-8 while hidden])
 * Vision: 4
-* Star Value: 100
+* Star Value: 100 {2.0}
 * Primary: {1~1} Omni-Missile [6 ammo]
 * Secondary: None
 * Ability: _**Special - Hide (Below)**_
@@ -284,7 +284,7 @@
 * Movement: 9 (Biplane - Mid Air)
 * Fuel: 45 (-5 Daily)
 * Vision: 1
-* Star Value: 30
+* Star Value: 30 {0.6}
 * Primary: None
 * Secondary: None
 * Ability: _**Special - Explode (Below)**_
@@ -302,7 +302,7 @@
 * Movement: 7 (Naval Transport - Lander)
 * Fuel: 99
 * Vision: 2
-* Star Value: [50]
+* Star Value: [50] {1.0}
 * Primary: {1~1} Anti-Ship Missile [1 ammo]
 * Secondary: None
 * Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
@@ -315,7 +315,7 @@
 * Movement: 7 (Naval Transport - Lander)
 * Fuel: 60
 * Vision: 1
-* Star Value: 50
+* Star Value: 50 {1.0}
 * Primary: None
 * Secondary: None
 * Ability - Load: Ability to pick up [Foot Soldier] units (2 capacity)
@@ -331,13 +331,13 @@
 * HP is sapped from unit after structure is built
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
-## LNDR - Patrol Gunboat [Direct Sea Transport - Transport Core]
+## LNDR - Lander [Direct Sea Transport - Transport Core]
 
 * Build: 12000 G. (Seaport)
 * Movement: 6 (Naval Transport - Lander)
 * Fuel: 99
 * Vision: 1
-* Star Value: 60
+* Star Value: 60 {1.2}
 * Primary: None
 * Secondary: None
 * Ability - Load: Ability to pick up [Land] units (2 capacity)
@@ -349,7 +349,7 @@
 * Movement: 6 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
 * Vision: 3
-* Star Value: 80
+* Star Value: 80 {1.6}
 * Primary: {1~1} Missiles [9 ammo]
 * Secondary: {1~1} Anti-Air Gun [Infinite ammo]
 * Ability - Load: Ability to pick up [Copter] units (2 capacity)
@@ -361,7 +361,7 @@
 * Movement: 6 (Ship - Sea)
 * Fuel: 60 (-1 Daily [-5 while hidden])
 * Vision: 5
-* Star Value: 90
+* Star Value: 90 {1.8}
 * Primary: {1~1} Torpedo [6 ammo]
 * Secondary: None
 * Ability: _**Special - Dive (Below)**_
@@ -379,7 +379,7 @@
 * Movement: 5 (Ship - Sea)
 * Fuel: 50 (-1 Daily)
 * Vision: 3
-* Star Value: 100
+* Star Value: 100 {2.0}
 * Primary: {3~5} Cannon [6 ammo]
 * Secondary: None
 
@@ -389,7 +389,7 @@
 * Movement: 5 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
 * Vision: 2
-* Star Value: 110
+* Star Value: 110 {2.2}
 * Primary: {2~6} Cannon [9 ammo]
 * Secondary: None
 
@@ -399,7 +399,7 @@
 * Movement: 5 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
 * Vision: 4
-* Star Value: 110
+* Star Value: 110 {2.2}
 * Primary: {3~8} Missiles [9 ammo]
 * Secondary: None
 * Ability - Load: Ability to pick up [Air] units (2 capacity)
@@ -416,7 +416,7 @@
 * Movement: 1 (Slime - Oozium)
 * Fuel: 99
 * Vision: 1
-* Star Value: 150
+* Star Value: 150 {3.0}
 * Primary: None
 * Secondary: None
 * Ability - Consume: Destroys any unit it moves onto
