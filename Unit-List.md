@@ -200,7 +200,7 @@
 
 * Build: 5000 G. (Airport)
 * Movement: 6 (Copter - Low Air)
-* Fuel: 99 (-1 Daily)
+* Fuel: 99 (-2 Daily)
 * Vision: 2
 * Star Value: 50
 * Primary: None
@@ -212,7 +212,7 @@
 
 * Build: 9000 G. (Airport)
 * Movement: 6 (Copter - Low Air)
-* Fuel: 99 (-1 Daily)
+* Fuel: 99 (-2 Daily)
 * Vision: 3
 * Star Value: 60
 * Primary: {1~1} Missiles [6 ammo]
