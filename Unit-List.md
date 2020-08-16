@@ -1,3 +1,5 @@
+![Custom Wars Tactics](https://github.com/ctomni231/cwtactics/blob/gh-pages/0_3_5/image/menu/cwTactics.png)
+
 # CWT Unit Classes
 ***
 
