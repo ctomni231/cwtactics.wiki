@@ -61,6 +61,7 @@
 ### Special - Flare Mortar
 * {1~5} Flare/Mortar [3 ammo]
 * Creates a flame tile that reduces terrain stars to 0 and highlights {0~2} piercing vision spaces around said tile for all players
+* Flame tile is affected by weather
 
 ## APCR - Armored Personnel Carrier Rig [Direct Land Vehicle Transport - Transport Core]
 
