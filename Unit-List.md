@@ -1,0 +1,420 @@
+# CWT Unit Classes
+***
+
+# Land Units
+
+## INFT - Infantry [Direct Land Foot Soldier = Soldiers Core]
+
+* Build: 1000 G. (Factory)
+* Movement: 3 (Foot - Infantry)
+* Fuel: 99
+* Vision: 2 (+3 on Mountain - MNTN)
+* Star Value: 20
+* Primary: None
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
+
+## BIKE - Bike [Direct Land Vehicle Soldier - Soldiers Core]
+
+* Build: 2500 G. (Factory)
+* Movement: 5 (Bike - Tire B)
+* Fuel: 70
+* Vision: 2
+* Star Value: [20]
+* Primary: None
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
+
+## MECH - Mechanized Infantry [Direct Land Foot Soldier - Soldiers Niche]
+
+* Build: 3000 G. (Factory)
+* Movement: 2 (Mech)
+* Fuel: 70
+* Vision: 2 (+3 on Mountain - MNTN)
+* Star Value: 20
+* Primary: {1~1} Bazooka [3 ammo] 
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
+
+## RECN - Reconnaissance [Direct Land Vehicle Recon - Niche]
+
+* Build: 4000 G. (Factory)
+* Movement: 8 (Tyre - Tire A)
+* Fuel: 80
+* Vision: 5
+* Star Value: 50
+* Primary: None
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+## FLRE - Flame Tank (Flare) [Direct Land Vehicle Recon Incendiary Off-Tank - Niche]
+
+* Build: 5000 G. (Factory)
+* Movement: 5 (Tank - Treads)
+* Fuel: 60
+* Vision: 2
+* Star Value: [50]
+* Primary: _**Special - Flare Mortar (Below)**_
+* Secondary: {1~1} Flamethrower/Incendiary Gun [Infinite ammo]
+
+### Special - Flare Mortar
+* {1~5} Flare/Mortar [3 ammo]
+* Creates a flame tile that reduces terrain stars to 0 and highlights {0~2} piercing vision spaces around said tile for all players
+
+## APCR - Armored Personnel Carrier Rig [Direct Land Vehicle Transport - Transport Core]
+
+* Build: 5000 G. (Factory)
+* Movement: 6 (Tank - Tread)
+* Fuel: 70
+* Vision: 1
+* Star Value: 40
+* Primary: None
+* Secondary: None
+* Ability - Supply: At start of turn and/or as command, restores fuel and ammo to owned units in a {1~1} range
+* Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
+* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
+* Ability: _**Special - Build (Below)**_
+
+### Special - Build
+
+* Able to deploy temporary buildings at the cost of HP (can't kill unit)
+* Unit Must be at 10 HP to start temporary structures
+* Builds Temporary properties 1 point by current HP (affected by capture rates)
+* HP is sapped from unit after structure is built
+* Replaces materials from Advance Wars Days of Ruin/Dark Conflict
+
+## ARTY - Artillery [Indirect Land Vehicle - Core]
+
+* Build: 6000 G. (Factory)
+* Movement: 5 (Tank - Tread)
+* Fuel: 50
+* Vision: 1
+* Star Value: 50
+* Primary: {2~3} Cannon [9 ammo]
+* Secondary: None
+
+## TANK - Tank [Direct Land Vehicle Tank = Core]
+
+* Build: 7000 G. (Factory)
+* Movement: 6 (Tank - Tread)
+* Fuel: 70
+* Vision: 3
+* Star Value: 50
+* Primary: {1~1} Cannon [9 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+## AAIR - Anti-Air [Direct Land Vehicle Off-Tank - Core]
+
+* Build: 8000 G. (Factory)
+* Movement: 6 (Tank - Tread)
+* Fuel: 60
+* Vision: 2
+* Star Value: 50
+* Primary: {1~1} Vulcan [9 ammo]
+* Secondary: None
+
+## ATNK - Anti-Tank [Indirect Land Vehicle - Niche]
+
+* Build: 11000 G. (Factory)
+* Movement: 4 (Bike - Tire B)
+* Fuel: 50
+* Vision: 2
+* Star Value: [50]
+* Primary: {1~3} Flak Cannon [6 ammo]
+* Secondary: None
+
+## MDTK - Medium Tank [Direct Land Vehicle Tank - Tech]
+
+* Build: 12000 G. (Factory)
+* Movement: 5 (Tank - Tread)
+* Fuel: 50
+* Vision: 1
+* Star Value: 80
+* Primary: {1~1} Cannon [8 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+## MISS - Missiles [Indirect Land Vehicle Recon - Niche]
+
+* Build: 12000 G. (Factory)
+* Movement: 4 (Tyre - Tire A)
+* Fuel: 50
+* Vision: 5
+* Star Value: 70
+* Primary: {3~6} Missiles [6 ammo]
+* Secondary: None
+
+## RCKT - Rocket [Indirect Land Vehicle = Tech]
+
+* Build: 15000 G. (Factory)
+* Movement: 5 (Tyre - Tire A)
+* Fuel: 50
+* Vision: 1
+* Star Value: 70
+* Primary: {3~6} Rockets [6 ammo]
+* Secondary: None
+
+## NTNK - Neotank [Direct Land Vehicle Tank - Tech]
+
+* Build: 16000 G. (Factory)
+* Movement: 6 (Tank - Tread)
+* Fuel: 99
+* Vision: 1
+* Star Value: 90
+* Primary: {1~1} New Cannon [9 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+## PRNR - Piperunner [Indirect Land Vehicle Pipe - Niche]
+
+* Build: 20000 G. (Factory)
+* Movement: 9 (Pipeline - Pipe)
+* Fuel: 99
+* Vision: 4
+* Star Value: 100
+* Primary: {2~5} Pipe Cannon [9 ammo]
+* Secondary: None
+
+## WTNK - War Battletank [Direct Land Vehicle Tank - Tech]
+
+* Build: 22000 G. (Factory)
+* Movement: 5 (Tank - Tread)
+* Fuel: 50
+* Vision: 2
+* Star Value: 100
+* Primary: {1~1} Battle Cannon [5 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+## MTNK - Megatank [Direct Land Vehicle Tank - Leader Niche]
+
+* Build: 28000 G. (Factory)
+* Movement: 4 (Tank - Tread)
+* Fuel: 50
+* Vision: 1
+* Star Value: 110
+* Primary: {1~1} Mega Cannon [3 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+# Air Units
+
+## TCTR - Transport Copter [Direct Air Copter Transport - Transport Core]
+
+* Build: 5000 G. (Airport)
+* Movement: 6 (Copter - Low Air)
+* Fuel: 99 (-1 Daily)
+* Vision: 2
+* Star Value: 50
+* Primary: None
+* Secondary: None
+* Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
+* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
+
+## BCTR - Battle Copter [Direct Air Copter - Core]
+
+* Build: 9000 G. (Airport)
+* Movement: 6 (Copter - Low Air)
+* Fuel: 99 (-1 Daily)
+* Vision: 3
+* Star Value: 60
+* Primary: {1~1} Missiles [6 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+## DUST - Duster [Direct Air Biplane - Tech]
+
+* Build: 13000 G. (Airport)
+* Movement: 8 (Biplane - Mid Air)
+* Fuel: 99 (-5 Daily)
+* Vision: 4
+* Star Value: [70]
+* Primary: None
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
+## SEAP - Striker Seaplane [Direct Air Biplane - Sea Niche]
+
+* Build: 15000 G. (Airport/Carrier)
+* Movement: 7 (Biplane - Mid Air)
+* Fuel: 40 (-5 Daily)
+* Vision: 4
+* Star Value: [80]
+* Primary: {1~1} Mole Missiles [4 ammo]
+* Secondary: None
+* Ability: Can resupply on Seaports/Temporary Seaports
+
+## FGTR - Interceptor Fighter Jet [Direct Air Jetplane - Niche]
+
+* Build: 20000 G. (Airport)
+* Movement: 9 (Jetplane - High Air)
+* Fuel: 99 (-5 Daily)
+* Vision: 2
+* Star Value: 90
+* Primary: {1~1} Missiles [9 ammo]
+* Secondary: None
+
+## BMBR - Bomber [Direct Air Jetplane = Tech]
+
+* Build: 21000 G. (Airport)
+* Movement: 7 (Jetplane - High Air)
+* Fuel: 99 (-5 Daily)
+* Vision: 2
+* Star Value: 90
+* Primary: {1~1} Bombs [9 ammo]
+* Secondary: None
+
+## STLH - Stealth [Direct Air Jetplane - Niche]
+
+* Build: 22000 G. (Airport)
+* Movement: 6 (Jetplane - High Air)
+* Fuel: 60 (-5 Daily [-8 while hidden])
+* Vision: 4
+* Star Value: 100
+* Primary: {1~1} Omni-Missile [6 ammo]
+* Secondary: None
+* Ability: _**Special - Hide (Below)**_
+* Ability - Appear: Reverts all changes from 'Special - Hide' ability
+
+### Special - Hide
+
+* Can only be seen by adjacent enemy or sitting on enemy property
+* Can only be attacked by other [Jetplane - High Air] units
+* Increases daily fuel usage by 3 (-8 daily fuel total)
+
+## BKBM - Blackbomb Nuke [Direct Air Nuke - Niche]
+
+* Build: 25000 G. (Airport)
+* Movement: 9 (Biplane - Mid Air)
+* Fuel: 45 (-5 Daily)
+* Vision: 1
+* Star Value: 30
+* Primary: None
+* Secondary: None
+* Ability: _**Special - Explode (Below)**_
+
+### Special - Explode
+
+* Unit destroys itself damaging all units in a {0~3} radius by 5HP
+* Explosion is non-lethal (can't kill units)
+
+# Sea Units
+
+## GNBT - Patrol Gunboat [Direct Sea Transport - Transport Core]
+
+* Build: 6000 G. (Seaport)
+* Movement: 7 (Naval Transport - Lander)
+* Fuel: 99
+* Vision: 2
+* Star Value: [50]
+* Primary: {1~1} Anti-Ship Missile [1 ammo]
+* Secondary: None
+* Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
+* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
+* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
+
+## BKBT - Blackboat [Direct Sea Transport - Transport Core]
+
+* Build: 7500 G. (Seaport)
+* Movement: 7 (Naval Transport - Lander)
+* Fuel: 60
+* Vision: 1
+* Star Value: 50
+* Primary: None
+* Secondary: None
+* Ability - Load: Ability to pick up [Foot Soldier] units (2 capacity)
+* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
+* Ability - Repair: Restores fuel, ammo, and 1 HP to a single owned unit in {1~1} range
+* Ability: _**Special - Build (Below)**_
+
+### Special - Build
+
+* Able to deploy temporary buildings at the cost of HP (can't kill unit)
+* Unit Must be at 10 HP to start temporary structures
+* Builds Temporary properties 1 point by current HP (affected by capture rates)
+* HP is sapped from unit after structure is built
+* Replaces materials from Advance Wars Days of Ruin/Dark Conflict
+
+## LNDR - Patrol Gunboat [Direct Sea Transport - Transport Core]
+
+* Build: 12000 G. (Seaport)
+* Movement: 6 (Naval Transport - Lander)
+* Fuel: 99
+* Vision: 1
+* Star Value: 60
+* Primary: None
+* Secondary: None
+* Ability - Load: Ability to pick up [Land] units (2 capacity)
+* Ability - Drop: Ability to drop [Land] units on their legal terrain
+
+## CRUS - Cruiser [Direct Sea Ship - Sea Core]
+
+* Build: 18000 G. (Seaport)
+* Movement: 6 (Ship - Sea)
+* Fuel: 99 (-1 Daily)
+* Vision: 3
+* Star Value: 80
+* Primary: {1~1} Missiles [9 ammo]
+* Secondary: {1~1} Anti-Air Gun [Infinite ammo]
+* Ability - Load: Ability to pick up [Copter] units (2 capacity)
+* Ability - Drop: Ability to drop [Copter] units on their legal terrain
+
+## SUBM - Submarine [Direct Sea Sub Ship Recon - Sea Niche]
+
+* Build: 20000 G. (Seaport)
+* Movement: 6 (Ship - Sea)
+* Fuel: 60 (-1 Daily [-5 while hidden])
+* Vision: 5
+* Star Value: 90
+* Primary: {1~1} Torpedo [6 ammo]
+* Secondary: None
+* Ability: _**Special - Dive (Below)**_
+* Ability - Surface: Reverts all changes from 'Special - Dive' ability
+
+### Special - Dive
+
+* Can only be seen by adjacent enemy or sitting on enemy property
+* Can only be attacked by Direct Sea (and Striker) units
+* Increases daily fuel usage by 4 (-5 daily fuel total)
+
+## DSYR - Destroyer [Indirect Ballistic Sea Ship - Sea Core]
+
+* Build: 25000 G. (Seaport)
+* Movement: 5 (Ship - Sea)
+* Fuel: 50 (-1 Daily)
+* Vision: 3
+* Star Value: 100
+* Primary: {3~5} Cannon [6 ammo]
+* Secondary: None
+
+## BSHP - Battleship [Indirect Sea Ship = Sea Tech]
+
+* Build: 28000 G. (Seaport)
+* Movement: 5 (Ship - Sea)
+* Fuel: 99 (-1 Daily)
+* Vision: 2
+* Star Value: 110
+* Primary: {2~6} Cannon [9 ammo]
+* Secondary: None
+
+## ACAR - Aircraft Carrier [Indirect Sea Ship - Sea Niche]
+
+* Build: 30000 G. (Seaport)
+* Movement: 5 (Ship - Sea)
+* Fuel: 99 (-1 Daily)
+* Vision: 4
+* Star Value: 110
+* Primary: {3~8} Missiles [9 ammo]
+* Secondary: None
+* Ability - Load: Ability to pick up [Air] units (2 capacity)
+* Ability - Supply: Restores fuel and ammo to loaded [Air] units
+* Ability - Drop: Ability to drop [Air] units on their legal terrain
+* Ability - Launch: Ability to launch [Air] units from this unit allowing them to perform their actions
+* Ability - Build: Able to build [SEAP - Strikers] for 1/2 cost
+
+# Campaign
+
+## OOZM - Oozium-238 [Direct Land Slime - Campaign Niche]
+
+* Build: N/A (11000 G. - Factory)
+* Movement: 1 (Slime - Oozium)
+* Fuel: 99
+* Vision: 1
+* Star Value: 150
+* Primary: None
+* Secondary: None
+* Ability - Consume: Destroys any unit it moves onto
+* Ability - Immunity: Immune to Commander Damage Effects, Commander Healing Effects, and Missile Silos 
