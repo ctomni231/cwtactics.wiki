@@ -72,7 +72,7 @@
 * Star Value: 40 {0.8}
 * Primary: None
 * Secondary: None
-* Ability - Supply: At start of turn and/or as command, restores fuel and ammo to owned units in a {1~1} range
+* Ability - Supply: At start of turn and/or as command, restores fuel and ammo to all owned units in a {1~1} range
 * Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
 * Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
 * Ability: _**Special - Build (Below)**_
@@ -152,7 +152,7 @@
 * Fuel: 50
 * Vision: 1
 * Star Value: 70 {1.4}
-* Primary: {3~6} Rockets [6 ammo]
+* Primary: {3~5} Rockets [6 ammo]
 * Secondary: None
 
 ## NTNK - Neotank [Direct Land Vehicle Tank - Tech]
@@ -175,7 +175,7 @@
 * Primary: {2~5} Pipe Cannon [9 ammo]
 * Secondary: None
 
-## WTNK - War Battletank [Direct Land Vehicle Tank - Tech]
+## WTNK - Universal War Battletank [Direct Land Vehicle Tank - Tech]
 
 * Build: 22000 G. (Factory)
 * Movement: 5 (Tank - Tread)
@@ -300,7 +300,7 @@
 
 * Build: 6000 G. (Seaport)
 * Movement: 7 (Naval Transport - Lander)
-* Fuel: 99
+* Fuel: 99 (-1 Daily)
 * Vision: 2
 * Star Value: [50] {1.0}
 * Primary: {1~1} Anti-Ship Missile [1 ammo]
@@ -313,7 +313,7 @@
 
 * Build: 7500 G. (Seaport)
 * Movement: 7 (Naval Transport - Lander)
-* Fuel: 60
+* Fuel: 60 (-1 Daily)
 * Vision: 1
 * Star Value: 50 {1.0}
 * Primary: None
@@ -335,7 +335,7 @@
 
 * Build: 12000 G. (Seaport)
 * Movement: 6 (Naval Transport - Lander)
-* Fuel: 99
+* Fuel: 99 (-1 Daily)
 * Vision: 1
 * Star Value: 60 {1.2}
 * Primary: None
@@ -353,6 +353,7 @@
 * Primary: {1~1} Missiles [9 ammo]
 * Secondary: {1~1} Anti-Air Gun [Infinite ammo]
 * Ability - Load: Ability to pick up [Copter] units (2 capacity)
+* Ability - Supply: Restores fuel and ammo to loaded [Copter] units
 * Ability - Drop: Ability to drop [Copter] units on their legal terrain
 
 ## SUBM - Submarine [Direct Sea Sub Ship Recon - Sea Niche]
@@ -403,7 +404,7 @@
 * Primary: {3~8} Missiles [9 ammo]
 * Secondary: None
 * Ability - Load: Ability to pick up [Air] units (2 capacity)
-* Ability - Supply: Restores fuel and ammo to loaded [Air] units
+* Ability - Supply: Repairs 2HP and restores fuel and ammo to loaded [Air] units
 * Ability - Drop: Ability to drop [Air] units on their legal terrain
 * Ability - Launch: Ability to launch [Air] units from this unit allowing them to perform their actions
 * Ability - Build: Able to build [SEAP - Strikers] for 1/2 cost
