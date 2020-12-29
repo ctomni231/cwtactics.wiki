@@ -108,7 +108,7 @@ Using the type map, map width, and map height, makes a 2 dimensional array of ID
 
 Using the Type Map in the previous section, the example above would be a 3x2 map containing (from left->right top->bottom):
 
-![MapExample.png](https://github.com/ctomni231/cwtactics/blob/small_changes/image/mapexample.png)
+![MapExample.png](https://i.imgur.com/VNabMkR.png)
 
 * [0,0] Plain (PLIN)
 * [1,0] Plain (PLIN)
@@ -178,7 +178,7 @@ The Unit Options where created to define an expansive way of handling attributes
 
 > "unit_status" : [ ["W", "Wait/Active"], ["H", "Hidden/Visible"], [...] ]
 
-[This is a rough example](https://github.com/ctomni231/cwtactics/blob/small_changes/mod/cwt/object_options.json), but there are a few things to note about this file
+[This is a rough example](https://github.com/ctomni231/cwtactics/blob/master/mod/cwt/object_options.json), but there are a few things to note about this file
 
 * There will probably be a different file per modification
 * Negative values in this document will fall back to an external rule sheet defining the defaults
