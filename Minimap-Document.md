@@ -13,7 +13,7 @@ Properties:
 
 Image Key:
 
-![Minimap Image](http://i1264.photobucket.com/albums/jj496/CustomWarTactics/Minimap_zpsff417bc4.png)
+![Minimap Image](https://i.imgur.com/j6nSWBN.png)
 
 |Tile Type| Minimap Symbol| Extra Information |
 |:--:|:--|:----------|
