@@ -253,8 +253,8 @@ Similarly to properties, each unit object in the array contains at least these f
 
 It may also optionally contain one or more of the following:
 * `"variant": 2` - A numerical ID representing which variant of the unit is represented.
-* `"co": ["ANDY", "SAMI"]` - A list of COs for whom this unit will be present. This allows for situations like the AW1 pre-deployed maps where each CO had a unique set of units. If not specified, the unit will default to being available for all COs.
   * This allows specifying non-standard sprite variants if, for example, the map author wants Blue Moon's INFT to use the Orange Star INFT sprite.
+* `"co": ["ANDY", "SAMI"]` - A list of COs for whom this unit will be present. This allows for situations like the AW1 pre-deployed maps where each CO had a unique set of units. If not specified, the unit will default to being available for all COs.
 * A keyword to specify any unit attributes or statuses. These will vary by mod, but will be defined in the mod's [object-options.json](https://github.com/ctomni231/cwtactics/blob/master/mod/cwt/object_options.json) file. The default values for these attributes will be defined elsewhere. In the case of the CWT mod, the following attributes are present.
   * `"hp": 100` - The number of hit points the unit has.
   * `"ammo": -1` - The amount of ammunition the unit has. -1 for infinite.
@@ -274,10 +274,11 @@ These are the optional rules of the game that structure how the game play will p
 The whole point of rules like these is to create a custom experience, hopefully catered towards your needs so it hits a lot of people's overall likes. Here is a list of the majority of rules within the Advance Wars setting:
 
 * `"tile": ["C"]` - Contains the tileset type ([C]lear, [S]now, [D]esert, [A]pocalypse) and an optional skin (eg. if someone creates something like a "retro" skin pack)
-* `"fow"`: 1` Which Fog of War style to use (None, AWDS, AWDoR).
+* `"fow": 1` Which Fog of War style to use (None, AWDS, AWDoR).
 * `"weather": []` - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
-* `"team": [[['A', 0, 1], ['B', 2, 3, 4]], <...> ]`  - Contains the team composition. In this example, OS+BM vs GE+YC+BH. Note that multiple different team setups can be specified (eg. a map could specify both OS+BM vs GE+YC and OS+GE vs BM+YC as suggested setups).
-* `"time": [600, 0, 0] - Time allowed per player in seconds. First no. is total time, second no. is time added per turn, third no. is time added per unit.
+* `"team": [[['A', 0, 1], ['B', 2, 3, 4]], <...> ]`  - Contains the team composition. In this example, OS+BM vs GE+YC+BH. 
+  *Note that multiple different team setups can be specified (eg. a map could specify both OS+BM vs GE+YC and OS+GE vs BM+YC as suggested setups).
+* `"time": [600, 0, 0]` - Time allowed per player in seconds. First no. is total time, second no. is time added per turn, third no. is time added per unit.
 * `"turn": 20` - Max. no. of days.
 * `"prop": 10` - No. of captured properties needed to win.
 * `"unit": 50` - Sets the unit limit for the game.
