@@ -136,7 +136,7 @@ Take back their country. Destroy the Cultists.
 
 Defend their territory.
 
-##Yellow Comet Army
+## Yellow Comet Army
 
 1. **Leader: Kanbei**
 2. **Sonja**
@@ -148,7 +148,7 @@ Defend their territory.
 
 Defend their territory.
 
-##Green Earth Army
+## Green Earth Army
 1. **Leader: Eagle**
 2. **Drake**
 3. **Jess**
@@ -171,7 +171,7 @@ Defend their territory.
 
 ## Prologue
 
- Eight months ago Hawke mysterious returned and weakened the nations destroying cities. Then the Scarlet Brotherhood cult rose up starting at first in Mystic Land in our remote territories  then in the other continents fast.  A month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land and Mystic Land the last bastions of Orange Star.  The heads of state are murdered and Nell is nowhere to be seen and feared dead. Blue Moon has occupied our territory in Omega Land to make sure it doesn’t fall and has amassed troops at our former borders. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
+Eight months ago Hawke mysterious returned and weakened the nations destroying cities. Then the Scarlet Brotherhood cult rose up starting at first in Mystic Land in our remote territories  then in the other continents fast.  A month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land and Mystic Land the last bastions of Orange Star.  The heads of state are murdered and Nell is nowhere to be seen and feared dead. Blue Moon has occupied our territory in Omega Land to make sure it doesn’t fall and has amassed troops at our former borders. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
 
 ## Chapter 1: Survival
 
