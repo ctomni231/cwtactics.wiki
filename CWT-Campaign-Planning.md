@@ -98,8 +98,8 @@ They want to destabilize the world to pave the way for their so called gods.
 ## Neo Black Hole Army
 1. **Leader:  Hawke**
 2. **Tactiction: Lin**
-3 **Spymaster: Julia aka Intel Mistress**
-4 **Tasha**
+3. **Spymaster: Julia aka Intel Mistress**
+4. **Tasha**
 5. **Gage**
 6. **Waylon**
 7. **Will**
