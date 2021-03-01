@@ -1,3 +1,5 @@
+![Custom Wars Tactics](https://i.imgur.com/dfAqrqs.png)
+
 # CWT Fallen Light
 
 ***
@@ -110,40 +112,62 @@ They want to destabilize the world to pave the way for their so called gods.
 ## Chapter 1: Survival
 
 Rachel leads the resistance with Andy, Sami and Hachi. Sami is on an OPS Mission. It also stated that Jake is still in Omega Land. They are hidden with low supplies. They mainly fight low cultists at first and take over an enemy base to call as a home base. Sami gets major intel which alerts the High Oracle (Mephiles). High Oracle sends Ember after Sami.  Ember fails and reports to Adder. It also reveals the former Bolt Guard as part of this too.  A new enemy CO called the Intel Mistress (Julia) is revealed too.  She is sent to help boost the defense in Marco Land border with Blue Moon since it is weaker.  Adder calls in Wagner who  got done with a mission setting up heavy inventions along the Cosmo Land border to Blue Moon. Adder sends Wagner to Marco Land to eliminate the Orange Star resistance. 
+
 Meanwhile Intel Mistress secretly reports to Hawke. Hawke who is investigating the Scarlet Brotherhood and to connection to why he was seen attacking all the nations in the world when he was off-planet discovering old info Sturm had on another galactic faction. He has Intel Mistress climb up the latter in the Scarlet Brotherhood.
+
 Wagner attack the Orange Star Base to try to wipe them out but they flee. Rachel decides they need to push to Blue Moon border to friendly territory as they cannot last against them forever.
- Kindle appears with High Oracle who berate Wagner and they go meet their benefactors.  They are cloaked and shadowed  but only one is revealed which is Tabitha from DoR. They talk about weakening the nations more before their arrival. Also talking about the other agent on their planet and reveals High Oracle is one of them. Kindle mentions their deal. The deal is once they reclaim the planet she will get her own little planet and able to get the secret to eternal beauty and life. 
+
+Kindle appears with High Oracle who berate Wagner and they go meet their benefactors.  They are cloaked and shadowed  but only one is revealed which is Tabitha from DoR. They talk about weakening the nations more before their arrival. Also talking about the other agent on their planet and reveals High Oracle is one of them. Kindle mentions their deal. The deal is once they reclaim the planet she will get her own little planet and able to get the secret to eternal beauty and life. 
+
 Rachel comes onto intelligence that one of their Cos is being hold prisoner at facility to be brainwashed which leads to rematch with Ember. They free the captured CO which was Max. They push on towards the border. 
+
 Adder after Ember’s loss contacts the Intel Mistress to have her delay Orange Star and test out their new weapon given by the benefactors and see how good she is. 
+
 In a valley Orange Star comes to face with the Talon Gun deployed by the Intel Mistress.  After the weapons destruction she reports back to Adder who promotes her above Wagner and Ember. Then has Jugger go stop Orange Star once and for all using new techniques taught by their benefactors. 
+
 Orange Star eventually gets close to the border where they are confronted by Jugger. After a long battle and assistance from Grit of Blue Moon. They escape to Blue Moon territory.
  
 ## Chapter 2:  Reclamation 
 
 Rachel meets up with Jake again and Blue Moon Cos. They decide to take back marco land and Olaf takes charge.  Ember and Wagner start deploying more deadly type units (campaign units).  Intel Mistress gets trusted with major task to use a brainwashed Nell against Orange Star and Blue Moon.  Orange Star is demoralized and Rachel is broken but she and Nell loses to Blue Moon. Even after that,  she gets allowed into meeting with the benefactors to tell how Orange Star demoralized and another member is revealed Antik and realizes they are the group Hawke is investigating and reports back to Hawke. Hawke mentions it is almost time to make an appearance.
- Olaf rallies Orange Star and takes charge they push further to take OS in Marco Land. They push against more including Jugger and Koal and face Intel Mistress again and face the brainwashed Nell again. It finally leads to showdown with Kindle and Adder at their main base in OS Marco Land.  After their loss this Intel Mistress gets pulled into meeting with the benefactors who are disappointed with OS retaking Marco Land and they going to send their agent with their robot Hawke to show chaos in Omega Land to stall time for their arrival but to take out the defenses guarding OS territory in Omega Land so their hidden force can take it. This gives Intel Mistress all she needs and reports it back to Hawke. Hawke decides its time to time action and she needs to pull out. 
+
+Olaf rallies Orange Star and takes charge they push further to take OS in Marco Land. They push against more including Jugger and Koal and face Intel Mistress again and face the brainwashed Nell again. It finally leads to showdown with Kindle and Adder at their main base in OS Marco Land.  After their loss this Intel Mistress gets pulled into meeting with the benefactors who are disappointed with OS retaking Marco Land and they going to send their agent with their robot Hawke to show chaos in Omega Land to stall time for their arrival but to take out the defenses guarding OS territory in Omega Land so their hidden force can take it. This gives Intel Mistress all she needs and reports it back to Hawke. Hawke decides its time to time action and she needs to pull out. 
 
 ## Chapter 3: Unsung Heroes
 
 Orange Star and Blue Moon get reports that Hawke is attacking OS’s island in Omega Land.  They reach out to other nations cannot help as they still devastated and have cultist problems in Cosmo Land but that Marco Land is secured. They have fierce fight against Hawke. After the defeat this mysterious woman reports to High Oracle (Mephiles). They plan to make more robots. 
+
 After this they got report of Black Hole troops else where on Bearen Island. There they face unknown COs (Gage & Lin).   They also get report at Red Rock Desert of Black Hole troops where they face unknown Cos (Will & Tasha) at some ruins. They go to Blue Moon territory where some ruins are at against unknown Cos (Penny & Isabella).  They then encounter Flak and unknown CO (Waylon) in the sea and along the coast.  After these battles they finally get report of Hawke on the island where the Grand Bolt was. They encounter Hawke and the Intel Mistress who is revealed to be Juila and working for Hawke. After the defeat it is revealed this Hawke is the real one and that the other Hawke they saw before was an impostor that was doing the attacks.  Hawke  reveals his double is on the coast near BH’s old island in Cosmos Land. 
 As they travel Hawke reveals that these new Cos are from another planet that was given many unfortunate accidents and that one of their own betrayed them which doomed their planet.  They arrive their and encounter the mysterious woman who is revealed as Emi.  She accuses Julia as being a traitor and that the High Oracle will hear of this. They then face off against her and the Hawke robot. She flees. 
+
 Meanwhile the benefactors have arrived which reveals the Cos Anzok, Tabitha, Antik Along with them they have robot clones of Greyfield, Caulder, Forysthe, Brenner, and Sturm created by Tabitha and them addressing a mysterious leader. Then Emi arrives and reports to them Julia was a traitor.  This angers them. They say it’s too late now to do any good without the other nations. They also reveal the High Oracle is on an operation.
+
 Julia leads them to Yellow Comet to an island where the cultists are located and a Yellow Comet CO joins them after hearing their force in their country. They face off against with Wagner and Ember. Their defeat ends the cultist threat for yellow comet.
+
 Then they move to Green Earth where Green Earth forces along with Lash are facing against Koal and a brainwashed Nell. This leads to memorable battle involving Rachel.  After that Nell retreats and Koal leaves back to home. They follow after Nell. 
+
 It all leads to showdown against Mephiles and Nell on stealth base with a AW2 like factory and other BH inventions. After the battle Nell is captured. The true extent of brainwashing is revealed and dark fate for them all in their plans. 
+
 Meanwhile Mephiles returns defeated and gets pulled into meeting with the mysterious leader say it’s time for Scarlet Brotherhood to vanish and for Violet Pulsar to rise. They also state that Ember and Wagner outlived their usefulness.  Ember and Wagner are ordered to defend the border of their territory with their new assets at all costs. 
  
 ## Chapter 4: Turning Point
 
 Allied nations has reformed with Black Hole and they push on to the border of Orange Star’s fallen territory and last remaining territory of Scarlet Brotherhood. 
+
 They arrive at the border to new unknown troops (Violet Pulsar). They have one last showdown with CO Ember.  After the battle the troops turn on her. They flee to leave her to die.  They next go against Wagner backed up with all campaign units and inventions. After the battle Wagner blows himself up trying to take the Allies with him. 
+
 They push on to more fortification against a new ant like CO and robot Brenner.  They continue on to push to where the formal capital facing  other robots along with other enemy former Black Hole Cos and Antik and Emi. 
+
 This leads to showdown in the ruins of Orange Star’s capital against Tabitha and Mephiles with their robot Cos.
+
 Then Anzok shows up and attacks using his weapon which is a beam from his spaceship. He calls them pathetic  Then states they are doomed that Violet Pulsar is here to reclaim their planet. They have no hope and should submit to be brainwashed.  The Allied nations get report that their colonies in Mystic Land is destroyed and massive force is coming.
-Chapter 5: Gun pointed at the World
+
+## Chapter 5: Gun pointed at the World
+
 All Allied nations join up and to march on the massive force coming across the sea from Mystic Land. This lead to great battle against Robots of Greyfield, Drake, Gage and their controlers on Violet Pulsar. 
+
 They continue to fight to seas to the islands near Mist Land where they have a great showdown against Kindle and Tabitha and a robot Caulder and Von Bolt.  
+
 Then they face against Anzok again this time with a Robot Sturm. 
 
 ## Finale: Showdown
