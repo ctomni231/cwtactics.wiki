@@ -96,6 +96,7 @@
 They want to destabilize the world to pave the way for their so called gods. 
 
 ## Neo Black Hole Army
+
 1. **Leader:  Hawke**
 2. **Tactiction: Lin**
 3. **Spymaster: Julia aka Intel Mistress**
@@ -108,29 +109,35 @@ They want to destabilize the world to pave the way for their so called gods.
 10. **Flak**
 
 ### Goals
+
 They wish to figure out who framed Hawke and discover the galactic force that opposed Sturm connection to Wars World that 
 
 ## Orange Star Resistance
+
 1. **Leader: Rachel**
 2. **Black market: Hachi** 
 3. **Healer: Andy**
 4. **Spec-Ops: Sami**
-5. **Max*
+5. **Max**
 6. **Jake**
 
 ### Goals
+
 Take back their country. Destroy the Cultists.
 
-##Blue Moon Army
+## Blue Moon Army
+
 1. **Leader: Olaf**
 2. **Grit**
 3. **Colin**
-4. *Sasha*
+4. *Sasha**
 
 ### Goals
+
 Defend their territory.
 
 ##Yellow Comet Army
+
 1. **Leader: Kanbei**
 2. **Sonja**
 3. **Lash**
@@ -138,6 +145,7 @@ Defend their territory.
 5. **Dead/Retired: Sensei**
 
 ### Goals
+
 Defend their territory.
 
 ##Green Earth Army
@@ -147,6 +155,7 @@ Defend their territory.
 4. **Javier**
 
 ### Goals
+
 Defend their territory.
 
 # World Setup
