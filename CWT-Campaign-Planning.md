@@ -130,7 +130,7 @@ Take back their country. Destroy the Cultists.
 1. **Leader: Olaf**
 2. **Grit**
 3. **Colin**
-4. *Sasha**
+4. **Sasha**
 
 ### Goals
 
