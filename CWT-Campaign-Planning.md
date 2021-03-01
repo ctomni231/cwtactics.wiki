@@ -77,6 +77,7 @@
 6. **5th in Command: Wagner**
 7. **6th in Command: Intel Mistress (Julia)**
 8. **7th in Command: Ember**
+9. **Controlled: Nell**
 
 ### Army
 
@@ -93,6 +94,60 @@
 ### Goals
 
 They want to destabilize the world to pave the way for their so called gods. 
+
+## Neo Black Hole Army
+1. **Leader:  Hawke**
+2. **Tactiction: Lin**
+3 **Spymaster: Julia aka Intel Mistress**
+4 **Tasha**
+5. **Gage**
+6. **Waylon**
+7. **Will**
+8. **Isabella**
+9. **Penny**
+10. **Flak**
+
+### Goals
+They wish to figure out who framed Hawke and discover the galactic force that opposed Sturm connection to Wars World that 
+
+## Orange Star Resistance
+1. **Leader: Rachel**
+2. **Black market: Hachi** 
+3. **Healer: Andy**
+4. **Spec-Ops: Sami**
+5. **Max*
+6. **Jake**
+
+### Goals
+Take back their country. Destroy the Cultists.
+
+##Blue Moon Army
+1. **Leader: Olaf**
+2. **Grit**
+3. **Colin**
+4. *Sasha*
+
+### Goals
+Defend their territory.
+
+##Yellow Comet Army
+1. **Leader: Kanbei**
+2. **Sonja**
+3. **Lash**
+4. **Grimm**
+5. **Dead/Retired: Sensei**
+
+### Goals
+Defend their territory.
+
+##Green Earth Army
+1. **Leader: Eagle**
+2. **Drake**
+3. **Jess**
+4. **Javier**
+
+### Goals
+Defend their territory.
 
 # World Setup
 
@@ -142,9 +197,9 @@ As they travel Hawke reveals that these new Cos are from another planet that was
 
 Meanwhile the benefactors have arrived which reveals the Cos Anzok, Tabitha, Antik Along with them they have robot clones of Greyfield, Caulder, Forysthe, Brenner, and Sturm created by Tabitha and them addressing a mysterious leader. Then Emi arrives and reports to them Julia was a traitor.  This angers them. They say it’s too late now to do any good without the other nations. They also reveal the High Oracle is on an operation.
 
-Julia leads them to Yellow Comet to an island where the cultists are located and a Yellow Comet CO joins them after hearing their force in their country. They face off against with Wagner and Ember. Their defeat ends the cultist threat for yellow comet.
+Julia leads them to Yellow Comet to an island where the cultists are located and a Yellow Comet CO Lash joins them after hearing their force in their country. They face off against with Wagner and Ember. Their defeat ends the cultist threat for yellow comet.
 
-Then they move to Green Earth where Green Earth forces along with Lash are facing against Koal and a brainwashed Nell. This leads to memorable battle involving Rachel.  After that Nell retreats and Koal leaves back to home. They follow after Nell. 
+Then they move to Green Earth where Green Earth forces and Yellow Comet are facing against Koal and a brainwashed Nell. This leads to memorable battle involving Rachel.  After that Nell retreats and Koal leaves back to home. They follow after Nell. 
 
 It all leads to showdown against Mephiles and Nell on stealth base with a AW2 like factory and other BH inventions. After the battle Nell is captured. The true extent of brainwashing is revealed and dark fate for them all in their plans. 
 
