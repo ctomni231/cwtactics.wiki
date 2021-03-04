@@ -70,6 +70,45 @@
 
 ***
 
+## Rachel
+
+### Statistics
+
+* **[Hit]** Hard Work
+* **[Miss]** Excuses
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Targeted Powers and Abilities Range +1
+* +1 repair rate {owned units}
+
+### Commander Zone (COZ) [0~3 Range] ​​​​​​​
+
+* Enemy Targeted Powers and Abilities can't strike inside her zone
+
+### Lucky Strike (COP) [3*] ​​​​​​​
+
+* +30 Positive Luck {owned units}
+* 1 [0~2] range 3 HP damage missile (highest combined HP)
+
+### Covering Fire (SCOP) [6*] ​​​​​​​
+
+* 1 [0~2] range 3 HP damage missile (highest combined HP)
+* 1 [0~2] range 3 HP damage missile (highest unit value)
+* 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
+
+### Leader Unit - Battery (from Flame Tank)
+
+* 1 primary ammo {this unit}
+* Mortar Strike does [0~2] 3 HP damage {all units in range}
+
+### Synergy
+
+* [Jake] Orange Crush [2*]
+* [Nell] Windfall [3*]
+
+***
+
 # Black Hole
 
 ***
