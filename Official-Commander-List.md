@@ -60,7 +60,7 @@
 
 ### Leader Unit - Repair Tank (from APC/Rig)
 
-* +2 HP Heal when this unit repairs {owned units}
+* +2 HP Heal when repaired adjacent to this unit {owned units}
 
 ### Synergy
 
