@@ -64,7 +64,94 @@
 
 ### Synergy
 
- * **[Max]** Power Wrench [1*]
- * **[Eagle]** Air Lift [2*]
- * **[Hawke]** Shaky Alliance [1*]
+* **[Max]** Power Wrench [1*]
+* **[Eagle]** Air Lift [2*]
+* **[Hawke]** Shaky Alliance [1*]
 
+***
+
+# Black Hole
+
+***
+
+## Lash
+
+### Statistics
+
+* **[Hit]** Getting her way
+* **[Miss]** Not getting it
+
+### Daily Abilities (D2D) ​​​​​​​
+
+* **[Veteran Rank]** 1st Unit Moved Each Turn Teleports instead
+* (+10%/+0%) per Defense Star {owned units}
+
+### Commander Zone (COZ) [0~3 Range] ​​​​​​​
+
+* +2 Terrain Stars {owned units}
+
+### Terrain Tactics (COP) [4*] ​​​​​​​
+
+* Perfect Move {owned units}
+* Terrain Stars can't be reduced {owned units}
+
+### Prime Tactics (SCOP) [7*] ​​​​​​​
+
+* Perfect Move {owned units}
+* Double Defense Stars {owned units}
+
+### Leader Unit - Spidertank (from Tank)
+
+* 5 move [Infantry Movement]
+
+### Synergy
+
+* **[Flak]** Bruise Cruise [1*]
+* **[Hawke]** Rebel Yell [1*]
+* **[Sonja]** Brainstorm [1*]
+
+***
+
+# NRA (New Rubinelle Army)
+
+***
+
+## Greyfield
+
+### Statistics
+
+* **[Hit]** Power
+* **[Miss]** Insubordinates
+
+### Daily Abilities (D2D) ​​​​​​​
+
+* **[Veteran Rank]** (+20%/+20%) {owned units that cost more than 10000G}
+* (+20%/+0%) {owned units that cost more than 10000G}
+
+### Commander Zone (COZ) [0~3 Range] ​​​​​​​
+
+* Resupply Full {owned units}
+* Enemy units can't resupply
+
+### Supply Chain (COP) [2*] ​​​​​​​
+
+* (+0%/+20%) {owned transport, sea and air units}
+* +1 move {owned transport units}
+* Enemy units ammo reduced to 1
+
+### High Command (SCOP) [6*] ​​​​​​​
+
+* (+10%/+40%) {owned sea and air units}
+* +2 move {owned transport units}
+* Transport units are immune this turn
+* Killing an enemy unit reduces all enemies primary ammo by 1
+
+### Leader Unit - Dreadnaught (from Battleship)
+
+* [2~10] base range
+* MTNK (Ground Damage and Defense)
+* AAIR (Mid-Air and Low-Air Damage)
+
+### Synergy
+
+* **[Waylon]** Cowardly Menace [1*]
