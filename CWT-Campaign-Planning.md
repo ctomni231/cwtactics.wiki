@@ -9,20 +9,35 @@
 ## Violet Pulsar
 ### Commanding Officers
 
-Name: **Tyranna**
+**Name:** Tyranna
 
-Rank: Queen - Leader of Violet Pulsar
+**Rank:** Warmaster - Supreme Leader of Violet Pulsar
+
+### Description
+A riddle within a shadow revealing nothing.
 
 #### Appearance 
 * Lizard Person with demon wings
 * ceremonial armor like honor guards of halo
 * has augmented metal hands in claws
 
-2. **War Master (2nd): Anzok**
+**Name:** Anzok
 
-* same with augmentations has reptile scales 
+**Rank:** War Chief - 2nd in Command, leader of Violet Pulsars legions
 
-3. 
+###Description
+A powerful being that is heartless.
+
+###Appearance
+* Lizard person has augmentation
+
+**Name:** 
+
+
+
+
+
+
 
 3. **General  (3rd): Tabitha**
 
