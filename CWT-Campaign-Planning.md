@@ -4,19 +4,21 @@
 
 ***
 
-# Factions
+# Villain Factions
 
 ## Violet Pulsar
-
+###Commanding Officers
 1. **Queen: Tyranna**
-
+####Appearance 
 * Lizard Person with demon wings
 * ceremonial armor like honor guards of halo
 * has augmented metal hands in claws
 
 2. **War Master (2nd): Anzok**
 
-* same with augmentations has reptile scales  
+* same with augmentations has reptile scales 
+
+3. 
 
 3. **General  (3rd): Tabitha**
 
