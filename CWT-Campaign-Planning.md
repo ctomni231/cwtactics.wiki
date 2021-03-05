@@ -7,9 +7,9 @@
 # Villain Factions
 
 ## Violet Pulsar
-###Commanding Officers
+### Commanding Officers
 1. **Queen: Tyranna**
-####Appearance 
+#### Appearance 
 * Lizard Person with demon wings
 * ceremonial armor like honor guards of halo
 * has augmented metal hands in claws
