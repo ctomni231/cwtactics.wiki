@@ -100,7 +100,7 @@
 ### Leader Unit - Battery (from Flame Tank)
 
 * 1 primary ammo {this unit}
-* Mortar Strike does [0~2] 3 HP damage {all units in range}
+* Mortar Strike does [0~2] 3 HP damage {all units}
 
 ### Synergy
 
