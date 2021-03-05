@@ -113,6 +113,44 @@
 
 ***
 
+## Olaf
+
+### Statistics
+
+* **[Hit]** Warm Boots
+* **[Miss]** Rain Clouds
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Weather during powers last 1 extra day
+​​​​​​* Snow Immunity
+* Snow Penalty​​​​​​ {in rainy weather}
+* (+10/+10) snowy weather {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +1 CO Zone Range in snowy weather (affects owned CO Unit and Leader Units)
+* (+10/+10) snowy weather {owned units}
+
+### Blizzard (COP) [3*]
+
+* Snow Weather (1 day)
+
+### Winter Fury (SCOP) [7*]
+
+* Snow Weather (1 day)
+* -2 HP damage {enemies}
+
+### Leader Unit - Tundra Tank (from Heavy Tank)
+
+* Hidden in Snow {this unit}
+
+### Synergy
+
+* **[Grit]** Snow Patrol [1*]
+
+***
+
 # Black Hole
 
 ***
