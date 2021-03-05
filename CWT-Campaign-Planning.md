@@ -13,8 +13,8 @@
 
 **Rank:** Warmaster - Supreme Leader of Violet Pulsar
 
-### Description
-A riddle within a shadow revealing nothing.
+#### Description
+* A riddle within a shadow revealing nothing.
 
 #### Appearance 
 * Lizard Person with demon wings
@@ -25,13 +25,21 @@ A riddle within a shadow revealing nothing.
 
 **Rank:** War Chief - 2nd in Command, leader of Violet Pulsars legions
 
-###Description
-A powerful being that is heartless.
+#### Description
+* A powerful being that is heartless.
 
-###Appearance
+#### Appearance
 * Lizard person has augmentation
 
-**Name:** 
+**Name:** Tabitha
+
+**Rank:** Warlord - Serves under Warmaster to direct critical operations. 
+
+#### Description
+* Daughter of Caulder extremely cruel and vindictive who betrayed her world. 
+
+#### Appearance
+* More militaristic clothing.
 
 
 
