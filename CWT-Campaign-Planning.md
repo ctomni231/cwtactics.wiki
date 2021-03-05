@@ -8,8 +8,11 @@
 
 ## Violet Pulsar
 ### Commanding Officers
+
 Name: **Tyranna**
+
 Rank: Queen - Leader of Violet Pulsar
+
 #### Appearance 
 * Lizard Person with demon wings
 * ceremonial armor like honor guards of halo
