@@ -11,7 +11,7 @@
 
 **Name:** Tyranna
 
-**Rank:** Warmaster - Supreme Leader of Violet Pulsar
+**Rank:** Queen - Supreme Leader of Violet Pulsar
 
 #### Description
 * A riddle within a shadow revealing nothing.
@@ -23,7 +23,7 @@
 
 **Name:** Anzok
 
-**Rank:** War Chief - 2nd in Command, leader of Violet Pulsars legions
+**Rank:** War-Master - 2nd in Command, leader of Violet Pulsars legions
 
 #### Description
 * A powerful being that is heartless.
@@ -31,30 +31,64 @@
 #### Appearance
 * Lizard person has augmentation
 
-**Name:** Tabitha
+**Name:** Mephiles 
 
-**Rank:** Warlord - Serves under Warmaster to direct critical operations. 
+**Rank:** Warlord - Loyal only to War-Master & War Chief they direct critical operations.
 
-#### Description
-* Daughter of Caulder extremely cruel and vindictive who betrayed her world. 
+#### Description 
+* Sneaky and mysterious this creature has brought down many worlds.
 
 #### Appearance
-* More militaristic clothing.
-
-
-
-
-
-
-
-3. **General  (3rd): Tabitha**
-
-* new cloths more in line with Violet Pulsar
-
-4. **War Chief (4rd): Mephiles**
-
 * human, cult leader, hood similar to DoR Fanatic 
 * human with reptile eyes just to show not entirely human
+
+**Name:** Greyfield 
+
+**Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
+
+#### Description
+* Ambitious and power hungry sold out his world to so he can rule multiple worlds as promised.
+
+#### Appearance
+* Has augmentations and a cybernetic eye
+
+**Name:** Tabitha
+
+**Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
+#### Description
+* Gained War Chief because her power was originally under Greyfield, she is extremely cruel and vindictive.
+
+#### Appearance
+* Has more militarist clothes to match her position.
+
+**Name:** Emi
+
+**Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered. 
+
+#### Description 
+* She is a special operations officer for Violet Pulsar
+
+#### Appearance
+* Has Octopus eyes or traits just minor traits as special forces need to blend in
+
+**Name:** Antik
+
+**Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered. 
+
+#### Description 
+* He has done numerous war crimes an alien ant that is ruthless. 
+
+#### Appearance
+* Humanoid ant
+
+**Name:** Waylon
+
+#### Description
+* A member of Violet Pulsar who seeks only to fulfill his own pleasures and desires but does Greyfield's dirty work.
+
+#### Appearance
+* More militaristic clothing
+
 
 5. **War Chief (4th): Kindle**
 
@@ -64,7 +98,6 @@
 
 * Has Octopus eyes or traits just minor traits as special forces need to blend in
 
-8. **Warlord (5th): Antik**
 
 9. **Enforcer (6th): Jugger**
 
