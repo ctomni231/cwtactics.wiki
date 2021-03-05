@@ -117,6 +117,40 @@
 
 ***
 
+## Adder
+
+### Statistics
+
+* **[Hit]** His Own Face
+* **[Miss]** Dirty Things
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​​​​​​​​
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Perfect Movement {owned units}
+
+### Sideslip (COP) [2*]
+
+* +1 move {owned units}
+
+### Snake Bite (SCOP) [5*]
+
+* +2 move {owned units}
+* First-strike counterattacks {owned units}
+
+### Leader Unit - Viper Tank (from Md. Tank)
+
+* Hidden in Forests {this unit}
+
+### Synergy
+
+* **[Koal]** Creepy Crawly [1*]
+
+***
+
 ## Lash
 
 ### Statistics
