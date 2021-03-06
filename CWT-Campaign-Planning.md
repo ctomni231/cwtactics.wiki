@@ -65,7 +65,7 @@
 
 **Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
 #### Description
-*A self-absorbed CO who believes his skills are matchless.
+* A self-absorbed CO who believes his skills are matchless.
 
 #### Appearance
 * Has more militarist clothes to match her position.
@@ -163,42 +163,42 @@
 **Rank:** 3rd in Command
 
 #### Description
-*CO of Scarlet Brotherhood who is always planning his next destructive act.
+* CO of Scarlet Brotherhood who is always planning his next destructive act.
 
 ** 5. Name:**Jugger**
 
 **Rank:** 4th in Command
 
 #### Description
-*A robot-like CO with the Scarlet Brotherhood. No one knows his true identity. 
+* A robot-like CO with the Scarlet Brotherhood. No one knows his true identity. 
 
 ** 6. Name:**Intel Mistress (Julia)**
 
 **Rank:** 5th in Command
 
 #### Description
-*She is a master of intelligence and deception. 
+* She is a master of intelligence and deception. 
 
 ** 7. Name:**Wagner**
 
 **Rank:** 6th in Command
 
 #### Description
-*A wide known terrorist since before Black Hole. 
+* A wide known terrorist since before Black Hole. 
 
 ** 8. Name:**Ember**
 
 **Rank:** 7th in Command
 
 #### Description
-*A ruthlessness CO. 
+* A ruthlessness CO. 
 
 ** 9. Name:**Nell**
 
 **Rank:** Slave
 
 #### Description
-*Rachel’s sister and now puppet of Scarlet Brotherhood. Has a superb fashion sense.
+* Rachel’s sister and now puppet of Scarlet Brotherhood. Has a superb fashion sense.
 
 ### Army
 
@@ -244,7 +244,7 @@ They want to destabilize the world to pave the way for their so called gods.
 **5. Name: **Tasha
 
 #### Description
-*A BH CO who burns with the desire to avenge her late brother and world.
+* A BH CO who burns with the desire to avenge her late brother and world.
 
 **4. Name:** Will
 
@@ -255,16 +255,15 @@ They want to destabilize the world to pave the way for their so called gods.
 **7. Name:** Isabella
 
 #### Description
-*Rescued by Will then by Hawke. She has vast knowledge. 
+* Rescued by Will then by Hawke. She has vast knowledge. 
 
 **8. Name:** Flak
 
 #### Description
-*The strongman of the Black Hole Army.
+* The strongman of the Black Hole Army.
 
 ### Goals
-
-They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
+* They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 
 #Heroic Factions
 ## Orange Star Resistance
@@ -274,17 +273,17 @@ They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 **1. Name:** Hachi 
 
 #### Description
-*Leader of the Resistance. He was once Orange Star’s former commander-in-chief. 
+* Leader of the Resistance. He was once Orange Star’s former commander-in-chief. 
 
 **2. Name:** Andy
 
 #### Description
-*A whiz with a wrench, this mechanical boy wonder earned fame as a hero who saved Macro Land.
+* A whiz with a wrench, this mechanical boy wonder earned fame as a hero who saved Macro Land.
 
 **3. Name:** Max
 
 #### Description
-*A brave and loyal friend, not to mention a strong fighter. Despises treachery.
+* A brave and loyal friend, not to mention a strong fighter. Despises treachery.
 
 **4. Name:** Sami
 
@@ -321,7 +320,7 @@ They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 * Former Orange Star CO who joined Blue Moon after its fall. A young, energetic CO who is a top notch tank commander.
 
 ### Goals
-*Defend their territory from the threat of the fall of Orange Star.
+* Defend their territory from the threat of the fall of Orange Star.
 
 ## Yellow Comet Army
 
@@ -343,12 +342,12 @@ They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 **4. Name:** Grimm
 
 #### Description
-*A CO with a dynamic personality. Couldn’t care less about the details. Nicknamed “Lightning Grimm”.
+* A CO with a dynamic personality. Couldn’t care less about the details. Nicknamed “Lightning Grimm”.
 
 **5. Name:** Sensei
 
 #### Description
-*Came out retirement to help rebuild. A former paratrooper rumored to have been quite the CO in his day.
+* Came out retirement to help rebuild. A former paratrooper rumored to have been quite the CO in his day.
 
 ### Goals
 * Rebuild their country, defeat cultists.
@@ -360,23 +359,23 @@ They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 
 **2. Name:** Drake
 #### Description
-*A bighearted former pirate who hates fighting. Also a great surfer. Dude!
+* A bighearted former pirate who hates fighting. Also a great surfer. Dude!
 
 **3. Name:** Jess
 
 #### Description
-*A gallant tank-driving CO who excels at analysing information. A hero of the last war.
+* A gallant tank-driving CO who excels at analysing information. A hero of the last war.
 
 **4. Name: **Javier
 #### Description
-*A Green Earth CO who values chivalry above all else. Likes to charge units in to battle.
+* A Green Earth CO who values chivalry above all else. Likes to charge units in to battle.
 
 **5. Name:** Lash
 #### Description
-* The wunderkind of the Green Earth forces. She’s short, but fierce. Invented most of Green Earth’s new defenes.
+* The wunderkind of the Green Earth forces. She’s short, but fierce. Invented most of Green Earth’s new defenses.
 
 ### Goals
-* Rebuild and strength their defensees. 
+* Rebuild and strength their defenses. 
 
 # World Setup
 
@@ -391,9 +390,12 @@ They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 
 ## Prologue (Reworked)
 
-We had peace for about 2 years then in the last year this cult called the Scarelt Brothood rose up at first in Mystic Land. Our and other nations territories was overthrown in Mystic Land they were basically research stations. Then the cult rose up in the other lands fast. They caused trouble and chaos. Then a month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land the last bastions of Orange Star. Orange Star's commanders were scattered at the time. The heads of state are murdered and Nell is nowhere to be seen and feared dead. At the same time Hawke who vanished after Omega Land mysterious attacked and devistated the other countries. Yellow Comet was the most devistated and Green Earth was able to bear due to one of their COs. Then Blue Moon who suffered the least from the attacks steeped up and took the former Orange Star territory in Omega Land. They have amassed troops and defenses in Cosmo and Marco Lands. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land under Commander Hachi to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
+We had peace for about 2 years then in the last year this cult called the Scarlet Brotherhood rose up at first in Mystic Land. Our and other nations territories was overthrown in Mystic Land they were basically research stations. Then the cult rose up in the other lands fast. They caused trouble and chaos. Then a month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land the last bastions of Orange Star. Orange Star's commanders were scattered at the time. The heads of state are murdered and Nell is nowhere to be seen and feared dead. At the same time Hawke who vanished after Omega Land mysterious attacked and devastated the other countries. Yellow Comet was the most devastated and Green Earth was able to bear due to one of their COs. Then Blue Moon who suffered the least from the attacks steeped up and took the former Orange Star territory in Omega Land. They have amassed troops and defenses in Cosmo and Marco Lands. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land under Commander Hachi to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
 
-## Chapter 1: Survival
+## Chapter 1: Resistance 
+
+
+
 
 Rachel leads the resistance with Andy, Sami and Hachi. Sami is on an OPS Mission. It also stated that Jake is still in Omega Land. They are hidden with low supplies. They mainly fight low cultists at first and take over an enemy base to call as a home base. Sami gets major intel which alerts the High Oracle (Mephiles). High Oracle sends Ember after Sami.  Ember fails and reports to Adder. It also reveals the former Bolt Guard as part of this too.  A new enemy CO called the Intel Mistress (Julia) is revealed too.  She is sent to help boost the defense in Marco Land border with Blue Moon since it is weaker.  Adder calls in Wagner who  got done with a mission setting up heavy inventions along the Cosmo Land border to Blue Moon. Adder sends Wagner to Marco Land to eliminate the Orange Star resistance. 
 
