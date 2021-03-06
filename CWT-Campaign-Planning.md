@@ -202,7 +202,7 @@
 
 They want to destabilize the world to pave the way for their so called gods. 
 
-#Anti-Hero Factions
+# Anti-Hero Factions
 
 ## Neo Black Hole Army
 
@@ -251,7 +251,7 @@ They want to destabilize the world to pave the way for their so called gods.
 ### Goals
 * They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 
-#Heroic Factions
+# Heroic Factions
 ## Orange Star Resistance
 
 ### Commanding Officers
