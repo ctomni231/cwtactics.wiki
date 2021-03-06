@@ -76,13 +76,12 @@
 ### Statistics
 
 * Fires Missiles from HQ
-
 * **[Hit]** Hard Work
 * **[Miss]** Excuses
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Targeted Powers and Abilities Range +1 [Ex: 0~2 -> 0~3]
+* **[Veteran Rank]** Targeted Powers and Abilities Range +1 `[Ex: 0~2 -> 0~3]`
 * +1 repair rate {owned units}
 
 ### Commander Zone (COZ) [0~3 Range] ​​​​​​​
@@ -271,3 +270,47 @@
 ### Synergy
 
 * **[Waylon]** Cowardly Menace [1*]
+
+***
+
+# Lazurian Army
+
+***
+
+## Forsythe
+
+### Statistics
+
+* **[Hit]** Rules of War
+* **[Miss]** Tyrants
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Killing an enemy maxes out rank {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* (+20/+20) {owned units}
+
+### Cease Fire (COP) [2*]
+
+* Captures Reset {enemy units} 
+* Attacks Disabled {all players}
+* Can't use CO Powers {all players}
+
+### Field Promotion (SCOP) [5*]
+
+* CO Zones Disabled {enemy units}
+* Terrain Stars Disabled {all players}
+* -1 Rank {enemy units}
+* +1 Rank {owned units}
+
+### Leader Unit - Juggernaut (from Mech)
+
+* Killing this unit causes enemy to lose 50% morale charge
+* Minigun - [AAIR] (Ground, Low-Air, and Mid-Air Damage)
+* Loss of HP doesn't affect firepower
+
+### Synergy
+
+* **[Gage]** Stronghold [1*]
