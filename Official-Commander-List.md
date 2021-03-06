@@ -151,6 +151,45 @@
 
 ***
 
+# Yellow Comet
+
+***
+
+## Grimm
+
+### Statistics
+
+* **[Hit]** Doughnuts
+* **[Miss]** Planning
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+0/+20) {owned units}
+* **[Veteran Rank]** -50% counterattacks {owned units}
+* (+30/-20) {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Enemy can't counterattack
+
+### Knuckleduster (COP) [3*]
+
+* (+30/+0) {owned units}
+
+### Haymaker (SCOP) [6*]
+
+* (+60/+0) {owned units}
+
+### Leader Unit - AT Cycle (from Bike)
+
+* [MECH] Primary (5 shots)
+
+### Synergy
+
+* **[Sensei]** Rolling Thunder [1*]
+
+***
+
 # Black Hole
 
 ***
@@ -224,6 +263,42 @@
 * **[Flak]** Bruise Cruise [1*]
 * **[Hawke]** Rebel Yell [1*]
 * **[Sonja]** Brainstorm [1*]
+
+***
+
+## Sturm
+
+### Statistics
+
+* **[Hit]** Invasions
+* **[Miss]** Peace
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+0/+40) {owned units}​​​​​​​
+* Perfect Movement in non-snow weather {owned units}
+* (+20/-20) {owned units}
+
+### Commander Zone (COZ) [0~0 Range]
+
+* CO Zone doesn't grow
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Meteor Strike (SCOP) [10*]
+
+* 1 [0~2] range 8 HP damage meteor (highest combined HP)
+* (+20/+0) {owned units}
+
+### Leader Unit - NukeTank (from NeoTank)
+
+* When this unit dies, it creates a 1 [0~2] range 5 HP explosion on itself that damage all units
+
+### Synergy
+
+* None
 
 ***
 
