@@ -9,7 +9,7 @@
 ## Violet Pulsar
 ### Commanding Officers
 
-**Name:** Tyranna
+**1. Name:** Tyranna
 
 **Rank:** Queen - Supreme Leader of Violet Pulsar
 
@@ -21,7 +21,7 @@
 * ceremonial armor like honor guards of halo
 * has augmented metal hands in claws
 
-**Name:** Anzok
+**2. Name:** Anzok
 
 **Rank:** War-Master - 2nd in Command, leader of Violet Pulsars legions
 
@@ -31,18 +31,27 @@
 #### Appearance
 * Lizard person has augmentation
 
-**Name:** Mephiles 
+**3. Name:** Mephiles 
 
-**Rank:** Warlord - Loyal only to War-Master & War Chief they direct critical operations.
+**Rank:** Warlord - Loyal only to the Queen & War-Master they direct critical operations.
 
 #### Description 
-* Sneaky and mysterious this creature has brought down many worlds.
+*Founder of Scarlet Brotherhood. Sneaky, and manipulative he has brought down many worlds.
 
 #### Appearance
 * human, cult leader, hood similar to DoR Fanatic 
 * human with reptile eyes just to show not entirely human
 
-**Name:** Greyfield 
+**4. Name:** Tabitha
+
+**Rank:** Warlord - Loyal only to the Queen & War-Master they direct critical operations.
+#### Description
+* Noticed for her power, she is extremely cruel and vindictive.
+
+#### Appearance
+* Has more militarist clothes to match her position and more reptile traits.
+
+**5. Name:** Greyfield 
 
 **Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
 
@@ -52,16 +61,16 @@
 #### Appearance
 * Has augmentations and a cybernetic eye
 
-**Name:** Tabitha
+**6. Name:** Adder
 
 **Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
 #### Description
-* Gained War Chief because her power was originally under Greyfield, she is extremely cruel and vindictive.
+*A self-absorbed CO who believes his skills are matchless.
 
 #### Appearance
 * Has more militarist clothes to match her position.
 
-**Name:** Emi
+**7. Name:** Emi
 
 **Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered. 
 
@@ -71,7 +80,7 @@
 #### Appearance
 * Has Octopus eyes or traits just minor traits as special forces need to blend in
 
-**Name:** Antik
+**8. Name:** Antik
 
 **Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered. 
 
@@ -81,7 +90,7 @@
 #### Appearance
 * Humanoid ant
 
-**Name:** Waylon
+**9. Name:** Waylon
 
 #### Description
 * A member of Violet Pulsar who seeks only to fulfill his own pleasures and desires but does Greyfield's dirty work.
@@ -89,19 +98,15 @@
 #### Appearance
 * More militaristic clothing
 
+**10. Name:**  Jugger
 
-5. **War Chief (4th): Kindle**
+**Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered.  
 
-6. **Warlord (5th): Adder**
+#### Description
+* A robot-like CO that was used to infiltrate worlds. 
 
-7. **Warlord (5th):  Emi**
-
-* Has Octopus eyes or traits just minor traits as special forces need to blend in
-
-
-9. **Enforcer (6th): Jugger**
-
-10. **Enforcer (6th): Koal**
+#### Appearance
+* No Changes
 
 ### Army
 
@@ -116,12 +121,13 @@
 
 ### History
 
-* originally from Wars world but catcylism long go made them flee planet.
+* originally from Wars world but cataclysm  long go made them flee planet.
 * they formed borg-like cast system forcing other races to join them under their queen
-* they sent infilitartor long before aw1 hence how Sturm was able to obtain DNA
-* they watched BH and influenced them had inflitarator in their too till Von Bolt took over.
-* they plan to absorb BH's fragments into them after Omega Land. 
+* they sent infiltrator long before aw1 hence how Sturm was able to obtain DNA
+* they watched BH and influenced them had infiltrator in their too till Von Bolt took over.
+* they plan to use BH's fragments to sow chaos after Omega Land. 
 * They messed with Dark World but one agent went rogue aka Caulder reference to his mysterious disappearance before meteors. 
+* Summited Dark World and killed Caulder as it was just rogue clone now and Greyfield betrayed his planet.  
 
 ### Goals
 
@@ -130,16 +136,69 @@
 * They are willing to wipe clean the world but have ways so that their infiltraters can survive.
 
 ## Scarlet Brotherhood
+### Commanding Officers
+** 1. Name:** Mephiles**
 
-1. **Leader: Mephiles**
-2. **Co-Leader: Kindle**
-3. **2nd in Command: Adder**
-4. **3rd in Command: Koal**
-5. **4th in Command: Jugger**
-6. **5th in Command: Wagner**
-7. **6th in Command: Intel Mistress (Julia)**
-8. **7th in Command: Ember**
-9. **Controlled: Nell**
+**Rank:** Leader
+
+#### Description
+* The mysterious founder of the Scarlet Brotherhood. 
+
+** 2. Name:** Adder**
+
+**Rank:** CO-Leader
+
+#### Description
+* A self-absorbed CO who believes his skills are matchless.
+
+** 3. Name:** Kindle**
+
+**Rank:** 2nd in Command
+
+#### Description
+* Jugger and Koal’s commanding officer. Has a blunt, queen-like personality.
+
+** 4. Name:** Koal**
+
+**Rank:** 3rd in Command
+
+#### Description
+*CO of Scarlet Brotherhood who is always planning his next destructive act.
+
+** 5. Name:**Jugger**
+
+**Rank:** 4th in Command
+
+#### Description
+*A robot-like CO with the Scarlet Brotherhood. No one knows his true identity. 
+
+** 6. Name:**Intel Mistress (Julia)**
+
+**Rank:** 5th in Command
+
+#### Description
+*She is a master of intelligence and deception. 
+
+** 7. Name:**Wagner**
+
+**Rank:** 6th in Command
+
+#### Description
+*A wide known terrorist since before Black Hole. 
+
+** 8. Name:**Ember**
+
+**Rank:** 7th in Command
+
+#### Description
+*A ruthlessness CO. 
+
+** 9. Name:**Nell**
+
+**Rank:** Slave
+
+#### Description
+*Rachel’s sister and now puppet of Scarlet Brotherhood. Has a superb fashion sense.
 
 ### Army
 
@@ -157,35 +216,83 @@
 
 They want to destabilize the world to pave the way for their so called gods. 
 
+#Anti-Hero Factions
+
 ## Neo Black Hole Army
 
-1. **Leader:  Hawke**
-2. **Tactiction: Lin**
-3. **Spymaster: Julia aka Intel Mistress**
-4. **Tasha**
-5. **Gage**
-6. **Waylon**
-7. **Will**
-8. **Isabella**
-9. **Penny**
-10. **Flak**
+###Commanding Officers
+**1. Name:** Hawke
+
+#### Description
+* The new commander-in-chief of the Black Hole Forces who will stop at nothing to achieve his goals.
+
+**2. Name:** Forsythe
+
+#### Description
+* Rescued by Hawke from Greyfield now leads as BH general. 
+
+**3. Name:** Julia (Intel Mistress)
+
+#### Description
+* She is the main spy for Black Hole. She is cunning and devious. 
+
+**4. Name:** Gage
+
+#### Description
+**CO of BH Army. He is a man of few words, but a consummate professional.
+
+**5. Name: **Tasha
+
+#### Description
+*A BH CO who burns with the desire to avenge her late brother and world.
+
+**4. Name:** Will
+
+#### Description
+**Serves Hawke to honor the sacrifices of Brenner and Lin for him to survive. 
+
+
+**7. Name:** Isabella
+
+#### Description
+*Rescued by Will then by Hawke. She has vast knowledge. 
+
+**8. Name:** Flak
+
+#### Description
+*The strongman of the Black Hole Army.
 
 ### Goals
 
-They wish to figure out who framed Hawke and discover the galactic force that opposed Sturm connection to Wars World that 
+They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 
+#Heroic Factions
 ## Orange Star Resistance
 
-1. **Leader: Rachel**
-2. **Black market: Hachi** 
-3. **Healer: Andy**
-4. **Spec-Ops: Sami**
-5. **Max**
-6. **Jake**
+#### Commmanding Officers
 
+**1. Name:** Hachi 
+
+#### Description
+*Leader of the Resistance. He was once Orange Star’s former commander-in-chief. 
+
+**2. Name:** Andy
+
+#### Description
+*A whiz with a wrench, this mechanical boy wonder earned fame as a hero who saved Macro Land.
+
+**3. Name:** Max
+
+#### Description
+*A brave and loyal friend, not to mention a strong fighter. Despises treachery.
+
+**4. Name:** Sami
+
+#### Description
+* A strong-willed Orange Star special forces captain who loves long hair.
+ 
 ### Goals
-
-Take back their country. Destroy the Cultists.
+* Take back their country. Destroy the Cultists.
 
 ## Blue Moon Army
 
