@@ -137,68 +137,54 @@
 
 ## Scarlet Brotherhood
 ### Commanding Officers
-** 1. Name:** Mephiles**
-
-**Rank:** Leader
+** 1. Name:** Mephiles
 
 #### Description
 * The mysterious founder of the Scarlet Brotherhood. 
 
-** 2. Name:** Adder**
-
-**Rank:** CO-Leader
+** 2. Name:** Adder
 
 #### Description
-* A self-absorbed CO who believes his skills are matchless.
+*CO-leads Scarlet Brotherhood who is a self-absorbed CO who believes his skills are matchless.
 
 ** 3. Name:** Kindle**
-
-**Rank:** 2nd in Command
 
 #### Description
 * Jugger and Koal’s commanding officer. Has a blunt, queen-like personality.
 
-** 4. Name:** Koal**
-
-**Rank:** 3rd in Command
+** 4. Name:** Koal
 
 #### Description
 * CO of Scarlet Brotherhood who is always planning his next destructive act.
 
-** 5. Name:**Jugger**
-
-**Rank:** 4th in Command
+** 5. Name:**Jugger
 
 #### Description
 * A robot-like CO with the Scarlet Brotherhood. No one knows his true identity. 
 
-** 6. Name:**Intel Mistress (Julia)**
+** 6. Name:**Caroline (Nell)
 
-**Rank:** 5th in Command
+#### Description
+* She is loyal and lucky and sub-servant to Scarlet Brotherhood. She is nicknamed the “Lucky Girl”.
+
+#### Appearance
+*Cloths similar to Super Famicom Wars Caroline but with cultist twist.
+
+
+** 7. Name:**Intel Mistress (Julia)**
 
 #### Description
 * She is a master of intelligence and deception. 
 
-** 7. Name:**Wagner**
-
-**Rank:** 6th in Command
+** 8. Name:**Wagner
 
 #### Description
 * A wide known terrorist since before Black Hole. 
 
-** 8. Name:**Ember**
-
-**Rank:** 7th in Command
+** 9. Name:**Ember
 
 #### Description
-* A ruthlessness CO. 
-
-** 9. Name:**Nell**
-
-**Rank:** Slave
-
-#### Description
-* Rachel’s sister and now puppet of Scarlet Brotherhood. Has a superb fashion sense.
+* An extremely belligerent CO that is known for her ruthlessness. 
 
 ### Army
 
