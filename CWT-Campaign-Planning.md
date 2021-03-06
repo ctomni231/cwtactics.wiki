@@ -36,7 +36,7 @@
 **Rank:** Warlord - Loyal only to the Queen & War-Master they direct critical operations.
 
 #### Description 
-*Founder of Scarlet Brotherhood. Sneaky, and manipulative he has brought down many worlds.
+* Founder of Scarlet Brotherhood. Sneaky, and manipulative he has brought down many worlds.
 
 #### Appearance
 * human, cult leader, hood similar to DoR Fanatic 
