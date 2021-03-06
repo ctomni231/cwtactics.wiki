@@ -208,7 +208,7 @@
 
 ### History
 
-* was small movement in Mystic Land that spread was hidden in shadows  up till end of Omega Land War Been here for 100s of years. 
+* They was small movement in Mystic Land that spread was hidden in shadows  up till end of Omega Land War Been here for 100s of years. 
 * they believe in the ancient race aka Tyranna and Violet Pulsar as their gods. 
 * they reject the nations of the world and always dissatisfied 
 
@@ -269,7 +269,7 @@ They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 #Heroic Factions
 ## Orange Star Resistance
 
-#### Commmanding Officers
+### Commanding Officers
 
 **1. Name:** Hachi 
 
@@ -296,36 +296,87 @@ They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 
 ## Blue Moon Army
 
-1. **Leader: Olaf**
-2. **Grit**
-3. **Colin**
-4. **Sasha**
+### Commanding Officers
+
+**1. Name:** Olaf
+
+#### Description
+* Leader of Blue Moon. A pompous braggart, but his tactical prowess has earned him the respect of his peers.
+
+**2. Name:** Grit
+
+#### Description
+* A laid-back style masks his dependability. A peerless marksman. Works well with Olaf.
+
+**3. Name:** Colin
+#### Description
+* Blue Moon’s rich boy CO and Sasha’s little brother. A gifted CO with a sharp, if insecure mind.
+
+**4. Name:** Sasha
+#### Description
+* Colin’s sister. Normally ladylike, but becomes daring when angry.
+
+**5. Name:** Jake
+#### Description
+* Former Orange Star CO who joined Blue Moon after its fall. A young, energetic CO who is a top notch tank commander.
 
 ### Goals
-
-Defend their territory.
+*Defend their territory from the threat of the fall of Orange Star.
 
 ## Yellow Comet Army
 
-1. **Leader: Kanbei**
-2. **Sonja**
-3. **Lash**
-4. **Grimm**
-5. **Dead/Retired: Sensei**
+**1. Name: ** Kanbei
+
+#### Description
+* The emperor of Yellow Comet. A skilled CO who has a soft spot for his daughter.
+
+**2. Mame:** Sonja
+
+#### Description
+* Kanbei’s calm and collected daughter who plans before acting. Excels in information warfare.
+
+**3. Name:** Rachel
+
+#### Description
+* Orange Star's fall forced her to join. She strives to follow in the memory of her big sister, Nell.
+
+**4. Name:** Grimm
+
+#### Description
+*A CO with a dynamic personality. Couldn’t care less about the details. Nicknamed “Lightning Grimm”.
+
+**5. Name:** Sensei
+
+#### Description
+*Came out retirement to help rebuild. A former paratrooper rumored to have been quite the CO in his day.
 
 ### Goals
-
-Defend their territory.
+* Rebuild their country, defeat cultists.
 
 ## Green Earth Army
-1. **Leader: Eagle**
-2. **Drake**
-3. **Jess**
-4. **Javier**
+**1. Name:** Eagle
+#### Description
+* Leader of Green Earth and its daring pilot hero. Joined the air force to honour his father’s legacy.
+
+**2. Name:** Drake
+#### Description
+*A bighearted former pirate who hates fighting. Also a great surfer. Dude!
+
+**3. Name:** Jess
+
+#### Description
+*A gallant tank-driving CO who excels at analysing information. A hero of the last war.
+
+**4. Name: **Javier
+#### Description
+*A Green Earth CO who values chivalry above all else. Likes to charge units in to battle.
+
+**5. Name:** Lash
+#### Description
+* The wunderkind of the Green Earth forces. She’s short, but fierce. Invented most of Green Earth’s new defenes.
 
 ### Goals
-
-Defend their territory.
+* Rebuild and strength their defensees. 
 
 # World Setup
 
@@ -336,11 +387,11 @@ Defend their territory.
 * Scarlet Brotherhood is the cult lead by former Black Hole Cos and the mysterious Mephiles 
 * Scarlet Brotherhood worships an ancient civilization that was once on Wars World.
 * Scarlet Brotherhood is made up of traitorous soldiers and citizens from all nations.
-* Hawke has been vanished for 2 years but mysterious attacked all nations severely weakening them and making them vulnerable to the cult.
+* Hawke has been vanished for about 3 years but mysterious attacked all nations around time Orange Star fell.
 
-## Prologue
+## Prologue (Reworked)
 
-Eight months ago Hawke mysterious returned and weakened the nations destroying cities. Then the Scarlet Brotherhood cult rose up starting at first in Mystic Land in our remote territories  then in the other continents fast.  A month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land and Mystic Land the last bastions of Orange Star.  The heads of state are murdered and Nell is nowhere to be seen and feared dead. Blue Moon has occupied our territory in Omega Land to make sure it doesn’t fall and has amassed troops at our former borders. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
+We had peace for about 2 years then in the last year this cult called the Scarelt Brothood rose up at first in Mystic Land. Our and other nations territories was overthrown in Mystic Land they were basically research stations. Then the cult rose up in the other lands fast. They caused trouble and chaos. Then a month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land the last bastions of Orange Star. Orange Star's commanders were scattered at the time. The heads of state are murdered and Nell is nowhere to be seen and feared dead. At the same time Hawke who vanished after Omega Land mysterious attacked and devistated the other countries. Yellow Comet was the most devistated and Green Earth was able to bear due to one of their COs. Then Blue Moon who suffered the least from the attacks steeped up and took the former Orange Star territory in Omega Land. They have amassed troops and defenses in Cosmo and Marco Lands. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land under Commander Hachi to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
 
 ## Chapter 1: Survival
 
