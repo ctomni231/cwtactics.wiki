@@ -1,6 +1,7 @@
 ![Custom Wars Tactics](https://i.imgur.com/dfAqrqs.png)
 
 # CWT Commanders
+
 ***
 
 # CWT Ruleset
@@ -70,7 +71,7 @@
 
 ***
 
-## Rachel
+## Rachel [*]
 
 ### Statistics
 
@@ -113,7 +114,7 @@
 
 ***
 
-## Olaf
+## Olaf [*]
 
 ### Statistics
 
@@ -155,7 +156,7 @@
 
 ***
 
-## Adder
+## Adder [*]
 
 ### Statistics
 
@@ -189,7 +190,7 @@
 
 ***
 
-## Lash
+## Lash [*]
 
 ### Statistics
 
