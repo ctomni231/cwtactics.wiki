@@ -76,7 +76,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Repair Rate +1
+* **[Veteran Rank]** Repair Heal Rate +1
 * Free Repairs {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -95,7 +95,7 @@
 
 ### Leader Unit - Repair Tank (from APC/Rig)
 
-* +2 HP Heal when repaired adjacent to this unit {owned units}
+* +2 HP Repair Heal {owned units adjacent to this unit}
 
 ### Synergy
 
@@ -607,7 +607,7 @@
 
 ***
 
-## Tabitha
+## Tabitha [*]
 
 ### Statistics
 
@@ -638,3 +638,43 @@
 ### Synergy
 
 * **[Penny]** Weathervane [2*]
+
+***
+
+## Caulder
+
+### Statistics
+
+* **[Hit]** Experiments
+* **[Miss]** Ethics
+* Has Green Mist for the super power
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+20/+20) {owned units}​​​​​​​
+* (+20/+20) {owned units}
+* +1 HP Repair Heal {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* +2 HP Repair Heal {owned units}
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Fallout (SCOP) [10*]
+
+* +3 HP Repair Heal {owned units}
+* -1 HP Damage {enemy units}
+* (+10/+10) {owned units}
+* (-10/-10) {enemy units}
+
+### Leader Unit - Creeper (from Duster)
+
+* When this unit dies, it creates a 1 [0~2] range 5 HP explosion on itself that heals allied units
+* Deleting this unit will also cause this to happen
+
+### Synergy
+
+* None
