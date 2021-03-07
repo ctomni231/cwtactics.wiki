@@ -33,6 +33,40 @@
 
 ***
 
+## Nell
+
+### Statistics
+
+* **[Hit]** Willful Students
+* **[Miss]** Downtime
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Allied and Enemy CO Zones also count as Nell's CO Zone
+* +10% positive luck {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* **[Cheat Death]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
+
+### Lucky Star (COP) [3*]
+
+* +40% positive luck {owned units}
+
+### Lady Luck (SCOP) [6*]
+
+* +80% positive luck {owned units}
+
+### Leader Unit - Jinx Tank (from Tank)
+
+* [Jinx] Adds negative luck to enemy equal to this units positive luck when in combat
+
+### Synergy
+
+* [Rachel] Windfall [3*]
+
+***
+
 ## 0002 - Andy
 
 ### Statistics
@@ -155,6 +189,50 @@
 
 ***
 
+## Sonja
+
+### Statistics
+
+* **[Hit]** Computers
+* **[Miss]** Bugs
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Piercing vision {owned units}
+* HP Hidden {owned units}
+* -1 Terrain Star {enemy units}
+* +50% counterattacks {owned units}
+* -5% negative luck {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* +1 vision {owned units}
+* First-strike counterattacks {owned units}
+
+### Enhanced Intelligence (COP) [2*]
+
+* +1 vision {owned units}
+* -1 Terrain Star {enemy units}
+
+### Counter Break (SCOP) [5*]
+
+* +2 vision {owned units}
+* -2 Terrain Stars {enemy units}
+* +50% counterattacks {owned units}
+
+### Leader Unit - Spyplane (from Bomber)
+
+* Loses ability to attack
+* Hides owned units in vision range from enemy
+
+### Synergy
+
+* **[Kanbei]** Battle Standard [3*]
+* **[Sami]** Girl Power [1*]
+* **[Lash]** Brainstorm [1*]
+
+***
+
 ## Grimm [*]
 
 ### Statistics
@@ -266,7 +344,7 @@
 
 ***
 
-## Sturm
+## Sturm [*]
 
 ### Statistics
 
@@ -289,7 +367,7 @@
 
 ### Meteor Strike (SCOP) [10*]
 
-* 1 [0~2] range 8 HP damage meteor (highest combined HP)
+* 1 [0~3] range 8 HP damage meteor (highest combined HP)
 * (+20/+0) {owned units}
 
 ### Leader Unit - NukeTank (from NeoTank)
@@ -389,3 +467,80 @@
 ### Synergy
 
 * **[Gage]** Stronghold [1*]
+
+***
+
+## Tasha
+
+### Statistics
+
+* **[Hit]** Revenge
+* **[Miss]** Sympathy
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+10/+0) for each enemy unit killed this turn {owned units}
+* **[Veteran Rank]** Air movement bonus is doubled during powers {owned units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* (+20/+0) {owned air units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* (+20/+20) {owned air units}
+* +10% counterattack for each owned destroyed unit this turn {owned units}
+
+### Shockwave (COP) [2*]
+
+* +1 move {owned air units}
+* -50% counterattack {enemy units}
+* 5% negative luck
+
+### Sonic Boom (SCOP) [5*]
+
+* +2 move {owned air units}
+* Enemy can't counterattack {enemy units}
+* 10% negative luck
+
+### Leader Unit - Thunderbolt (from Interceptor)
+
+* [BMBR] (Sea and Ground Damage)
+* [FGTR] (Air Damage)
+
+### Synergy
+
+* **[Will]** Air Support [2*]
+* **[Gage]** Old Soldiers [1*]
+
+***
+
+## Tabitha
+
+### Statistics
+
+* **[Hit]** Breakfast in Bed
+* **[Miss]** Weak People
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Targeted Powers and Abilities are Incendiary
+* Immune to Fire
+
+### Commander Zone (COZ) [0~0 Range]
+
+* CO Rank firepower and defense is 3x stronger {owned units}
+
+### Firestorm (COP) [5*]
+
+* 1 [0~2] range 3 HP damage missile (highest combined HP, gunboat mult 0.5x)
+
+### Apocalypse (SCOP) [9*]
+
+* 1 [0~3] range 6 HP damage bomb (highest combined HP, gunboat mult 0.5x)
+
+### Leader Unit - Inferno Tank (from Heavy Tank)
+
+* This unit has Incendiary Rounds
+
+### Synergy
+
+* **[Penny]** Weathervane [2*]
