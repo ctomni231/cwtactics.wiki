@@ -129,7 +129,7 @@
 ### Commander Zone (COZ) [0~1 Range]
 
 * [Veteran Rank] +50% capture rate {soldier units}
-* Capture Points don't reset
+* Capture Points don't reset {non-allied buildings}
 * (+0/+10) {soldier units}
 
 ### Double Time (COP) [3*]
