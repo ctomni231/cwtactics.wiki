@@ -137,32 +137,32 @@
 
 ## Scarlet Brotherhood
 ### Commanding Officers
-** 1. Name:** Mephiles
+**1. Name:** Mephiles
 
 #### Description
 * The mysterious founder of the Scarlet Brotherhood. 
 
-** 2. Name:** Adder
+**2. Name:** Adder
 
 #### Description
 *CO-leads Scarlet Brotherhood who is a self-absorbed CO who believes his skills are matchless.
 
-** 3. Name:** Kindle**
+**3. Name:** Kindle**
 
 #### Description
 * Jugger and Koal’s commanding officer. Has a blunt, queen-like personality.
 
-** 4. Name:** Koal
+**4. Name:** Koal
 
 #### Description
 * CO of Scarlet Brotherhood who is always planning his next destructive act.
 
-** 5. Name:**Jugger
+**5. Name:**Jugger
 
 #### Description
 * A robot-like CO with the Scarlet Brotherhood. No one knows his true identity. 
 
-** 6. Name:**Caroline (Nell)
+**6. Name:**Caroline (Nell)
 
 #### Description
 * She is loyal and lucky and sub-servant to Scarlet Brotherhood. She is nicknamed the “Lucky Girl”.
@@ -171,17 +171,17 @@
 *Cloths similar to Super Famicom Wars Caroline but with cultist twist.
 
 
-** 7. Name:**Intel Mistress (Julia)**
+**7. Name:** Intel Mistress (Julia)
 
 #### Description
 * She is a master of intelligence and deception. 
 
-** 8. Name:**Wagner
+**8. Name:** Wagner
 
 #### Description
 * A wide known terrorist since before Black Hole. 
 
-** 9. Name:**Ember
+**9. Name:** Ember
 
 #### Description
 * An extremely belligerent CO that is known for her ruthlessness. 
@@ -275,6 +275,11 @@ They want to destabilize the world to pave the way for their so called gods.
 
 #### Description
 * A strong-willed Orange Star special forces captain who loves long hair.
+
+**5. Name:** Nell
+
+#### Description
+*Her whereabouts are unknown. 
  
 ### Goals
 * Take back their country. Destroy the Cultists.
@@ -376,9 +381,11 @@ They want to destabilize the world to pave the way for their so called gods.
 
 ## Prologue (Reworked)
 
-We had peace for about 2 years then in the last year this cult called the Scarlet Brotherhood rose up at first in Mystic Land. Our and other nations territories was overthrown in Mystic Land they were basically research stations. Then the cult rose up in the other lands fast. They caused trouble and chaos. Then a month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land the last bastions of Orange Star. Orange Star's commanders were scattered at the time. The heads of state are murdered and Nell is nowhere to be seen and feared dead. At the same time Hawke who vanished after Omega Land mysterious attacked and devastated the other countries. Yellow Comet was the most devastated and Green Earth was able to bear due to one of their COs. Then Blue Moon who suffered the least from the attacks steeped up and took the former Orange Star territory in Omega Land. They have amassed troops and defenses in Cosmo and Marco Lands. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land under Commander Hachi to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
+We had peace for about 2 years then in the last year this cult called the Scarlet Brotherhood rose up at first in Mystic Land. Our and other nations territories was overthrown in Mystic Land they were basically research stations. Then the cult rose up in the other lands fast. They caused trouble and chaos. Then a month ago Orange Star’s capital which is in Cosmo Land fallen and so has Orange Star territory in Marco Land with Omega Land the last bastions of Orange Star. Orange Star's commanders were scattered at the time. The heads of state are murdered and Nell is nowhere to be seen and feared dead. At the same time Hawke who vanished after Omega Land mysterious attacked and devastated the other countries. Yellow Comet was the most devastated and Green Earth was able to bear due to one of their COs. They have amassed troops and defenses in Cosmo and Marco Lands and made sure Orange Star's former territory in Omega Land doesn't get under the cultist control. Communications are spotty and morale is down. We must remain strong as there is hope as the Orange Star Army remnants have banded together in Marco Land under Commander Hachi to take a stand against this new threat and try to take back their country if they can. While the Scarlet Brotherhood have complete control in our fallen territory in Cosmos Land. 
 
 ## Chapter 1: Resistance 
+Goes to Hachi leading the resistance with soldiers. Ask about survivors. Mention state of the world.  Soldiers talk about the loss and death. They have no word on any of the other Commanders.  They first fend off roaming gang of cultists with no CO leading them. Hachi next get word from his contacts about some world events and where Andy is being held at a base close by.
+
 
 
 
