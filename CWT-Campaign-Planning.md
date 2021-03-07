@@ -391,13 +391,24 @@ Hachi goes about about attacking the facility which frees Andy. Also taking it o
 
 Hachi learns of supply shipment that Scarlet Brotherhood has to a supply depot. Andy goes out to make them pay. They learn with supply they get Intel where Sami is being held. After battle a single cultist escapes and reports back to someone called the High Oracle. High Oracle proceeds to send a ruthlessness enemy Commander (Ember) to stomp out the resistance.
 
-Orange Star Resistance moves to free Sami. Yet they are intercepted by an enemy commander (Ember) forces. After Ember's defeat she reports back who reveals the Bolt Guard.  Also a new enemy called Intel Mistress who is working for them.  Then it's revealed Intel Mistress is working for Hawke who supposedly devastated the other countries. She is trying to find out who is backing the Scarlet Brotherhood and the connection to why he was seen attacking other countries. Hawke plans to send someone to get more info. 
+Orange Star moves to free Sami. Yet they are intercepted by an enemy commander (Ember) forces. After Ember's defeat she reports back who reveals the Bolt Guard (Kindle, Koal and Jugger).  Also a new enemy called Intel Mistress who is working for them.  Then it's revealed Intel Mistress is working for Hawke who supposedly devastated the other countries. She is trying to find out who is backing the Scarlet Brotherhood and the connection to why he was seen attacking other countries. Hawke plans to send someone to get more info. 
 
-Orange Star Resistance moves finally arrives at the facility where Sami is being held. They face off against an enemy commander called Wagner. They free Sami but unknown to them a cultist follows them back to base and reports in their location to High Oracle who contacts the Bolt Guard. They agree to send agent Caroline to eliminate them.
+Orange Star moves finally arrives at the facility where Sami is being held. They face off against an enemy commander called Wagner. They free Sami but unknown to them a cultist follows them back to base and reports in their location to High Oracle who contacts the Bolt Guard. They agree to send agent Caroline to eliminate them.
 
-Orange Star Resistance is at base when warnings go off and large force lead by the mysterious Caroline, who seems familiar to Hachi, Andy and Sami. They are able to hold on and escape. After defeat Caroline apologizes for failure to the Bolt Guard and then reveals an old enemy Adder being above them.  Then it goes to Adder and Kindle meeting with the benefactors who are shadowed. Only one is revealed an ant named Antik. It revealed Kindle made a deal for beauty and enteral life and Adder is in league with the benefactors.
+Orange Star COs are at base when warnings go off and large force lead by the mysterious Caroline, who seems familiar to Hachi, Andy and Sami. They are able to hold on and escape. Hachi mentions afterwards they need to find a new bigger base of operations but suggests they keep moving. After defeat Caroline apologizes for failure to the Bolt Guard and Kindle meeting with the benefactors who are shadowed. Only one is revealed an ant named Antik. It revealed Kindle made a deal for beauty and eternal life.
 
-Orange Star Resistance on the run encounters a fight with Ember and a new unfamiliar Black Hole CO. They consider both as enemies.  They push past both of them. After the battle, Hachi gets intel where Max is being held. Meanwhile, Ember reports back that Black Hole attacked her. This angers Adder and Bolt Guard, then High Oracle comes and berates them all revealing he is the leader.
+Orange Star Resistance on the run encounters a fight with Ember and a new unfamiliar Black Hole CO. They consider both as enemies.  They push past both of them. After the battle, Hachi gets Intel where Max is being held. Meanwhile, Ember reports back that Black Hole attacked her. This angers Kindle because it means that Hawke has returned. She has Wagner go take over duties from a cultist where they plan to have Max reeducated and she mention has to report Hawke's return to her superior. 
+
+Orange Star arrive at this important base. This time they face Wagner. They free Max but learn this facility was used to brainwash unwilling people to their cause. So they destroy it. Meanwhile Wagner reports his failure and Kindle berates him. She then calls Intel Mistress for an important task to test out a benefactor's weapon on them. Afterward Intel Mistress reports to Hawke. Hawke suggested her to continue to climb to find out the benefactors. He also mentions that when he was off-world he discovered information Sturm kept hidden about another galactic faction and mention of a planet he had plans to conqueror after Wars World. That he rescued some people from this planet and that faction. 
+
+In a valley Orange Star comes to face with the Talon Gun deployed by the Intel Mistress.  Hachi finally gets word of location of island to north where BH's factory originally was. After the weapons destruction she reports back to Kindle who promotes her above Wagner and Ember. Intel Mistress then contacts Hawke and tells him about the strange weapon. Then newcomer speaks up called Isabella mentions that the weapon is from their fallen world. 
+
+Hachi says from his contact they have to cross this cove. 
+
+
+
+
+  
 
 
 ----------------------------
