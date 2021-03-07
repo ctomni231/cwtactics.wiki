@@ -199,8 +199,8 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Weather during powers last 1 extra day
-​​​​​​* Snow Immunity
+* **[Veteran Rank]** Weather during powers last 1 extra day​​
+* Snow Immunity
 * Snow Penalty​​​​​​ {in rainy weather}
 * (+10/+10) snowy weather {owned units}
 
@@ -355,10 +355,11 @@
 
 * **[Hit]** Getting her way
 * **[Miss]** Not getting it
+* Old - 1st Unit Moved Each Turn Teleports instead
 
 ### Daily Abilities (D2D) ​​​​​​​
 
-* **[Veteran Rank]** 1st Unit Moved Each Turn Teleports instead
+* **[Veteran Rank]** Additional (+10%/+0%) per defending enemy unit defense star
 * (+10%/+0%) per Defense Star {owned units}
 
 ### Commander Zone (COZ) [0~3 Range] ​​​​​​​
@@ -415,7 +416,7 @@
 
 ### Leader Unit - NukeTank (from NeoTank)
 
-* When this unit dies, it creates a 1 [0~2] range 5 HP explosion on itself that damage all units
+* When this unit dies, it creates a 1 [0~2] range 5 HP explosion on itself that damages all units
 
 ### Synergy
 
@@ -580,13 +581,13 @@
 
 * +1 move {owned units}
 * +1 range {owned units}
-* Disables enemy CO's from activating powers while this power is active
+* Can't use CO Powers {enemy players}
 
 ### Deep Strike (SCOP) [9*]
 
 * +2 move {owned units}
 * +2 range {owned units}
-* Disables enemy CO's from activating powers while this power is active
+* Can't use CO Powers {enemy players}
 
 ### Leader Unit - Intel Truck (from Missiles)
 
