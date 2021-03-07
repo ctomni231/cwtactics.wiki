@@ -207,6 +207,7 @@ They want to destabilize the world to pave the way for their so called gods.
 ## Neo Black Hole Army
 
 ###Commanding Officers
+
 **1. Name:** Hawke
 
 #### Description
@@ -399,7 +400,7 @@ Orange Star Resistance is at base when warnings go off and large force lead by t
 Orange Star Resistance on the run encounters a fight with Ember and a new unfamiliar Black Hole CO. They consider both as enemies.  They push past both of them. After the battle, Hachi gets intel where Max is being held. Meanwhile, 
 
 
-
+----------------------------
 
 
 
