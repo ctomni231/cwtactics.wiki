@@ -265,7 +265,7 @@
 
 ### Leader Unit - Spyplane (from Bomber)
 
-* Loses ability to attack
+* Loses weapons
 * Hides owned units in vision range from enemy
 
 ### Synergy
