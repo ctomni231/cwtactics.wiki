@@ -359,7 +359,7 @@
 
 ### Daily Abilities (D2D) ​​​​​​​
 
-* **[Veteran Rank]** Additional (+10%/+0%) per defending enemy unit defense star
+* **[Veteran Rank]** Gains additional (+10%/+0%) per defending enemy unit defense star
 * (+10%/+0%) per Defense Star {owned units}
 
 ### Commander Zone (COZ) [0~3 Range] ​​​​​​​
@@ -533,7 +533,7 @@
 * (+20/+20) {owned air units}
 * +10% counterattack for each owned destroyed unit this turn {owned units}
 
-### Shockwave (COP) [2*]
+### Fox One (COP) [2*]
 
 * +1 move {owned air units}
 * -50% counterattack {enemy units}
@@ -571,28 +571,35 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** (+20/+20) {owned units}
+* **[Veteran Rank]** +50% counterattacks {owned units}
+* Loss of HP doesn't affect her capture rate {owned units}
+* -50% counterattacks {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
+* +50% counterattacks {owned units}
 * Disables Enemy Daily Abilities
 * Disables Enemy Commander Zones
 
-### Crisis Point (COP) [5*]
+### Deep Strike (COP) [4*]
 
 * +1 move {owned units}
-* +1 range {owned units}
+* +1 indirect range {owned units}
+* Reduces Terrain Stars by half {enemy units}
+
+### Overlord (SCOP) [7*]
+
+* +2 direct move {owned units}
+* +2 indirect range {owned units}
+* Disables Terrain Stars {enemy units}
 * Can't use CO Powers {enemy players}
 
-### Deep Strike (SCOP) [9*]
+### Leader Unit - Sniper (from Infantry)
 
-* +2 move {owned units}
-* +2 range {owned units}
-* Can't use CO Powers {enemy players}
-
-### Leader Unit - Intel Truck (from Missiles)
-
-* This unit has no weapons
-* Disables enemy buildings within vision range (Can't build, capture, repair, or generate income)
+* [1~2] indirect range
+* 2 Infantry Movement
+* [AAIR] (Ground and Low-Air Damage)
+* First-strike counterattacks
 
 ### Synergy
 
