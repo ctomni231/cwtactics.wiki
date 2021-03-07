@@ -29,6 +29,13 @@
 * **Rain:** FOW Active, -1 vision (all units)
 * **Sandstorm:** -1 range indirects, -30% firepower (all units)
 
+### Ranking
+
+* Guard (I): (+5/+5)
+* Elite (II): (+10/+10)
+* Veteran (V): (+20/+20)
+* Ace (A): (+30/+30) Boss Commanders Only
+
 # Orange Star
 
 ***
@@ -638,6 +645,48 @@
 ### Synergy
 
 * **[Penny]** Weathervane [2*]
+
+***
+
+## Penny
+
+### Statistics
+
+* **[Hit]** Mr. Bear
+* **[Miss]** Broken Toys
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** ​​​​​​​Activates FOW during powers
+* Immune to Weather
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Immune to non-combat damage {owned units}
+
+### Stormfront (COP) [3*]
+
+* Random Weather for 2 days
+
+### Enigma (SCOP) [8*]
+
+* Random Weather for 2 days
+* Killing enemy units spawns Remote Mine in its place
+
+### Special Unit - Remote Mine
+
+* Automatically explodes at start of your turn
+* When this unit dies, creates a 1 [0~2] 3 damage explosion {enemy units}
+
+### Leader Unit - Missile Battery (from Rockets)
+
+* [RCKT] (Ground and Sea Damage)
+* [MISS] (Air damage)
+* Hidden during Weather
+
+### Synergy
+
+* **[Tabitha]** Weathervane [2*]
 
 ***
 
