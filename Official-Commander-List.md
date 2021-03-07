@@ -147,6 +147,49 @@
 
 ***
 
+## Jake
+
+### Statistics
+
+* **[Hit]** Clubbin'
+* **[Miss]** Easy Listening
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Doubles Terrain Stars on Plain and Wastelands (owned units)
+* (+10/+0) {owned units on plain or wasteland tiles}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* +1 indirect range {owned vehicle units}
+
+### Beat Down (COP) [3*]
+
+* (+10/+0) {owned units on plain or wasteland tiles}
+* +1 move {owned vehicle units}
+
+### Block Rock (SCOP) [6*]
+
+* (+30/+0) {owned units on plain or wasteland tiles}
+* +2 move {owned vehicle units}
+* +2 terrain cost in plains and wastelands {enemy units}
+
+### Leader Unit - Tank Hunter (from Tank)
+
+* **[ATNK]** (Low-Air and Ground damage)
+* Attacks reduce enemy fuel by 1/2
+
+### Synergy
+
+* **[Rachel]** Orange Crush [2*]
+* **[Jess]** Heavy Metal [1*]
+
+***
+
+# Blue Moon
+
+***
+
 ## Olaf [*]
 
 ### Statistics
@@ -510,6 +553,49 @@
 
 * **[Will]** Air Support [2*]
 * **[Gage]** Old Soldiers [1*]
+
+***
+
+# IDS 
+
+***
+
+## Isabella [*]
+
+### Statistics
+
+* **[Hit]** Knowledge
+* **[Miss]** Stupidity
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+20/+20) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Disables Enemy Daily Abilities
+* Disables Enemy Commander Zones
+
+### Crisis Point (COP) [5*]
+
+* +1 move {owned units}
+* +1 range {owned units}
+* Disables enemy CO's from activating powers while this power is active
+
+### Deep Strike (SCOP) [9*]
+
+* +2 move {owned units}
+* +2 range {owned units}
+* Disables enemy CO's from activating powers while this power is active
+
+### Leader Unit - Intel Truck (from Missiles)
+
+* This unit has no weapons
+* Disables enemy buildings within vision range (Can't build, capture, repair, or generate income)
+
+### Synergy
+
+* **[Will]** Morning Bloom [2*]
 
 ***
 
