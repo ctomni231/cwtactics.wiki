@@ -397,7 +397,7 @@ Orange Star Resistance moves finally arrives at the facility where Sami is being
 
 Orange Star Resistance is at base when warnings go off and large force lead by the mysterious Caroline, who seems familiar to Hachi, Andy and Sami. They are able to hold on and escape. After defeat Caroline apologizes for failure to the Bolt Guard and then reveals an old enemy Adder being above them.  Then it goes to Adder and Kindle meeting with the benefactors who are shadowed. Only one is revealed an ant named Antik. It revealed Kindle made a deal for beauty and enteral life and Adder is in league with the benefactors.
 
-Orange Star Resistance on the run encounters a fight with Ember and a new unfamiliar Black Hole CO. They consider both as enemies.  They push past both of them. After the battle, Hachi gets intel where Max is being held. Meanwhile, 
+Orange Star Resistance on the run encounters a fight with Ember and a new unfamiliar Black Hole CO. They consider both as enemies.  They push past both of them. After the battle, Hachi gets intel where Max is being held. Meanwhile, Ember reports back that Black Hole attacked her. This angers Adder and Bolt Guard, then High Oracle comes and berates them all revealing he is the leader.
 
 
 ----------------------------
