@@ -51,6 +51,16 @@
 #### Appearance
 * Has more militarist clothes to match her position and more reptile traits.
 
+**6. Name:**  Jugger
+
+**Rank:** Warlord - Loyal only to the Queen & War-Master they direct critical operations.  
+
+#### Description
+* A robot-like CO that was personally created by the Queen to infiltrate rival factions. 
+
+#### Appearance
+* No Changes
+
 **5. Name:** Greyfield 
 
 **Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
@@ -216,38 +226,47 @@ They want to destabilize the world to pave the way for their so called gods.
 **2. Name:** Forsythe
 
 #### Description
-* Rescued by Hawke from Greyfield now leads as BH general. 
+* Rescued by Hawke from Greyfield now leads as BH's general. 
 
-**3. Name:** Julia (Intel Mistress)
+**3. Name:** Graves
+
+### Description
+* Professional former assassin that now a very skilled CO and loyal to Hawke. 
+
+**4. Name:** Julia (Intel Mistress)
 
 #### Description
 * She is the main spy for Black Hole. She is cunning and devious. 
 
-**4. Name:** Gage
+**5. Name:** Gage
 
 #### Description
 **CO of BH Army. He is a man of few words, but a consummate professional.
 
-**5. Name: **Tasha
+**6. Name: **Tasha
 
 #### Description
 * A BH CO who burns with the desire to avenge her late brother and world.
 
-**4. Name:** Will
+**7. Name:** Flak
+
+#### Description
+* The strongman of the Black Hole Army.
+
+**8. Name:** Will
 
 #### Description
 **Serves Hawke to honor the sacrifices of Brenner and Lin for him to survive. 
 
-
-**7. Name:** Isabella
+**9. Name:** Isabella
 
 #### Description
 * Rescued by Will then by Hawke. She has vast knowledge. 
 
-**8. Name:** Flak
+**10. Name: Davis
 
 #### Description
-* The strongman of the Black Hole Army.
+*Originally served Greyfield. Rescued by Hawke from death and a bit of a coward.
 
 ### Goals
 * They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
