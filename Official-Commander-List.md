@@ -155,6 +155,43 @@
 
 ***
 
+## Hachi
+
+### Statistics
+
+* **[Hit]** Tea
+* **[Miss]** Medicine
+
+### Daily Abilities (D2D)
+
+* -10% deployment costs {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* **[Veteran Rank]** Ground unit city deployment {owned units}
+* Can resupply and repair from any property
+
+### Barter (COP) [3*]
+
+* -40% deployment costs {owned units}
+* Enemy can't deploy units
+
+### Merchant Union (SCOP) [5*]
+
+* -40% deployment costs {owned units}
+* Enemy units on properties are crippled
+
+### Leader Unit - Smuggler (from Recon)
+
+* Sitting on an enemy property changes income to 0G
+* Any enemy income property this unit sits on gives you income start of turn
+
+### Synergy
+
+* **[Sensei]** Grizzled Vets [2*]
+
+***
+
 ## Rachel [*]
 
 ### Statistics
@@ -278,6 +315,49 @@
 
 ***
 
+# Green Earth
+
+***
+
+## Javier
+
+### Statistics
+
+* **[Hit]** Honor
+* **[Miss]** Retreating
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 50% chance of indirect fire immunity during combat
+* His HQ counts as a Comm Tower
+* Owned Comm Towers give an additional (+5/+5) firepower and defense
+* (+0%/+20%) vs. indirect attacks {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Enemy Units can't use Assist
+
+### Iron Shield (COP) [3*]
+
+* (+0%/+40%) vs. indirect attacks {owned units}
+* (+0%/+20%) {owned non-moved units} 
+
+### Royal Charge (SCOP) [6*]
+
+* (+0%/+60%) vs. indirect attacks {owned units}
+* (+0%/+5%) per movement used {owned units}
+
+### Leader Unit - Chaperon (from Anti-Air)
+
+* (+0/+50%) vs. indirect attacks
+
+### Synergy
+
+* **[Kanbei]** Code of Honor [1*]
+* **[Jess]** Green Flash [1*]
+
+***
+
 # Yellow Comet
 
 ***
@@ -326,6 +406,52 @@
 
 ***
 
+## Sensei
+
+### Statistics
+
+* **[Hit]** Lazy, Rainy Days
+* **[Miss]** Busy Malls
+
+### Daily Abilities (D2D)
+
+* (+50/+0) {owned copter units}
+* (+40/+0) {owned soldier units}
+* +1 move {owned transport units}
+* (-10/-0) {owned sea units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Destroyed transport units drop cargo if on legal tile
+* Non-Commander enemy units lose rank
+
+### Copter Command (COP) [2*]
+
+* Spawns ready to move 9HP Infantry on owned cities within the CO Zone 
+* **[Veteran Rank]** Spawns ready to move 9HP Infantry on all owned cities as well
+* (+30/+0) {owned copter units}
+* Joined units give 2x funds back
+
+### Airborne Assault (SCOP) [5*]
+
+* Spawns ready to move 9HP Mech on owned cities within the CO Zone
+* **[Veteran Rank]** Spawns ready to move 9HP Mechs on all owned cities as well
+* (+30/+0) {owned copter units}
+* All Loaded Transport Units recieve the Launch Command
+
+### Leader Unit - Chinook (from T-Copter)
+
+* [Mid-Air Copter]
+* [DUST] Primary (Ground, Low-Air, and Mid-Air damage)
+* Can load/unload one ground unit
+* Non-foot soldier units can only be loaded/unloaded on Airports and Temp Airports
+
+### Synergy
+
+* **[Hachi]** Grizzled Vets [2*]
+
+***
+
 ## Grimm [*]
 
 ### Statistics
@@ -362,6 +488,119 @@
 ***
 
 # Black Hole
+
+***
+
+## Hawke
+
+### Statistics
+
+* **[Hit]** Black Coffee
+* **[Miss]** Incompetence
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+10/+0) {owned units}
+* (+10/+0) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* HP Reduction doesn't affect damage output {owned units}
+
+### Black Wave (COP) [5*]
+
+* +1 HP Heal {owned units}
+* -1 HP Damage {enemy units}
+
+### Black Storm (SCOP) [9*]
+
+* +2 HP Heal {owned units}
+* -2 HP Damage {enemy units}
+
+### Leader Unit - Zeppelin (from Rockets)
+
+* [T-Copter] Defense
+* [Mid-Air] 4 move 
+* [2~5] indirect range
+
+### Synergy
+
+* **[Andy]** Shaky Alliance [1*]
+* **[Lash]** Rebel Yell [1*]
+
+***
+
+## Kindle
+
+### Statistics
+
+* **[Hit]** Anything chic
+* **[Miss]** Anything passe
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -1 Terrain Star {enemy properties}
+* (+40/+0) on properties {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Captures Disabled {enemy units}
+
+### Urban Blight (COP) [3*]
+
+* (+40/+0) on properties {owned units}
+* -3 HP damage {enemy units}
+
+### High Society (SCOP) [6*]
+
+* (+80/+0) on properties {owned units}
+* (+3/+0) for every owned property {owned units}
+
+### Leader Unit - Oynx Copter (from Battle Copter)
+
+* 5 move [Mid-Air Copter]
+* [PRNR] (Ground, Sea, Mid-Air, and Low-Air Damage)
+* Can also resupplies on Cities
+
+### Synergy
+
+* **[Koal]** Flash Point [1*]
+* **[Jugger]** Fireworks [1*]
+
+***
+
+## Von Bolt
+
+### Statistics
+
+* **[Hit]** Long Life
+* **[Miss]** Young 'Uns
+
+### Daily Abilities (D2D)
+
+* (+20/+20) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +1 terrain movement {enemy units}
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Ex Machina (SCOP) [10*]
+
+* **[Veteran Rank]** -1 move {enemy units}
+* 1 [0~3] range 5 HP damage crippling bolt (highest combined HP or highest funds value)
+
+### Leader Unit - Prism Tank (from Md Tank)
+
+* Loses Secondary Weapon
+* Absorbs HP damage this unit deals to the enemy
+
+### Synergy
+
+* None
 
 ***
 
