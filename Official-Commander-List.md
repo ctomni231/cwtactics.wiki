@@ -358,6 +358,48 @@
 
 ***
 
+## Jess
+
+### Statistics
+
+* **[Hit]** Dandelions
+* **[Miss]** Unfit Commanders
+
+### Daily Abilities (D2D)
+
+* (+20%/+0%) {owned vehicle units}
+* (-10%/+0%) {owned air and sea units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Perfect Movement {owned vehicle units}
+
+### Turbo Charge (COP) [3*]
+
+* **[Veteran Rank]** +1 move {owned vehicle units}
+* +1 move {owned vehicle units}
+* (+20%/+0%) {owned vehicle units)
+* Full Resupply {owned units}
+
+### Overdrive (SCOP) [6*]
+
+* **[Veteran Rank]** +1 move {owned vehicle units}
+* +2 move {owned vehicle units}
+* (+40%/+0%) {owned vehicle units}
+* Full Resupply {owned units}
+
+### Leader Unit - Howitzer (from Artillery)
+
+* [1~3] range
+* Unit can counterattack
+
+### Synergy
+
+* **[Jake]** Heavy Metal [1*]
+* **[Javier]** Green Flash [1*]
+
+***
+
 # Yellow Comet
 
 ***
