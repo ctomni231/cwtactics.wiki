@@ -319,6 +319,52 @@
 
 ***
 
+## Drake
+
+### Statistics
+
+* **[Hit]** The Sea
+* **[Miss]** Heights
+
+### Daily Abilities (D2D)
+
+* Mist of War {enemy players}
+* Rain Immunity {owned units}
+* +2 Terrain Stars {owned units on water tiles}
+* +1 Move {owned sea units}
+* (+20/+0) {owned sea units}
+* (-10/+0) {owned air units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* **[Veteran Rank]** (+0/+10) {owned naval units}
+* Disables Enemy Properties (Can't build, supply income, repair, or resupply)
+* Steals income from enemy income properties
+
+### Tsunami (COP) [4*]
+
+* -1 HP Damage {enemy units}
+* -50% remaining fuel drain {enemy units}
+
+### Typhoon (SCOP) [7*]
+
+* Rainy Weather (1 day)
+* +2 Terrain Stars {owned units during rain}
+* -2 HP Damage {enemy units}
+* -50% remaining fuel drain {enemy units}
+
+### Leader Unit - Frigate (from Gunboat)
+
+* [1~3] Ballistic Range
+* 3 Ammo
+* **[ARTY]** (Ground and Sea Damage)
+
+### Synergy
+
+* **[Eagle]** Stormwatch [2*]
+
+***
+
 ## Javier
 
 ### Statistics
