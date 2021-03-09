@@ -387,11 +387,12 @@
 
 ### Leader Unit - Partisan (from Infantry)
 
-Incendiary Rounds
-When this unit dies, it gives 1* morale to you
-Synergy
+* Incendiary Rounds
+* When this unit dies, it gives 1* morale to you
 
-[Sasha] Trust Fund [3*]
+### Synergy
+
+* **[Sasha]** Trust Fund [3*]
 
 ***
 
