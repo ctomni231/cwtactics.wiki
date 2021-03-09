@@ -92,7 +92,7 @@
 **9 Name:** Drakov
 
 #### Description
-
+Employed by Greyfield for his mercilessness.  Holds nothing sacred while plundering and killing.
 
 **10. Name:**  Jugger
 
