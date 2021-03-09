@@ -74,7 +74,7 @@
 
 ***
 
-## 0002 - Andy
+## Andy
 
 ### Statistics
 
@@ -109,6 +109,48 @@
 * **[Max]** Power Wrench [1*]
 * **[Eagle]** Air Lift [2*]
 * **[Hawke]** Shaky Alliance [1*]
+
+***
+
+## Max
+
+### Statistics
+
+* **[Hit]** Weight Training
+* **[Miss]** Studying
+
+### Daily Abilities (D2D)
+
+* (+20/+0) {owned non-soldier direct}
+* -1 range {owned indirect units}
+* (-10/+0) {owned indirect units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* **[Veteran Rank]** (+20/+0) {owned Tank units}
+* **[Veteran Rank]** (+0/-20) vs. indirect {owned units}
+* Disables Enemy Terrain Stars
+
+### Max Force (COP) [3*]
+
+* (+30/+0) {owned non-soldier direct}
+* +1 move {owned non-soldier direct}
+
+### Max Blast (SCOP) [6*]
+
+* (+60/+0) {owned non-soldier direct}
+* +2 move {owned non-soldier direct}
+
+### Leader Unit - Victory Copter (from Battle Copter)
+
+* 5 move [Mid-Air Copter]
+* [FGTR] Defense
+* Can fire at dived subs
+
+### Synergy
+
+* [Andy] Power Wrench [1*]
+* [Grit] Big Country [2*]
 
 ***
 
@@ -312,6 +354,44 @@
 ### Synergy
 
 * **[Grit]** Snow Patrol [1*]
+
+***
+
+## Colin
+
+### Statistics
+
+* **[Hit]** Olaf and Grit
+* **[Miss]** Black Hole
+
+### Daily Abilities (D2D)
+
+* -20% deployment costs {owned units}
+* (-10/-0) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+10/+0) {owned units}
+* +20% income {owned properties}
+
+### Gold Rush (COP) [2*]
+
+* Increases deployment funds by 25%
+* **[Veteran Rank]** Increases deployment funds by 50% instead
+
+### Power of Money (SCOP) [6*]
+
+* Increases deployment funds by 25%
+* **[Veteran Rank]** Increases deployment funds by 50% instead
+* (+1/+0) bonus per 300G stored up
+
+### Leader Unit - Partisan (from Infantry)
+
+Incendiary Rounds
+When this unit dies, it gives 1* morale to you
+Synergy
+
+[Sasha] Trust Fund [3*]
 
 ***
 
