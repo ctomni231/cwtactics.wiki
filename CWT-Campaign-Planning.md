@@ -42,26 +42,7 @@
 * human, cult leader, hood similar to DoR Fanatic 
 * human with reptile eyes just to show not entirely human
 
-**4. Name:** Tabitha
-
-**Rank:** Warlord - Loyal only to the Queen & War-Master they direct critical operations.
-#### Description
-* Noticed for her power, she is extremely cruel and vindictive.
-
-#### Appearance
-* Has more militarist clothes to match her position and more reptile traits.
-
-**6. Name:**  Jugger
-
-**Rank:** Warlord - Loyal only to the Queen & War-Master they direct critical operations.  
-
-#### Description
-* A robot-like CO that was personally created by the Queen to infiltrate rival factions. 
-
-#### Appearance
-* No Changes
-
-**5. Name:** Greyfield 
+**4. Name:** Greyfield 
 
 **Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
 
@@ -71,7 +52,7 @@
 #### Appearance
 * Has augmentations and a cybernetic eye
 
-**6. Name:** Adder
+**5. Name:** Adder
 
 **Rank:** War Chief - Controls a legion of Violet Pulsar Troops. 
 #### Description
@@ -80,7 +61,7 @@
 #### Appearance
 * Has more militarist clothes to match her position.
 
-**7. Name:** Emi
+**6. Name:** Emi
 
 **Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered. 
 
@@ -90,7 +71,7 @@
 #### Appearance
 * Has Octopus eyes or traits just minor traits as special forces need to blend in
 
-**8. Name:** Antik
+**7. Name:** Antik
 
 **Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered. 
 
@@ -100,13 +81,18 @@
 #### Appearance
 * Humanoid ant
 
-**9. Name:** Waylon
+**8. Name:** Waylon
 
 #### Description
 * A member of Violet Pulsar who seeks only to fulfill his own pleasures and desires but does Greyfield's dirty work.
 
 #### Appearance
 * More militaristic clothing
+
+**9 Name:** Drakov
+
+#### Description
+
 
 **10. Name:**  Jugger
 
