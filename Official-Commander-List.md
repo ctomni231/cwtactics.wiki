@@ -396,6 +396,42 @@
 
 ***
 
+## Sasha
+
+### Statistics
+
+* **[Hit]** Truffles
+* **[Miss]** Pork Rinds
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +25% Conversion of Damage to Funds
+* +10% income {owned properties}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Damage drains the morale bar instead {enemy players}
+
+### Market Crash (COP) [2*]
+
+* Morale Bar Drained [(Current Funds / 50000G) * 100] {enemy players}
+* Can't use CO Powers {enemy players}
+
+### War Bonds (SCOP) [6*]
+
+* +50% Conversion of Damage to Funds
+* Damage doesn't affect morale bar {enemy players}
+
+### Leader Unit - Madcap (from Recon)
+
+* Enemy killing this unit causes enemy to lose 100% morale charge
+
+### Synergy
+
+* **[Colin]** Trust Fund [3*]
+
+***
+
 # Green Earth
 
 ***
