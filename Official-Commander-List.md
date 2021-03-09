@@ -450,6 +450,42 @@
 
 ***
 
+## Kanbei
+
+### Statistics
+
+* **[Hit]** Sonja
+* **[Miss]** Computers
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+10/+10) {owned units}
+* +20% deployment costs {owned units}
+* (+20/+20) {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* +100% counterattacks {owned units}
+
+### Morale Boost (COP) [4*]
+
+* (+20/+0) {owned units}
+
+### Samurai Spirit (SCOP) [7*]
+
+* (+20/+20) {owned units}
+
+### Leader Unit - Royal Guard (from Md Tank)
+
+* Steals enemy Defense Stars during combat
+
+### Synergy
+
+* **[Sonja]** Battle Standard [3*]
+* **[Javier]** Code of Honor [1*]
+
+***
+
 ## Sonja
 
 ### Statistics
