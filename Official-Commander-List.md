@@ -1243,6 +1243,47 @@
 
 ***
 
+## Gage
+
+### Statistics
+
+* **[Hit]** Results
+* **[Miss]** Mistakes
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -1 range {enemy indirect units}
+* (+20/+10) {owned sea or indirect units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Hidden in Forests, Ruins and Reefs {owned indirect units}
+* Vision can't be reduced {owned units}
+
+### Long Shot (COP) [4*]
+
+* (+20/+0) {owned sea or indirect units}
+* +1 range {owned indirect units}
+* +1 move {owned sea units}
+
+### Bombardment (SCOP) [8*]
+
+* (+20/+20) {owned sea or indirect units}
+* +2 range {owned indirect units}
+* +2 move {owned sea units}
+* Reanimation {owned indirect units}
+
+### Leader Unit - Aegis Warship (from Destroyer)
+
+* **[ACAR]** (Air damage)
+
+### Synergy
+
+* **[Forsythe]** Stronghold [1*]
+* **[Tasha]** Old Soldiers [1*]
+
+***
+
 ## Tasha
 
 ### Statistics
