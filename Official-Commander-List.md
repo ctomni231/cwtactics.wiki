@@ -1037,6 +1037,48 @@
 
 ***
 
+## Flak
+
+### Statistics
+
+* **[Hit]** Meat
+* **[Miss]** Veggies
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Negative Luck is turned into firepower bonuses
+* (+10/+0) {owned units)
+* +15% positive luck
+* -10% negative luck
+* -10% counterattacks {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* His luck values are inversely applied to enemy units
+
+### Brute Force (COP) [3*]
+
+* (+10/+0) {owned units}
+* +25% positive luck
+* -10% negative luck
+
+### Barbaric Blow (SCOP) [6*]
+
+* (+20/+0) {owned units}
+* +65% positive luck
+* -20% negative luck
+
+### Leader Unit - Spitfire (from Striker)
+
+* **[SEAP]** (Ground and Sea damage)
+* [1~2] ballistic range
+
+### Synergy
+
+* **[Lash]** Bruise Cruise [1*]
+
+***
+
 ## Sturm [*]
 
 ### Statistics
