@@ -477,6 +477,45 @@
 
 ***
 
+## Eagle
+
+### Statistics
+
+* **[Hit]** Lucky Goggles
+* **[Miss]** Swimming
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+10/+10) {owned air units}
+* (+20/+10) {owned air units}
+* -2 Daily Fuel {owned air units}
+* (-20/+0) {owned sea units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Daily Fuel Drain Disabled {owned units}
+
+### Lightning Drive (COP) [3*]
+
+* 1/2 firepower {owned units}
+* Reanimates {owned non-infantry units}
+
+### Lightning Strike (SCOP) [9*]
+
+* (+10/+20) {owned air units}
+* Reanimates {owned non-infantry units}
+
+### Leader Unit - Spirit (from Stealth)
+
+* [1~2] ballistic range
+
+### Synergy
+
+* **[Andy]** Airlift [2*]
+* **[Sami]** Earth and Sky [3*]
+* **[Drake]** Stormwatch [2*]
+***
+
 ## Drake
 
 ### Statistics
