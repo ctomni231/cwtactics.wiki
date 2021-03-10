@@ -1115,6 +1115,50 @@
 
 ***
 
+# Brenner's Wolves
+
+***
+
+## Lin
+
+### Statistics
+
+* **[Hit]** Teasing
+* **[Miss]** Flying
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 5 vision {owned ground units}
+* (+0/+10) {owned ground units}
+* (+5/+0) per vision {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* Piercing vision {owned ground units}
+
+### Scout (COP) [4*]
+
+* +1 vision {owned ground units}
+* (+20/+10) {owned ground units}
+
+### Night Vision (SCOP) [7*]
+
+* +2 vision {owned ground units}
+* (+20/+10) {owned ground units}
+* (+5/+0) per vision {owned units}
+
+### Leader Unit - Heavy Recon (from Recon)
+
+* **[ARTY]** Primary (Ground Damage)
+* 1 Primary Ammo
+* 2x vision range
+
+### Synergy
+
+[Brenner] Heartrate [3*]
+
+***
+
 # NRA (New Rubinelle Army)
 
 ***
