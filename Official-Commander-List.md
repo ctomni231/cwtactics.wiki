@@ -1038,7 +1038,45 @@
 
 ### Synergy
 
-* **[Waylon]** Cowardly Menace [1*]
+* **[Waylon]** Wingmen [1*]
+
+***
+
+## Waylon
+
+### Statistics
+
+* **[Hit]** Living it up
+* **[Miss]** Responsibility
+* Powers work similar to Eagle
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Air units have access to Terrain Stars
+* (+0/+30) {owned air units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Enemy units (-20/-0) vs. owned air and ground units
+
+### Tactical Retreat (COP) [3*]
+
+* (+10/+30) {owned air units}
+* Wait Units Reanimate, but can only move and wait {owned units}
+
+### Bad Company (SCOP) [8*]
+
+* (+20/+60) {owned air units}
+* +2 move {owned units}
+* Wait Units Reanimate, but can't attack or assist {owned units}
+
+### Leader Unit - Albatross (from Bomber)
+
+* First-strike counterattacks
+
+### Synergy
+
+* [Greyfield] Wingmen [1*]
 
 ***
 
