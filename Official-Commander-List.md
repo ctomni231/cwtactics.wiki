@@ -357,6 +357,47 @@
 
 ***
 
+## Grit
+
+### Statistics
+
+* **[Hit]** Cats
+* **[Miss]** Rats
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +1 inner range (minimum 1) {owned indirect units}
+* +1 range {owned indirect units}
+* (+20/+0) {owned indirect units}
+* (-20/+0) {owned non-soldier direct units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +20% positive luck {owned indirect units}
+
+### Snipe Attack (COP) [3*]
+
+* +1 range {owned indirect units}
+* (+30/+0) {owned indirect units}
+
+### Super Snipe (SCOP) [6*]
+
+* +2 range {owned indirect units}
+* (+30/+0) {owned indirect units}
+
+### Leader Unit - Siege Cannon (from Artillery)
+
+* 4 move [tread]
+* 3 ammo
+* [3~7] indirect range
+
+### Synergy
+
+* **[Max]** Big Country [2*]
+* **[Olaf]** Snow Patrol [1*]
+
+***
+
 ## Colin
 
 ### Statistics
@@ -521,12 +562,13 @@
 
 ***
 
-## Jess
+## Jess [*]
 
 ### Statistics
 
 * **[Hit]** Dandelions
 * **[Miss]** Unfit Commanders
+* Needs a new leader unit cause of Grit
 
 ### Daily Abilities (D2D)
 
