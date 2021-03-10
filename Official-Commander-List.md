@@ -891,6 +891,44 @@
 
 ***
 
+## Jugger
+
+### Statistics
+
+* **[Hit]** Energy
+* **[Miss]** Static Electricity
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** All negative luck becomes positive luck
+* +20% positive luck
+* -15% negative luck
+
+### Commander Zone (COZ) [0~1 Range]
+
+* Luck is also applied to defense
+
+### Overclock (COP) [3*]
+
+* +25% positive luck
+* -10% negative luck
+
+### System Crash (SCOP) [7*]
+
+* +65% positive luck
+* -30% negative luck
+
+### Leader Unit - Autotank (from Tank)
+
+* First-strike counterattacks
+
+### Synergy
+
+* **[Koal]** Power Surge [2*]
+* **[Kindle]** Fireworks [1*]
+
+***
+
 ## Von Bolt
 
 ### Statistics
