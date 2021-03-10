@@ -50,7 +50,7 @@
 * Ambitious and power hungry sold out his world to so he can rule multiple worlds as promised.
 
 #### Appearance
-* Has augmentations and a cybernetic eye
+* Has augmentations and a cybernetic eye due to an assassin.
 
 **5. Name:** Adder
 
@@ -219,7 +219,13 @@ They want to destabilize the world to pave the way for their so called gods.
 ### Description
 * Professional former assassin that now a very skilled CO and loyal to Hawke. 
 
-**4. Name:** Julia (Intel Mistress)
+**4. Name: **Tasha
+
+#### Description
+* A BH CO who burns with the desire to avenge her late brother and world.
+
+
+**5. Name:** Julia (Intel Mistress)
 
 #### Description
 * She is the main spy for Black Hole. She is cunning and devious. 
@@ -229,25 +235,12 @@ They want to destabilize the world to pave the way for their so called gods.
 #### Description
 **CO of BH Army. He is a man of few words, but a consummate professional.
 
-**6. Name: **Tasha
-
-#### Description
-* A BH CO who burns with the desire to avenge her late brother and world.
 
 **7. Name:** Flak
 
 #### Description
 * The strongman of the Black Hole Army.
 
-**8. Name:** Will
-
-#### Description
-**Serves Hawke to honor the sacrifices of Brenner and Lin for him to survive. 
-
-**9. Name:** Isabella
-
-#### Description
-* Rescued by Will then by Hawke. She has vast knowledge. 
 
 **10. Name: Davis
 
@@ -406,7 +399,7 @@ Orange Star Resistance on the run encounters a fight with Ember and a new unfami
 
 Orange Star arrive at this important base. This time they face Wagner. They free Max but learn this facility was used to brainwash unwilling people to their cause. So they destroy it. Meanwhile Wagner reports his failure and Kindle berates him. She then calls Intel Mistress for an important task to test out a benefactor's weapon on them. Afterward Intel Mistress reports to Hawke. Hawke suggested her to continue to climb to find out the benefactors. He also mentions that when he was off-world he discovered information Sturm kept hidden about another galactic faction and mention of a planet he had plans to conqueror after Wars World. That he rescued some people from this planet and that faction. 
 
-In a valley Orange Star comes to face with the Talon Gun deployed by the Intel Mistress.  Hachi finally gets word of location of island to north where BH's factory originally was. After the weapons destruction she reports back to Kindle who promotes her above Wagner and Ember. Intel Mistress then contacts Hawke and tells him about the strange weapon. Then newcomer speaks up called Isabella mentions that the weapon is from their fallen world. 
+In a valley Orange Star comes to face with the Talon Gun deployed by the Intel Mistress.  Hachi finally gets word of location of island to north where BH's factory originally was. After the weapons destruction she reports back to Kindle who promotes her above Wagner and Ember. Intel Mistress then contacts Hawke and tells him about the strange weapon. Then newcomer speaks up called ??? mentions that the weapon is from their fallen world. 
 
 Hachi says from his contact they have to cross this cove. 
 
