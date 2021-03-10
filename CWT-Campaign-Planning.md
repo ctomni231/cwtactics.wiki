@@ -153,7 +153,7 @@ Employed by Greyfield for his mercilessness.  Holds nothing sacred while plunder
 #### Description
 * CO of Scarlet Brotherhood who is always planning his next destructive act.
 
-**5. Name:**Jugger
+**5. Name:** Jugger
 
 #### Description
 * A robot-like CO with the Scarlet Brotherhood. No one knows his true identity. 
@@ -164,7 +164,7 @@ Employed by Greyfield for his mercilessness.  Holds nothing sacred while plunder
 * She is loyal and lucky and sub-servant to Scarlet Brotherhood. She is nicknamed the “Lucky Girl”.
 
 #### Appearance
-*Cloths similar to Super Famicom Wars Caroline but with cultist twist.
+* Cloths similar to Super Famicom Wars Caroline but with cultist twist.
 
 
 **7. Name:** Intel Mistress (Julia)
@@ -219,16 +219,17 @@ They want to destabilize the world to pave the way for their so called gods.
 ### Description
 * Professional former assassin that now a very skilled CO and loyal to Hawke. 
 
-**4. Name: **Tasha
+**4. Name: ** Tasha
 
 #### Description
 * A BH CO who burns with the desire to avenge her late brother and world.
-
 
 **5. Name:** Julia (Intel Mistress)
 
 #### Description
 * She is the main spy for Black Hole. She is cunning and devious. 
+
+-----
 
 **5. Name:** Gage
 
@@ -236,7 +237,7 @@ They want to destabilize the world to pave the way for their so called gods.
 **CO of BH Army. He is a man of few words, but a consummate professional.
 
 
-**7. Name:** Flak
+**6. Name:** Flak
 
 #### Description
 * The strongman of the Black Hole Army.
