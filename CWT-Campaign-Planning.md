@@ -94,12 +94,12 @@
 #### Description
 Employed by Greyfield for his mercilessness.  Holds nothing sacred while plundering and killing.
 
-**10. Name:**  Jugger
+**10. Name:**  ??
 
 **Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered.  
 
 #### Description
-* A robot-like CO that was used to infiltrate worlds. 
+
 
 #### Appearance
 * No Changes
@@ -143,7 +143,7 @@ Employed by Greyfield for his mercilessness.  Holds nothing sacred while plunder
 #### Description
 *CO-leads Scarlet Brotherhood who is a self-absorbed CO who believes his skills are matchless.
 
-**3. Name:** Kindle**
+**3. Name:** Kindle
 
 #### Description
 * Jugger and Koal’s commanding officer. Has a blunt, queen-like personality.
@@ -158,7 +158,7 @@ Employed by Greyfield for his mercilessness.  Holds nothing sacred while plunder
 #### Description
 * A robot-like CO with the Scarlet Brotherhood. No one knows his true identity. 
 
-**6. Name:**Caroline (Nell)
+**6. Name:** Caroline (Nell)
 
 #### Description
 * She is loyal and lucky and sub-servant to Scarlet Brotherhood. She is nicknamed the “Lucky Girl”.
