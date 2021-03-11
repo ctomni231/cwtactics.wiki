@@ -234,7 +234,7 @@
 
 ***
 
-## Rachel [*]
+## Rachel
 
 ### Statistics
 
@@ -252,7 +252,7 @@
 * Enemy Targeted Powers and Abilities can't strike inside her zone
 * -20 Negative Luck {enemy units}
 
-### Lucky Strike (COP) [3*] ​​​​​​​
+### Lucky Strikes (COP) [3*] ​​​​​​​
 
 * +20 Positive Luck {owned units}
 * 1 [0~2] range 2 HP damage missile (highest combined HP)
@@ -264,7 +264,7 @@
 * 1 [0~2] range 3 HP damage missile (highest unit value)
 * 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
 
-### Leader Unit - Mortar Tank (from Flame Tank)
+### Leader Unit - Missile Tank (from Flame Tank)
 
 * Mortar Strike does [0~2] 3 HP damage {all units}
 * Mortar Strike loses flame abilities
@@ -319,7 +319,7 @@
 
 ***
 
-## Olaf [*]
+## Olaf
 
 ### Statistics
 
@@ -335,10 +335,10 @@
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* +1 CO Zone Range in snowy weather (affects owned CO Unit and Leader Units)
+* +1 CO Zone Range in snowy weather {affects owned CO Unit and Leader Units}
 * (+10/+10) snowy weather {owned units}
 
-### Blizzard (COP) [3*]
+### Blizzard (COP) [2*]
 
 * Snow Weather (1 day)
 
@@ -601,13 +601,12 @@
 
 ***
 
-## Jess [*]
+## Jess
 
 ### Statistics
 
 * **[Hit]** Dandelions
 * **[Miss]** Unfit Commanders
-* Needs a new leader unit cause of Grit
 
 ### Daily Abilities (D2D)
 
@@ -632,9 +631,9 @@
 * (+40%/+0%) {owned vehicle units}
 * Full Resupply {owned units}
 
-### Leader Unit - Howitzer (from Artillery)
+### Leader Unit - Hawkeye (from Missiles)
 
-* [1~3] range
+* [1~6] range
 * Unit can counterattack
 
 ### Synergy
@@ -774,7 +773,7 @@
 
 ***
 
-## Grimm [*]
+## Grimm
 
 ### Statistics
 
@@ -1004,7 +1003,7 @@
 
 ***
 
-## Adder [*]
+## Adder
 
 ### Statistics
 
@@ -1028,23 +1027,22 @@
 * +2 move {owned units}
 * First-strike counterattacks {owned units}
 
-### Leader Unit - Viper Tank (from Md. Tank)
+### Leader Unit - Marauder (from Tank)
 
-* Hidden in Forests {this unit}
+* When this unit dies, it creates a 1 [0~2] range enemy crippling EMP bolt on itself
+* Incendiary Damage
 
 ### Synergy
 
 * **[Koal]** Creepy Crawly [1*]
-
 ***
 
-## Lash [*]
+## Lash
 
 ### Statistics
 
 * **[Hit]** Getting her way
 * **[Miss]** Not getting it
-* Old - 1st Unit Moved Each Turn Teleports instead
 
 ### Daily Abilities (D2D) ​​​​​​​
 
@@ -1053,12 +1051,12 @@
 
 ### Commander Zone (COZ) [0~3 Range] ​​​​​​​
 
-* +2 Terrain Stars {owned units}
+* Terrain Stars can't be reduced {owned units}
 
 ### Terrain Tactics (COP) [4*] ​​​​​​​
 
 * Perfect Move {owned units}
-* Terrain Stars can't be reduced {owned units}
+* +2 Terrain Stars {owned units}
 
 ### Prime Tactics (SCOP) [7*] ​​​​​​​
 
@@ -1119,7 +1117,7 @@
 
 ***
 
-## Sturm [*]
+## Sturm
 
 ### Statistics
 
@@ -1505,7 +1503,7 @@
 
 ***
 
-## Isabella [*]
+## Isabella
 
 ### Statistics
 
@@ -1515,13 +1513,11 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** (+20/+20) {owned units}
-* **[Veteran Rank]** +50% counterattacks {owned units}
 * Loss of HP doesn't affect her capture rate {owned units}
-* -50% counterattacks {owned units}
+* -1 Terrain Star (minimum 0*) {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* +50% counterattacks {owned units}
 * Disables Enemy Daily Abilities
 * Disables Enemy Commander Zones
 
@@ -1551,7 +1547,7 @@
 
 ***
 
-## Tabitha [*]
+## Tabitha
 
 ### Statistics
 
@@ -1561,12 +1557,12 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Targeted Powers and Abilities are Incendiary
+* **[Veteran Rank]** +2 HP Added Damage Targeted Powers and Abilities
 * Immune to Fire
-
 ### Commander Zone (COZ) [0~0 Range]
 
-* CO Rank firepower and defense is 3x stronger {owned units}
-
+* (+40/+40) {owned units}
+* CO Rank firepower and defense is 2x stronger {owned units}
 ### Firestorm (COP) [5*]
 
 * 1 [0~2] range 3 HP damage missile (highest combined HP, gunboat mult 0.5x)
@@ -1637,7 +1633,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+20/+20) {owned units}​​​​​​​
+* **[Veteran Rank]** (+10/+10) {owned units}​​​​​​​
 * (+20/+20) {owned units}
 * +1 HP Repair Heal {owned units}
 
