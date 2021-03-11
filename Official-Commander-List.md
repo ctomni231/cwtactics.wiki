@@ -1159,6 +1159,53 @@
 
 ***
 
+## Brenner
+
+### Statistics
+
+* **[Hit]** Life
+* **[Miss]** Dishonor
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Units offense matches their defense
+* (+0/+20) {owned units}
+* First-strike counterattacks {owned non-foot soldier units}
+* Allowed to repair and resupply at owned temp property {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Free Repairs {owned units}
+* Resupplies {owned loaded units}
+* First-strike counterattacks {owned tank units}
+* 50% capture {owned non-foot soldier units}
+
+### First Aid (COP) [3*]
+
+* (+0/+20) {owned units}
+* 1 HP Heal {owned units}
+* +1 move {owned loaded units}
+* Temp properties build 2x as fast
+
+### Lifeline (SCOP) [7*]
+
+* (+0/+40) {owned units}
+* 3 HP Heal {owned units}
+* +2 move {owned loaded units}
+* **[Cheat Death]** Units greater than .1HP remain at .1HP, ignoring destruction 
+
+### Leader Unit - IFV (from Recon)
+
+* [APC] Defenses
+* Can Load one foot-infantry unit
+
+### Synergy
+
+* [Lin] Heartbreak [1*]
+* [Will] Reinforce [1*]
+
+***
+
 ## Lin
 
 ### Statistics
