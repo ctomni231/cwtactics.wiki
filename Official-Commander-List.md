@@ -891,6 +891,46 @@
 
 ***
 
+## Koal
+
+### Statistics
+
+* **[Hit]** Proverbs, Ramen
+* **[Miss]** Fondue
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Morale Bar charges during powers
+* (+20/+0) {owned units on roads}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* First-strike counterattacks {owned units on roads}
+* (+20/+0) {enemy units with no defense stars}
+
+### Forced March (COP) [3*]
+
+* +1 move {owned units}
+* (+20/+0) {owned units on roads}
+
+### Trail of Woe (SCOP) [5*]
+
+* +2 move {owned units}
+* (+40/+0) {owned units on roads}
+
+### Leader Unit - Hot Tank (from Recon)
+
+* **[AAIR]** (Non-soldier ground damage)
+* This unit may move after attacking if it hasn't moved already this turn
+
+### Synergy
+
+* **[Jugger]** Power Surge [2*]
+* **[Kindle]** Flash Point [1*]
+* **[Adder]** Creepy Crawly [1*]
+
+***
+
 ## Jugger
 
 ### Statistics
