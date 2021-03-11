@@ -1246,6 +1246,49 @@
 
 ***
 
+## Will
+
+### Statistics
+
+* **[Hit]** Hope
+* **[Miss]** Giving Up
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+0/+1) per owned unit {owned units}
+* Sandstorm Immunity
+* (+20/+0) {owned direct ground units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+5/+0) per owned unit in CO zone {owned units)
+
+### Dust Devil (COP) [3*]
+
+* Sandstorm Weather (1 day)
+* (+20/+0) {owned direct ground units}
+* +1 terrain movement (enemy ground units)
+
+### Haboob (SCOP) [7*]
+
+* Sandstorm Weather (1 day)
+* (+40/+0) {owned direct ground units}
+* +2 move {owned direct ground units}
+* Crippled Ailment (enemy non-property ground units) 
+
+### Leader Unit - Mercenary (from Mech)
+
+* **[DUST]** (Low-Air and Mid-Air Damage)
+* **[Repair Command]** 1 HP Repair Heal {owned units}
+
+### Synergy
+
+* **[Brenner]** Reinforce [1*]
+* **[Isabella]** Rally Cry [2*]
+* **[Tasha]** New Era [2*]
+
+***
+
 # NRA (New Rubinelle Army)
 
 ***
