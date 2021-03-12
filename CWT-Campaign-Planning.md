@@ -81,7 +81,18 @@
 #### Appearance
 * Humanoid ant
 
-**8. Name:** Waylon
+**8. Name:** Velia
+
+**Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered.
+
+#### Description
+* A master of disguise and stealth she serves Greyfield well.
+#### Appearance
+* chameleon like traits. 
+
+**9. Name:** Waylon
+
+**Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered.
 
 #### Description
 * A member of Violet Pulsar who seeks only to fulfill his own pleasures and desires but does Greyfield's dirty work.
@@ -89,20 +100,12 @@
 #### Appearance
 * More militaristic clothing
 
-**9 Name:** Drakov
+**10. Name:** Drakov
+
+**Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered.
 
 #### Description
 Employed by Greyfield for his mercilessness.  Holds nothing sacred while plundering and killing.
-
-**10. Name:**  ??
-
-**Rank:** Enforcer - Low Ranked Commander in Violet Pulsar that enforces upon unruly people they conquered.  
-
-#### Description
-
-
-#### Appearance
-* No Changes
 
 ### Army
 
