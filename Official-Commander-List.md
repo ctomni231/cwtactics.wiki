@@ -900,7 +900,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Morale Bar charges during powers
+* **[Veteran Rank]** Defense matches offense {owned units on roads}
 * (+20/+0) {owned units on roads}
 
 ### Commander Zone (COZ) [0~3 Range]
@@ -921,7 +921,7 @@
 ### Leader Unit - Hot Tank (from Recon)
 
 * **[AAIR]** (Non-soldier ground damage)
-* This unit may move after attacking if it hasn't moved already this turn
+* Attacking doesn't cause this unit to wait
 
 ### Synergy
 
