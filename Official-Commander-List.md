@@ -1291,6 +1291,50 @@
 
 ***
 
+## Isabella
+
+### Statistics
+
+* **[Hit]** Knowledge
+* **[Miss]** Stupidity
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+20/+20) {owned units}
+* Loss of HP doesn't affect her capture rate {owned units}
+* -1 Terrain Star (minimum 0*) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Disables Enemy Daily Abilities
+* Disables Enemy Commander Zones
+
+### Deep Strike (COP) [4*]
+
+* +1 move {owned units}
+* +1 indirect range {owned units}
+* Reduces Terrain Stars by half {enemy units}
+
+### Overlord (SCOP) [7*]
+
+* +2 direct move {owned units}
+* +2 indirect range {owned units}
+* Disables Terrain Stars {enemy units}
+* Can't use CO Powers {enemy players}
+
+### Leader Unit - Sniper (from Infantry)
+
+* [1~2] indirect range
+* 2 Infantry Movement
+* [AAIR] (Ground and Low-Air Damage)
+* First-strike counterattacks
+
+### Synergy
+
+* **[Will]** Morning Bloom [2*]
+
+***
+
 # NRA (New Rubinelle Army)
 
 ***
@@ -1485,13 +1529,11 @@
 
 * +1 move {owned air units}
 * -50% counterattack {enemy units}
-* 5% negative luck
 
 ### Sonic Boom (SCOP) [5*]
 
 * +2 move {owned air units}
 * Enemy can't counterattack {enemy units}
-* 10% negative luck
 
 ### Leader Unit - Thunderbolt (from Interceptor)
 
@@ -1509,49 +1551,7 @@
 
 ***
 
-## Isabella
 
-### Statistics
-
-* **[Hit]** Knowledge
-* **[Miss]** Stupidity
-
-### Daily Abilities (D2D)
-
-* **[Veteran Rank]** (+20/+20) {owned units}
-* Loss of HP doesn't affect her capture rate {owned units}
-* -1 Terrain Star (minimum 0*) {owned units}
-
-### Commander Zone (COZ) [0~2 Range]
-
-* Disables Enemy Daily Abilities
-* Disables Enemy Commander Zones
-
-### Deep Strike (COP) [4*]
-
-* +1 move {owned units}
-* +1 indirect range {owned units}
-* Reduces Terrain Stars by half {enemy units}
-
-### Overlord (SCOP) [7*]
-
-* +2 direct move {owned units}
-* +2 indirect range {owned units}
-* Disables Terrain Stars {enemy units}
-* Can't use CO Powers {enemy players}
-
-### Leader Unit - Sniper (from Infantry)
-
-* [1~2] indirect range
-* 2 Infantry Movement
-* [AAIR] (Ground and Low-Air Damage)
-* First-strike counterattacks
-
-### Synergy
-
-* **[Will]** Morning Bloom [2*]
-
-***
 
 ## Tabitha
 
