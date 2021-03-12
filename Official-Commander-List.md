@@ -409,6 +409,7 @@
 
 ### Daily Abilities (D2D)
 
+* **[Veteran Rank]** During powers, deployment funds are increased 50%
 * -20% deployment costs {owned units}
 * (-10/-0) {owned units}
 
@@ -420,12 +421,10 @@
 ### Gold Rush (COP) [2*]
 
 * Increases deployment funds by 25%
-* **[Veteran Rank]** Increases deployment funds by 50% instead
 
 ### Power of Money (SCOP) [6*]
 
 * Increases deployment funds by 25%
-* **[Veteran Rank]** Increases deployment funds by 50% instead
 * (+1/+0) bonus per 300G stored up
 
 ### Leader Unit - Partisan (from Infantry)
@@ -448,7 +447,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +25% Conversion of Damage to Funds
+* **[Veteran Rank]** +25% Damage is taken from enemies deployment funds
 * +10% income {owned properties}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -465,9 +464,9 @@
 * +50% Conversion of Damage to Funds
 * Damage doesn't affect morale bar {enemy players}
 
-### Leader Unit - Madcap (from Recon)
+### Leader Unit - Snapper (from Anti-Tank)
 
-* Enemy killing this unit causes enemy to lose 100% morale charge
+* (+10/+0) per filled star in her morale bar
 
 ### Synergy
 
