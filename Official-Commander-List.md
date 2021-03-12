@@ -1596,8 +1596,9 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** ​​​​​​​Activates FOW during powers
+* **[Veteran Rank]** ​​​​​​​Activates FOW during enemies powers
 * Immune to Weather
+* (+10/+10) {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -1605,11 +1606,11 @@
 
 ### Stormfront (COP) [3*]
 
-* Random Weather for 2 days
+* Random Weather for 3 days
 
 ### Enigma (SCOP) [8*]
 
-* Random Weather for 2 days
+* Random Weather for 3 days
 * Killing enemy units spawns Remote Mine in its place
 
 ### Special Unit - Remote Mine
