@@ -579,7 +579,7 @@
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Enemy Units can't use Assist
+* Assist can't target in zone {owned units}
 
 ### Iron Shield (COP) [3*]
 
