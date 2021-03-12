@@ -264,10 +264,12 @@
 * 1 [0~2] range 3 HP damage missile (highest unit value)
 * 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
 
-### Leader Unit - Missile Tank (from Flame Tank)
+### Leader Unit - Mobile Silo (from Flame Tank)
 
-* Mortar Strike does [0~2] 3 HP damage {all units}
-* Mortar Strike loses flame abilities
+* 1 ammo
+* [RECN] Secondary
+* Mobile Silo Strike does [0~2] 3 HP damage {all units}
+* Mobile Silo loses flame abilities
 
 ### Synergy
 
