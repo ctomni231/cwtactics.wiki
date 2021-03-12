@@ -170,7 +170,8 @@
 
 ### Commander Zone (COZ) [0~1 Range]
 
-* [Veteran Rank] Double Terrain Stars on properties {owned soldier units}
+* [Veteran Rank] +50% capture rate {owned soldier units}
+* Double Terrain Stars on properties {owned soldier units}
 * Capture Points don't reset {non-allied buildings}
 
 ### Double Time (COP) [3*]
