@@ -121,7 +121,7 @@ Employed by Greyfield for his mercilessness.  Holds nothing sacred while plunder
 ### History
 
 * originally from Wars world but cataclysm  long go made them flee planet.
-* they formed borg-like cast system forcing other races to join them under their queen
+* they formed hive-like cast system forcing other races to join them under their queen
 * they sent infiltrator long before aw1 hence how Sturm was able to obtain DNA
 * they watched BH and influenced them had infiltrator in their too till Von Bolt took over.
 * they plan to use BH's fragments to sow chaos after Omega Land. 
@@ -130,9 +130,9 @@ Employed by Greyfield for his mercilessness.  Holds nothing sacred while plunder
 
 ### Goals
 
-* they want to take back Wars World reclaim the world that they feel is rightfuly theirs to make their new main homeworld
-* They want to erdicate or force into submission Wars world natives threw use of scarlet brotherhood
-* They are willing to wipe clean the world but have ways so that their infiltraters can survive.
+* they want to take back Wars World reclaim the world that they feel is rightful theirs to make their new main home world
+* They want to eradicate or force into submission Wars world natives threw use of scarlet brotherhood
+* They are willing to wipe clean the world but have ways so that their infiltrators can survive.
 
 ## Scarlet Brotherhood
 ### Commanding Officers
@@ -144,7 +144,7 @@ Employed by Greyfield for his mercilessness.  Holds nothing sacred while plunder
 **2. Name:** Adder
 
 #### Description
-*CO-leads Scarlet Brotherhood who is a self-absorbed CO who believes his skills are matchless.
+* CO-leads Scarlet Brotherhood who is a self-absorbed CO who believes his skills are matchless.
 
 **3. Name:** Kindle
 
@@ -210,7 +210,12 @@ They want to destabilize the world to pave the way for their so called gods.
 **1. Name:** Hawke
 
 #### Description
-* The new commander-in-chief of the Black Hole Forces who will stop at nothing to achieve his goals.
+* The new commander-in-chief of the Black Hole Forces after Omega Land who will stop at nothing to achieve his goals.
+-----------
+
+
+
+
 
 **2. Name:** Forsythe
 
