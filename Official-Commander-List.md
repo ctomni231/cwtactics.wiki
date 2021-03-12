@@ -1038,6 +1038,7 @@
 ### Synergy
 
 * **[Koal]** Creepy Crawly [1*]
+
 ***
 
 ## Lash
@@ -1135,7 +1136,7 @@
 
 ### Commander Zone (COZ) [0~0 Range]
 
-* CO Zone doesn't grow
+* CO Zone is 0 range
 
 ### None (COP) [0*]
 
