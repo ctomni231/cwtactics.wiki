@@ -842,7 +842,7 @@
 
 * [T-Copter] Defense
 * [Mid-Air] 4 move 
-* [2~5] indirect range
+* [2~4] indirect range
 
 ### Synergy
 
@@ -860,11 +860,12 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** -1 Terrain Star {enemy properties}
+* **[Veteran Rank]** Terrain Stars Disabled {enemy cities}
 * (+40/+0) on properties {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
+* Non-HQ Enemy Properties are 10 capture points 
 * Captures Disabled {enemy units}
 
 ### Urban Blight (COP) [3*]
