@@ -1157,7 +1157,7 @@
 
 ***
 
-# Brenner's Wolves
+# 12th Battalion
 
 ***
 
@@ -1170,7 +1170,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Units offense matches their defense
+* **[Veteran Rank]** Units offense matches their defense {owned units}
 * (+0/+20) {owned units}
 * First-strike counterattacks {owned non-foot soldier units}
 * Allowed to repair and resupply at owned temp property {owned units}
@@ -1187,7 +1187,7 @@
 * (+0/+20) {owned units}
 * 1 HP Heal {owned units}
 * +1 move {owned loaded units}
-* Temp properties build 2x as fast
+* Immune to non-combat damage {owned units} 
 
 ### Lifeline (SCOP) [7*]
 
