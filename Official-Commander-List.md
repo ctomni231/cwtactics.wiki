@@ -589,7 +589,7 @@
 ### Royal Charge (SCOP) [6*]
 
 * (+0%/+60%) vs. indirect attacks {owned units}
-* (+0%/+5%) per movement used {owned units}
+* (+5%/+0%) per movement used {owned units}
 
 ### Leader Unit - Chaperon (from Anti-Air)
 
@@ -1550,8 +1550,6 @@
 # IDS 
 
 ***
-
-
 
 ## Tabitha
 
