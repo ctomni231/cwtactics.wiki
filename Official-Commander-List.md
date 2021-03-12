@@ -941,6 +941,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** All negative luck becomes positive luck
+* **[Veteran Rank]** HP Hidden {owned units}
 * +20% positive luck
 * -15% negative luck
 
@@ -961,6 +962,7 @@
 ### Leader Unit - Autotank (from Tank)
 
 * First-strike counterattacks
+* +1 HP Heal on itself each day
 
 ### Synergy
 
