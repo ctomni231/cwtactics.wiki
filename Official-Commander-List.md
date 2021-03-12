@@ -1257,26 +1257,27 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+0/+1) per owned unit {owned units}
+* **[Veteran Rank]** (+1/+1) per owned unit {owned units)
 * Sandstorm Immunity
 * (+20/+0) {owned direct ground units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* (+5/+0) per owned unit in CO zone {owned units)
+* Enemy CO Powers can't charge
 
-### Dust Devil (COP) [3*]
+### Rally Cry (COP) [3*]
 
-* Sandstorm Weather (1 day)
-* (+20/+0) {owned direct ground units}
+* Sandstorm Weather (1 day)
+* (+20/+0) {owned non-wait units}
 * +1 terrain movement (enemy ground units)
+* Enemy CO Unit is crippled
 
 ### Haboob (SCOP) [7*]
 
-* Sandstorm Weather (1 day)
-* (+40/+0) {owned direct ground units}
+* Sandstorm Weather (1 day)
 * +2 move {owned direct ground units}
-* Crippled Ailment (enemy non-property ground units) 
+* (+40/+0) {owned non-wait units}
+* Crippled Ailment (enemy non-property ground units) 
 
 ### Leader Unit - Mercenary (from Mech)
 
