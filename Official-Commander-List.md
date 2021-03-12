@@ -1304,8 +1304,9 @@
 
 ### Daily Abilities (D2D) ​​​​​​​
 
-* **[Veteran Rank]** (+20%/+20%) {owned units that cost more than 10000G}
-* (+20%/+0%) {owned units that cost more than 10000G}
+* **[Veteran Rank]** (+2%/+0%) for each unit killed (resets end of turn) {owned units}
+*  (+0%/+20%) {owned units that cost more than 10000G}
+* 1/2 primary ammo (rounded up) {owned units}
 
 ### Commander Zone (COZ) [0~3 Range] ​​​​​​​
 
@@ -1314,13 +1315,13 @@
 
 ### Supply Chain (COP) [2*] ​​​​​​​
 
-* (+0%/+20%) {owned transport, sea and air units}
+* (+10%/+20%) {owned transport, sea and air units}
 * +1 move {owned transport units}
 * Enemy units ammo reduced to 1
 
 ### High Command (SCOP) [6*] ​​​​​​​
 
-* (+10%/+40%) {owned sea and air units}
+* (+20%/+40%) {owned sea and air units}
 * +2 move {owned transport units}
 * Transport units are immune this turn
 * Killing an enemy unit reduces all enemies primary ammo by 1
@@ -1348,7 +1349,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Air units have access to Terrain Stars
-* (+0/+30) {owned air units}
+* (+0/+20) {owned air units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
