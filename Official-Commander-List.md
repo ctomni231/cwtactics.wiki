@@ -1236,7 +1236,7 @@
 * (+20/+10) {owned ground units}
 * (+5/+0) per vision {owned units}
 
-### Leader Unit - Heavy Recon (from Recon)
+### Leader Unit - Buggy (from Recon)
 
 * **[ARTY]** Primary (Ground Damage)
 * 1 Primary Ammo
@@ -1244,7 +1244,7 @@
 
 ### Synergy
 
-[Brenner] Heartrate [3*]
+[Brenner] Heartbreak [3*]
 
 ***
 
