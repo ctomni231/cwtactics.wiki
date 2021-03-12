@@ -83,7 +83,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Repair Heal Rate +1
+* **[Veteran Rank]** +1 Repair Heal Rate {owned units}
 * Free Repairs {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -170,9 +170,8 @@
 
 ### Commander Zone (COZ) [0~1 Range]
 
-* [Veteran Rank] +50% capture rate {soldier units}
+* [Veteran Rank] Double Terrain Stars on properties {owned soldier units}
 * Capture Points don't reset {non-allied buildings}
-* (+0/+10) {soldier units}
 
 ### Double Time (COP) [3*]
 
