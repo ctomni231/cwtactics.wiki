@@ -741,25 +741,24 @@
 * (+40/+0) {owned soldier units}
 * +1 move {owned transport units}
 * (-10/-0) {owned sea units}
-
 ### Commander Zone (COZ) [0~3 Range]
 
-* Destroyed transport units drop cargo if on legal tile
-* Non-Commander enemy units lose rank
+* Destroyed loaded units drop cargo if on legal tile (1 unit only)
+* Non-Commander enemy units lose all ranks
 
 ### Copter Command (COP) [2*]
 
-* Spawns ready to move 9HP Infantry on owned cities within the CO Zone 
+* Spawns ready to move 9HP Infantry on all owned bases 
 * **[Veteran Rank]** Spawns ready to move 9HP Infantry on all owned cities as well
 * (+30/+0) {owned copter units}
 * Joined units give 2x funds back
 
 ### Airborne Assault (SCOP) [5*]
 
-* Spawns ready to move 9HP Mech on owned cities within the CO Zone
+* Spawns ready to move 9HP Mechs on all owned bases
 * **[Veteran Rank]** Spawns ready to move 9HP Mechs on all owned cities as well
 * (+30/+0) {owned copter units}
-* All Loaded Transport Units recieve the Launch Command
+* All Loaded Transport Units receive the Launch Command
 
 ### Leader Unit - Chinook (from T-Copter)
 
