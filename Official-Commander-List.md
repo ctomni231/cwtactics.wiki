@@ -1390,6 +1390,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Killing an enemy maxes out rank {owned units}
+* Morale Bar Charges during powers
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -1410,7 +1411,7 @@
 
 ### Leader Unit - Juggernaut (from Mech)
 
-* Killing this unit causes enemy to lose 50% morale charge
+* Killing this unit causes enemy to lose all morale
 * Minigun - [AAIR] (Ground, Low-Air, and Mid-Air Damage)
 * Loss of HP doesn't affect firepower
 
