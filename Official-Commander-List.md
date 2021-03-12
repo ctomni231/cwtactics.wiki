@@ -21,7 +21,6 @@
 * **Hidden:** Enemy must be adjacent to see or attack this unit
 * **Immunity:** Causes that weather type to have +7% more chance to happen in random weather
 * **Penalty:** Stacks these weather effects onto the D2D
-* **Mercenary:** Can’t do commands “Wait” or “Join”, and will disappear at end of turn if an action isn’t performed while it’s actively awaiting commands. Loses this status after doing an action.
 
 ## Weather Effects
 
@@ -741,6 +740,7 @@
 * (+40/+0) {owned soldier units}
 * +1 move {owned transport units}
 * (-10/-0) {owned sea units}
+
 ### Commander Zone (COZ) [0~3 Range]
 
 * Destroyed loaded units drop cargo if on legal tile (1 unit only)
@@ -748,15 +748,15 @@
 
 ### Copter Command (COP) [2*]
 
+* **[Veteran Rank]** Spawns ready to move 9HP Infantry on all owned cities
 * Spawns ready to move 9HP Infantry on all owned bases 
-* **[Veteran Rank]** Spawns ready to move 9HP Infantry on all owned cities as well
 * (+30/+0) {owned copter units}
 * Joined units give 2x funds back
 
 ### Airborne Assault (SCOP) [5*]
 
+* **[Veteran Rank]** Spawns ready to move 9HP Mechs on all owned cities
 * Spawns ready to move 9HP Mechs on all owned bases
-* **[Veteran Rank]** Spawns ready to move 9HP Mechs on all owned cities as well
 * (+30/+0) {owned copter units}
 * All Loaded Transport Units receive the Launch Command
 
