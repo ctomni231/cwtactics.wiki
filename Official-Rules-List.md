@@ -14,6 +14,7 @@
 * **COZ:** Default Range [0~2]
 * **COP:** Default Boost (+10/+10) [+1 CO Zone when reached (CO Unit only)]
 * **SCOP:** Default Boost (+10/+10) [+2 CO Zone when reached (CO Unit only)]
+* **Veteran Rank Abilities:** Only active when your active Commander is Veteran Rank (or higher for boss COs)
 
 ### Power Bar Charge Rate
 
@@ -105,7 +106,7 @@
 * Owned Direct Units can call owned indirect units to fire with the following conditions:
 * Enemy unit has to be next to owned direct unit
 * Enemy unit has to be in firing range of friendly indirect unit
-* Owned unit can't attack enemy unit
+* Owned unit is not able to attack enemy unit
 * Indirect unit has to be able to fire on enemy unit
 * Assist uses the firepower of the indirect unit for calculating damage
 * Assist depletes 1 indirect ammo
@@ -117,6 +118,9 @@
 #### Dual Commanders
 
 * Charging only applies for inactive CO in their CO Zone
+* Swap works the same like AWDS
+* Active COs share all their abilities with an inactive CO Unit
+* Inactive COs only retain access to their CO Zone Abilities in their CO Zone
 
 #### Synergy
 
@@ -126,15 +130,28 @@
 
 #### Tag Powers
 
-* Both Commanders have to be on the battlefield to use
+* Both Commanders have to be on the battlefield to use as CO Units
+* Both Commanders have to have their SCOP fully charged to use
+
+#### Does the following conditions:
+
+* The Active Commander takes a Super powered turn as normal
+* Upon pressing Swap, all units are reanimated and the inactive CO becomes the active CO
+* The Next Active Commander takes a Super powered turn
 
 #### Leader Units (New)
 
 * Each Leader Unit is required to have a unit it upgrades from
 * Does not have a damage chart, instead uses other units attack, defense, ammo counts, movement to decide power level
 * They cost 1.5 the cost of the unit they upgrade from
-* Can be upgraded in active Commander zone for 50% cost, but causes Commander Unit to wait
+* They are deployed from the property that matches their unit type (Airport for Air, Ports for Naval, Bases for Ground/Hover)
 * They come with a Pocket CO Zone
+* Can be upgraded in active Commander Zone for 50% cost, but causes Commander Unit to wait
+
+#### Dual Commanders and Upgrades 
+
+* If both CO Units are on the battlefield, both Commanders can use either upgrade choice
+* The Commander Unit that initiated the upgrade is still forced to wait
 
 #### Pocket CO Zone (New)
 
@@ -150,3 +167,63 @@
 #### Commander Abilities -> AW2 Defense (up to {50-90} [needs testing])
 
 * The rest goes into AWDoR Defense
+
+***
+
+# CWT Ideas (Things that thought up that may not make it into the game)
+
+## Commander Assist - by Lord Spyro (there's a Chance)
+
+* An ability that allows Commander Units to be able to launch the assist command even if they can fire on the enemy unit
+
+## Building Sharing - by Blackcat (undecided, but unlikely)
+
+* An ability on properties that allow you to share them with other allies on your team
+* It is cute, but can be busted if people use this to make sure one person is buff before they forfeit the game
+
+## Funds Sharing - by Blackcat (undecided, but unlikely)
+
+* An ability on the HQ that allows you to share funds with other allies on your team
+* It is cute, but can be busted if people use this to make sure one person is money stacked before they forfeit the game
+
+## Merge Powers - by JSRulz (undecided, but unlikely)
+
+* Both Commanders have to be on the battlefield to use as CO Units
+* Both Commanders need their COP fully charged to activate
+
+#### An ability for Dual Commanders that allows one super charged turn with the following attributes
+
+* Daily Abilities for both the active Commander and the inactive Commander are merged together
+* COP Abilities for both the active Commander and the inactive Commander are merged together
+* By pressing End Turn, the Commanders are forced to Swap 
+
+## HQ Flash Power - by JSRulz (undecided, but unlikely)
+
+* Commander Unit can activate Flash by sitting on any HQ and performing the Flash command
+
+#### Conditions
+
+* Commander Units Rank is set to No Rank
+* Commander Unit is set to Wait
+* HQ gains rank equals the amount the Commander Lost
+
+#### Effects
+
+* CO Zone is spread all over the map
+* Gains all CO Zone abilities of owned Commanders on the battlefield
+* Deactivated if no owned Commanders are on the battlefield
+
+* HQ triggers abilities of CO Zone when the CO Unit activates Flash
+* HQ loses one rank each day until it runs out in this order (A, V, II, I, No Rank)
+* HQ triggers abilities of CO Zone and keeps it active over the map if it still has Rank after it depletes
+
+## Mercenary - by JSRulz (Unlikely)
+
+* An ailment that prevented spawned units from waiting or joining, but ailment is removed if they perform any other action
+* If an active unit still had this ailment at the end of the turn, they are removed from the battlefield
+* Originally created to stop Commanders like Hachi and Sensei from getting crazy, but Veteran Abilities covered that pretty well
+
+## Entrench - by Lord Spyro and JSRulz (Unlikely)
+
+* An Ability that triggers if a unit sits in the same spot for more than two turns
+* It adds a pretty hefty +2 Terrain Stars
