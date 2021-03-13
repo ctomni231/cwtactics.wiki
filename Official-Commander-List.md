@@ -22,18 +22,12 @@
 * **Immunity:** Causes that weather type to have +7% more chance to happen in random weather
 * **Penalty:** Stacks these weather effects onto the D2D
 
-## Weather Effects
-
-* **Snow:** +1 Terrain Movement (all units), 2x Fuel consumption
-* **Rain:** FOW Active, -1 vision (all units)
-* **Sandstorm:** -1 range indirects, -30% firepower (all units)
-
 ### Ranking
 
 * Guard (I): (+5/+5)
 * Elite (II): (+10/+10)
 * Veteran (V): (+20/+20)
-* Ace (A): (+30/+30) Boss Commanders Only
+* Ace (A): (+30/+30) Pocket CO Zone {Boss Commanders Only}
 
 # Orange Star
 
