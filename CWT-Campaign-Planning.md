@@ -396,13 +396,23 @@ Orange Star moves finally arrives at the facility where Sami is being held. They
 
 Orange Star COs are at base when warnings go off and large force lead by the mysterious Caroline, who seems familiar to Hachi, Andy and Sami. They are able to hold on and escape. Hachi mentions afterwards they need to find a new bigger base of operations but suggests they keep moving. After defeat Caroline apologizes for failure to the Bolt Guard and Kindle meeting with the benefactors who are shadowed. Only one is revealed an ant named Antik. It revealed Kindle made a deal for beauty and eternal life.
 
-Orange Star Resistance on the run encounters a fight with Ember and a new unfamiliar Black Hole CO. They consider both as enemies.  They push past both of them. After the battle, Hachi gets Intel where Max is being held. Meanwhile, Ember reports back that Black Hole attacked her. This angers Kindle because it means that Hawke has returned. She has Wagner go take over duties from a cultist where they plan to have Max reeducated and she mention has to report Hawke's return to her superior. 
+Orange Star Resistance on the run encounters a fight with Ember and a new unfamiliar Black Hole CO (Tasha). They consider both as enemies.  They push past both of them. After the battle, Hachi gets Intel where Max is being held. Meanwhile, Ember reports back that Black Hole attacked her. This angers Kindle because it means that Hawke has returned. She has Wagner go take over duties from a cultist where they plan to have Max reeducated and she mention has to report Hawke's return to her superior. 
 
-Orange Star arrive at this important base. This time they face Wagner. They free Max but learn this facility was used to brainwash unwilling people to their cause. So they destroy it. Meanwhile Wagner reports his failure and Kindle berates him. She then calls Intel Mistress for an important task to test out a benefactor's weapon on them. Afterward Intel Mistress reports to Hawke. Hawke suggested her to continue to climb to find out the benefactors. He also mentions that when he was off-world he discovered information Sturm kept hidden about another galactic faction and mention of a planet he had plans to conqueror after Wars World. That he rescued some people from this planet and that faction. 
+Orange Star arrive at this important base. This time they face Wagner who has his CO unit out. They free Max but learn this facility was used to brainwash unwilling people to their cause. So they destroy it. Meanwhile Wagner reports his failure and Kindle berates him. She then calls Intel Mistress for an important task to test out a benefactor's weapon on them. Afterward Intel Mistress reports to Hawke. Hawke suggested her to continue to climb to find out the benefactors. He also mentions that when he was off-world he discovered information Sturm kept hidden about another galactic faction and mention of a planet he had plans to conqueror after Wars World. That he rescued some people from this planet and that faction. 
 
-In a valley Orange Star comes to face with the Talon Gun deployed by the Intel Mistress.  Hachi finally gets word of location of island to north where BH's factory originally was. After the weapons destruction she reports back to Kindle who promotes her above Wagner and Ember. Intel Mistress then contacts Hawke and tells him about the strange weapon. Then newcomer speaks up called ??? mentions that the weapon is from their fallen world. 
+In a valley Orange Star comes to face with the Talon Gun deployed by the Intel Mistress.  Hachi finally gets word of location of island to north where BH's factory originally was. After the weapons destruction she reports back to Kindle who promotes her above Wagner and Ember. Intel Mistress then contacts Hawke and tells him about the strange weapon. Then newcomer speaks up called Davis mentions that the weapon is from their fallen world. 
 
-Hachi says from his contact they have to cross this cove. 
+Hachi says from his contact they have to cross this cove covered in mist where battle is already going on. Wagner is facing against CO Flak. They have to use the sea route. After the battle Wagner reports to Kindle his failure and BH's interference who is furious and orders Jugger to go help Ember at their major religion base. She says has to go report to her superiors. 
+
+Orange Star arrives at the  major religion base. They then confronted by Ember and Jugger together with their CO Units out. After the battle Jugger and Ember come back defeated. Kindle is visually upset but then her superior revealed to be Adder comes in and berates them all saying the High Oracle will not like this at all. Adder calls the Intel Mistress and promotes her above Wagner and Ember as she has proven most useful. Meanwhile at new Orange Star Resistance HQ they celebrate their victory.
+
+## Chapter 2: Rough Times
+A month later at Scarlet Brotherhood HQ Adder reports to the benefactors the Blue Moon has pushed into Marco Land and Orange Star has Northeastern territory but they still own Cosmos Land. They are losing some members to Orange Star. Shadowed figured says this is unacceptable. The figure said they should send Enforcers. Adder says not necessary that she will use him to cause chaos to Blue Moon army in their territory. Then the High Oracle comes and everyone says sir to him revealing he is the leader of Scarlet Brotherhood and says he will send her to break Orange Star. The figure says that is acceptable but anymore failures then they will start to send enforcers to help. Meanwhile at Orange Star HQ Hachi makes out the plan to meet up with Blue Moon forces as they are low on supplies and resources but also some people defected to join the resistance. They suddenly find the base under attack. 
+
+The first battle is against the mysterious CO called Caroline. After the battle they feel she is familar including her powers. They makes things harder but they must push on. They then encounter the first tag battle against them with Wagner and Ember who wants revenge and using special unit called Dynamite truck. 
+
+
+
 
 
 
@@ -410,25 +420,8 @@ Hachi says from his contact they have to cross this cove.
   
 
 
-----------------------------
 
 
-
-Rachel leads the resistance with Andy, Sami and Hachi. Sami is on an OPS Mission. It also stated that Jake is still in Omega Land. They are hidden with low supplies. They mainly fight low cultists at first and take over an enemy base to call as a home base. Sami gets major intel which alerts the High Oracle (Mephiles). High Oracle sends Ember after Sami.  Ember fails and reports to Adder. It also reveals the former Bolt Guard as part of this too.  A new enemy CO called the Intel Mistress (Julia) is revealed too.  She is sent to help boost the defense in Marco Land border with Blue Moon since it is weaker.  Adder calls in Wagner who  got done with a mission setting up heavy inventions along the Cosmo Land border to Blue Moon. Adder sends Wagner to Marco Land to eliminate the Orange Star resistance. 
-
-Meanwhile Intel Mistress secretly reports to Hawke. Hawke who is investigating the Scarlet Brotherhood and to connection to why he was seen attacking all the nations in the world when he was off-planet discovering old info Sturm had on another galactic faction. He has Intel Mistress climb up the latter in the Scarlet Brotherhood.
-
-Wagner attack the Orange Star Base to try to wipe them out but they flee. Rachel decides they need to push to Blue Moon border to friendly territory as they cannot last against them forever.
-
-Kindle appears with High Oracle who berate Wagner and they go meet their benefactors.  They are cloaked and shadowed  but only one is revealed which is Tabitha from DoR. They talk about weakening the nations more before their arrival. Also talking about the other agent on their planet and reveals High Oracle is one of them. Kindle mentions their deal. The deal is once they reclaim the planet she will get her own little planet and able to get the secret to eternal beauty and life. 
-
-Rachel comes onto intelligence that one of their Cos is being hold prisoner at facility to be brainwashed which leads to rematch with Ember. They free the captured CO which was Max. They push on towards the border. 
-
-Adder after Ember’s loss contacts the Intel Mistress to have her delay Orange Star and test out their new weapon given by the benefactors and see how good she is. 
-
-In a valley Orange Star comes to face with the Talon Gun deployed by the Intel Mistress.  After the weapons destruction she reports back to Adder who promotes her above Wagner and Ember. Then has Jugger go stop Orange Star once and for all using new techniques taught by their benefactors. 
-
-Orange Star eventually gets close to the border where they are confronted by Jugger. After a long battle and assistance from Grit of Blue Moon. They escape to Blue Moon territory.
  
 ## Chapter 2:  Reclamation 
 
