@@ -409,25 +409,23 @@ Orange Star arrives at the  major religion base. They then confronted by Ember a
 ## Chapter 2: Rough Times
 A month later at Scarlet Brotherhood HQ Adder reports to the benefactors the Blue Moon has pushed into Marco Land and Orange Star has Northeastern territory but they still own Cosmos Land. They are losing some members to Orange Star. Shadowed figured says this is unacceptable. The figure said they should send Enforcers. Adder says not necessary that she will use him to cause chaos to Blue Moon army in their territory. Then the High Oracle comes and everyone says sir to him revealing he is the leader of Scarlet Brotherhood and says he will send her to break Orange Star. The figure says that is acceptable but anymore failures then they will start to send enforcers to help. Meanwhile at Orange Star HQ Hachi makes out the plan to meet up with Blue Moon forces as they are low on supplies and resources but also some people defected to join the resistance. They suddenly find the base under attack. 
 
-The first battle is against the mysterious CO called Caroline. After the battle they feel she is familar including her powers. They makes things harder but they must push on. They then encounter the first tag battle against them with Wagner and Ember who wants revenge and using special unit called Dynamite truck. 
+The first battle is against the mysterious CO called Caroline. After the battle they feel she is familar including her powers. They makes things harder but they must push on. They then encounter the first tag battle against them with Wagner and Ember who wants revenge and using special unit called Dynamite truck. After the battle Ember & Wagner get yelled at by Adder and High Oracle. Then they get report of Black Hole poking at ruins. So Adder has Koal go check it out. 
+
+Orange Star soon arrive at a desert where another mysterious Black Hole COs (Tasha & Davis) are at ruins here. After few days Koal soon attack them with large force which causes a temporary alliance. After the battle Orange Star and Black Hole COs go separate ways but told things are not what they seem and lets them know of a hidden Scarlet base near them. After the battle Koal reports his failure. Kindle and Koal talk about their current situation.
+
+Hachi and Orange Star check out the intel given by Black Hole and indeed find a base. This leads to conformation with Jugger and Wagner. After the battle Orange Star comes across important info the first hints about Scarlet ties to an ancient civilization.  Meanwhile Jugger and Wagner reports the lost of the base. This angers the High Oracle and Adder and they tell Kindle to take Caroline with her and take care of this Orange Star mess once and for all.
+
+Orange Star are soon confronted by Kindle and Caroline it a survival battle to escape. After the battle Hachi and the other COs realize that Caroline is Nell. Sami is distraught as is the other COs. Meanwhile Kindle and Caroline report Orange Star's escape. Which makes High oracle and Adder mad. High Oracle says he go report this to the benefactors. Then Adder tasks Intel Mistress with a task to wipe out Orange Star and take Ember with her and deploy the weapons. Inetel Mistress reports to Hawke secretly about this and he says this is there chance. Hawke contacts Brenner to make sure Orange Star survives this encounter. 
+
+Orange Star has recovered from the last attack then are attacked by Intel Mistress and Ember with large force. Then mysterious Black Hole CO (Brenner) shows with a force to help Orange Star. Ember and Intel Mistress get mad at this. After the battle, Orange Star thanks them and ask why they helped them and the CO says they will find out in time. Meanwhile Intel Mistress and Ember report failure due to Black Hole interference despite this Adder promotes Intel Mistress above Kindle now as she at least severely weakened the rebels. 
+
+Orange Star severely weakened approach Blue Moon's position to find them holding out against "Hawke." This leads to confontational battle of Orange Star and Blue Moon COs Grit and Jake. Hawke barely replies even to Jake's pleas. After long battle he is defeated. A mysterious woman (Emi) is seen fleeing. After the battle Jake reveals how he joined Blue Moon. They talk about plans to liberate fallen territory here in Marco Land.
+
+Meanwhile Intel Mistress is pulled into meeting with the benefactors. Where High Oracle & Adder reports her (Emi) failure with her robot of Hawke. Revealing the truth to Intel Mistress. Greyfield then speaks that is unacceptable but then mysterious person (Anzok) says that "She" is upset at the setbacks. They will send Enforcers if another happens. Intel Mistress is shown to them as she has been more successful than the Bolt Guard. Greyfield says she seems familiar. Afterward Intel Mistress reports all this to Hawke. Who says stay on and find out who this "she" is but to be careful because of Greyfield recognizing her.  
+
+## Chapter 3: Liberation
 
 
-
-
-
-
-
-  
-
-
-
-
- 
-## Chapter 2:  Reclamation 
-
-Rachel meets up with Jake again and Blue Moon Cos. They decide to take back marco land and Olaf takes charge.  Ember and Wagner start deploying more deadly type units (campaign units).  Intel Mistress gets trusted with major task to use a brainwashed Nell against Orange Star and Blue Moon.  Orange Star is demoralized and Rachel is broken but she and Nell loses to Blue Moon. Even after that,  she gets allowed into meeting with the benefactors to tell how Orange Star demoralized and another member is revealed Antik and realizes they are the group Hawke is investigating and reports back to Hawke. Hawke mentions it is almost time to make an appearance.
-
-Olaf rallies Orange Star and takes charge they push further to take OS in Marco Land. They push against more including Jugger and Koal and face Intel Mistress again and face the brainwashed Nell again. It finally leads to showdown with Kindle and Adder at their main base in OS Marco Land.  After their loss this Intel Mistress gets pulled into meeting with the benefactors who are disappointed with OS retaking Marco Land and they going to send their agent with their robot Hawke to show chaos in Omega Land to stall time for their arrival but to take out the defenses guarding OS territory in Omega Land so their hidden force can take it. This gives Intel Mistress all she needs and reports it back to Hawke. Hawke decides its time to time action and she needs to pull out. 
 
 ## Chapter 3: Unsung Heroes
 
