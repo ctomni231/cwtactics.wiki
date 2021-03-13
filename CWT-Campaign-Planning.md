@@ -211,55 +211,47 @@ They want to destabilize the world to pave the way for their so called gods.
 
 #### Description
 * The new commander-in-chief of the Black Hole Forces after Omega Land who will stop at nothing to achieve his goals.
------------
-
-
-
-
 
 **2. Name:** Forsythe
 
 #### Description
-* Rescued by Hawke from Greyfield now leads as BH's general. 
+* 2nd to Hawke. He was rescued from his world. He is a skilled tactician. 
 
 **3. Name:** Graves
 
 ### Description
-* Professional former assassin that now a very skilled CO and loyal to Hawke. 
+* Former Professional assassin that is loyal to Hawke. 
 
-**4. Name: ** Tasha
+**4. Name:** Brenner
 
-#### Description
-* A BH CO who burns with the desire to avenge her late brother and world.
+### Description
+*Hardened from the death of his battalion on his world still has faith in humanity and will aid those in need.
 
 **5. Name:** Julia (Intel Mistress)
 
 #### Description
 * She is the main spy for Black Hole. She is cunning and devious. 
 
------
-
-**5. Name:** Gage
+**6. Name: ** Tasha
 
 #### Description
-**CO of BH Army. He is a man of few words, but a consummate professional.
+* A BH CO who burns with the desire to avenge her late brother and world.
 
-
-**6. Name:** Flak
+**7. Name:** Flak
 
 #### Description
 * The strongman of the Black Hole Army.
 
-
-**10. Name: Davis
+**8. Name: Davis
 
 #### Description
-*Originally served Greyfield. Rescued by Hawke from death and a bit of a coward.
+*Originally served Greyfield but changed sides. He makes hasty decisions. 
 
 ### Goals
 * They wish to figure out who framed Hawke and why Violet Pulsar wants Wars World.
 
 # Heroic Factions
+
 ## Orange Star Resistance
 
 ### Commanding Officers
