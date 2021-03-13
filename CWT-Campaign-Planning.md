@@ -219,12 +219,12 @@ They want to destabilize the world to pave the way for their so called gods.
 
 **3. Name:** Graves
 
-### Description
+#### Description
 * Former Professional assassin that is loyal to Hawke. 
 
 **4. Name:** Brenner
 
-### Description
+#### Description
 *Hardened from the death of his battalion on his world still has faith in humanity and will aid those in need.
 
 **5. Name:** Julia (Intel Mistress)
