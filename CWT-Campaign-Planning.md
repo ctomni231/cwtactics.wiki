@@ -421,28 +421,47 @@ Orange Star has recovered from the last attack then are attacked by Intel Mistre
 
 Orange Star severely weakened approach Blue Moon's position to find them holding out against "Hawke." This leads to confontational battle of Orange Star and Blue Moon COs Grit and Jake. Hawke barely replies even to Jake's pleas. After long battle he is defeated. A mysterious woman (Emi) is seen fleeing. After the battle Jake reveals how he joined Blue Moon. They talk about plans to liberate fallen territory here in Marco Land.
 
-Meanwhile Intel Mistress is pulled into meeting with the benefactors. Where High Oracle & Adder reports her (Emi) failure with her robot of Hawke. Revealing the truth to Intel Mistress. Greyfield then speaks that is unacceptable but then mysterious person (Anzok) says that "She" is upset at the setbacks. They will send Enforcers if another happens. Intel Mistress is shown to them as she has been more successful than the Bolt Guard. Greyfield says she seems familiar. Afterward Intel Mistress reports all this to Hawke. Who says stay on and find out who this "she" is but to be careful because of Greyfield recognizing her.  
+Meanwhile Intel Mistress is pulled into meeting with the benefactors. Where High Oracle & Adder reports her (Emi) failure with her robot of Hawke. Revealing the truth to Intel Mistress. Greyfield then speaks that is unacceptable but then mysterious person (Anzok) says that "She" is upset at the setbacks. They will send Enforcers if another happens. Intel Mistress is shown to them as she has been more successful than the Bolt Guard. Greyfield says she seems familiar. Afterward Intel Mistress reports all this to Hawke. Who says stay to find who "she" and to find something to destabilize the Scarlet but to be careful because of Greyfield recognizing her.  
 
 ## Chapter 3: Liberation
+Orange Star and Blue Moon push into Scarlet territory in Marco Land. They first face Jugger & Wagner. Then Koal & Ember. Then reach substantial base where they face Intel Mistress and Kindle. After the last battle, Intel Mistress goes to Adder and High Oracle about the failure. The benefactors decided to send Enforcers now. Adder says the so called Bolt Guard have outlasted their usefulness. Intel Mistress asks about the deal Kindle had with them and they laughed about it revealing they were never going to honor it and that if she continues to serve successfully she will be reward when they take this planet. This reveals Scarlet Brotherhood is a front. 
+
+Intel Mistress reports her findings to Hawke but Kindle catches her and Intel Mistress reveals that the benefactors were never going to honor her deal. Kindle is mad at being betrayed but starts to realize things. Kindle gathers  the rest of the Bolt Guard and says this will not stand. Kindle says she will not blow her cover. Intel Mistress leaves. The Bolt Guard is alone they say it time to enact their backup plan. 
+
+Orange Star and Blue Moon push on but run into big tank brigade lead by Adder. Adder is annoyed he has to get his hands dirty. After losing Adder is mad and wondering where the Bolt Guard is. He yells at Wagner and Ember. They have no clue. Intel Mistress replies she has not seen them. Then High Oracle comes who reveals enforcers the ant man Antik and mysterious lizard lady called Velia. 
+
+Orange Star and Blue Moon push on further but are confronted by Wagner and mysterious ant CO aka Antik. After the battle Antik reports they are stronger than they appear. Antik gets mad at Wagner makes him into a drone sub servant to him. Antik laughs saying now he be useful. Ember sees this fearful flees. Adder than has Velia hunt her down. 
+
+Orange Star and Blue Moon stumble on situation of Ember being hunted down. They face off against Velia. After the battle Ember reveals the Scarlet Brotherhood worships an ancient alien civilization and dies.  They come across Adder and Caroline this time. After the battle they try to call out to Caroline (nell) she just does not recognize them says she does not know them. 
+
+Then finally reach Scarlet HQ in Marco Land where they face the High Oracle who reveals himself as Mephiles. This starts a fierce showdown. Afterwards Mephiles reports his failure to Greyfield at Cosmo Land HQ then Anzok reveals himself. Anzok is mad that the world is not ready for the Queen. Mephiles orders Intel Mistress to help hunt down the Bolt Guard with his mysterious contact is another Enforcer and their robot Hawke. Mephiles laughs it's all coming to together. Meanwhile Intel Mistress reports to Hawke he knows who the benefactors is who they suspected. Intel Mistress plans to ignore the orders and join Hawke and that her work is done. 
+
+Meanwhile Orange Star and Blue Moon are celebrating. Kanbei and Eagle from Yellow Comet and Green Earth. They apologize for the no help but it took time to rebuild from Hawke's attacks. The allied nations is reformed. They are ready to support them now. Then a report comes in about Scarlet's in Omega Land, that Black Hole is there, and Hawke spotted their also. 
+
+## Chapter 4: Dark Truths
+The reformed Allied Nations arrived at Omega Land. They stumble on Hawke attacking Jugger controlled Scarlet Brotherhood at Bearen Island in Omega Land. The Allied Nations attack and defeat both. Jugger flees. After this mysterious woman (Emi) reports this to Mephiles. He laughs hoping they destroy each other. 
+
+Allied Nations, get report of Black Hole troops they face of against new Black Hole COs doing something in Red Rock Desert threw they face two new Black Hole COs (Forsythe and Graves). After battle they surrender revealing this hold key to recent events. They go and it reveals that ancient alien civilization once controlled this world with a Queen but forced to flee. They then get report of two Hawkes. Forsythe reveals that the Hawke that attacked them was fake. If they don't believe them they should go and see. 
+
+They stumble upon Hawke and Intel Mistress against mysterious lady and another Hawke. Mysterious lady calls Intel Mistress a traitor who reveals herself to be Julia of Black Hole. The mysterious lady is revealed herself to be Emi an Enforcer. Then Allied Nations come in and they fight together against the robot Hawke and Emi. After the battle Emi laughs that this robot failed but can make plenty more then flees. Allied Nations reluctantly allow Black Hole to join them. Meanwhile Emi reports she and robot Hawke was discovered and the ruse is done. Mephiles is upset. Adder is upset as well. Then they are contacted by the benefactors and Greyfield yells at them finally remembering Julia and they also reveal that Scarlet Brotherhood is done and that they will arrive and take care of this mess now. They also state the Queen is very mad at the setbacks. Mephiles and Adder wince in fear.
+ 
+The Allied Nations find the Scarlet Forces under the Bolt Guard. This time they face Jugger/Koal tag team. After the battle Jugger and Koal report they were defeated but Kindle at a super secret underground base and explains they bought her enough time to get him who is revealed to be Von Bolt out of coma. Kindle revealed she used Mephiles to subvert technology and by using the fact Jugger was originally based on Sturm's clone Andy to keep Von Bolt alive. Von Bolt awakens and Kindle explains what's going on. Kindle's base suddenly gets warning lights.
+
+Allied Nations and Black Hole have found Bolt Guard's secret base. They expect Kindle to come out but it is Von Bolt instead comes out. During the battle a mysterious laser starts targeting Von Bolt's side of the fight. Kindle and Bolt Guard notice this saying they should go realizing something escaping in a tank.   After the battle mysterious laser comes again and blasts the base destroying it and killing Von Bolt for good.  Allies are unnerved by this.
+
+Allied Nations come across the Bolt Guard surrounded by a  new unidentified army. Tasha gets angry saying what is Violet Pulsar and Brenner gets mad seeing this enforcer here. The enforcer reveals himself as Drakov of Violet Pulsar and laughs at Brenner. Hawke explains everything why he was gone and who Violet Pulsar is. Allied Nations set off to go rescue the Bolt Guard they face off against Drakov and Wagner who acts like mindless drone. Afterwards Drakov sends Wagner to blow everyone up and Jugger steps in to save everyone. Wagner still dies. Afterwards horrified by the events Kindle spills everything.   
+ 
+## Chapter 5: Reclamation
+Few days later allied nations set up to recover fallen Orange Star territory from Violet Pulsar and Scarlet Brotherhood. They face both Scarlet Brotherhood who is now controlled by Violet Pulsar COs and to rescue Nell. Meanwhile back in Scarlet Cosmo Land HQ, Mephiles and Adder bow to Anzok who yelled at them for this mess with the Bolt Guard and having that spy (Julia). 
+
+They face against all the Enforcers (Drakov, Emi, Antik and Velia) using Scarlet Brotherhood troops. 
+
+Then they are confronted by Waylon along with Caroline and this time it's history fight of Tasha and Rachel against them. During the fight Caroline starts to break of her mind control seeing her sister. Waylon abandons Caroline calling her useless as the rest of the scarlet Brotherhood.
 
 
 
-## Chapter 3: Unsung Heroes
 
-Orange Star and Blue Moon get reports that Hawke is attacking OS’s island in Omega Land.  They reach out to other nations cannot help as they still devastated and have cultist problems in Cosmo Land but that Marco Land is secured. They have fierce fight against Hawke. After the defeat this mysterious woman reports to High Oracle (Mephiles). They plan to make more robots. 
 
-After this they got report of Black Hole troops else where on Bearen Island. There they face unknown COs (Gage & Lin).   They also get report at Red Rock Desert of Black Hole troops where they face unknown Cos (Will & Tasha) at some ruins. They go to Blue Moon territory where some ruins are at against unknown Cos (Penny & Isabella).  They then encounter Flak and unknown CO (Waylon) in the sea and along the coast.  After these battles they finally get report of Hawke on the island where the Grand Bolt was. They encounter Hawke and the Intel Mistress who is revealed to be Juila and working for Hawke. After the defeat it is revealed this Hawke is the real one and that the other Hawke they saw before was an impostor that was doing the attacks.  Hawke  reveals his double is on the coast near BH’s old island in Cosmos Land. 
-As they travel Hawke reveals that these new Cos are from another planet that was given many unfortunate accidents and that one of their own betrayed them which doomed their planet.  They arrive their and encounter the mysterious woman who is revealed as Emi.  She accuses Julia as being a traitor and that the High Oracle will hear of this. They then face off against her and the Hawke robot. She flees. 
-
-Meanwhile the benefactors have arrived which reveals the Cos Anzok, Tabitha, Antik Along with them they have robot clones of Greyfield, Caulder, Forysthe, Brenner, and Sturm created by Tabitha and them addressing a mysterious leader. Then Emi arrives and reports to them Julia was a traitor.  This angers them. They say it’s too late now to do any good without the other nations. They also reveal the High Oracle is on an operation.
-
-Julia leads them to Yellow Comet to an island where the cultists are located and a Yellow Comet CO Lash joins them after hearing their force in their country. They face off against with Wagner and Ember. Their defeat ends the cultist threat for yellow comet.
-
-Then they move to Green Earth where Green Earth forces and Yellow Comet are facing against Koal and a brainwashed Nell. This leads to memorable battle involving Rachel.  After that Nell retreats and Koal leaves back to home. They follow after Nell. 
-
-It all leads to showdown against Mephiles and Nell on stealth base with a AW2 like factory and other BH inventions. After the battle Nell is captured. The true extent of brainwashing is revealed and dark fate for them all in their plans. 
-
-Meanwhile Mephiles returns defeated and gets pulled into meeting with the mysterious leader say it’s time for Scarlet Brotherhood to vanish and for Violet Pulsar to rise. They also state that Ember and Wagner outlived their usefulness.  Ember and Wagner are ordered to defend the border of their territory with their new assets at all costs. 
  
 ## Chapter 4: Turning Point
 
