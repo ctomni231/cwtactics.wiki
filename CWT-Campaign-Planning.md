@@ -454,26 +454,22 @@ Allied Nations come across the Bolt Guard surrounded by a  new unidentified army
 ## Chapter 5: Reclamation
 Few days later allied nations set up to recover fallen Orange Star territory from Violet Pulsar and Scarlet Brotherhood. They face both Scarlet Brotherhood who is now controlled by Violet Pulsar COs and to rescue Nell. Meanwhile back in Scarlet Cosmo Land HQ, Mephiles and Adder bow to Anzok who yelled at them for this mess with the Bolt Guard and having that spy (Julia). 
 
-They face against all the Enforcers (Drakov, Emi, Antik and Velia) using Scarlet Brotherhood troops. 
+They face mainly Emi and some enforcers as they push into the territory until they are confronted by Waylon along with Caroline and this time it's history fight of Tasha and Rachel against them. During the fight Caroline starts to break of her mind control seeing her sister. Waylon abandons Caroline calling her useless as the rest of the Scarlet Brotherhood. The allies take in Caroline/Nell and help her. Meanwhile Emi reports she collected enough info from her battles to make robots to counter their tactics. Greyfield praises her. Anzok says he monitor and report to the queen their real plan. This Cosmo Land gambit will buy time for the real plan. Adder then laughs that the scarlet fools never knew. Then Waylon mentions the loss of Caroline. Anzok mentions she served her purpose. Greyfield tells Waylon to go back out there.
 
-Then they are confronted by Waylon along with Caroline and this time it's history fight of Tasha and Rachel against them. During the fight Caroline starts to break of her mind control seeing her sister. Waylon abandons Caroline calling her useless as the rest of the scarlet Brotherhood.
+Allied Nations continues to push on till fighting Violet Pulsar COs till they reach the Capital this is where they face off against Adder and a robot of Lin. Emi Which angers Brenner.This is decisive battle. After the battle they get report of being shelled from the ocean. This leads to a showdown with Greyfield and Waylon. They flee but then Nell remembers something and points them to edge of Orange Star in the west. 
 
+Nell leads them to the real Scarlet HQs where they confront Mephiles and Velia. Afterwards they celebrate their victory of clearing out all Scarlet Brotherhood territory in populated continents. Then they get report of major cities and capitals getting lasered all over Cosmo, Marco and Omega Lands. Lot of places are devastated. They are suddenly contacted by Anzok from Violet Pulsar. He says come face them. They earned the right. They face Anzok who fire a laser on the battlefield and has massive forces. After the battle, Anzok reveals that they have no hope.  He calls them pathetic.  Then states they are doomed that Violet Pulsar is here to reclaim their planet. They have no hope and should submit to be brainwashed. Then calls out Black Hole & Bolt Guard saying that the others are lucky but they will not and will die screaming like all traitors and interlopers to Violet Pulsar. He reveals they own Mystical Land and that it was once their homeland. They are the rightful owners and they be exterminated. He encourages them to prepare so they at least be a challenge. Then leaves.
 
+## Chapter 6: Turning Point
 
+It's a month later. Somewhere in Mystical Land  Anzok bows to mysterious figure called the Queen. All other COs bow to this figure. The Queen orders them to destroy them. Queen asks Emi her progress on the robots. Emi then chimes in that they have robots of COs to help them after her month of work and programming each of them. Queen replies good they be unstoppable. 
 
+A few days later, All the COs prepare their armies for the fight ahead and that this will determine if they survive or don't. They finally get report of a massive force crossing the sea. 
+
+The first battle is a naval battles against Antik, Drakov, 
 
  
-## Chapter 4: Turning Point
 
-Allied nations has reformed with Black Hole and they push on to the border of Orange Star’s fallen territory and last remaining territory of Scarlet Brotherhood. 
-
-They arrive at the border to new unknown troops (Violet Pulsar). They have one last showdown with CO Ember.  After the battle the troops turn on her. They flee to leave her to die.  They next go against Wagner backed up with all campaign units and inventions. After the battle Wagner blows himself up trying to take the Allies with him. 
-
-They push on to more fortification against a new ant like CO and robot Brenner.  They continue on to push to where the formal capital facing  other robots along with other enemy former Black Hole Cos and Antik and Emi. 
-
-This leads to showdown in the ruins of Orange Star’s capital against Tabitha and Mephiles with their robot Cos.
-
-Then Anzok shows up and attacks using his weapon which is a beam from his spaceship. He calls them pathetic  Then states they are doomed that Violet Pulsar is here to reclaim their planet. They have no hope and should submit to be brainwashed.  The Allied nations get report that their colonies in Mystic Land is destroyed and massive force is coming.
 
 ## Chapter 5: Gun pointed at the World
 
