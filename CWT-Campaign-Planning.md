@@ -464,21 +464,19 @@ Nell leads them to the real Scarlet HQs where they confront Mephiles and Velia. 
 
 It's a month later. Somewhere in Mystical Land  Anzok bows to mysterious figure called the Queen. All other COs bow to this figure. The Queen orders them to destroy them. Queen asks Emi her progress on the robots. Emi then chimes in that they have robots of COs to help them after her month of work and programming each of them. Queen replies good they be unstoppable. 
 
-A few days later, All the COs prepare their armies for the fight ahead and that this will determine if they survive or don't. They finally get report of a massive force crossing the sea. 
+A month has passed the ALlies are weary from all the laser blasts. They are still prepared to fight on ahead for their survival. They finally got a report of a massive Violet Pulsar force coming from the ocean coming from Mystical Land.
 
-The first battle is a naval battles against Antik, Drakov, 
+They Allies cross the sea facing naval battles battling Antik, Drakov, 
 
- 
+A All the COs prepare their armies for the fight ahead and that this will determine if they survive or don't. They finally get report of a massive force crossing the sea. 
 
+They first engage naval battles against Enforcers with robots while dealing with a laser. They get into an encounter with Mephiles with a robot of Nell which causes a memorable fight with Nell facing against her robot. They then bump into Anzok again by himself with a decisive showdown. He laughs and says the Nemesis Missiles on the nearby island will wipe them all out. He calls them pathetic. They reach the island with the Nemesis Missiles and finally a showdown with Adder and a robot of Tabitha while dealing with the laser. After the battle Adder tries the stop them but gets killed and they redirect the Nemesis Missiles onto the spaceship firing the laser. Meanwhile Anzok reports Adder's death and the loss of the Nemesis Missiles and the damage of the spaceship long range laser systems but still says the close range ones work. She berates Greyfield for this and tells him to take care of them or else. Emi tells them she will provide him with one of her strongest robots.
 
-## Chapter 5: Gun pointed at the World
-
-All Allied nations join up and to march on the massive force coming across the sea from Mystic Land. This lead to great battle against Robots of Greyfield, Drake, Gage and their controlers on Violet Pulsar. 
-
-They continue to fight to seas to the islands near Mist Land where they have a great showdown against Kindle and Tabitha and a robot Caulder and Von Bolt.  
-
-Then they face against Anzok again this time with a Robot Sturm. 
+A series of three battles happen. A final showdown Drakov and a robot. Then Final showdown with Waylon and a robot. Then a big final naval battle with Greyfield and a robot of Caulder. This leads to the deaths of Drakov, Waylon and Greyfield. Afterwards they are again confronted by Anzok this time with robot clone of Sturm. After the battle Anzok flees but says they never reach the Queen who is in the center of the hellish continent of Mystical Land and laughs. 
 
 ## Finale: Showdown
+The Allies prepare to push into Mystical Land they must endure and end the threat. Meanwhile, Anzok aploogies to the Queen for his failure. She says they are stronger than most other worlds and wonders if they provide a challenge to her. The queen tells him to get back out there and defend the homeland with the rest of the Enforcers.
 
-Allied Nations push into Mystic Land into the unexplored regions that are full of mist, Volcanoics and even apocalyptic landscapes. They face off against Anzok and some other Cos multiple times.  They eventually confront the leader of Violet Pulsar Tyranna and defeat her. Ending the galactic threat. 
+A series of fights with the remaining Enforcers happen in harsh conditions. The continent is full of mist, Volcanoes and apocalyptic landscapes. As they near the center they have a final fight with Antik, Emi, Velia then final fight with Mephiles. They all die but Velia.
+
+They at least have final showdown with Anzok  in a big final battle AW 1 like battle. He flees after the battle. Then the Queen shows up and introduces herself as Tyranna. This starts a battle with Tyranna who they beat. Then a pre-final battle happens where they laucnch missiles to take out the spaceship. This leads to impressive final battle with Tyranna where she is killed. Thus Ending the galactic threat. The ending shows peace with the planet. Then shifts to Anzok and surviving Violet Pulsar COs with the Bolt Guard and Black Hole talking about plans to leave the planet.
