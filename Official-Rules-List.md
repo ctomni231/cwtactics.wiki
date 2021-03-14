@@ -227,3 +227,7 @@
 
 * An Ability that triggers if a unit sits in the same spot for more than two turns
 * It adds a pretty hefty +2 Terrain Stars
+
+## Assist Alternate - by JSRulz (unlikely)
+
+* Uses the direct's firepower ratio to decide the damage instead of the indirects
