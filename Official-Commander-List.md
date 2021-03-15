@@ -33,7 +33,7 @@
 
 ***
 
-## Nell
+## Nell [Approval]
 
 ### Statistics
 
@@ -67,7 +67,7 @@
 
 ***
 
-## Andy
+## Andy [Approval]
 
 ### Statistics
 
@@ -105,7 +105,7 @@
 
 ***
 
-## Max
+## Max [Passing Approval]
 
 ### Statistics
 
@@ -147,7 +147,7 @@
 
 ***
 
-## Sami
+## Sami [Approval]
 
 ### Statistics
 
@@ -190,7 +190,7 @@
 
 ***
 
-## Hachi
+## Hachi [Approval]
 
 ### Statistics
 
@@ -314,7 +314,7 @@
 
 ***
 
-## Olaf
+## Olaf [Approval]
 
 ### Statistics
 
@@ -333,14 +333,14 @@
 * +1 CO Zone Range in snowy weather {affects owned CO Unit and Leader Units}
 * (+10/+10) snowy weather {owned units}
 
-### Blizzard (COP) [2*]
+### Blizzard (COP) [3*]
 
 * Snow Weather (1 day)
 
 ### Winter Fury (SCOP) [7*]
 
 * Snow Weather (1 day)
-* -2 HP damage {enemies}
+* -2 HP damage {enemy units}
 
 ### Leader Unit - Tundra Tank (from Heavy Tank)
 
@@ -352,7 +352,7 @@
 
 ***
 
-## Grit
+## Grit [Approval]
 
 ### Statistics
 
@@ -361,7 +361,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +1 inner range (minimum 1) {owned indirect units}
+* **[Veteran Rank]** -1 blind spot range (minimum 1) {owned indirect units}
 * +1 range {owned indirect units}
 * (+20/+0) {owned indirect units}
 * (-20/+0) {owned non-soldier direct units}
@@ -393,7 +393,7 @@
 
 ***
 
-## Colin
+## Colin [Approval]
 
 ### Statistics
 
@@ -431,7 +431,7 @@
 
 ***
 
-## Sasha
+## Sasha [Approval]
 
 ### Statistics
 
@@ -471,7 +471,7 @@
 
 ***
 
-## Eagle
+## Eagle [Approval]
 
 ### Statistics
 
@@ -556,7 +556,7 @@
 
 ***
 
-## Javier
+## Javier [Approval]
 
 ### Statistics
 
@@ -677,7 +677,7 @@
 
 ***
 
-## Sonja
+## Sonja [Approval]
 
 ### Statistics
 
@@ -721,7 +721,7 @@
 
 ***
 
-## Sensei
+## Sensei [Approval]
 
 ### Statistics
 
@@ -767,7 +767,7 @@
 
 ***
 
-## Grimm
+## Grimm [Approval]
 
 ### Statistics
 
@@ -806,7 +806,7 @@
 
 ***
 
-## Hawke
+## Hawke [Approval]
 
 ### Statistics
 
@@ -845,7 +845,7 @@
 
 ***
 
-## Kindle
+## Kindle [Approval]
 
 ### Statistics
 
@@ -877,6 +877,7 @@
 * 5 move [Mid-Air Copter]
 * [PRNR] (Ground, Sea, Mid-Air, and Low-Air Damage)
 * Can also resupplies on Cities
+* Damage ignores terrain stars
 
 ### Synergy
 
@@ -885,7 +886,7 @@
 
 ***
 
-## Koal
+## Koal [Approval]
 
 ### Statistics
 
@@ -925,7 +926,7 @@
 
 ***
 
-## Jugger
+## Jugger [Approval]
 
 ### Statistics
 
@@ -965,7 +966,7 @@
 
 ***
 
-## Von Bolt
+## Von Bolt [Approval]
 
 ### Statistics
 
@@ -1000,7 +1001,7 @@
 
 ***
 
-## Adder
+## Adder [Approval]
 
 ### Statistics
 
@@ -1035,7 +1036,7 @@
 
 ***
 
-## Lash
+## Lash [Approval]
 
 ### Statistics
 
@@ -1073,7 +1074,7 @@
 
 ***
 
-## Flak
+## Flak [Approval]
 
 ### Statistics
 
@@ -1115,7 +1116,7 @@
 
 ***
 
-## Sturm
+## Sturm [Approval]
 
 ### Statistics
 
@@ -1155,7 +1156,7 @@
 
 ***
 
-## Brenner
+## Brenner [Approval]
 
 ### Statistics
 
@@ -1202,7 +1203,7 @@
 
 ***
 
-## Lin
+## Lin [Passing Approval]
 
 ### Statistics
 
@@ -1334,7 +1335,7 @@
 
 ***
 
-## Greyfield
+## Greyfield [Approval]
 
 ### Statistics
 
@@ -1377,7 +1378,7 @@
 
 ***
 
-## Waylon
+## Waylon 
 
 ### Statistics
 
@@ -1460,7 +1461,7 @@
 
 ***
 
-## Gage
+## Gage [Approval]
 
 ### Statistics
 
@@ -1558,6 +1559,7 @@
 * **[Veteran Rank]** Targeted Powers and Abilities are Incendiary
 * **[Veteran Rank]** +2 HP Added Damage Targeted Powers and Abilities
 * Immune to Fire
+
 ### Commander Zone (COZ) [0~0 Range]
 
 * (+40/+40) {owned units}
@@ -1623,7 +1625,7 @@
 
 ***
 
-## Caulder
+## Caulder [Approval]
 
 ### Statistics
 
