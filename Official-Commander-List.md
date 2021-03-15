@@ -1247,7 +1247,7 @@
 
 ***
 
-## Will
+## Will [Passing Approved]
 
 ### Statistics
 
@@ -1257,31 +1257,31 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** (+1/+1) per owned unit {owned units)
-* Sandstorm Immunity
 * (+20/+0) {owned direct ground units}
+* -50% capture rate {enemy units on owned properties}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Enemy CO Powers can't charge
+* -50% primary weapon damage {enemy units}
 
 ### Rally Cry (COP) [3*]
 
-* Sandstorm Weather (1 day)
 * (+20/+0) {owned non-wait units}
-* +1 terrain movement (enemy ground units)
-* Enemy CO Unit is crippled
+* +1 move (owned direct ground units}
+* Cripples {enemy CO Unit and Leader Units}
 
-### Haboob (SCOP) [7*]
+### Last Stand (SCOP) [7*]
 
-* Sandstorm Weather (1 day)
+* (+20/+20) {owned non-wait units}
 * +2 move {owned direct ground units}
-* (+40/+0) {owned non-wait units}
-* Crippled Ailment (enemy non-property ground units) 
+* +30% deployment costs {enemy properties}
+* Cripples {enemy units in any CO Zone}
 
-### Leader Unit - Mercenary (from Mech)
+### Leader Unit - Scavenger (from Bike)
 
-* **[DUST]** (Low-Air and Mid-Air Damage)
-* **[Repair Command]** 1 HP Repair Heal {owned units}
+* +50% capture rate {neutral properties}
+* Resupply {ruins and all properties}
+* [DUST] {Low-Air and Mid-Air}
 
 ### Synergy
 
