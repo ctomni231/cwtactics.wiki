@@ -639,7 +639,7 @@
 
 ***
 
-## Kanbei
+## Kanbei [Approved]
 
 ### Statistics
 
@@ -655,6 +655,7 @@
 ### Commander Zone (COZ) [0~1 Range]
 
 * +100% counterattacks {owned units}
+* (+10/+0) {enemy leader and CO units}
 
 ### Morale Boost (COP) [4*]
 
@@ -1201,7 +1202,7 @@
 
 ***
 
-## Lin [Passing Approval]
+## Lin [Approval]
 
 ### Statistics
 
@@ -1211,22 +1212,23 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** 5 vision {owned ground units}
-* (+0/+10) {owned ground units}
+* (+10/+10) {owned ground units}
 * (+5/+0) per vision {owned units}
 
 ### Commander Zone (COZ) [0~1 Range]
 
 * Piercing vision {owned ground units}
+* (+0/-20) vs. owned ground units {enemy units}
 
 ### Scout (COP) [4*]
 
 * +1 vision {owned ground units}
-* (+20/+10) {owned ground units}
+* (+10/+10) {owned ground units}
 
 ### Night Vision (SCOP) [7*]
 
 * +2 vision {owned ground units}
-* (+20/+10) {owned ground units}
+* (+10/+10) {owned ground units}
 * (+5/+0) per vision {owned units}
 
 ### Leader Unit - Buggy (from Recon)
@@ -1285,7 +1287,7 @@
 
 ***
 
-## Isabella
+## Isabella [Approval]
 
 ### Statistics
 
@@ -1313,8 +1315,7 @@
 
 * +2 direct move {owned units}
 * +2 indirect range {owned units}
-* Disables Terrain Stars {enemy units}
-* Can't use CO Powers {enemy players}
+* Reduces Terrain Stars to 0 {enemy units}
 
 ### Leader Unit - Sniper (from Infantry)
 
@@ -1418,7 +1419,7 @@
 
 ***
 
-## Forsythe
+## Forsythe [Approval]
 
 ### Statistics
 
