@@ -512,7 +512,7 @@
 
 ***
 
-## Drake [Under Construction]
+## Drake [Approved]
 
 ### Statistics
 
@@ -521,33 +521,37 @@
 
 ### Daily Abilities (D2D)
 
+* **[Veteran Rank]** (+20/+20) (owned sea units)
 * Rain Immunity {owned units}
-* +2 Terrain Stars {owned units on water tiles and during rain}
 * +1 Move {owned sea units}
-* (+20/+0) {owned sea units}
+* +2 Terrain Stars {owned units on water tiles and during rain}
 * (-10/+0) {owned air units}
+
 ### Commander Zone (COZ) [0~2 Range]
 
-* **[Veteran Rank]** (+0/+10) (owned sea units)
 * Deals double direct HP damage during powers {enemy units}
-* Disables Enemy Properties (Can't build, supply income, repair, or resupply)
-* Steals income from enemy income properties
+* 2x fuel cost {enemy units}
+
 ### Tsunami (COP) [4*]
 
 * Rainy Weather (1 day)
 * -1 HP Damage {enemy units}
 * -50% remaining fuel drain {enemy units}
+* Steals income {enemy properties}
+
 ### Typhoon (SCOP) [7*]
 
-* Rainy Weather (1 day)
+* Rainy Weather (2 days)
 * -2 HP Damage {enemy units}
-* +2 Terrain Stars {owned units on water tiles and during rain}
 * -50% remaining fuel drain {enemy units}
+* Disables Enemy Properties (Can't build, supply income, repair, or resupply)
+
 ### Leader Unit - Frigate (from Gunboat)
 
 * [1~3] Ballistic Range
 * 3 Ammo
 * **[ARTY]** (Ground and Sea Damage)
+
 ### Synergy
 
 * **[Eagle]** Stormwatch [2*]
