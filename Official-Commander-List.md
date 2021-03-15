@@ -226,7 +226,7 @@
 
 ***
 
-## Rachel
+## Rachel [Approval]
 
 ### Statistics
 
@@ -237,31 +237,31 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Targeted Powers and Abilities Range +1 `[Ex: 0~2 -> 0~3]`
+* -20 Negative Luck {enemy units}
 * +1 repair rate {owned units}
 
-### Commander Zone (COZ) [0~3 Range] ​​​​​​​
+### Commander Zone (COZ) [0~3 Range]
 
 * Enemy Targeted Powers and Abilities can't strike inside her zone
-* -20 Negative Luck {enemy units}
+* When an owned indirect hits a unit, creates a 1 [0~1] 2 damage explosion {enemy units}
 
-### Lucky Strikes (COP) [3*] ​​​​​​​
+### Lucky Strike (COP) [3*]
 
-* +20 Positive Luck {owned units}
-* 1 [0~2] range 2 HP damage missile (highest combined HP)
-* 1 [0~2] range 2 HP damage missile (highest unit value)
+* +20 positive luck {owned units}
+* 1 [0~2] range 3 HP damage missile (highest combined HP)
+* Takes no luck damage from enemy units {owned units}
 
-### Covering Fire (SCOP) [6*] ​​​​​​​
+### Covering Fire (SCOP) [6*]
 
 * 1 [0~2] range 3 HP damage missile (highest combined HP)
 * 1 [0~2] range 3 HP damage missile (highest unit value)
 * 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
 
-### Leader Unit - Mobile Silo (from Flame Tank)
+### Leader Unit - Medic Tank (from Flame Tank)
 
-* 1 ammo
 * [RECN] Secondary
-* Mobile Silo Strike does [0~2] 3 HP damage {all units}
-* Mobile Silo loses flame abilities
+* Medic Strike does [0~2] +2 HP Heal {owned units}
+* Medic Tank loses Flame abilities
 
 ### Synergy
 
