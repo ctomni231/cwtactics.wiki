@@ -1501,7 +1501,7 @@
 
 ***
 
-## Tasha
+## Tasha [Approval]
 
 ### Statistics
 
@@ -1520,15 +1520,17 @@
 * (+20/+20) {owned air units}
 * +10% counterattack for each owned destroyed unit this turn {owned units}
 
-### Fox One (COP) [2*]
+### Fox One (COP) [3*]
 
 * +1 move {owned air units}
 * -50% counterattack {enemy units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
 
-### Sonic Boom (SCOP) [5*]
+### Sonic Boom (SCOP) [6*]
 
 * +2 move {owned air units}
 * Enemy can't counterattack {enemy units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
 
 ### Leader Unit - Thunderbolt (from Interceptor)
 
@@ -1546,7 +1548,7 @@
 
 ***
 
-## Tabitha
+## Tabitha [Approved]
 
 ### Statistics
 
@@ -1561,8 +1563,9 @@
 
 ### Commander Zone (COZ) [0~0 Range]
 
-* (+40/+40) {owned units}
-* CO Rank firepower and defense is 2x stronger {owned units}
+* (+20/+20) {owned units}
+* (+15/+15) per CO Rank {owned units}
+
 ### Firestorm (COP) [5*]
 
 * 1 [0~2] range 3 HP damage missile (highest combined HP, gunboat mult 0.5x)
@@ -1581,7 +1584,7 @@
 
 ***
 
-## Penny
+## Penny [Approval]
 
 ### Statistics
 
@@ -1598,19 +1601,14 @@
 
 * Immune to non-combat damage {owned units}
 
-### Stormfront (COP) [3*]
+### Stormfront (COP) [4*]
 
 * Random Weather for 3 days
 
 ### Enigma (SCOP) [8*]
 
 * Random Weather for 3 days
-* Killing enemy units spawns Remote Mine in its place
-
-### Special Unit - Remote Mine
-
-* Automatically explodes at start of your turn
-* When this unit dies, creates a 1 [0~2] 3 damage explosion {enemy units}
+* Killing enemy units creates a 1 [0~2] 2 damage explosion {enemy units}
 
 ### Leader Unit - Missile Battery (from Rockets)
 
