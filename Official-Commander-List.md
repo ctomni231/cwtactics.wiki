@@ -509,9 +509,10 @@
 * **[Andy]** Airlift [2*]
 * **[Sami]** Earth and Sky [3*]
 * **[Drake]** Stormwatch [2*]
+
 ***
 
-## Drake
+## Drake [Under Construction]
 
 ### Statistics
 
@@ -520,37 +521,33 @@
 
 ### Daily Abilities (D2D)
 
-* Mist of War {enemy players}
 * Rain Immunity {owned units}
-* +2 Terrain Stars {owned units on water tiles}
+* +2 Terrain Stars {owned units on water tiles and during rain}
 * +1 Move {owned sea units}
 * (+20/+0) {owned sea units}
 * (-10/+0) {owned air units}
-
 ### Commander Zone (COZ) [0~2 Range]
 
-* **[Veteran Rank]** (+0/+10) {owned naval units}
+* **[Veteran Rank]** (+0/+10) (owned sea units)
+* Deals double direct HP damage during powers {enemy units}
 * Disables Enemy Properties (Can't build, supply income, repair, or resupply)
 * Steals income from enemy income properties
-
 ### Tsunami (COP) [4*]
 
+* Rainy Weather (1 day)
 * -1 HP Damage {enemy units}
 * -50% remaining fuel drain {enemy units}
-
 ### Typhoon (SCOP) [7*]
 
 * Rainy Weather (1 day)
-* +2 Terrain Stars {owned units during rain}
 * -2 HP Damage {enemy units}
+* +2 Terrain Stars {owned units on water tiles and during rain}
 * -50% remaining fuel drain {enemy units}
-
 ### Leader Unit - Frigate (from Gunboat)
 
 * [1~3] Ballistic Range
 * 3 Ammo
 * **[ARTY]** (Ground and Sea Damage)
-
 ### Synergy
 
 * **[Eagle]** Stormwatch [2*]
@@ -596,7 +593,7 @@
 
 ***
 
-## Jess
+## Jess [Approval]
 
 ### Statistics
 
@@ -625,11 +622,6 @@
 * +2 move {owned vehicle units}
 * (+40%/+0%) {owned vehicle units}
 * Full Resupply {owned units}
-
-### Leader Unit - Hawkeye (from Missiles)
-
-* [1~6] range
-* Unit can counterattack
 
 ### Leader Unit - Tank Hunter (from Tank)
 
