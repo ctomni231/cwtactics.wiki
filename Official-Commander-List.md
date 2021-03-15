@@ -105,7 +105,7 @@
 
 ***
 
-## Max [Passing Approval]
+## Max [Approval]
 
 ### Statistics
 
@@ -120,8 +120,7 @@
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* **[Veteran Rank]** (+20/+0) {owned Tank units}
-* **[Veteran Rank]** (+0/-20) vs. indirect {owned units}
+* **[Veteran Rank]** (+10/+0) {owned Tank units}
 * Disables Enemy Terrain Stars
 
 ### Max Force (COP) [3*]
@@ -271,7 +270,7 @@
 
 ***
 
-## Jake
+## Jake [Approval]
 
 ### Statistics
 
@@ -286,7 +285,8 @@
 ### Commander Zone (COZ) [0~3 Range]
 
 * +1 indirect range {owned vehicle units}
-
+* (+10/+0) {owned tank units}
+* (+0/+20) {owned tank units on plain or wasteland tiles}
 ### Beat Down (COP) [3*]
 
 * (+10/+0) {owned units on plain or wasteland tiles}
@@ -298,10 +298,11 @@
 * +2 move {owned vehicle units}
 * +2 terrain cost in plains and wastelands {enemy units}
 
-### Leader Unit - Tank Hunter (from Tank)
+### Leader Unit - Hawkeye (from Missiles)
 
-* **[ATNK]** (Low-Air and Ground damage)
-* Attacks reduce enemy fuel by 1/2
+* [1~6] range
+* [DUST] Ground damage
+* Unit can counterattack directly and indirectly
 
 ### Synergy
 
@@ -629,6 +630,11 @@
 
 * [1~6] range
 * Unit can counterattack
+
+### Leader Unit - Tank Hunter (from Tank)
+
+* **[ATNK]** (Low-Air and Ground damage)
+* Attacks reduce enemy fuel by 1/2
 
 ### Synergy
 
