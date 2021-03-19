@@ -1348,7 +1348,7 @@
 ### Daily Abilities (D2D) ​​​​​​​
 
 * **[Veteran Rank]** (+2%/+0%) for each unit killed (resets end of turn) {owned units}
-*  (+0%/+20%) {owned units that cost more than 10000G}
+* (+0%/+20%) {owned units that cost more than 10000G}
 * 1/2 primary ammo (rounded up) {owned units}
 
 ### Commander Zone (COZ) [0~3 Range] ​​​​​​​
