@@ -43,3 +43,9 @@
 * STLH (Air Damage)
 
 ## Gage - Gets Dreadnaught (no changes to unit)
+
+## Rachel - Star Changes (4*/8*) or (3*/7*)
+
+## Hachi - Star Changes (3*/6*) or (3*/7*)
+
+* I will personally move Veteran Rank to Super and bump to 6* is CO is considered too weak
