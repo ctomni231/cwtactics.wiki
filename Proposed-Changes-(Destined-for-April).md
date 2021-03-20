@@ -67,6 +67,21 @@ This change is going to change a huge amount of Leader Units. Pretty much we can
 
 Looking at this rule change, it'll take out a lot of Leader Unit flexibility. Maybe there is another way to do this without making the rules too complicated
 
+## Leader Unit Rule Change (JSRulz Edition)
+
+Instead of changing the prices, why don't we just change how Leader Units are built. The Megatank will be the only Leader Unit that can be built from a base. Every other Leader Unit is going to have the following restrictions:
+
+* Upgrading a Leader Unit always costs 50% of the base unit cost
+* Leader units must be upgraded into and can no longer be built
+* Units can only upgrade if the CO Unit is on the battlefield
+* They can only be upgraded in an owned CO Zone or owned property
+* Upgrading on an owned property causes the upgraded Leader Unit to wait
+* Upgrading anywhere else requires the CO Unit to use the 'Upgrade' command, causing the CO Unit to wait
+
+This way it'll always take at least two days to get a Leader unit (unless you build a MegaTank). If the upgrade option is too strong, we can always make it unable to take place on city tiles, which will block at least some production to get the upgrade. I also think it'll give a bit more of a use to Temporary Properties.
+
+Another idea is just taking away the upgrade command from the CO Unit altogether, and instead Commander Units on the battlefield just give all owned properties the ability to upgrade their respective unit. (This direction is probably the easiest to understand, and a good move for the project if implemented. If too strong, we can just allow non-city owned properties instead.)
+
 # Prospect Changes - Commanders
 
 ## Sturm - Prospect A (Spyro Edition)
@@ -92,7 +107,7 @@ Commando is too boring, since Sami is known for hiding in the fields she needs a
 
 * Give **[Leader Unit - Sniper]** <--> instead of **[Leader Unit - Commando]**
 
-### Leader Unit - Sniper (from Infantry - 2000G)
+### Leader Unit - Sniper (from Infantry - 1500G)
 
 * [1~2] indirect range
 * 2 Infantry Movement
@@ -221,7 +236,7 @@ If Sami ends up taking the Sniper, then we will have to consider a new Leader Un
 * This units CO Zone Range mirrors active Commander Units CO Zone range
 * This unit gets CO Zone bonuses from enemy and allied Commanders
 
-### Leader Unit - Sniper (from Infantry - 2000G)
+### Leader Unit - Sniper (from Infantry - 1500G)
 
 * [1~2] indirect range
 * 2 Infantry Movement
