@@ -242,3 +242,7 @@ If Sami ends up taking the Sniper, then we will have to consider a new Leader Un
 * 2 Infantry Movement
 * [AAIR] (Ground and Low-Air Damage)
 * First-strike counterattacks
+
+## Forsythe - Prospect A (Spyro - Dependent Change Edition)
+
+* We have to think of a CO idea for Forsythe that is farther away from Isabella
