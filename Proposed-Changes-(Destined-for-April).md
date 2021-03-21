@@ -243,6 +243,9 @@ If Sami ends up taking the Sniper, then we will have to consider a new Leader Un
 * [AAIR] (Ground and Low-Air Damage)
 * First-strike counterattacks
 
-## Forsythe - Prospect A (Spyro - Dependent Change Edition)
+## Forsythe - Prospect A (JSRulz and Spyro Edition)
 
-* We have to think of a CO idea for Forsythe that is farther away from Isabella
+Isabella and Forsythe are very close, we need to do changes to separate them. This small change will help, but it won't be permanent
+
+* **[SCOP - Field Promotion (5\*) ]** Remove 'Disable terrain stars {all units}'
+* **[SCOP - Field Promotion (5\*) ]** Give 'HP Reduction doesn't affect damage output {owned units}'  
