@@ -82,6 +82,18 @@ This way it'll always take at least two days to get a Leader unit (unless you bu
 
 Another idea is just taking away the upgrade command from the CO Unit altogether, and instead Commander Units on the battlefield just give all owned properties the ability to upgrade their respective unit. (This direction is probably the easiest to understand, and a good move for the project if implemented. If too strong, we can just allow non-city owned properties instead.)
 
+## Rule Change - Morale Charging (Spyro Edition)
+
+Something that rewards people that hold their powers for a long time without using them. Some sort of morale burst or something?
+
+* **JSRulz thoughts:** I've been on a mission, a secret mission, to punish one of the biggest problems with AW; Unit spam. Basically, any ability that promotes unit spam I've discouraged. Any ability that discourages unit spam, I've supported. No one likes facing meat walls backed by Artillery, and one thing that AWDoR did right was obliterate that playstyle. I believe that it is possible to have AW2 style charging, but still prevent people from stalling play tactics.
+
+This proposed ability falls on promoting spam. Unit spam is winning without relying on powers.
+
+People who spam are most likely not going to be using powers often, because Infantry and Mech in the AW2 charging system has really bad charging. This is true for every spamming technique. If we give players that don't use powers a burst for not doing it, then we are punishing players that actually build CO Units and try to speed up their morale by taking advantage of AWDS charging in the zone. 
+
+Because of this, I don't think this ability is moving us in the direction we need to go for CWT.
+
 # Prospect Changes - Commanders
 
 ## Sturm - Prospect A (Spyro Edition)
