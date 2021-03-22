@@ -86,7 +86,9 @@ Another idea is just taking away the upgrade command from the CO Unit altogether
 
 Something that rewards people that hold their powers for a long time without using them. Some sort of morale burst or something?
 
-* **JSRulz thoughts:** I've been on a mission, a secret mission, to punish one of the biggest problems with AW; Unit spam. Basically, any ability that promotes unit spam I've discouraged. Any ability that discourages unit spam, I've supported. No one likes facing meat walls backed by Artillery, and one thing that AWDoR did right was obliterate that playstyle. I believe that it is possible to have AW2 style charging, but still prevent people from stalling play tactics.
+### JSRulz Thoughts
+
+I've been on a mission, a secret mission, to punish one of the biggest problems with AW; Unit spam. Basically, any ability that promotes unit spam I've discouraged. Any ability that discourages unit spam, I've supported. No one likes facing meat walls backed by Artillery, and one thing that AWDoR did right was obliterate that playstyle. I believe that it is possible to have AW2 style charging, but still prevent people from stalling play tactics.
 
 This proposed ability falls on promoting spam. Unit spam is winning without relying on powers.
 
