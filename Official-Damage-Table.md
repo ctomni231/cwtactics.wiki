@@ -1,0 +1,2 @@
+| Attacking (V) | Defending -> | INFT | MECH | BIKE | AAIR | TANK | ARTY | BCTR | MDTK | NTNK | WTNK | RCKT | BMBR | DUST | RECN | FLRE | ATNK | MISS | PRNR | FGTR | STLH | BKBM | SEAP | GNBT | SUBM | CRUS | ACAR | DSYR | BSHP | APCR | TCTR | BKBT | LNDR | MTNK | OOZM |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
