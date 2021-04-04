@@ -48,4 +48,5 @@
 | Submarine [SUBM] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Cruiser [CRUS] | Primary Weapon - Anti-Sub Missiles [MISL] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 85 | 95 | 35 | 35 | 35 | 35 | - | - | 85 | 40 | - | - |
 | Cruiser [CRUS] | Secondary Weapon - Chain Gun [VLCN] | 65 | 55 | 55 | 45 | 30 | 45 | 105 | 20 | 10 | 5 | 55 | 95 | 95 | 60 | 50 | 30 | 55 | 30 | 85 | 95 | 120 | 95 | - | - | - | - | - | - | 50 | 105 | - | - | 1 | 30 |
-
+| Aircraft Carrier [ACAR] | Primary Weapon - Anti-Air Missiles [MISL] | - | - | - | - | - | - | 120 | - | - | - | - | 100 | 120 | - | - | - | - | - | 100 | 100 | 120 | 120 | - | - | - | - | - | - | - | 120 | - | - | - | - |
+| Aircraft Carrier [ACAR] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
