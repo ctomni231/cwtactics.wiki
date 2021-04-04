@@ -50,3 +50,7 @@
 | Cruiser [CRUS] | Secondary Weapon - Chain Gun [VLCN] | 65 | 55 | 55 | 45 | 30 | 45 | 105 | 20 | 10 | 5 | 55 | 95 | 95 | 60 | 50 | 30 | 55 | 30 | 85 | 95 | 120 | 95 | - | - | - | - | - | - | 50 | 105 | - | - | 1 | 30 |
 | Aircraft Carrier [ACAR] | Primary Weapon - Anti-Air Missiles [MISL] | - | - | - | - | - | - | 120 | - | - | - | - | 100 | 120 | - | - | - | - | - | 100 | 100 | 120 | 120 | - | - | - | - | - | - | - | 120 | - | - | - | - |
 | Aircraft Carrier [ACAR] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Destroyer [DSYR] | Primary Weapon - Flak Cannon [FLAK] | 75 | 70 | 70 | 65 | 65 | 70 | 75 | 50 | 40 | 30 | 75 | - | 75 | 70 | 70 | 55 | 75 | 65 | - | - | 105 | 65 | 40 | 30 | 30 | 20 | 20 | 10 | 70 | 75 | 40 | 35 | 15 | 5 |
+| Destroyer [DSYR] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Battleship [BSHP] | Primary Weapon - Naval Cannon [CANN] | 95 | 90 | 90 | 85 | 85 | 80 | - | 70 | 55 | 40 | 85 | - | - | 90 | 90 | 65 | 85 | 85 | - | - | - | - | 105 | 95 | 95 | 60 | 60 | 50 | 80 | - | 105 | 95 | 25 | 20 |
+| Battleship [BSHP] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
