@@ -1,4 +1,4 @@
-| Attacking (V) | Defending -> | INFT | MECH | BIKE | AAIR | TANK | ARTY | BCTR | MDTK | NTNK | WTNK | RCKT | BMBR | DUST | RECN | FLRE | ATNK | MISS | PRNR | FGTR | STLH | BKBM | SEAP | GNBT | SUBM | CRUS | ACAR | DSYR | BSHP | APCR | TCTR | BKBT | LNDR | MTNK | OOZM |
+| Attacking ↓ | Defending → | INFT | MECH | BIKE | AAIR | TANK | ARTY | BCTR | MDTK | NTNK | WTNK | RCKT | BMBR | DUST | RECN | FLRE | ATNK | MISS | PRNR | FGTR | STLH | BKBM | SEAP | GNBT | SUBM | CRUS | ACAR | DSYR | BSHP | APCR | TCTR | BKBT | LNDR | MTNK | OOZM |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Infantry | Primary Weapon - None | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [INFT] | Secondary Weapon - Machine Gun | 55 | 45 | 45 | 5 | 5 | 15 | 8 | 3 | 1 | 1 | 25 | - | - | 12 | 10 | 30 | 25 | 5 | - | - | - | - | - | - | - | - | - | - | 20 | 30 | - | - | 1 | 20 |
@@ -6,3 +6,13 @@
 | [MECH] | Secondary Weapon - Machine Gun | 65 | 55 | 55 | 8 | 8 | 25 | 12 | 5 | 1 | 1 | 35 | - | - | 18 | 15 | 35 | 35 | 8 | - | - | - | - | - | - | - | - | - | - | 30 | 35 | - | - | 1 | 20 |
 | Bike | Primary Weapon - None | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | [BIKE] | Secondary Weapon - Machine Gun | 65 | 55 | 55 | 8 | 8 | 25 | 12 | 5 | 1 | 1 | 35 | - | - | 18 | 15 | 35 | 35 | 8 | - | - | - | - | - | - | - | - | - | - | 30 | 35 | - | - | 1 | 20 |
+| Anti-Air | Primary Weapon - Vulcan Cannon | 105 | 100 | 100 | 45 | 30 | 45 | 105 | 20 | 10 | 5 | 55 | 75 | 85 | 60 | 50 | 30 | 55 | 30 | 65 | 75 | 120 | 85 | - | - | - | - | - | - | 50 | 105 | - | - | 1 | 30 |
+| [AAIR] | Secondary Weapon - None | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Tank | Primary Weapon - Tank Cannon | - | - | - | 70 | 55 | 70 | - | 35 | 20 | 15 | 85 | - | - | 85 | 80 | 35 | 85 | 55 | - | - | - | - | 55 | 1 | 20 | 1 | 1 | 1 | 75 | - | 55 | 10 | 10 | 20 |
+| [TANK] | Secondary Weapon - Vehicle Machine Gun | 75 | 70 | 70 | 10 | 10 |45 | 18 | 5 | 1 | 1 | 55 | - | - | 40 | 35 | 1 | 55 | 8 | - | - | - | - | - | - | - | - | - | - | 50 | 40 | - | - | 1 | 20 |
+| Artillery | Primary Weapon - Field Cannon | 90 | 85 | 85 | 75 | 70 | 75 | - | 60 | 45 | 30 | 80 | - | - | 80 | 75 | 55 | 80 | 70 | - | - | - | - | 90 | 60 | 65 | 45 | 40 | 30 | 75 | - | 90 | 55 | 15 | 5 |
+| [ARTY] | Secondary Weapon - None | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Battle Copter | Primary Weapon - Air-Surface Missiles | - | - | - | 25 | 70 | 65 | - | 55 | 35 | 25 | 75 | - | - | 75 | 75 | 20 | 75 | 70 | - | - | - | - | 85 | 25 | 55 | 25 | 25 | 25 | 70 | - | 85 | 25 | 10 | 25 |
+| [BCTR] | Secondary Weapon - Copter Machine Gun | 75 | 65 | 65 | 8 | 8 | 25 | 65 | 5 | 1 | 1 | 35 | - | - | 35 | 30 | 1 | 35 | 8 | - | - | - | - | - | - | - | - | - | - | 30 | 85 | - | - | 1 | 20 |
+
+
