@@ -130,9 +130,9 @@
 * Build: 12000 G. (Factory)
 * Movement: 5 (Tank - Tread)
 * Fuel: 50
-* Vision: 1
+* Vision: 2
 * Star Value: 80 {1.6}
-* Primary: {1~1} Cannon [8 ammo]
+* Primary: {1~1} Cannon [5 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
 ## MISS - Missiles [Indirect Land Vehicle Recon - Niche]
@@ -142,7 +142,7 @@
 * Fuel: 50
 * Vision: 5
 * Star Value: 70 {1.4}
-* Primary: {3~6} Missiles [6 ammo]
+* Primary: {3~6} Missiles [5 ammo]
 * Secondary: None
 
 ## RCKT - Rocket [Indirect Land Vehicle = Tech]
@@ -150,9 +150,9 @@
 * Build: 15000 G. (Factory)
 * Movement: 5 (Tyre - Tire A)
 * Fuel: 50
-* Vision: 1
+* Vision: 3
 * Star Value: 70 {1.4}
-* Primary: {3~5} Rockets [6 ammo]
+* Primary: {3~5} Rockets [5 ammo]
 * Secondary: None
 
 ## NTNK - Neotank [Direct Land Vehicle Tank - Tech]
@@ -160,9 +160,9 @@
 * Build: 16000 G. (Factory)
 * Movement: 6 (Tank - Tread)
 * Fuel: 99
-* Vision: 1
+* Vision: 2
 * Star Value: 90 {1.8}
-* Primary: {1~1} New Cannon [9 ammo]
+* Primary: {1~1} New Cannon [6 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
 ## PRNR - Piperunner [Indirect Land Vehicle Pipe - Niche]
@@ -172,17 +172,17 @@
 * Fuel: 99
 * Vision: 4
 * Star Value: 100 {2.0}
-* Primary: {2~5} Pipe Cannon [9 ammo]
+* Primary: {2~5} Pipe Cannon [6 ammo]
 * Secondary: None
 
-## WTNK - Universal War Battletank [Direct Land Vehicle Tank - Tech]
+## WTNK - War Heavy-tank [Direct Land Vehicle Tank - Tech]
 
 * Build: 22000 G. (Factory)
 * Movement: 5 (Tank - Tread)
 * Fuel: 50
-* Vision: 2
+* Vision: 1
 * Star Value: 100 {2.1}
-* Primary: {1~1} Battle Cannon [5 ammo]
+* Primary: {1~1} Battle Cannon [4 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
 ## MTNK - Megatank [Direct Land Vehicle Tank - Leader Niche]
@@ -202,7 +202,7 @@
 * Build: 5000 G. (Airport)
 * Movement: 6 (Copter - Low Air)
 * Fuel: 99 (-2 Daily)
-* Vision: 2
+* Vision: 1
 * Star Value: 50 {1.0}
 * Primary: None
 * Secondary: None
@@ -214,7 +214,7 @@
 * Build: 9000 G. (Airport)
 * Movement: 6 (Copter - Low Air)
 * Fuel: 99 (-2 Daily)
-* Vision: 3
+* Vision: 2
 * Star Value: 60 {1.2}
 * Primary: {1~1} Missiles [6 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
@@ -226,8 +226,8 @@
 * Fuel: 99 (-5 Daily)
 * Vision: 4
 * Star Value: [70] {1.4}
-* Primary: None
-* Secondary: {1~1} Machine Gun [Infinite ammo]
+* Primary: {1~1} Machine Gun [9 ammo]
+* Secondary: None
 
 ## SEAP - Striker Seaplane [Direct Air Biplane - Sea Niche]
 
@@ -236,7 +236,7 @@
 * Fuel: 40 (-5 Daily)
 * Vision: 4
 * Star Value: [80] {1.6}
-* Primary: {1~1} Mole Missiles [4 ammo]
+* Primary: {1~1} Mole Missiles [3 ammo]
 * Secondary: None
 * Ability: Can resupply on Seaports/Temporary Seaports
 
@@ -245,19 +245,19 @@
 * Build: 20000 G. (Airport)
 * Movement: 9 (Jetplane - High Air)
 * Fuel: 99 (-5 Daily)
-* Vision: 2
+* Vision: 5
 * Star Value: 90 {1.8}
-* Primary: {1~1} Missiles [9 ammo]
+* Primary: {1~1} Missiles [6 ammo]
 * Secondary: None
 
 ## BMBR - Bomber [Direct Air Jetplane = Tech]
 
-* Build: 21000 G. (Airport)
+* Build: 20000 G. (Airport)
 * Movement: 7 (Jetplane - High Air)
 * Fuel: 99 (-5 Daily)
-* Vision: 2
+* Vision: 3
 * Star Value: 90 {1.8}
-* Primary: {1~1} Bombs [9 ammo]
+* Primary: {1~1} Bombs [6 ammo]
 * Secondary: None
 
 ## STLH - Stealth [Direct Air Jetplane - Niche]
@@ -333,7 +333,7 @@
 
 ## LNDR - Lander [Direct Sea Transport - Transport Core]
 
-* Build: 12000 G. (Seaport)
+* Build: 10000 G. (Seaport)
 * Movement: 6 (Naval Transport - Lander)
 * Fuel: 99 (-1 Daily)
 * Vision: 1
@@ -345,10 +345,10 @@
 
 ## CRUS - Cruiser [Direct Sea Ship - Sea Core]
 
-* Build: 18000 G. (Seaport)
+* Build: 16000 G. (Seaport)
 * Movement: 6 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
-* Vision: 3
+* Vision: 5
 * Star Value: 80 {1.6}
 * Primary: {1~1} Missiles [9 ammo]
 * Secondary: {1~1} Anti-Air Gun [Infinite ammo]
@@ -360,7 +360,7 @@
 
 * Build: 20000 G. (Seaport)
 * Movement: 6 (Ship - Sea)
-* Fuel: 60 (-1 Daily [-5 while hidden])
+* Fuel: 70 (-1 Daily [-5 while hidden])
 * Vision: 5
 * Star Value: 90 {1.8}
 * Primary: {1~1} Torpedo [6 ammo]
@@ -381,7 +381,7 @@
 * Fuel: 50 (-1 Daily)
 * Vision: 3
 * Star Value: 100 {2.0}
-* Primary: {3~5} Cannon [6 ammo]
+* Primary: {3~5} Cannon [3 ammo]
 * Secondary: None
 
 ## BSHP - Battleship [Indirect Sea Ship = Sea Tech]
@@ -391,17 +391,17 @@
 * Fuel: 99 (-1 Daily)
 * Vision: 2
 * Star Value: 110 {2.2}
-* Primary: {2~6} Cannon [9 ammo]
+* Primary: {2~6} Cannon [6 ammo]
 * Secondary: None
 
 ## ACAR - Aircraft Carrier [Indirect Sea Ship - Sea Niche]
 
-* Build: 30000 G. (Seaport)
+* Build: 28000 G. (Seaport)
 * Movement: 5 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
 * Vision: 4
 * Star Value: 110 {2.2}
-* Primary: {3~8} Missiles [9 ammo]
+* Primary: {3~8} Missiles [6 ammo]
 * Secondary: None
 * Ability - Load: Ability to pick up [Air] units (2 capacity)
 * Ability - Supply: Repairs 2HP and restores fuel and ammo to loaded [Air] units
