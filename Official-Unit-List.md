@@ -29,7 +29,7 @@
 
 ## MECH - Mechanized Infantry [Direct Land Foot Soldier - Soldiers Niche]
 
-* Build: 2500 G. (Factory)
+* Build: 3000 G. (Factory)
 * Movement: 2 (Mech)
 * Fuel: 70
 * Vision: 2 (+3 on Mountain - MNTN)
