@@ -50,7 +50,7 @@
 ### Commander Zone (COZ) [0~2 Range]
 
 * +1 HP Heal {owned units}
- * Temporary Buildings cost 0 {owned units}
+* Temporary Buildings cost 0 {owned units}
 
 ### Hyper Repair (COP) [2*]
 
