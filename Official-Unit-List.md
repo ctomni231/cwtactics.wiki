@@ -304,7 +304,7 @@
 * Vision: 2
 * Star Value: [50] {1.0}
 * Primary: {1~1} Anti-Ship Missile [1 ammo]
-* Secondary: None
+* Secondary: {1~1} Chain Gun [Infinite ammo]
 * Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
 * Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
 * Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
