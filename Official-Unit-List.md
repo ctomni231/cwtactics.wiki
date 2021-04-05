@@ -90,9 +90,9 @@
 * Build: 6000 G. (Factory)
 * Movement: 5 (Tank - Tread)
 * Fuel: 50
-* Vision: 1
+* Vision: 3
 * Star Value: 50 {1.0}
-* Primary: {2~3} Cannon [9 ammo]
+* Primary: {2~3} Cannon [6 ammo]
 * Secondary: None
 
 ## TANK - Tank [Direct Land Vehicle Tank = Core]
@@ -102,7 +102,7 @@
 * Fuel: 70
 * Vision: 3
 * Star Value: 50 {1.0}
-* Primary: {1~1} Cannon [9 ammo]
+* Primary: {1~1} Cannon [6 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
 ## AAIR - Anti-Air [Direct Land Vehicle Off-Tank - Core]
@@ -110,9 +110,9 @@
 * Build: 8000 G. (Factory)
 * Movement: 6 (Tank - Tread)
 * Fuel: 60
-* Vision: 2
+* Vision: 3
 * Star Value: 50 {1.0}
-* Primary: {1~1} Vulcan [9 ammo]
+* Primary: {1~1} Vulcan [6 ammo]
 * Secondary: None
 
 ## ATNK - Anti-Tank [Indirect Land Vehicle - Niche]
