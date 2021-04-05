@@ -43,11 +43,11 @@
 | Striker [SEAP] | Primary Weapon - Striker Missiles [MISL] | 75 | 70 | 70 | 55 | 65 | 60 | 85 | 55 | 45 | 25 | 70 | - | 70 | 70 | 70 | 50 | 70 | 65 | - | - | 105 | 55 | 105 | 75 | 85 | 65 | 65 | 55 | 65 | 95 | 105 | 85 | 5 | 25 |
 | Striker [SEAP] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Gunboat [GNBT] | Primary Weapon - Anti-Ship Missiles [MISL] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 75 | 40 | 40 | 40 | 40 | 40 | - | - | 75 | 55 | - | - |
-| Gunboat [GNBT] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Gunboat [GNBT] | Secondary Weapon - Chain Gun [MGUN] | 65 | 60 | 60 | 8 | 8 | 35 | 15 | 5 | 1 | 1 | 45 | - | - | 12 | 10 | 20 | 45 | 8 | - | - | - | - | - | - | - | - | - | - | 35 | 35 | - | - | 1 | 20 |
 | Submarine [SUBM] | Primary Weapon - Torpedo [MISL] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | -| - | - | - | 120 | 55 | 25 | 85 | 75 | 65 | - | - | 120 | 95 | - | - |
 | Submarine [SUBM] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Cruiser [CRUS] | Primary Weapon - Anti-Sub Missiles [MISL] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | 85 | 95 | 35 | 35 | 35 | 35 | - | - | 85 | 40 | - | - |
-| Cruiser [CRUS] | Secondary Weapon - Chain Gun [VLCN] | 65 | 55 | 55 | 45 | 30 | 45 | 105 | 20 | 10 | 5 | 55 | 95 | 95 | 60 | 50 | 30 | 55 | 30 | 85 | 95 | 120 | 95 | - | - | - | - | - | - | 50 | 105 | - | - | 1 | 30 |
+| Cruiser [CRUS] | Secondary Weapon - Anti-Air Gun [VLCN] | - | - | - | - | - | - | 105 | - | - | - | - | 95 | 95 | - | - | - | - | - | 85 | 95 | 120 | 95 | - | - | - | - | - | - | - | 105 | - | - | - | - |
 | Aircraft Carrier [ACAR] | Primary Weapon - Anti-Air Missiles [MISL] | - | - | - | - | - | - | 120 | - | - | - | - | 100 | 120 | - | - | - | - | - | 100 | 100 | 120 | 120 | - | - | - | - | - | - | - | 120 | - | - | - | - |
 | Aircraft Carrier [ACAR] | Secondary Weapon - None [NONE] | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | Destroyer [DSYR] | Primary Weapon - Flak Cannon [FLAK] | 75 | 70 | 70 | 65 | 65 | 70 | 75 | 50 | 40 | 30 | 75 | - | 75 | 70 | 70 | 55 | 75 | 65 | - | - | 105 | 65 | 40 | 30 | 30 | 20 | 20 | 10 | 70 | 75 | 40 | 35 | 15 | 5 |
