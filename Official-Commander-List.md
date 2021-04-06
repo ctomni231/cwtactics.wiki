@@ -74,6 +74,54 @@
 
 ***
 
+# Green Earth
+
+***
+
+## Javier
+
+### Statistics
+
+* **[Hit]** Honor
+* **[Miss]** Retreating
+* **[Role]** Indirect Defense
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Owned non-city properties act like Comm Towers
+* Sandstorm Immunity
+* Owned Comm Towers give an additional (+5/+5) firepower and defense
+* (+0%/+20%) vs. indirect attacks {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Assist can't target in zone {owned units}
+* 50% chance of indirect fire immunity during combat {owned units}
+
+### Storm Shield (COP) [3*]
+
+* Sandstorm (1 day)
+* (+0%/+40%) vs. indirect attacks {owned units}
+* (+0%/+20%) {owned non-moved units}
+
+### Royal Charge (SCOP) [6*]  
+
+* Sandstorm (1 day)
+* (+0%/+60%) vs. indirect attacks {owned units}
+* (+5%/+0%) per movement used {owned units}
+
+### Leader Unit - Chaperon (from Anti-Air)
+
+* Can always use Assist
+
+### Synergy
+
+* **[Kanbei]** Code of Honor [1*]
+* **[Jess]** Green Flash [1*]
+* **[Forsythe]** Code of Valor [2*]
+
+***
+
 # Lazurian Army
 
 ***
@@ -88,7 +136,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Owned units can rank up outside CO Zone
+* **[Veteran Rank]** Owned units can rank up outside CO Zone 
 * (+10/+0) vs. more expensive enemy units {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
@@ -103,16 +151,16 @@
 
 ### Field Promotion (SCOP) [5*]  
 
-* +1 rank {owned units}
+* +1 rank {owned units}
 * -10% deployment costs {owned units}
 * First-strike counterattacks vs. more expensive enemy units {owned units}
 
 ### Leader Unit - Juggernaut (from Mech)
 
-* Minigun - [AAIR] (Ground, Low-Air, and Mid-Air Damage)
+* Minigun - [AAIR] (Ground, Low-Air, and Mid-Air Damage)
 * Loss of HP doesn't affect firepower
 
 ### Synergy
 
 * **[Gage]** Stronghold [1*]
-* **[Javier]** Code of Honor [2*]
+* **[Javier]** Code of Valor [2*]
