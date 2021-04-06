@@ -184,7 +184,7 @@
 * **[Veteran Rank]** Killing owned units creates a 1 [0~2] Blue Incendiary explosion
 * (+60/+50) {owned CO unit}
 * Fire Abilities are Blue Incendiary
-* Targeted Powers and Abilities are Incendiary
+* Targeted Powers and Abilities are Incendiary
 * Immune to Fire
 
 ### Commander Zone (COZ) [0~0 Range]
