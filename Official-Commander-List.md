@@ -50,7 +50,7 @@
 ### Commander Zone (COZ) [0~2 Range]
 
 * +1 HP Heal {owned units}
-* Temporary Buildings cost 0 {owned units}
+* 200% Temporary Property build rate {owned units}
 
 ### Hyper Repair (COP) [2*]
 
@@ -71,3 +71,48 @@
 * **[Max]** Power Wrench [1*]
 * **[Eagle]** Air Lift [2*]
 * **[Hawke]** Shaky Alliance [1*]
+
+***
+
+# Lazurian Army
+
+***
+
+## Forsythe
+
+### Statistics
+
+* **[Hit]** Rules of War
+* **[Miss]** Tyrants
+* **[Role]** Resilience
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Owned units can rank up outside CO Zone
+* (+10/+0) vs. more expensive enemy units {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* (+10/+10) {owned units}
+* (+10/+10) vs. more expensive enemy units {owned units}
+
+### Braveheart (COP) [2*]
+
+* (+10/+0) vs. more expensive enemy units {owned units}
+* -1 rank {enemy units}
+
+### Field Promotion (SCOP) [5*]  
+
+* +1 rank {owned units}
+* -10% deployment costs {owned units}
+* First-strike counterattacks vs. more expensive enemy units {owned units}
+
+### Leader Unit - Juggernaut (from Mech)
+
+* Minigun - [AAIR] (Ground, Low-Air, and Mid-Air Damage)
+* Loss of HP doesn't affect firepower
+
+### Synergy
+
+* **[Gage]** Stronghold [1*]
+* **[Javier]** Code of Honor [2*]
