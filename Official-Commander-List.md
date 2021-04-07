@@ -86,7 +86,7 @@
 
 * **[Veteran Rank]** Targeted Powers and Abilities Range +1 `[Ex: 0~2 -> 0~3]`
 * +1 Repair Rate {owned units}
-* -5% deployment costs {owned units that cost more than 10000G}
+* -5% deployment costs {owned units that cost more than 10000G}
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -165,6 +165,45 @@
 * **[Kanbei]** Code of Honor [1*]
 * **[Jess]** Green Flash [1*]
 * **[Forsythe]** Code of Valor [2*]
+
+***
+
+## Lash
+
+### Statistics
+
+* **[Hit]** Getting her way
+* **[Miss]** Not getting it
+* **[Role]** Terrain
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Gains additional (+10%/+0%) per defending enemy unit defense star
+* (+10%/+0%) per Defense Star {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Terrain Stars can't be reduced {owned units}
+
+### Terrain Tactics (COP) [4*] ​​​​​​​
+
+* Perfect Move {owned units}
+* +2 Terrain Stars {owned units}
+
+### Prime Tactics (SCOP) [7*] ​​​​​​​
+
+* Perfect Move {owned units}
+* Double Defense Stars {owned units}
+
+### Leader Unit - Spidertank (from Tank)
+
+* 5 move [Infantry Movement]
+
+### Synergy
+
+* **[Flak]** Bruise Cruise [1*]
+* **[Hawke]** Rebel Yell [1*]
+* **[Sonja]** Brainstorm [1*]
 
 ***
 
