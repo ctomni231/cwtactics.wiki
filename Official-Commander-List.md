@@ -74,6 +74,52 @@
 
 ***
 
+## Rachel
+
+### Statistics
+
+* **[Hit]** Hard Work
+* **[Miss]** Excuses
+* **[Role]** Combat Control
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Targeted Powers and Abilities Range +1 `[Ex: 0~2 -> 0~3]`
+* +1 Repair Rate {owned units}
+* -5% deployment costs {owned units that cost more than 10000G}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Enemy Targeted Powers and Abilities can't strike inside her zone
+* When an owned indirect hits a unit, creates a 1 [0~2] 1 HP damage explosion {enemy units}
+* Takes no luck damage from enemy units {owned units}
+
+### Lucky Strike (COP) [3*]
+
+* +20 positive luck {owned units}
+* 1 [0~2] range 3 HP damage missile (highest combined HP)
+* -5% deployment costs {owned units that cost more than 10000G}
+
+### Covering Fire (SCOP) [7*]
+
+* 1 [0~2] range 3 HP damage missile (highest combined HP)
+* 1 [0~2] range 3 HP damage missile (highest unit value)
+* 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
+* -10% deployment costs {owned units that cost more than 10000G}
+
+### Leader Unit - Medic Tank (from Flame Tank)
+
+* [RECN] Secondary
+* Medic Strike does [0~2] +2 HP Heal {owned units}
+* Medic Tank loses Flame abilities
+
+### Synergy
+
+* [Jake] Orange Crush [2*]
+* [Nell] Windfall [3*]
+
+***
+
 # Green Earth
 
 ***
@@ -199,7 +245,7 @@
 * +2 move {owned air units}
 * Enemy can't counterattack {enemy units}
 * (+20/+0) vs. non-retaliating enemy units {owned units}
-* 1 [0~2] range crippling damage missile (highest combined HP)
+* 1 [0~2] range crippling damage missile (highest combined HP)
 
 ### Leader Unit - Albatross (from Bomber)
 
