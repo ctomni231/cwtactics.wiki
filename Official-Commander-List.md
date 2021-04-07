@@ -196,7 +196,7 @@
 ### Firestorm (COP) [5*]
 
 * 1 [0~2] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x)
-* 1 [0~2] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x)
+* 1 [0~2] range 2 HP damage bomb (highest funds value, gunboat mult 0.5x)
 
 ### Inferno (SCOP) [9*] 
 
