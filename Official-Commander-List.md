@@ -167,6 +167,51 @@
 
 ***
 
+## Tasha
+
+### Statistics
+
+* **[Hit]** Revenge
+* **[Miss]** Sympathy
+* **[Role]** Air & Revenge
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+10/+0) for each enemy unit killed this turn {owned units}
+* **[Veteran Rank]** Air movement bonus is doubled during powers {owned units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* (+20/+0) {owned air units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* (+20/+20) {owned air units}
+* First-Strike counterattacks {owned soldier units}
+* +10% counterattack for each owned destroyed unit this turn {owned units}
+
+### Sonic Boom (COP) [3*]
+
+* +1 move {owned air units}
+* Enemy can't counterattack {enemy units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+
+### Fox One (SCOP) [7*] 
+
+* +2 move {owned air units}
+* Enemy can't counterattack {enemy units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* 1 [0~2] range crippling damage missile (highest combined HP)
+
+### Leader Unit - Albatross (from Bomber)
+
+* First-strike counterattacks
+
+### Synergy
+
+* **[Will]** Air Support [2*]
+* **[Gage]** Old Soldiers [1*]
+
+***
+
 # IDS (Intelligent Defense Systems)
 
 ***
