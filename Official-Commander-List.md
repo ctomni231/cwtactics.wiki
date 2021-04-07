@@ -178,40 +178,35 @@
 * **[Hit]** Breakfast in Bed
 * **[Miss]** Weak People
 * **[Role]** Fear & Flame
+* While she is active CO on any army, fire shows up as blue
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Killing owned units creates a 1 [0~2] Blue Incendiary explosion
-* (+60/+50) {owned CO unit}
-* Fire Abilities are Blue Incendiary
-* Targeted Powers and Abilities are Incendiary
-* Immune to Fire
+* **[Veteran Rank]** Killing owned units creates a 1 [0~2] Incendiary explosion
+* 1 HP Damage {enemy units on fire tiles}
+* (+30/+20) {owned CO units}
+* Targeted Powers and Abilities are Incendiary
+* Immune to Fire, Fire is immune to weather and lasts 1 extra day
 
 ### Commander Zone (COZ) [0~0 Range]
 
 * Incendary Rounds {owned units}
+* (+10/+10) per rank {owned units}
 
 ### Firestorm (COP) [5*]
 
 * 1 [0~2] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x)
-* 1 HP Damage {enemy units on fire tiles}
+* 1 [0~2] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x)
 
 ### Inferno (SCOP) [9*] 
 
-* 1 [0~2] range 4 HP damage bomb (highest combined HP, gunboat mult 0.5x)
-* 1 [0~2] range 4 HP damage bomb (highest funds value, gunboat mult 0.5x)
+* 1 [0~2] range 8 HP damage bomb (highest combined HP, gunboat mult 0.5x)
 * Enemy unit tiles are set on fire
 
 ### Leader Unit - Dreadnaught (from Destroyer)
 
 * [BSHP] (Sea and Ground Damage)
 * 6 ammo
-
-### Special - Blue Incendiary
-
-* Immune to weather
-* Lasts 1 day longer than normal fire
-* Deals 1 HP damage end of day (all units)
 
 ### Synergy
 
