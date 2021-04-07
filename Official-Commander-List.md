@@ -262,6 +262,48 @@
 
 ***
 
+## Caulder
+
+### Statistics
+
+* **[Hit]** Experiments
+* **[Miss]** Ethics
+* **[Role]** Enhancements and Disease
+* Has Green Mist for the super power
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Free Repairs {owned units}
+* (+20/+20) {owned units}
+* +1 HP Repair Heal {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +2 HP Repair Heal {owned units}
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Fallout (SCOP) [10*]
+
+* +3 HP Repair Heal {owned units}
+* -3 HP Damage {enemy units}
+
+### Leader Unit - Enforcer (from Mech)
+
+* 4 movement Mid-Air Unit 
+* T-Copter Defense 
+* [DUST] (Mid-Air Damage)
+* [TANK] (Ground damage)
+* When this unit dies, it spawns a 1 HP Mech in its place 
+
+### Synergy
+
+* None
+
+***
+
 ## Tabitha
 
 ### Statistics
