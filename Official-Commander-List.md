@@ -208,7 +208,7 @@
 
 ***
 
-12th Battalion
+# 12th Battalion
 
 ***
 
@@ -348,6 +348,12 @@
 
 * **[Will]** Air Support [2*]
 * **[Gage]** Old Soldiers [1*]
+
+***
+
+# New Rubinelle Army
+
+***
 
 ***
 
