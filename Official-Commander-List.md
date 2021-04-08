@@ -99,14 +99,14 @@
 
 * +20 positive luck {owned units}
 * 1 [0~2] range 3 HP damage missile (highest combined HP)
-* -5% deployment costs {owned units that cost more than 10000G}
+* -5% deployment costs {owned units that cost more than 10000G}
 
 ### Covering Fire (SCOP) [7*]
 
 * 1 [0~2] range 3 HP damage missile (highest combined HP)
 * 1 [0~2] range 3 HP damage missile (highest unit value)
 * 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
-* -10% deployment costs {owned units that cost more than 10000G}
+* -10% deployment costs {owned units that cost more than 10000G}
 
 ### Leader Unit - Medic Tank (from Flame Tank)
 
@@ -355,6 +355,44 @@
 
 ***
 
+## Waylon
+
+### Statistics
+
+* **[Hit]** Living it up
+* **[Miss]** Responsibility
+* **[Role]** Self-Preservation
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** ???
+* Air units gain terrain Stars {owned units}
+* {+10/+0) {owned vehicle units}
+
+​## Commander Zone (COZ) [0~2 Range]
+
+* (+30/+40) Air Units {owned units}
+
+### Tactical Retreat (COP) [3*] ​​​​​​​
+
+* (+20/+20) {owned air units}
+* Wait Units Reanimate, but can only move and wait {owned units}
+
+### Wingman (SCOP) [7*] ​​​​​​​
+
+* Invincible Air Units
+* (+30/+0) {owned non-air units}
+* +1 Movement [owned non-air units}
+
+### Leader Unit - Spirit (from Stealth)
+
+* 9 Movement
+* Hiding doesn't use extra fuel
+
+### Synergy
+
+* **[Greyfield]**  [1*]
+
 ***
 
 # IDS (Intelligent Defense Systems)
@@ -422,7 +460,7 @@
 
 ### Commander Zone (COZ) [0~0 Range]
 
-* Incendary Rounds {owned units}
+* Incendiary Rounds {owned units}
 * (+10/+10) per rank {owned units}
 
 ### Firestorm (COP) [5*]
