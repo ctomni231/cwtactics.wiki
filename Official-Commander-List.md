@@ -21,6 +21,7 @@
 * **Hidden:** Enemy must be adjacent to see or attack this unit
 * **Immunity:** Causes that weather type to have +7% more chance to happen in random weather
 * **Penalty:** Stacks these weather effects onto the D2D
+* **Hologram:** Unit can't join, dies at start of next turn
 
 ### Ranking
 
@@ -204,6 +205,59 @@
 * **[Flak]** Bruise Cruise [1*]
 * **[Hawke]** Rebel Yell [1*]
 * **[Sonja]** Brainstorm [1*]
+
+***
+
+12th Battalion
+
+***
+
+## Isabella
+
+### Statistics
+
+* **[Hit]** Knowledge
+* **[Miss]** Amnesia
+* **[Role]** Intelligence & Disruption
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Invincibility shield each time power is used {owned units}
+* 1/2 Terrain Star Defense {enemy units in combat}
+* D2D Bar Hidden
+* -5% deployment costs {owned units that cost more than 10000G}
+* +5% deployment costs {owned units that cost 10000G or less}
+* (+10/+10) {owned units}
+
+​## Commander Zone (COZ) [0~2 Range]
+
+* Hidden HP {owned units}
+* Disables Enemy CO zones
+* Loss of HP doesn't affect her capture rate {owned units}
+
+### Decoy (COP) [4*] ​​​​​​​
+
+* Performing an action with an owned unit leaves a (80/80) 1 ammo hologram copy in the original spot
+* (+10/+10) {owned non-hologram units}
+
+### Deep Strike (SCOP) [7*] ​​​​​​​
+
+* +1 Movement {owned units}
+* +1 Range {owned units}
+* (+60/+0) {owned units}
+* -1 Terrain Star {enemy units}
+
+### Leader Unit - Oleander (from NeoTank)
+
+* 4 movement [Mech movement]
+* 1-3 Ballistic Range
+* [WTNK] Defense
+* [NTNK] (Ground and Sea Damage)
+* [AAIR] (Air Damage)
+
+### Synergy
+
+* **[Will]** Morning Bloom [2*]
 
 ***
 
