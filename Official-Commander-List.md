@@ -355,43 +355,90 @@
 
 ***
 
+## Greyfield
+
+### Statistics
+
+* **[Hit]** Power
+* **[Miss]** Insubordinates
+* **[Role]** Tech & Supplies
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -20 primary weapon base damage [minimum one] {enemy units}
+* (+20%/+0%) {owned units that cost more than 10000G}​​​​​​​
+* -1 HP Repair Rate [minimum one] (owned non-city properties)
+
+​## Commander Zone (COZ) [0~3 Range]
+
+* Resupply Full {owned units}
+* Enemy units can't resupply
+
+### Supply Chain (COP) [3*]
+
+* (+20%/+10%) {owned transport, sea, air, and owned units that cost more than 10000G}
+* +1 move {owned transport units}
+* Enemy units ammo reduced to 1
+
+### High Command (SCOP) [7*]
+
+* (+40%/+20%) {owned sea, air, and owned units that cost more than 10000G}
+* +1 Move {owned units}
+* Killing an enemy unit reduces all enemies primary ammo by 1
+* Deletes 2 enemy units sitting on an owned properties (highest funds, highest terrain stars)
+
+### Leader Unit - Air Fortress (from Lander)
+
+* [SEAP] (Air defense)
+* Mid-Air unit
+
+### Synergy
+
+* **[Waylon]** Command & Conquer [1*]
+
+***
+
 ## Waylon
 
 ### Statistics
 
 * **[Hit]** Living it up
 * **[Miss]** Responsibility
-* **[Role]** Self-Preservation
+* **[Role]** Self-Preservation & Cheating
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** ???
-* Air units gain terrain Stars {owned units}
-* {+10/+0) {owned vehicle units}
+* **[Veteran Rank]** Air units can be built from Temporary Airports
+* **[Veteran Rank]** Air units are invincible during powers
+* Morale Bar doesn't reset on CO Unit Death
+* Terrain Star access {owned air units}
+* (+0/+20) {owned air units}
 
 ​## Commander Zone (COZ) [0~2 Range]
 
-* (+30/+40) Air Units {owned units}
+* Morale Bar Charges during powers
+* 25% chance of missing {enemy units vs. owned units of different type} 
 
-### Tactical Retreat (COP) [3*] ​​​​​​​
+### Wingmen's Retreat (COP) [3*]
 
-* (+20/+20) {owned air units}
+* (+10/+30) {owned air units}
 * Wait Units Reanimate, but can only move and wait {owned units}
 
-### Wingman (SCOP) [7*] ​​​​​​​
+### Bad Company (SCOP) [7*]
 
-* Invincible Air Units
-* (+30/+0) {owned non-air units}
-* +1 Movement [owned non-air units}
+* (+20/+60) {owned air units}
+* +1 move {owned units}
+* Wait Units Reanimate, but can't attack or assist {owned units}
 
-### Leader Unit - Spirit (from Stealth)
+### Leader Unit - Gremlin (from Interceptor)
 
-* 9 Movement
-* Hiding doesn't use extra fuel
+* Always Hidden
+* [MDTK] Ground Damage
+* First-strike counterattack (Trapped enemy units)
 
 ### Synergy
 
-* **[Greyfield]**  [1*]
+* **[Greyfield]** Command & Conquer [1*]
 
 ***
 
