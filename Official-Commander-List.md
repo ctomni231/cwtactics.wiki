@@ -34,6 +34,41 @@
 
 ***
 
+## Nell
+
+### Statistics
+
+* **[Hit]** Willful Students
+* **[Miss]** Downtime
+* **[Role]** Luck
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Allied and Enemy CO Zones also count as Nell's CO Zone
+* +10% positive luck {owned units}
+
+​## Commander Zone (COZ) [0~3 Range]
+
+* **[Cheat Death]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
+
+### Lucky Star (COP) [3*]
+
+* +40% positive luck {owned units}
+
+### Lady Luck (SCOP) [6*]
+
+* +80% positive luck {owned units}
+
+### Leader Unit - Jinx Tank (from Tank)
+
+* [Jinx] Adds negative luck to enemy equal to this units positive luck when in combat
+
+### Synergy
+
+* [Rachel] Windfall [3*]
+
+***
+
 ## Andy
 
 ### Statistics
