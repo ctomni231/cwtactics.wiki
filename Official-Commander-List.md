@@ -156,6 +156,47 @@
 
 ***
 
+## Olaf
+
+### Statistics
+
+* **[Hit]** Warm Boots
+* **[Miss]** Rain Clouds
+* **[Role]** Stall Tactics
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy units under 4 HP get crippled during snow
+* **[Veteran Rank]** Snowy weather lasts 1 extra day
+* Snow Immunity
+* Snow Penalty​​​​​​ {in rainy weather}
+* (+20/+20) snowy weather {owned units}
+* +1 CO Zone Range in snowy weather {affects owned CO Unit and Leader Units}
+
+​## Commander Zone (COZ) [0~2 Range]
+
+* Hidden {owned non-CO units in snowy weather} 
+
+### Blizzard (COP) [3*]
+
+* Snow Weather (2 days)
+
+### Winter Fury (SCOP) [7*]
+
+* Snow Weather (2 days)
+* -2 HP damage {enemy units}
+
+### Leader Unit - Tundra Tank (from Md Tank)
+
+* [1~2] Ballistic Range
+* Non-Mountain Infantry Movement
+
+### Synergy
+
+* **[Grit]** Snow Patrol [1*]
+
+***
+
 # Green Earth
 
 ***
@@ -249,6 +290,50 @@
 * **[Kanbei]** Code of Honor [1*]
 * **[Jess]** Green Flash [1*]
 * **[Forsythe]** Code of Valor [2*]
+
+***
+
+# Black Hole
+
+***
+
+## Hawke
+
+### Statistics
+
+* **[Hit]** Black Coffee
+* **[Miss]** Incompetence
+* **[Role]** Power
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy units receive no terrain star bonuses
+* (+20/+0) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* HP Reduction doesn't affect damage output {owned units}
+
+### Black Wave (COP) [5*]
+
+* +1 HP Heal {owned units}
+* -1 HP Damage {enemy units}
+
+### Black Storm (SCOP) [9*]
+
+* +2 HP Heal {owned units}
+* -2 HP Damage {enemy units}
+
+### Leader Unit - Zeppelin (from Rockets)
+
+* [T-Copter] Defense
+* [Mid-Air] 4 move 
+* [2~4] indirect range
+
+### Synergy
+
+* **[Andy]** Shaky Alliance [1*]
+* **[Lash]** Rebel Yell [1*]
 
 ***
 
