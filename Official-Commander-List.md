@@ -107,6 +107,46 @@
 * **[Max]** Power Wrench [1*]
 * **[Eagle]** Air Lift [2*]
 * **[Hawke]** Shaky Alliance [1*]
+***
+
+## Max
+
+### Statistics
+
+* **[Hit]** Weight Training
+* **[Miss]** Studying
+* **[Role]** Brawling
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 200% counterattack {owned Tank units}
+* (+20/+0) {owned non-soldier direct}
+* -1 range {owned indirect units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Disables Enemy Terrain Stars
+
+### Max Force (COP) [3*]
+
+* (+30/+0) {owned non-soldier direct}
+* +1 move {owned non-soldier direct}
+
+### Max Blast (SCOP) [6*]
+
+* (+60/+0) {owned non-soldier direct}
+* +2 move {owned non-soldier direct}
+
+### Leader Unit - Victory Copter (from Battle Copter)
+
+* 5 move [Mid-Air Copter]
+* [FGTR] Defense
+* Can fire at dived subs
+
+### Synergy
+
+* [Andy] Power Wrench [1*]
+* [Grit] Big Country [2*]
 
 ***
 
