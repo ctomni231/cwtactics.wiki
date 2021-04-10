@@ -420,6 +420,98 @@
 
 ***
 
+## Brenner [Approval]
+
+### Statistics
+
+* **[Hit]** Life
+* **[Miss]** Dishonor
+* **[Role]** Medic
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Units offense matches their defense {owned units}
+* (+0/+20) {owned units}
+* Allowed to repair and resupply at owned temp property {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Free Repairs {owned units}
+* Resupplies {owned loaded units}
+* 50% capture {owned soldier units}
+* Immune to non-combat damage {owned units} 
+
+### First Aid (COP) [3*]
+
+* (+0/+20) {owned units}
+* 1 HP Heal {owned units and loaded units}
+* +1 move {owned loaded units}
+
+### Lifeline (SCOP) [7*]
+
+* (+0/+40) {owned units}
+* 3 HP Heal {owned units and loaded units}
+* +2 move {owned loaded units}
+* **[Cheat Death]** Units greater than .1HP remain at .1HP, ignoring destruction
+ 
+### Leader Unit - IFV (from Recon)
+
+* [APC] Defenses
+* Can Load one foot-infantry unit
+
+### Synergy
+
+* [Lin] Heartbreak [1*]
+* [Will] Reinforce [1*]
+
+***
+
+## Will
+
+### Statistics
+
+* **[Hit]** Hope
+* **[Miss]** Giving Up
+* **[Role]** Inspire & Demoralize
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+5/+0) per morale star charged {owned units}
+* (+20/+0) {owned direct ground units}
+* +10% positive luck vs. enemy CO and Leader Units {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Leader Unit and CO Unit build cost 20% more {enemy players}
+* First-strike counterattacks vs. enemy CO and Leader Units {owned units}
+* Upgrading doesn't cause units to wait {owned units}
+
+### Rally Cry (COP) [3*]
+
+* (+20/+0) {owned non-wait units}
+* +1 move (owned direct ground units}
+* Cripples {enemy CO Unit and Leader Units}
+
+### Last Stand (SCOP) [7*]
+
+* (+20/+20) {owned non-wait units}
+* +2 move {owned direct ground units}
+* +20% deployment costs {enemy properties}
+* (+1/+1) per owned unit {owned units}
+
+### Leader Unit - Humvee (from Recon)
+
+6 movement [AAIR] Defense
+[NTNK] Primary [2 ammo]
+
+### Synergy
+
+* **[Brenner]** Reinforce [1*]
+* **[Isabella]** Rally Cry [2*]
+* **[Tasha]** New Era [2*]
+
+***
+
 ## Isabella
 
 ### Statistics
