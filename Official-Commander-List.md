@@ -47,7 +47,7 @@
 * **[Veteran Rank]** Allied and Enemy CO Zones also count as Nell's CO Zone
 * +10% positive luck {owned units}
 
-​## Commander Zone (COZ) [0~3 Range]
+### Commander Zone (COZ) [0~3 Range]
 
 * **[Cheat Death]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
 
@@ -213,7 +213,7 @@
 * (+20/+20) snowy weather {owned units}
 * +1 CO Zone Range in snowy weather {affects owned CO Unit and Leader Units}
 
-​## Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * Hidden {owned non-CO units in snowy weather} 
 
@@ -234,6 +234,51 @@
 ### Synergy
 
 * **[Grit]** Snow Patrol [1*]
+
+***
+
+## Sasha
+
+### Statistics
+
+* **[Hit]** Truffles
+* **[Miss]** Pork Rinds
+* **[Role]** Economy & Demoralize
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy players can't use CO powers while powers are active
+* +10% income {owned properties}
+* +5% deployment costs {enemy units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Damage drains the morale bar instead {enemy players}
+* -10% income {enemy properties}
+* +25% Conversion of Damage to Funds
+
+### Market Crash (COP) [2*]
+
+* Morale Bar Drained [(Current Funds / 50000G) * 100] {enemy players}
+* Captures reset {enemy units}
+* 75% Morale bar charge {enemy players}
+
+### War Bonds (SCOP) [6*]
+
+* +50% Conversion of Damage to Funds
+* Gains income from all properties
+* Damage doesn't affect morale bar {enemy players}
+
+### Leader Unit - Mantis (from Flame Tank)
+
+* [AAIR] (Ground and Low-Air Damage)
+* +100% Damage is taken from enemies deployment funds
+* Mantis Field does [0~2] Pocket CO Zone
+* Mantis loses Flame Abilities
+
+### Synergy
+
+* **[Colin]** Trust Fund [3*]
 
 ***
 
@@ -258,7 +303,7 @@
 * (+20/+20) {owned sea units}
 * (-10/+0) {owned air units}
 
-​## Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * Disables Enemy Properties (Can't build, supply income, repair, or resupply)
 * Steals income {enemy properties}
@@ -420,7 +465,7 @@
 
 ***
 
-## Brenner [Approval]
+## Brenner
 
 ### Statistics
 
@@ -497,12 +542,12 @@
 * (+20/+20) {owned non-wait units}
 * +2 move {owned direct ground units}
 * +20% deployment costs {enemy properties}
-* (+1/+1) per owned unit {owned units}
+* (+1/+1) per owned unit {owned units}
 
 ### Leader Unit - Humvee (from Recon)
 
-6 movement [AAIR] Defense
-[NTNK] Primary [2 ammo]
+* 6 movement [AAIR] Defense
+* [NTNK] Primary [2 ammo]
 
 ### Synergy
 
@@ -669,7 +714,7 @@
 * (+20%/+0%) {owned units that cost more than 10000G}​​​​​​​
 * -1 HP Repair Rate [minimum one] (owned non-city properties)
 
-​## Commander Zone (COZ) [0~3 Range]
+### Commander Zone (COZ) [0~3 Range]
 
 * Resupply Full {owned units}
 * Enemy units can't resupply
@@ -710,18 +755,18 @@
 
 * **[Veteran Rank]** Air units can be built from Temporary Airports
 * **[Veteran Rank]** Air units are invincible during powers
-* Morale Bar doesn't reset on CO Unit Death
+* Morale Bar doesn't reset on CO Unit Death
 * Terrain Star access {owned air units}
 * (+0/+20) {owned air units}
 
-​## Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * Morale Bar Charges during powers
 * 25% chance of missing {enemy units vs. owned units of different type} 
 
-### Wingmen's Retreat (COP) [3*]
+### Wingman Retreat (COP) [3*]
 
-* (+10/+30) {owned air units}
+* (+10/+30) {owned air units}
 * Wait Units Reanimate, but can only move and wait {owned units}
 
 ### Bad Company (SCOP) [7*]
