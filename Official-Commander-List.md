@@ -30,6 +30,34 @@
 * Veteran (V): (+20/+20)
 * Ace (A): (+30/+30) Pocket CO Zone {Boss Commanders Only}
 
+## Weather
+
+### Snow (Approved by Spyro & JSRulz)
+
+* +1 terrain movement (Air, Infantry, Sea, Transport Move Types)
+* 2x Fuel Consumption {all units}
+* No property resupply {all units}​​​​​​​
+
+### Rain (Approved by Spyro & JSRulz)
+
+* FoW (Immunity grants MoW)
+* All Units Vision is 1
+* +1 terrain movement (Tires, Treads)
+
+### Sandstorm (Approved by Spyro & JSRulz)
+
+* MoW (Immunity grants Clear)
+* (-30/+0) {all units}
+* -1 indirect range {all units}
+
+### Heatwave (Approved by Spyro & JSRulz)
+
+* (+0/-20) {all units with less than 2 Terrain Stars}
+* -1 movement {all units}
+* -1 HP Repair Rate {all units}
+
+***
+
 # Orange Star
 
 ***
