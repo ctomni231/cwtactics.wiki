@@ -901,3 +901,44 @@
 ### Synergy
 
 * **[Penny]** Weathervane [2*]
+
+***
+
+## Penny
+
+### Statistics
+
+* **[Hit]** Mr. Bear
+* **[Miss]** Broken Toys
+* **[Role]** Weather & Explosions
+
+### Daily Abilities (D2D)​​​​​​​
+
+* **[Veteran Rank]** Non-Percentage Based Weather Penalties Doubled
+* Immune to Weather
+* (+10/+10) {owned units}​​​​​​​
+* (+10/+10) {owned units during weather}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Immune to non-combat damage {owned units during weather}
+* 1 HP Damage {enemy units}
+
+### Stormfront (COP) [2*]
+
+* Random Weather for 1 day
+
+### Enigma (SCOP) [7*]
+
+* Random Weather for 3 days
+* 1 [0~3] range 5 HP damage bomb (highest combined HP)
+
+### Leader Unit - Pulsatrix Lite (from Bomber)
+
+* Hidden during Weather
+* Drops a 1 [0~1] 1 HP damage explosion after combat {enemy units}
+* When this unit is destroyed, it creates 1 [0~2] 3 HP damage explosion {enemy units}
+
+### Synergy
+
+* **[Tabitha]** Weathervane [2*]
