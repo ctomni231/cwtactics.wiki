@@ -135,6 +135,55 @@
 * **[Max]** Power Wrench [1*]
 * **[Eagle]** Air Lift [2*]
 * **[Hawke]** Shaky Alliance [1*]
+
+***
+
+## Sami
+
+### Statistics
+
+* **[Hit]** Chocolate
+* **[Miss]** Cowards
+* **[Role]** Soldiers & Capture
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +50% capture rate {owned soldier units}
+* 150% capture rate {soldier units}
+* (+30/+0) {soldier units}
+* (-10/-0) {non-soldier direct units}
+* +1 move {transport units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* Double Terrain Stars on properties {owned soldier units}
+* Capture Points don't reset {non-allied buildings}
+
+### Double Time (COP) [3*]
+
+* (+20/+0) {soldier units}
+* +1 move {owned soldier and transport units}
+* Perfect Movement {soldier and transport units}
+
+### Victory March (SCOP) [8*]
+
+* (+50/+0) {soldier units}
+* +2 move {owned soldier and transport units}
+* 2000% Capture Rate {soldier units}
+
+### Leader Unit - Commando (from Infantry)
+
+* [MDTK] Soldier & Recon
+* [FLRE] (Non-Recon Non-soldier Ground)
+* [GNBT] Against Naval
+* 2 Ammo primary, retains old secondary
+* 4 move​​​​​​​
+
+### Synergy
+
+* **[Sonja]** Girl Power [1*]
+* **[Eagle]** Earth and Sky [3*]
+
 ***
 
 ## Max
@@ -354,6 +403,53 @@
 
 ***
 
+## Sensei
+
+### Statistics
+
+* **[Hit]** Lazy, Rainy Days
+* **[Miss]** Busy Malls
+* **[Role]** Copters & Infantry
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Spawned units have +3HP
+* (+40/+0) {owned foot soldier units}
+* (+50/+0) {owned copter units}
+* +1 movement {owned transport units}
+* (-10/+0) {owned sea units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* (+0/+20) {owned transport units}
+* Temporary Airports can build Copters
+* Destroyed loaded units drop cargo if on legal tile (1 unit only)
+
+### Copter Command (COP) [3*]
+
+* (+30/+0) {owned copter units}
+* Spawns ready to move 6 HP Infantry on all owned cities
+
+### Airborne Assault (SCOP) [7*]
+
+* (+30/+0) {owned copter units}
+* Spawns ready to move 6 HP Mechs on all owned cities
+* +1 Movement {owned foot soldier, transport & copter units}
+* All Loaded Transport Units receive the Launch Command
+
+### Leader Unit - Chinook (from T-Copter)
+
+* [Mid-Air Copter]
+* (1~2) Ballistic Range
+* [DUST] Primary (Ground, Low-Air, and Mid-Air damage)
+* Can load/unload 2 soldier units
+
+### Synergy
+
+* **[Hachi]** Grizzled Vets [2*]
+
+***
+
 # Green Earth
 
 ***
@@ -557,11 +653,11 @@
 * Perfect Movement {owned units}​​​​​​​
 * +1 movement {owned tread and tire units}
 
-### Snake Sideslip (COP) [2*]
+### Sideslip (COP) [2*]
 
 * +1 move {owned units}
 
-### Sidewinder Bite (SCOP) [5*]
+### Snake Bite (SCOP) [5*]
 
 * +2 move {owned units}
 * First-strike counterattacks {owned units}
@@ -802,6 +898,53 @@
 
 * **[Gage]** Stronghold [1*]
 * **[Javier]** Code of Valor [2*]
+
+***
+
+## Gage
+
+### Statistics
+
+* **[Hit]** Results
+* **[Miss]** Mistakes
+* **[Role]** Naval & Sniper
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Hidden on properties {owned units}
+* Vision can't be reduced {owned units}
+* Indirect units can counterattack {owned units}
+* +1 Movement {owned sea or indirect units}​​​​​​​
+
+### Commander Zone (COZ) [0~3 Range]
+
+* (+30/+20) {owned sea or indirect units}
+* Hidden in Forests, Ruins and Reefs {owned indirect units}
+* Piercing Vision {owned units}
+
+### Long Shot (COP) [3*]
+
+* (+20/+0) {owned sea or indirect units}
+* +1 range {owned indirect units}
+
+### Double Shot (SCOP) [6*]
+
+* (+40/+20) {owned sea or indirect units}
+* +2 range {owned indirect units}
+* Enemy hidden units are always visible
+* Reanimation {owned indirect units}
+
+### Leader Unit - Missile Sub (from Submarine)
+
+* [3~6] ballistic range
+* Unit is forced to surface when it attacks if dived
+* [SUBM] (Sea and undersea damage)
+* [MDTK] (Ground Damage)
+
+### Synergy
+
+* **[Forsythe]** Stronghold [1*]
+* **[Tasha]** Old Soldiers [1*]
 
 ***
 
