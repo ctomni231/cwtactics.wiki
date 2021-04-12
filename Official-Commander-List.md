@@ -310,7 +310,95 @@
 
 ***
 
+# Yellow Comet
+
+***
+
+## Kanbei
+
+### Statistics
+
+* **[Hit]** Sonja
+* **[Miss]** Computers
+* **[Role]** Strongman
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +1 movement {owned units}
+* +20% deployment costs {owned units}
+* (+20/+20) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* -20% deployment costs {owned properties}
+* (+10/+10) {enemy leader and CO units}
+
+### Morale Boost (COP) [4*]
+
+* (+30/+0) {owned units}
+
+### Samurai Spirit (SCOP) [7*]
+
+* (+30/+30) {owned units}
+* +100% counterattacks {owned units}
+
+### Leader Unit - Royal Guard (from Md Tank)
+
+* Steals enemy Defense Stars during combat
+* +1 Pocket CO Zone Range
+
+### Synergy
+
+* **[Sonja]** Battle Standard [3*]
+* **[Javier]** Code of Honor [1*]
+
+***
+
 # Green Earth
+
+***
+
+## Eagle
+
+### Statistics
+
+* **[Hit]** Lucky Goggles
+* **[Miss]** Swimming
+* **[Role]** Air Supremacy
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy can't counterattack {owned air units}
+* **[Veteran Rank]** -10% deployment costs {air units}
+* (+20/+20) {owned air units}
+* -2 Daily Fuel {owned air units}
+* (-20/+0) {owned sea units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Daily Fuel Drain Disabled {owned units}
+* First-strike counterattacks {soldier units}
+
+### Lightning Drive (COP) [3*]
+
+* 1/2 firepower {owned units}
+* Reanimates {owned non-infantry units}
+
+### Lightning Strike (SCOP) [9*]
+
+* (+20/+20) {owned air units}
+* Reanimates {owned non-infantry units}
+
+### Leader Unit - Spirit (from Stealth)
+
+* This unit is able to fly through enemy units as though they were allied when hidden
+* [1~2] ballistic range
+
+### Synergy
+
+* **[Andy]** Airlift [2*]
+* **[Sami]** Earth and Sky [3*]
+* **[Drake]** Stormwatch [2*]
 
 ***
 
@@ -447,6 +535,44 @@
 
 * **[Andy]** Shaky Alliance [1*]
 * **[Lash]** Rebel Yell [1*]
+
+***
+
+## Adder
+
+### Statistics
+
+* **[Hit]** His Own Face
+* **[Miss]** Dirty Things
+* **[Role]** Speed & Venom
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy units adjacent to owned units take 1 HP damage
+* +1 capture rate {owned units}
+* Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​​​​​​​​
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Perfect Movement {owned units}​​​​​​​
+* +1 movement {owned tread and tire units}
+
+### Snake Sideslip (COP) [2*]
+
+* +1 move {owned units}
+
+### Sidewinder Bite (SCOP) [5*]
+
+* +2 move {owned units}
+* First-strike counterattacks {owned units}
+
+### Leader Unit - Marauder (from Md. Tank)
+
+* When this unit dies, it creates a 1 [0~2] range enemy crippling EMP bolt on itself
+
+### Synergy
+
+* **[Koal]** Creepy Crawly [1*]
 
 ***
 
