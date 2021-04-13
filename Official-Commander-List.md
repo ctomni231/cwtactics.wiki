@@ -273,6 +273,53 @@
 
 ***
 
+## Jake
+
+### Statistics
+
+* **[Hit]** Clubbin'
+* **[Miss]** Easy Listening
+* **[Role]** Open Terrain & Tanks
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** First-strike counterattacks {owned tanks on plains, wasteland or shoal tiles}
+* (+10/+0) {owned units on plain, wasteland or shoals tiles}
+* +1 indirect range {owned vehicle units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* (+10/+10) {owned tank units}
+* Doubles Terrain Stars on Plain and Wastelands (owned units)
+
+### Beat Down (COP) [3*]
+
+* (+10/+0) {owned units on plain, wasteland or shoals tiles}
+* +1 move {owned vehicle units}
+
+### Block Rock (SCOP) [6*]
+
+* (+30/+0) {owned units on plain, wasteland or shoals tiles}
+* +2 move {owned vehicle units}
+* +2 terrain cost in plains, wastelands and shoals {enemy units}
+
+### Leader Unit - Hawkeye (from Missiles)
+
+* [1~6] range
+* [DUST] Ground damage
+* Unit can counterattack directly and indirectly
+
+### Synergy
+
+* **[Rachel]** Orange Crush [2*]
+* **[Jess]** Heavy Metal [1*]
+
+***
+
+# Blue Moon
+
+***
+
 ## Olaf
 
 ### Statistics
@@ -403,6 +450,54 @@
 
 ***
 
+## Sonja
+
+### Statistics
+
+* **[Hit]** Computers
+* **[Miss]** Bugs
+* **[Role]** Intelligence & Vision
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** MOW active
+* **[Veteran Rank]** Piercing vision {owned units}
+* HP Hidden {owned units}
+* +1 vision {owned units}
+* +50% counterattacks {owned units}
+* -1 Terrain Star {enemy units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* +50% counterattacks {owned units}
+* +1 Terrain Star {owned units}
+
+### Enhanced Intelligence (COP) [2*]
+
+* +1 vision {owned units}
+* -1 Terrain Star {enemy units}
+
+### Counter Break (SCOP) [5*]
+
+* +2 vision {owned units}
+* First-strike counterattacks {owned units}
+* -2 Terrain Stars {enemy units}
+
+### Leader Unit - Spyplane (from Duster)
+
+* Loses weapons
+* [High - Air]
+* Reveals hidden enemy units in vision range
+* Hides owned units in vision range from enemy
+
+### Synergy
+
+* **[Kanbei]** Battle Standard [3*]
+* **[Sami]** Girl Power [1*]
+* **[Lash]** Brainstorm [1*]
+
+***
+
 ## Sensei
 
 ### Statistics
@@ -447,6 +542,43 @@
 ### Synergy
 
 * **[Hachi]** Grizzled Vets [2*]
+
+***
+
+## Grimm
+
+### Statistics
+
+* **[Hit]** Doughnuts
+* **[Miss]** Planning
+* **[Role]** Might
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+0/+20) {owned units}
+* **[Veteran Rank]** +50% counterattacks {owned units}
+* (+30/-20) {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Enemy can't counterattack
+
+### Knuckleduster (COP) [3*]
+
+* (+30/+0) {owned units}
+
+### Haymaker (SCOP) [6*]
+
+* (+60/+0) {owned units}
+
+### Leader Unit - AT Cycle (from Bike)
+
+* [1-2] Ballistic Range
+* [MECH] Primary (5 shots)
+
+### Synergy
+
+* **[Sensei]** Rolling Thunder [1*]
 
 ***
 
@@ -591,6 +723,48 @@
 ***
 
 # Black Hole
+
+***
+
+## Sturm
+
+### Statistics
+
+* **[Hit]** Invasions
+* **[Miss]** Peace
+* **[Role]** Conquerer
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** All Enemy CO Zones Disabled
+* (+30/-20) {owned units}
+* Perfect Movement in All Weather but Snow
+
+### Commander Zone (COZ) [0~0 Range]
+
+* (+0/+20) {owned units}
+* CO Zone doesn't grow
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Meteor Strike (SCOP) [10*]
+
+* 1 [0~2] range 8 HP damage meteor (highest combined HP)
+* (+20/+0) {owned units}
+
+### Leader Unit - Tactical Bomber (from Duster)
+
+* Loses All Weapons
+* Gains the Bomb Command
+* Bomb Command  able to [0-2] 2 HP damage to all units
+* 5 Ammo
+* Limited to Vision Range
+
+### Synergy
+
+* None
 
 ***
 
