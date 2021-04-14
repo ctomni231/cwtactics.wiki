@@ -227,6 +227,44 @@
 
 ***
 
+## Hachi
+
+### Statistics
+
+* **[Hit]** Tea
+* **[Miss]** Medicine
+* **[Role]** Deployment & Trade
+
+### Daily Abilities (D2D)
+
+* -10% deployment costs {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* **[Veteran Rank]** Ground unit city deployment {owned units}
+* Can resupply and repair from any property
+
+### Barter (COP) [3*]
+
+* -40% deployment costs {owned units}
+* Enemy can't deploy units
+
+### Merchant Union (SCOP) [5*]
+
+* -40% deployment costs {owned units}
+* Enemy units on properties are crippled
+
+### Leader Unit - Smuggler (from Recon)
+
+* Sitting on an enemy property changes income to 0G
+* Any enemy income property this unit sits on gives you income start of turn
+
+### Synergy
+
+* **[Sensei]** Grizzled Vets [2*]
+
+***
+
 ## Rachel
 
 ### Statistics
@@ -358,6 +396,87 @@
 ### Synergy
 
 * **[Grit]** Snow Patrol [1*]
+
+***
+
+## Grit
+
+### Statistics
+
+* **[Hit]** Cats
+* **[Miss]** Rats
+* **[Role]** Marksman
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -1 blind spot range (minimum 1) {owned indirect units}
+* +1 range {owned indirect units}
+* (+20/+0) {owned indirect units}
+* (-20/+0) {owned non-soldier direct units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +20% positive luck {owned indirect units}
+
+### Snipe Attack (COP) [3*]
+
+* +1 range {owned indirect units}
+* (+30/+0) {owned indirect units}
+
+### Super Snipe (SCOP) [6*]
+
+* +2 range {owned indirect units}
+* (+30/+0) {owned indirect units}
+
+### Leader Unit - Siege Cannon (from Artillery)
+
+* 4 move [tread]
+* 3 ammo
+* [3~7] indirect range
+
+### Synergy
+
+* **[Max]** Big Country [2*]
+* **[Olaf]** Snow Patrol [1*]
+
+***
+
+## Colin
+
+### Statistics
+
+* **[Hit]** Olaf and Grit
+* **[Miss]** Black Hole
+* **[Role]** Money
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** During powers, deployment funds are increased 50%
+* -20% deployment costs {owned units}
+* (-10/-0) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+10/+0) {owned units}
+* +20% income {owned properties}
+
+### Gold Rush (COP) [2*]
+
+* Increases deployment funds by 25%
+
+### Power of Money (SCOP) [6*]
+
+* Increases deployment funds by 25%
+* (+1/+0) bonus per 300G stored up
+
+### Leader Unit - Partisan (from Infantry)
+
+* Incendiary Rounds
+* When this unit dies, it gives 1* morale to you
+
+### Synergy
+
+* **[Sasha]** Trust Fund [3*]
 
 ***
 
@@ -678,6 +797,48 @@
 
 ***
 
+## Jess
+
+### Statistics
+
+* **[Hit]** Dandelions
+* **[Miss]** Unfit Commanders
+* **[Role]** Vehicles
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +1 move during powers {owned vehicle units}
+* (+20%/+0%) {owned vehicle units}
+* (-10%/+0%) {owned air and sea units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Perfect Movement {owned vehicle units}
+
+### Turbo Charge (COP) [3*]
+
+* +1 move {owned vehicle units}
+* (+20%/+0%) {owned vehicle units)
+* Full Resupply {owned units}
+
+### Overdrive (SCOP) [6*]
+
+* +2 move {owned vehicle units}
+* (+40%/+0%) {owned vehicle units}
+* Full Resupply {owned units}
+
+### Leader Unit - Tank Hunter (from Tank)
+
+* **[ATNK]** (Low-Air and Ground damage)
+* Attacks reduce enemy fuel by 1/2
+
+### Synergy
+
+* **[Jake]** Heavy Metal [1*]
+* **[Javier]** Green Flash [1*]
+
+***
+
 ## Javier
 
 ### Statistics
@@ -885,6 +1046,214 @@
 
 ***
 
+## Flak
+
+### Statistics
+
+* **[Hit]** Meat
+* **[Miss]** Veggies
+* **[Role]** Strongman
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Negative Luck is turned into firepower bonuses
+* (+10/+0) {owned units)
+* +15% positive luck
+* -10% negative luck
+* -10% counterattacks {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* His luck values are inversely applied to enemy units
+
+### Brute Force (COP) [3*]
+
+* (+10/+0) {owned units}
+* +25% positive luck
+* -10% negative luck
+
+### Barbaric Blow (SCOP) [6*]
+
+* (+20/+0) {owned units}
+* +65% positive luck
+* -20% negative luck
+
+### Leader Unit - Spitfire (from Bomber)
+
+* **[SEAP]** (Ground and Sea damage)
+* [1~2] ballistic range
+
+### Synergy
+
+* **[Lash]** Bruise Cruise [1*]
+
+***
+
+Bolt Guard
+
+***
+
+## Von Bolt
+
+### Statistics
+
+* **[Hit]** Long Life
+* **[Miss]** Young 'Uns
+* **[Role]** Siphon
+
+### Daily Abilities (D2D)
+
+* (+20/+20) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +1 terrain movement {enemy units}
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Ex Machina (SCOP) [10*]
+
+* **[Veteran Rank]** -1 move {enemy units}
+* 1 [0~3] range 5 HP damage crippling bolt (highest combined HP or highest funds value)
+
+### Leader Unit - Prism Tank (from Md Tank)
+
+* Loses Secondary Weapon
+* Absorbs HP damage this unit deals to the enemy
+
+### Synergy
+
+* None
+
+***
+
+## Kindle
+
+### Statistics
+
+* **[Hit]** Anything chic
+* **[Miss]** Anything passe
+* **[Role]** Urban Warfare
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Terrain Stars Disabled {enemy cities}
+* **[Veteran Rank]** 4x income {owned properties} 
+* (+40/+0) on properties {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Non-HQ Enemy Properties are 10 capture points 
+* Captures Disabled {enemy units}
+
+### Urban Blight (COP) [3*]
+
+* (+40/+0) on properties {owned units}
+* -3 HP damage {enemy units}
+
+### High Society (SCOP) [6*]
+
+* (+80/+0) on properties {owned units}
+* (+3/+0) for every owned property {owned units}
+
+### Leader Unit - Oynx Copter (from Battle Copter)
+
+* 5 move [Mid-Air Copter]
+* [PRNR] (Ground, Sea, Mid-Air, and Low-Air Damage)
+* Can also resupplies on Cities
+* Damage ignores terrain stars
+
+### Synergy
+
+* **[Koal]** Flash Point [1*]
+* **[Jugger]** Fireworks [1*]
+
+***
+
+## Koal
+
+### Statistics
+
+* **[Hit]** Proverbs, Ramen
+* **[Miss]** Fondue
+* **[Role]** Success
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Defense matches offense {owned units on roads}
+* (+20/+0) {owned units on roads}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* First-strike counterattacks {owned units on roads}
+* (+20/+0) {enemy units with no defense stars}
+
+### Forced March (COP) [3*]
+
+* +1 move {owned units}
+* (+20/+0) {owned units on roads}
+
+### Trail of Woe (SCOP) [5*]
+
+* +2 move {owned units}
+* (+40/+0) {owned units on roads}
+
+### Leader Unit - Hot Tank (from Recon)
+
+* **[AAIR]** (Non-soldier ground damage)
+* Attacking doesn't cause this unit to wait
+
+### Synergy
+
+* **[Jugger]** Power Surge [2*]
+* **[Kindle]** Flash Point [1*]
+* **[Adder]** Creepy Crawly [1*]
+
+***
+
+## Jugger
+
+### Statistics
+
+* **[Hit]** Energy
+* **[Miss]** Static Electricity
+* **[Role]** Despersion
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** All negative luck becomes positive luck
+* **[Veteran Rank]** HP Hidden {owned units}
+* +20% positive luck
+* -15% negative luck
+
+### Commander Zone (COZ) [0~1 Range]
+
+* Luck is also applied to defense
+
+### Overclock (COP) [3*]
+
+* +25% positive luck
+* -10% negative luck
+
+### System Crash (SCOP) [7*]
+
+* +65% positive luck
+* -30% negative luck
+
+### Leader Unit - Autotank (from Tank)
+
+* First-strike counterattacks
+* +1 HP Heal on itself each day
+
+### Synergy
+
+* **[Koal]** Power Surge [2*]
+* **[Kindle]** Fireworks [1*]
+
+***
+
 # 12th Battalion
 
 ***
@@ -932,6 +1301,48 @@
 
 * [Lin] Heartbreak [1*]
 * [Will] Reinforce [1*]
+
+***
+
+## Lin
+
+### Statistics
+
+* **[Hit]** Teasing
+* **[Miss]** Flying
+* **[Role]** Willpower & Sight
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 5 vision {owned ground units}
+* (+10/+10) {owned ground units}
+* (+5/+0) per vision {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* Piercing vision {owned ground units}
+* (+0/-20) vs. owned ground units {enemy units}
+
+### Scout (COP) [4*]
+
+* +1 vision {owned ground units}
+* (+10/+10) {owned ground units}
+
+### Night Vision (SCOP) [7*]
+
+* +2 vision {owned ground units}
+* (+10/+10) {owned ground units}
+* (+5/+0) per vision {owned units}
+
+### Leader Unit - Buggy (from Recon)
+
+* **[ARTY]** Primary (Ground Damage)
+* 1 Primary Ammo
+* 2x vision range
+
+### Synergy
+
+[Brenner] Heartbreak [3*]
 
 ***
 
