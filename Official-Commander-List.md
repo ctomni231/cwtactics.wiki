@@ -1178,7 +1178,7 @@ Bolt Guard
 
 * **[Hit]** Proverbs, Ramen
 * **[Miss]** Fondue
-* **[Role]** Success
+* **[Role]** Success & Just f\*\*\*ing roads
 
 ### Daily Abilities (D2D)
 
