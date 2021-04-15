@@ -333,7 +333,7 @@
 
 ## LNDR - Lander [Direct Sea Transport - Transport Core]
 
-* Build: 10000 G. (Seaport)
+* Build: [9000 G.] 10000 G. (Seaport)
 * Movement: 6 (Naval Transport - Lander)
 * Fuel: 99 (-1 Daily)
 * Vision: 1
@@ -345,7 +345,7 @@
 
 ## CRUS - Cruiser [Direct Sea Ship - Sea Core]
 
-* Build: 16000 G. (Seaport)
+* Build: [14000 G.] 16000 G. (Seaport)
 * Movement: 6 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
 * Vision: 5
@@ -358,7 +358,7 @@
 
 ## SUBM - Submarine [Direct Sea Sub Ship Recon - Sea Niche]
 
-* Build: 20000 G. (Seaport)
+* Build: [18000 G.] 20000 G. (Seaport)
 * Movement: 6 (Ship - Sea)
 * Fuel: 70 (-1 Daily [-5 while hidden])
 * Vision: 5
@@ -376,7 +376,7 @@
 
 ## DSYR - Destroyer [Indirect Ballistic Sea Ship - Sea Core]
 
-* Build: 25000 G. (Seaport)
+* Build: [22000 G.] 25000 G. (Seaport)
 * Movement: 5 (Ship - Sea)
 * Fuel: 50 (-1 Daily)
 * Vision: 3
@@ -386,7 +386,7 @@
 
 ## BSHP - Battleship [Indirect Sea Ship = Sea Tech]
 
-* Build: 28000 G. (Seaport)
+* Build: [25000 G.] 28000 G. (Seaport)
 * Movement: 5 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
 * Vision: 2
@@ -396,7 +396,7 @@
 
 ## ACAR - Aircraft Carrier [Indirect Sea Ship - Sea Niche]
 
-* Build: 28000 G. (Seaport)
+* Build: [25000 G.] 28000 G. (Seaport)
 * Movement: 5 (Ship - Sea)
 * Fuel: 99 (-1 Daily)
 * Vision: 4
