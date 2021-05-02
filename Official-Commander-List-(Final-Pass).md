@@ -212,3 +212,54 @@
 
 * **[Will]** Morning Bloom [2*]
 
+***
+
+# Lazurian Army
+
+***
+
+## Gage
+
+### Statistics
+
+* **[Hit]** Results
+* **[Miss]** Mistakes
+* **[Role]** Sniper and Naval Support
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -2 inner range (minimum 1) {owned indirect units}
+* Piercing vision {owned units}
+* Indirect units can counterattack enemy units in firing range {owned units}
+* +1 Movement {owned sea or indirect units}
+* -1 indirect range {enemy units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+10/+20) {owned sea or indirect units}
+* Hidden in Forests, Ruins and Reefs {owned indirect units}
+* Vision can't be reduced {owned units}
+
+### Long Shot (COP) [3*]
+
+* (+20/+0) {owned sea or indirect units}
+* +1 range {owned indirect units}
+
+### Critical Impact (SCOP) [8*]
+
+* (+20/+0) {owned sea or indirect units}
+* +1 range {owned indirect units}
+* Reanimation {owned indirect units}
+
+### Leader Unit - Missile Sub (from Submarine)
+
+* [2~4] ballistic range
+* 5 movement
+* Unit is forced to surface when it attacks if dived
+* [SUBM] (Sea and undersea damage)
+* [NTNK] (Ground Damage)
+
+### Synergy
+
+* **[Forsythe]** Stronghold [1*]
+* **[Tasha]** Old Soldiers [1*]
