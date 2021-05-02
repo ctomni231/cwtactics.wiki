@@ -1,7 +1,7 @@
 # Balance Metric
 
 * Veteran Rank = (4* +/- 1*)
-* COZ = (2* +/- 1*)
+* COZ (0~3) = (2* +/- 1*)
 * D2D = (3* +/- 1*)
 * COP = (X* +/- 1*)
 * SCOP = (X* +/- 4*)
