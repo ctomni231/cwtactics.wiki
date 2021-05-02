@@ -1,3 +1,12 @@
+# Balance Metric
+
+* Veteran Rank = (4* +/- 1*)
+* COZ = (2* +/- 1*)
+* D2D = (3* +/- 1*)
+* COP = (X* +/- 1*)
+* SCOP = (X* +/- 4*)
+* Leader = (1* +/- 2*)
+
 # AW1 - AW4 Power Ratings
 
 * 5 units => Infantry, Tank, Rockets, Bomber, Battleship
