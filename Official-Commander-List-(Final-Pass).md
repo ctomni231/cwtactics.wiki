@@ -28,6 +28,7 @@
 * Elite (II): (+10/+10)
 * Veteran (V): (+20/+20)
 * Ace (A): (+30/+30) Pocket CO Zone {Boss Commanders Only}
+
 ***
 
 # Orange Star
@@ -72,3 +73,51 @@
 * **[Max]** Power Wrench [1*]
 * **[Eagle]** Air Lift [2*]
 * **[Hawke]** Shaky Alliance [1*]
+
+***
+
+# Green Earth
+
+***
+
+## Jess
+
+### Statistics
+
+* **[Hit]** Dandelions
+* **[Miss]** Unfit Commanders
+* **[Role]** Vehicle Combat and Analytics
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy terrain stars disabled
+* (+20%/+0%) {owned vehicle units}
+* +1 move {owned vehicle units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* First-strike counterattacks {owned vehicle units}
+* Perfect Movement {owned vehicle units}
+
+### Turbo Charge (COP) [3*]
+
+* +1 move {owned vehicle units}
+* (+20%/+0%) {owned vehicle units)
+* Full Resupply {owned units}
+
+### Overdrive (SCOP) [6*]
+
+* +2 move {owned vehicle units}
+* (+40%/+0%) {owned vehicle units}
+* Full Resupply {owned units}
+* Luck disabled {enemy units} 
+
+### Leader Unit - Tank Hunter (from Tank)
+
+* **[ATNK]** (Low-Air and Ground damage)
+* Attacks reduce enemy fuel by 1/2
+
+### Synergy
+
+* **[Jake]** Heavy Metal [1*]
+* **[Javier]** Green Flash [1*]
