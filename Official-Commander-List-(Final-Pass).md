@@ -162,3 +162,53 @@
 * **[Jake]** Heavy Metal [1*]
 * **[Javier]** Green Flash [1*]
 
+***
+
+# 12th Battalion
+
+***
+
+## Isabella
+
+### Statistics
+
+* **[Hit]** Knowledge
+* **[Miss]** Amnesia
+* **[Role]** Infiltration
+
+### Daily Abilities (D2D) 
+
+* **[Veteran Rank]** +1 movement during powers {owned units}
+* **[Veteran Rank]** +1 indirect range during powers {owned units}
+* (+0/+10) {owned units}
+* Loss of HP doesn't affect her capture rate {owned units}
+
+​## Commander Zone (COZ) [0~2 Range]
+
+* Disables Enemy CO Zones
+* HP Hidden {owned units}
+* -1 Terrain Star {enemy units}
+
+### Deep Strike (COP) [5*]
+
+* +1 Movement {owned units}
+* +1 Range {owned units}
+
+### Overlord (SCOP) [9*]
+
+* (+10/+0) {owned units}
+* +1 Movement {owned units}
+* +1 Range {owned units}
+* +1 terrain movement {enemy units}
+
+### Leader Unit - Sniper (from Infantry)
+
+* [1~2] indirect range
+* 2 Infantry Movement
+* [AAIR] (Ground and Low-Air Damage)
+* First-strike counterattacks vs. soldiers
+
+### Synergy
+
+* **[Will]** Morning Bloom [2*]
+
