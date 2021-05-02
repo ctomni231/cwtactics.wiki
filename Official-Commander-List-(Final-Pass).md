@@ -76,6 +76,46 @@
 
 ***
 
+# Yellow Comet
+
+***
+
+## Grimm
+
+### Statistics
+
+* **[Hit]** Doughnuts
+* **[Miss]** Planning
+* **[Role]** Mighty and Pure Speed
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +2 move {owned units}
+* (+30/-10) {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Enemy can't counterattack
+
+### Knuckleduster (COP) [3*]
+
+* (+30/+0) {owned units}
+
+### Haymaker (SCOP) [6*]
+
+* (+60/+0) {owned units}
+
+### Leader Unit - AT Cycle (from Bike)
+
+* [1-2] Ballistic Range
+* [MECH] Primary (5 shots)
+
+### Synergy
+
+* **[Sensei]** Rolling Thunder [1*]
+
+***
+
 # Green Earth
 
 ***
@@ -96,7 +136,7 @@
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* First-strike counterattacks {owned vehicle units}
+* First-strike counterattacks {owned vehicle units}
 * Perfect Movement {owned vehicle units}
 
 ### Turbo Charge (COP) [3*]
@@ -121,3 +161,4 @@
 
 * **[Jake]** Heavy Metal [1*]
 * **[Javier]** Green Flash [1*]
+
