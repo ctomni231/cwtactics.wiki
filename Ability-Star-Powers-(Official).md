@@ -85,6 +85,7 @@
 ## Weather
 
 * Weather Spawn (1 day) = 2.5*
+* Weather Immunity/Punish = 2*
 
 ## Morale
 
