@@ -164,6 +164,52 @@
 
 ***
 
+# Black Hole
+
+***
+
+## Hawke
+
+### Statistics
+
+* **[Hit]** Black Coffee
+* **[Miss]** Incompetence
+* **[Role]** Ruthless
+* Adds the black storm animation to enemy powers during Veterancy
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +2 HP Heal when enemy powers triggers {owned units}
+* **[Veteran Rank]** -2 HP Damage when enemy powers triggers {enemy units}
+* (+20/+0) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* HP Reduction doesn't affect damage output {owned units}
+
+### Black Wave (COP) [5*]
+
+* +1 HP Heal {owned units}
+* -1 HP Damage {enemy units}
+
+### Black Storm (SCOP) [9*]
+
+* +2 HP Heal {owned units}
+* -2 HP Damage {enemy units}
+
+### Leader Unit - Zeppelin (from Rockets)
+
+* [T-Copter] Defense
+* [Mid-Air] 4 move
+* [2~4] indirect range
+
+### Synergy
+
+* **[Andy]** Shaky Alliance [1*]
+* **[Lash]** Rebel Yell [1*]
+
+***
+
 # 12th Battalion
 
 ***
@@ -187,7 +233,7 @@
 
 * Disables Enemy CO Zones
 * HP Hidden {owned units}
-* -1 Terrain Star {enemy units}
+* -1 Terrain Star {enemy units}
 
 ### Deep Strike (COP) [5*]
 
