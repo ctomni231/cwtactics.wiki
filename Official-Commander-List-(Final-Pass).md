@@ -91,7 +91,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** +2 move {owned units}
-* (+30/-10) {owned units}
+* (+30/-20) {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -117,6 +117,54 @@
 ***
 
 # Green Earth
+
+***
+
+## Drake
+
+### Statistics
+
+* **[Hit]** The Sea
+* **[Miss]** Heights
+* **[Role]** Naval Dominance & Sabotage
+* Disabled Enemy Properties can't build, supply income, repair, or resupply
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Disables Enemy Properties during powers
+* **[Veteran Rank]** Steals income during powers {enemy properties}
+* Rain Immunity {owned units}
+* Causes Rainy Weather during powers
+* (+20/+0) {owned sea units}
+* (-20/+0) {owned air units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+​​* +2 Terrain Stars {owned units}
+* -50% remaining fuel drain {enemy units}
+* Steals income {owned units on enemy properties}
+
+### Tsunami (COP) [4*] (3.9*) - fine
+
+* -1 HP Damage {enemy units}
+* -50% remaining fuel drain {enemy units}
+* +2 Move {owned sea units}
+
+### Typhoon (SCOP) [7*]
+
+* -2 HP Damage {enemy units}
+* -50% remaining fuel drain {enemy units}
+* +2 Move {owned sea units}
+
+### Leader Unit - Frigate (from Gunboat)
+
+* [1~3] Ballistic Range
+* 5 movement
+* 3 Ammo
+
+### Synergy
+
+* **[Eagle]** Stormwatch [2*]
 
 ***
 
@@ -277,14 +325,14 @@
 * **[Veteran Rank]** -2 inner range (minimum 1) {owned indirect units}
 * Piercing vision {owned units}
 * Indirect units can counterattack enemy units in firing range {owned units}
-* +1 Movement {owned sea or indirect units}
+* +1 Movement {owned sea or indirect units}
 * -1 indirect range {enemy units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
 * (+10/+20) {owned sea or indirect units}
 * Hidden in Forests, Ruins and Reefs {owned indirect units}
-* Vision can't be reduced {owned units}
+* Vision can't be reduced {owned units}
 
 ### Long Shot (COP) [3*]
 
