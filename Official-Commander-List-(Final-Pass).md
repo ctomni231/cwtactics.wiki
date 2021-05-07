@@ -216,6 +216,46 @@
 
 ***
 
+## Sturm
+
+### Statistics
+
+* **[Hit]** Invasions
+* **[Miss]** Peace
+* **[Role]** Conquering and High Tech​​​​​​​
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Pocket CO Zone influence is spread over entire map
+* Non-Snow Perfect Movement
+* Snow Penalty
+* (+30/-20) {owned units}
+* All enemy and allied CO Zones are 0 range
+
+### Commander Zone (COZ) [0~0 Range]
+
+* (+0/+50) {owned units}
+* CO Zone doesn't grow
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Meteor Strike (SCOP) [10*]
+
+* 1 [0~2] range 8 HP damage meteor (highest combined HP)
+* (+10/+0) {owned units}
+
+### Leader Unit - Death Tank (from NeoTank)
+
+* When this unit dies in combat, it creates a 1 [0~2] range 5 HP explosion on itself that damages all unit
+
+### Synergy
+
+* None
+
+***
+
 ## Hawke
 
 ### Statistics
