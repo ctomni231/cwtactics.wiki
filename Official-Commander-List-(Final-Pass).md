@@ -168,6 +168,52 @@
 
 ***
 
+## Eagle
+
+### Statistics
+
+* **[Hit]** Lucky Goggles
+* **[Miss]** Swimming
+* **[Role]** Air Supremacy
+
+### Daily Abilities (D2D) (4*)
+
+* **[Veteran Rank]** Eagle can build copters from owned non-deployment properties
+* (+20/+20) {owned air units}
+* -2 Daily Fuel {owned air units}
+* Temporary Airports can build Air Units
+* (-20/+0) {owned sea units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Daily Fuel Drain Disabled {owned units}
+* +1 Ballistic Range {owned direct air units}
+* -50% counterattack {enemy units}
+* First-strike counterattack {owned soldier units}
+
+### Lightning Drive (COP) [5*]
+
+* 1/2 firepower {owned units}
+* Reanimates {owned non-infantry units}
+
+### Lightning Strike (SCOP) [9*]
+
+* (+20/+20) {owned air units}
+* Reanimates {owned non-infantry units}
+
+### Leader Unit - Spirit (from Stealth)
+
+* This unit is able to fly through enemy units as though they were allied when hidden
+* 1 HP Damage {each enemy unit it passes through}
+
+### Synergy
+
+* **[Andy]** Airlift [2*]
+* **[Sami]** Earth and Sky [3*]
+* **[Drake]** Stormwatch [2*]
+
+***
+
 ## Drake
 
 ### Statistics
@@ -445,3 +491,47 @@
 
 * **[Forsythe]** Stronghold [1*]
 * **[Tasha]** Old Soldiers [1*]
+
+***
+
+## Tasha
+
+### Statistics
+
+* **[Hit]** Revenge
+* **[Miss]** Sympathy
+* **[Role]** Revenge & Air Support
+
+### Daily Abilities (D2D)
+
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* (+30/+10) {owned air units}
+* +10% counterattack for each owned destroyed unit this turn {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* **[Veteran Rank]** (+50/+0) {owned units}
+* (+20/+20) {owned air units}
+* (+20/+0) for each owned destroyed unit this turn {owned units}
+
+### Sonic Boom (COP) [3*]
+
+* +1 move {owned air units}
+* Enemy can't counterattack {enemy units}
+* (+10/+0) vs. non-retaliating enemy units {owned units}
+
+### Fox One (SCOP) [7*]
+
+* +2 move {owned air units}
+* Enemy can't counterattack {enemy units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* 1 [0~2] range crippling damage missile (highest combined HP)
+
+### Leader Unit - Albatross (from Bomber)
+
+* First-strike counterattacks
+
+### Synergy
+
+* **[Will]** Air Support [2*]
+* **[Gage]** Old Soldiers [1*]
