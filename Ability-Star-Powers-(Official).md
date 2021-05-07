@@ -90,6 +90,8 @@
 ## Morale
 
 * 5000G. per 1 star drain = 2*
+* Morale Bar doesn't reset on CO Unit Death = 2.5*
+* Morale Bar Charges during powers = 5*
 
 ## Range
 
