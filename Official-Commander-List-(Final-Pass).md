@@ -80,6 +80,54 @@
 
 ***
 
+## Sensei
+
+### Statistics
+
+* **[Hit]** Lazy, Rainy Days
+* **[Miss]** Busy Malls
+* **[Role]** Copters Combat and Para-trooping
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Also spawns units on enemy cities during powers
+
+* (+40/+0) {owned foot soldier units}
+* (+50/+0) {owned copter units}
+* +1 movement {owned transport units}
+* Joined units give 2x funds back
+* Temporary Airports can build Copters
+
+### Commander Zone (COZ) [0~3 Range]
+
+* (+0/+40) {owned transport units}
+* ​​​​​​​Destroyed loaded units drop cargo if on legal tile (1 unit only)
+* +1 CO Rank {owned units less than Rank II}
+
+### Copter Command (COP) [3*]
+
+* (+30/+0) {owned copter units}
+* Spawns ready to move 9 HP Infantry on all owned cities
+
+### Airborne Assault (SCOP) [7*]
+
+* (+30/+0) {owned copter units}
+* Spawns ready to move 9 HP Mech on all owned cities
+* +1 Movement {owned foot soldier, transport & copter units}
+* All Loaded Transport Units receive the Launch Command
+
+### Leader Unit - Chinook (from T-Copter)
+
+* [Mid-Air Copter]
+* (1~2) Ballistic Range
+* [DUST] Primary (Ground, Low-Air, and Mid-Air damage)
+
+### Synergy
+
+* **[Hachi]** Grizzled Vets [2*]
+
+***
+
 ## Grimm
 
 ### Statistics
