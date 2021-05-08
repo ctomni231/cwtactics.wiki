@@ -446,13 +446,14 @@
 
 ***
 
-## Gage
+## Gage (Redo)
 
 ### Statistics
 
 * **[Hit]** Results
 * **[Miss]** Mistakes
 * **[Role]** Sniper and Naval Support
+* Knock off 10 offense
 
 ### Daily Abilities (D2D)
 
@@ -494,13 +495,14 @@
 
 ***
 
-## Tasha
+## Tasha (Redo)
 
 ### Statistics
 
 * **[Hit]** Revenge
 * **[Miss]** Sympathy
 * **[Role]** Revenge & Air Support
+* Reevaluate the defensive abilities and overall Commanders
 
 ### Daily Abilities (D2D)
 
