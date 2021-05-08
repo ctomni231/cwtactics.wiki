@@ -38,6 +38,7 @@
 
 * Debuffs = 1/2 the buffs
 * Gamebraking Effects = 200%
+* Bannable = 400%
 * Perfect Terrain Effects = 80%
 * Sub-Perfect Terrain Effects = 40%
 * Decision (Your Favor) = 75%
