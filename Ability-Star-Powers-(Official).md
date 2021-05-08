@@ -113,6 +113,12 @@
 * +1 Repair Heal (Caulder) = .75*
 * +1 Repair Rate (Rachel) = .25*
 
+# Images
+
+![Invention Ranges](https://i.imgur.com/BA1rWqo.png)
+![Missile Ranges](https://i.imgur.com/ANUfXha.png)
+
 # Custom Wars Power Ratings
 
 * None Yet
+
