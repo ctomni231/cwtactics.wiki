@@ -176,7 +176,7 @@
 * **[Miss]** Swimming
 * **[Role]** Air Supremacy
 
-### Daily Abilities (D2D) (4*)
+### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Eagle can build copters from owned non-deployment properties
 * (+20/+20) {owned air units}
@@ -238,7 +238,7 @@
 * -50% remaining fuel drain {enemy units}
 * Steals income {owned units on enemy properties}
 
-### Tsunami (COP) [4*] (3.9*) - fine
+### Tsunami (COP) [4*]
 
 * -1 HP Damage {enemy units}
 * -50% remaining fuel drain {enemy units}
@@ -537,3 +537,51 @@
 
 * **[Will]** Air Support [2*]
 * **[Gage]** Old Soldiers [1*]
+
+***
+
+# NRA (New Rubinelle Army)
+
+***
+
+## Waylon
+
+### Statistics
+
+* **[Hit]** Living it up
+* **[Miss]** Responsibility
+* **[Role]** Self-Preservation & Cheating
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Morale Bar Charges during powers
+* Morale Bar doesn't reset on CO Unit Death
+* (+0/+30) {owned air units}
+* Gain defense stars {owned air units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+20/+20) {owned air units}
+* Perfect Movement {owned units}
+
+ ### Wingman (COP) [3*]
+
+* Double defense stars {owned units}
+
+### Bad Company (SCOP) [8*]
+
+* Movement Reanimation {owned units}
+* +1 Movement {owned units}
+* Double defense stars {owned units}
+* Capture points reset {enemy units}
+
+### Leader Unit - Gremlin (from Interceptor)
+
+* 7 movement
+* [1~2] Ballistic Range
+* Enemy Units adjacent to this unit are crippled start of turn
+* 25% chance of missing {enemy units vs. owned units of different type}
+
+### Synergy
+
+* **[Greyfield]** Command & Conquer [1*]
