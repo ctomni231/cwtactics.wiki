@@ -76,6 +76,53 @@
 
 ***
 
+## Max
+
+### Statistics
+
+* **[Hit]** Weight Training
+* **[Miss]** Studying
+* **[Role]** Aggression and Experience
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+5/+0) per enemy morale star {owned non-soldier direct units}
+* (+20/+0) {owned non-soldier direct units}
+* Perfect Movement (owned non-foot-soldier ground units)
+* (+0/+20) vs. indirect {owned units}
+* -1 indirect range {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+50/+0) {owned non-soldier direct units}
+* Disables Enemy Terrain Stars
+
+### Max Force (COP) [3*]
+
+* (+30/+0) {owned non-soldier direct}
+* +1 move {owned non-soldier direct}
+* +100% counterattack {owned Tank Units}
+
+### Max Blast (SCOP) [6*]
+
+* (+60/+0) {owned non-soldier direct}
+* +2 move {owned non-soldier direct}
+* -20% deployment cost {owned non-soldier direct units}
+* +100% counterattack {owned non-soldier direct units}
+
+### Leader Unit - Victory Copter (from Battle Copter)
+
+* [FGTR] Defense
+* 7 move [Mid-Air Copter]
+* Can fire at dived subs
+
+### Synergy
+
+* [Andy] Power Wrench [1*]
+* [Grit] Big Country [2*]
+
+***
+
 # Yellow Comet
 
 ***
