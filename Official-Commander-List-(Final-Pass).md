@@ -35,6 +35,42 @@
 
 ***
 
+## Nell
+
+### Statistics
+
+* **[Hit]** Willful Students
+* **[Miss]** Downtime
+* **[Role]** Luck
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Allied and Enemy CO Zones also count as Nell's CO Zone (3.375*)
+* +20% positive luck {owned units} (3*)
+
+### Commander Zone (COZ) [0~2 Range] (2.38*)
+
+* **[Cheat Death]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction (1.638*)
+* +20% negative luck (enemy units} (3*)
+
+### Lucky Star (COP) [3*]
+
+* +20% positive luck {owned units} (3*)
+
+### Lady Luck (SCOP) [6*] fine due to andy rule
+
+* +60% positive luck {owned units} (9*)
+
+### Leader Unit - Jinx Tank (from Tank)
+
+* [Jinx] Adds negative luck to enemy equal to this units positive luck when in combat (3*)
+
+### Synergy
+
+* [Rachel] Windfall [3*]
+
+***
+
 ## Andy
 
 ### Statistics
@@ -73,6 +109,54 @@
 * **[Max]** Power Wrench [1*]
 * **[Eagle]** Air Lift [2*]
 * **[Hawke]** Shaky Alliance [1*]
+
+***
+
+## Sami
+
+### Statistics
+
+* **[Hit]** Chocolate
+* **[Miss]** Cowards
+* **[Role]** Capture and Soldier Combat
+
+### Daily Abilities (D2D) (3.9* - fine)
+
+* **[Veteran Rank]** All non-allied properties Max CP is 15 (5*)
+* +50% capture rate {owned units} (1.25*)
+* Vision can't be reduced {owned units} (2.25*)
+* +1 move {transport units} (0.2*)
+* (+20/+0) soldier units (0.4*)
+* (-10/+0) (owned non-soldier direct units) (-0.2*)
+
+### Commander Zone (COZ) [0~3 Range] (2.82* - fine)
+
+* Capture Points don't reset {non-allied buildings} (2.5*)
+* Double Terrain Stars on properties {owned soldier units} (0.32*)
+
+### Double Time (COP) [2*] (1.9*) - fine
+
+* (+20/+0) {soldier units} (0.4*)
+* +1 move {owned soldier and transport units} (0.3*)
+* Perfect Movement {soldier and transport units} (1.2*)
+
+### Victory March (SCOP) [8*] (11.6*) fine due to Andy rule
+
+* (+50/+0) {soldier units} (1*)
+* +2 move {owned soldier and transport units} (0.6*)
+* 2000% Capture Rate {owned soldier units} (10*)
+
+### Leader Unit - Commando (from Mech) (2.75*) - fine
+
+* [MDTK] Soldier & Recon
+* [FLRE] (Non-Recon Non-soldier Ground)
+* [GNBT] Primary Against Naval (0.75*)
+* 4 move​​​​​​​ (2*)
+
+### Synergy
+
+* **[Sonja]** Girl Power [1*]
+* **[Eagle]** Earth and Sky [3*]
 
 ***
 
