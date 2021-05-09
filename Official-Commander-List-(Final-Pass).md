@@ -95,7 +95,7 @@
 ### Commander Zone (COZ) [0~2 Range]
 
 * (+50/+0) {owned non-soldier direct units}
-* Disables Enemy Terrain Stars
+* Disables Enemy Terrain Stars
 
 ### Max Force (COP) [3*]
 
@@ -436,6 +436,54 @@
 
 * **[Andy]** Shaky Alliance [1*]
 * **[Lash]** Rebel Yell [1*]
+
+***
+
+# Black Hole - Bolt Guard
+
+***
+
+## Jugger
+
+### Statistics
+
+* **[Hit]** Energy
+* **[Miss]** Static Electricity
+* **[Role]** Erratic Knowledge
+
+### Daily Abilities (D2D) (3.375*) - fine
+
+* **[Veteran Rank]** All negative luck becomes positive luck (4.5*)
+* **[Veteran Rank]** HP Hidden {owned units} (0.25*)
+* (+5/+0) per vision {owned units} (1.5*)
+* +20% positive luck {owned units} (3*)
+* -15% negative luck {owned units} (-1.125*)
+
+### Commander Zone (COZ) [0~1 Range] (3.65*) - fine
+
+* Luck is also applied to defense (3*)
+* HP Reduction doesn't affect terrain defense {owned units} (2*)
+* (+0/+10) if unit < 10HP is going to be killed before combat {owned units} (0.9*)
+
+### Overclock (COP) [3*] (3*) - fine
+
+* +25% positive luck {owned units} (3.75*)
+* -10% negative luck {owned units} (-.75*)
+
+### System Crash (SCOP) [7*] (7.5*) - fine
+
+* +65% positive luck {owned units} (9.75*)
+* -30% negative luck {owned units} (-2.25*)
+
+### Leader Unit - Autotank (from Md. Tank) (3*) - fine
+
+* First-Strike Counterattack (2*)
+* +1 HP Heal (1*)
+
+### Synergy
+
+* **[Koal]** Power Surge [2*]
+* **[Kindle]** Fireworks [1*]
 
 ***
 
