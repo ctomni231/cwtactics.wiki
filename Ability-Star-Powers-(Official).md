@@ -60,7 +60,7 @@
 
 ## Intelligence/Luck
 
-* +5 luck = 0.25* 
+* +10 luck = 1.5* 
 * HP Hidden = 0.25*
 * +1 vision = 1.5*
 * Piercing Vision = 0.5*
