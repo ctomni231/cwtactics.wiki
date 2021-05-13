@@ -71,7 +71,7 @@ Below follows a complete example of a valid map file representing the map shown 
         "mph": 13,
         "player": 2,
         "rules": {
-            "tile": ["C"]
+            "tile": { "type": "C" }
         },
         "typeMap": [
             {"type": "SEAS"},
@@ -150,12 +150,12 @@ Below follows a complete example of a valid map file representing the map shown 
     "text": {
         "en": {
             "name": "Wrench Island",
-            "desc": "An original map from Advance Wars' Predeployed case. The units you get will depend on your CO. The ones here are from an Andy vs Andy battle."
+            "description": "An original map from Advance Wars' Predeployed case. The units you get will depend on your CO. The ones here are from an Andy vs Andy battle."
         },
 
         "de": {
             "name": "Inselwinden",
-            "desc": "Eine Originalkarte aus dem Fall Predeployed von Advance Wars. Die Einheiten, die Sie erhalten, hängen von Ihrem CO ab. Die hier sind aus einem Kampf zwischen Andy und Andy."
+            "description": "Eine Originalkarte aus dem Fall Predeployed von Advance Wars. Die Einheiten, die Sie erhalten, hängen von Ihrem CO ab. Die hier sind aus einem Kampf zwischen Andy und Andy."
         }
     }
 }
@@ -186,9 +186,12 @@ The following elements actually define the map itself.
 * `"tags": ["Small", <...>]` - An array that contains the categories and sub-categories where this map will appear, based on map features automatically detected by the map editor software.
 * `"folders": ["Versus/Casual", <...>]` - An array that contains the categories and sub-categories where this map will appear, based on choices made by the map author.
   * For further details on the `"tags"` and `"folders"` keys, see the [Map Category Documentation](https://github.com/ctomni231/cwtactics/wiki/Map-Category-Documentation).
-* `"rules": { "tile": ["C"], <...> }` - The default rules with which the map is to be played. See the [Rules](#rules) section for details.
+* `"rules": { "tile": { "type": "C" }, <...> }` - The default rules with which the map is to be played. See the [Rules](#rules) section for details.
 * `"props": [ {"id": 0, "type": "CITY", "x": 1, "y": 4, "owner": 0}, <...> ]` - An array of properties and inventions present on the map. Most maps will include this element, but it is technically optional. (The first two maps in AW1's Field Training have no properties, for example). See the [Properties](#properties) section for details.
 * `"units": [ {"id": 0, "type": "LNDR", "x": 2, "y": 2, "owner": 0}, <...> ]` - An array of units present on the map. See the [Units](#units) section for details.
+* `"skinMap": [ { "type": "C", "skin": "retro" }, { "type": "S" } ]` - An array of strings, each of which defines a tileset (and optionally also skin) present in the map. Used in conjunction with `"skin"`.
+* `"skin": [ [0,0,0, <...>], [0,1,0, <...>], <...>]` - A 2-dimensional array of integers similar to the `"map"` array. The integers refer to the index of the tileset in the `"skinMap"` array, so in this case 0 would be Clear, 1 would be Snow, etc. This is only necessary in maps where multiple tilesets are present, if the whole map is one tileset this can be specified in the [Rules](#rules).
+* `"seed": 41546971` - The seed value for the pseudorandom number generator, used to determine the layout of tile variants based on randomness (eg. AW4 PLIN tile variants).
 
 
 
@@ -204,8 +207,10 @@ Each of the terrain objects in the array contains at least one element:
 * `"type": "SEAS"` - The terrain type, as found in the [list of terrain types](https://github.com/ctomni231/cwtactics/blob/master/image/README.md#terrain-types).
 
 It may also optionally contain one or more of the following:
-* `"variant": 2` - A numerical ID representing which variant of the tile is represented.
+* `"type_variant": 2` - A numerical ID representing which variant of the tile is represented.
   * This allows specifying non-standard tile variants if, for example, the map author wants a road to connect to a mountain tile.
+* `"underlay_type": "SEAS"` - In the case of AW4, some terrain can be above more than one other type. The obvious examples are BRDG (over SEAS or RIVR) and PLSM/METR (over PLIN or SEAS). This keyword allows specifying which terrain type is used underneath.
+* `"underlay_variant": 2` - Used in conjunction with `"underlay_type"` to specify which tile variant is used for the underlay.
 * A keyword to specify any terrain attributes or statuses. These will vary by mod, but will be defined in the mod's [object-options.json](https://github.com/ctomni231/cwtactics/blob/master/mod/cwt/object_options.json) file. The default values for these attributes will be defined elsewhere. In the case of the CWT mod, the following attributes are present.
   * `"burning": true` - Whether or not the tile is on fire.
   * `"blocked": true` - Whether or not the tile is blocked (eg. move cost of X).
@@ -254,7 +259,8 @@ Similarly to properties, each unit object in the array contains at least these f
 It may also optionally contain one or more of the following:
 * `"variant": 2` - A numerical ID representing which variant of the unit is represented.
   * This allows specifying non-standard sprite variants if, for example, the map author wants Blue Moon's INFT to use the Orange Star INFT sprite.
-* `"co": ["ANDY", "SAMI"]` - A list of COs for whom this unit will be present. This allows for situations like the AW1 pre-deployed maps where each CO had a unique set of units. If not specified, the unit will default to being available for all COs.
+* `"co": ["ANDY", "SAMI"]` - A list of COs for whom this unit will be present.
+  * This allows for situations like the AW1 pre-deployed maps where each CO had a unique set of units. If not specified, the unit will default to being available for all COs.
 * A keyword to specify any unit attributes or statuses. These will vary by mod, but will be defined in the mod's [object-options.json](https://github.com/ctomni231/cwtactics/blob/master/mod/cwt/object_options.json) file. The default values for these attributes will be defined elsewhere. In the case of the CWT mod, the following attributes are present.
   * `"hp": 100` - The number of hit points the unit has.
   * `"ammo": -1` - The amount of ammunition the unit has. -1 for infinite.
@@ -273,18 +279,19 @@ These are the optional rules of the game that structure how the game play will p
 
 The whole point of rules like these is to create a custom experience, hopefully catered towards your needs so it hits a lot of people's overall likes. Here is a list of the majority of rules within the Advance Wars setting:
 
-* `"tile": ["C"]` - Contains the tileset type ([C]lear, [S]now, [D]esert, [A]pocalypse) and an optional skin (eg. if someone creates something like a "retro" skin pack)
+* `"tileset": { "type": "C", "skin": "retro" }` - Contains the tileset type ([C]lear, [R]ain, [S]now, [D]esert, [A]pocalypse) and optionally also a skin.
 * `"fow": 1` Which Fog of War style to use (None, AWDS, AWDoR).
-* `"weather": []` - Various attributes describing weather (Random?, Starting?, [Legal Weather Types])
+* `"weather": { "C": 80, "S": 20 }` - The weighted chance of each weather type happening at the start of each day.
+  * In the case where the sum is 100, these are percentages, but if for example "S" was 40 instead of 20, the chance of snow would be `40/(80+40) = 33%`.
 * `"team": [[['A', 0, 1], ['B', 2, 3, 4]], <...> ]`  - Contains the team composition. In this example, OS+BM vs GE+YC+BH. 
-  *Note that multiple different team setups can be specified (eg. a map could specify both OS+BM vs GE+YC and OS+GE vs BM+YC as suggested setups).
+  * Note that multiple different team setups can be specified (eg. a map could specify both OS+BM vs GE+YC and OS+GE vs BM+YC as suggested setups).
 * `"time": [600, 0, 0]` - Time allowed per player in seconds. First no. is total time, second no. is time added per turn, third no. is time added per unit.
 * `"turn": 20` - Max. no. of days.
 * `"prop": 10` - No. of captured properties needed to win.
 * `"unit": 50` - Sets the unit limit for the game.
 * `"start": 0` - The amount of Gold (G.) you start with.
 * `"income": 1000` - The amount of Gold (G.) you get per owned property at the start of each turn.
-* `"pwrs": true` - Whether or not CO Powers are enabled.
+* `"powers": true` - Whether or not CO Powers are enabled.
 * `"rank": true` - Whether or not units can rank up.
 * `"ai": ""` - "" - Which AI variant to use, if multiple variants are available.
 * `"face": ["L", <...>]` - "[L]eft or [R]ight, which way each army should face.
@@ -298,12 +305,12 @@ This block contains text that may be present in multiple languages. Each languag
 "text": {
     "en": {
         "name": "Wrench Island",
-        "desc": "An original map from Advance Wars' Predeployed case. The units you get will depend on your CO. The ones here are from an Andy vs Andy battle."
+        "description": "An original map from Advance Wars' Predeployed case. The units you get will depend on your CO. The ones here are from an Andy vs Andy battle."
     },
 
     "de": {
         "name": "Inselwinden",
-        "desc": "Eine Originalkarte aus dem Fall Predeployed von Advance Wars. Die Einheiten, die Sie erhalten, hängen von Ihrem CO ab. Die hier sind aus einem Kampf zwischen Andy und Andy."
+        "description": "Eine Originalkarte aus dem Fall Predeployed von Advance Wars. Die Einheiten, die Sie erhalten, hängen von Ihrem CO ab. Die hier sind aus einem Kampf zwischen Andy und Andy."
     }
 }
 ```
@@ -312,8 +319,8 @@ Each of these individual language blocks contain at the very least one element:
 * `"name": "Wrench Island"` - The name of the map, for organisational purposes.
 
 There are also the following elements that may be present.
-* `"disp": "Wrench Island (AW1)"` - The map's name as it will be displayed in game, in this case used to distinguish that this is the AW1 version of the map.
-* `"desc": "An original map from Advance Wars' Predeployed..."` - A description of the map.
+* `"display_name": "Wrench Island (AW1)"` - The map's name as it will be displayed in game, in this case used to distinguish that this is the AW1 version of the map.
+* `"description": "An original map from Advance Wars' Predeployed..."` - A description of the map.
 
 At the time of writing these are the only elements that are present in the `"text"` block, but in future, should properties or units have attributes that are strings (if someone creates a mod in which individual units can be assigned names, for example), this can be handled as shown in the example below:
 
