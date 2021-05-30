@@ -1,5 +1,15 @@
 # New Stuff
 
+## Ruleset
+
+* Hawke, Andy, AWDoR firepower
+* Default (+10/+10)
+* 110/200 - 10*
+* 110/160 invincible on mountains or HQ
+* 30/30
+* No permanently changing rules allowed in the game
+* Fog becomes a Weather (AW2 Fog)
+
 ## Balance Metric
 
 * Veteran Rank = (4* +/- 1*)
