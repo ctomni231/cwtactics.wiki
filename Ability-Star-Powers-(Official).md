@@ -148,7 +148,6 @@
 * [O] +10% deployment funds - 1*
 * [O] +10% income (Sasha D2D) - 0.75*
 * [O] +10% damage to funds (Platinum Attack) - 1.25*
-* [C] +10% build rate - 0.0165*
 * [C] 2x join funds - 1.5*
 * [C] +10% damage steals enemy deployment funds (Gold Attack) - 1.25*
 * [C] +10% Leader and CO Unit Build Cost - 0.1*
@@ -173,6 +172,7 @@
 
 * [O] +2000% capture rate - 6.6* [GameBreaking] [Approved Twice]
 * [O] +10% capture rate - 0.033*
+* [C] +10% build rate - 0.0165*
 * [C] Captures Reset - 1* [GameBreaking]
 * [C] Capture Points don't reset - 1.32* [Bannable]
 * [C] +1 capture point - 0.132* 
