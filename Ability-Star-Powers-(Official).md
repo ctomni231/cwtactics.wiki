@@ -1,5 +1,24 @@
 # New Stuff
 
+## Balance Metric
+
+* **D2D:** +10% offensive luck (all units)
+* **COZ:** Default Range [0~3]
+* **COP:** Default Boost (+10/+10) [+1 CO Zone when reached]
+* **SCOP:** Default Boost (+10/+10) [+2 CO Zone when reached]
+* **Leader:** Cost 1.5x base unit; Pocket CO Zone under unit
+
+## Balance Stick
+
+Andy 
+D2D - (2* +/- 2*)
+COZ - (1* +/- 2*)
+Veteran - (5* +/- 2*)
+COP - ? (+/- 2*)
+SCOP - ? (+/- 2*)
+Leader - (0* +/- 2*)
+Total - [16* +/- 1*] - Only one ability can be stretched to meet the total
+
 ## Ruleset
 
 * Hawke, Andy, AWDoR firepower
@@ -221,6 +240,7 @@
 ## Disable
 
 * [O] Cripple [Disable Movement] (Von Bolt) - 4.5* [GameBreaking]
+* [C] Disables Healing - 3* [Gamebreaking]
 * [C] Disables Enemy Daily Abilities - 4* [Bannable]
 * [C] Disables Enemy Commander Zones - 4.5* [GameBreaking]
 * [C] Disables Enemy Terrain Stars - 3*
