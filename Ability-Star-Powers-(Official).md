@@ -10,16 +10,16 @@
 
 ## Balance Stick
 
-Andy 
-D2D - (2* +/- 2*)
-COZ - (1* +/- 2*)
-Veteran - (5* +/- 2*)
-COP - ? (+/- 2*)
-SCOP - ? (+/- 2*)
-Leader - (0* +/- 2*)
-Total - [16* +/- 1*] - Only one ability can be stretched to meet the total
+* Andy 
+* D2D - (2* +/- 2*)
+* COZ - (1* +/- 2*)
+* Veteran - (5* +/- 2*)
+* COP - ? (+/- 2*)
+* SCOP - ? (+/- 2*)
+* Leader - (0* +/- 2*)
+* Total - [16* +/- 1*] - Only one ability can be stretched to meet the total
 
-## Ruleset
+## Ruleset (Old)
 
 * Hawke, Andy, AWDoR firepower
 * Default (+10/+10)
@@ -29,7 +29,7 @@ Total - [16* +/- 1*] - Only one ability can be stretched to meet the total
 * No permanently changing rules allowed in the game
 * Fog becomes a Weather (AW2 Fog)
 
-## Balance Metric
+## Balance Metric (Old)
 
 * Veteran Rank = (4* +/- 1*)
 * COZ (0~3) = (2* +/- 1*)
