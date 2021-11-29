@@ -125,6 +125,16 @@
 * Primary: {1~3} Flak Cannon [6 ammo]
 * Secondary: None
 
+## TDYR - Tank Destroyer [Direct Land Vehicle - Niche]
+
+* Build: 12000 G. (Factory)
+* Movement: 5 (Tank - Tread)
+* Fuel: 50
+* Vision: 2
+* Star Value: 80 {1.6}
+* Primary: {1~1} Cannon [6 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
+
 ## MDTK - Medium Tank [Direct Land Vehicle Tank - Tech]
 
 * Build: 12000 G. (Factory)
