@@ -15,7 +15,7 @@
 
 * **Pocket Zone:** Has abilities of the active CO Unit on the battlefield, or secondary CO Unit if active isn't out. Does nothing if no CO Unit out
 * **Flash Token:** When CO Unit kills enemy at maximum rank, it creates a Flash Token. Flash Token is destroyed if CO Unit is destroyed
-* **Flash Power:** At start of turn, spreads CO Zone over whole map for 1 day unless CO Unit is destroyed
+* **Flash Power:** At start of turn consumes 1 Flash Token to spread CO Zone over whole map for 1 day unless CO Unit is destroyed
 
 ## Keywords
 
@@ -26,12 +26,19 @@
 * **Immunity:** Causes that weather type to have +7% more chance to happen in random weather
 * **Penalty:** Stacks these weather effects onto the D2D
 
-### Ranking
+### Ranking (Normal)
 
 * Guard (I): (+5/+5)
 * Elite (II): (+10/+10)
 * Veteran (V): (+20/+20)
 * Ace (A): (+40/+40) Pocket CO Zone {Boss Commanders Only}
+
+### Ranking (Alternate)
+
+* Guard (I): (+5/+5)
+* Elite (II): (+10/+10)
+* Veteran (V): (+15/+15)
+* Ace (A): (+20/+20)
 
 # Orange Star
 
