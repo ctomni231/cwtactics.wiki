@@ -163,17 +163,17 @@
 * +50% capture rate {owned soldier units}
 * (+20/+0) {soldier units}
 * (-10/-0) {non-soldier direct units}
+* +1 move {transport units}
 
 ### Commander Zone (COZ) [0~1 Range]
 
 * Perfect Movement {soldier units}
-* +1 move {transport units}
+* Capture Points don't reset {non-allied buildings}
 
 ### Double Time (COP) [3*]
 
 * (+20/+0) {soldier units}
 * +1 move {owned foot-soldier units}
-* Capture Points don't reset {non-allied buildings}
 
 ### Victory March (SCOP) [8*]
 
