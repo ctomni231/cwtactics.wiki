@@ -71,7 +71,7 @@
 
 ***
 
-## Andy [Approval]
+## Andy
 
 ### Statistics
 
@@ -109,7 +109,7 @@
 
 ***
 
-## Max [Approval]
+## Max
 
 ### Statistics
 
@@ -150,7 +150,7 @@
 
 ***
 
-## Sami [Approval]
+## Sami
 
 ### Statistics
 
@@ -192,7 +192,7 @@
 
 ***
 
-## Hachi [Approval]
+## Hachi
 
 ### Statistics
 
@@ -228,7 +228,7 @@
 
 ***
 
-## Rachel [Approval]
+## Rachel
 
 ### Statistics
 
@@ -270,7 +270,7 @@
 
 ***
 
-## Jake [Approval]
+## Jake
 
 ### Statistics
 
@@ -315,7 +315,7 @@
 
 ***
 
-## Olaf [Approval]
+## Olaf
 
 ### Statistics
 
@@ -352,7 +352,7 @@
 
 ***
 
-## Grit [Approval]
+## Grit
 
 ### Statistics
 
@@ -393,7 +393,7 @@
 
 ***
 
-## Colin [Approval]
+## Colin
 
 ### Statistics
 
@@ -431,7 +431,7 @@
 
 ***
 
-## Sasha [Approval]
+## Sasha
 
 ### Statistics
 
@@ -480,7 +480,7 @@
 
 ***
 
-## Eagle [Approval]
+## Eagle
 
 ### Statistics
 
@@ -520,13 +520,6 @@
 * **[Drake]** Stormwatch [2*]
 
 ***
-
-## Drake [Approved]
-
-### Statistics
-
-* **[Hit]** The Sea
-* **[Miss]** Heights
 
 ## Drake
 
@@ -575,7 +568,7 @@
 
 ***
 
-## Javier [Approval]
+## Javier
 
 ### Statistics
 
@@ -584,9 +577,8 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Owned non-city properties act like Comm Towers
-* His HQ counts as a Comm Tower
-* Owned Comm Towers give an additional (+5/+5) firepower and defense
+* **[Veteran Rank]** During allied powers, owned properties act like Communication Towers
+* His HQ counts as a Communication Tower
 * (+0%/+20%) vs. indirect attacks {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -606,6 +598,7 @@
 ### Leader Unit - Chaperon (from Anti-Air)
 
 * 50% chance of indirect fire immunity during combat
+* Can always use Assist
 
 ### Synergy
 
@@ -614,7 +607,7 @@
 
 ***
 
-## Jess [Approval]
+## Jess
 
 ### Statistics
 
@@ -623,6 +616,8 @@
 
 ### Daily Abilities (D2D)
 
+* **[Veteran Rank]** +1 move during powers {owned vehicle units}
+* **[Veteran Rank]** (-10%/+0%) {owned soldier units}
 * (+20%/+0%) {owned vehicle units}
 * (-10%/+0%) {owned air and sea units}
 
@@ -632,14 +627,12 @@
 
 ### Turbo Charge (COP) [3*]
 
-* **[Veteran Rank]** +1 move {owned vehicle units}
 * +1 move {owned vehicle units}
 * (+20%/+0%) {owned vehicle units)
 * Full Resupply {owned units}
 
 ### Overdrive (SCOP) [6*]
 
-* **[Veteran Rank]** +1 move {owned vehicle units}
 * +2 move {owned vehicle units}
 * (+40%/+0%) {owned vehicle units}
 * Full Resupply {owned units}
@@ -660,7 +653,7 @@
 
 ***
 
-## Kanbei [Approved]
+## Kanbei
 
 ### Statistics
 
@@ -669,14 +662,14 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+10/+10) {owned units}
+* **[Veteran Rank]** +1 movement {owned units}
 * +20% deployment costs {owned units}
 * (+20/+20) {owned units}
 
 ### Commander Zone (COZ) [0~1 Range]
 
-* +100% counterattacks {owned units}
-* (+10/+0) {enemy leader and CO units}
+* +50% counterattacks {owned units}
+* (+10/+0) {vs. enemy leader and CO units}
 
 ### Morale Boost (COP) [4*]
 
@@ -685,6 +678,7 @@
 ### Samurai Spirit (SCOP) [7*]
 
 * (+20/+20) {owned units}
+* +50% counterattacks {owned units}
 
 ### Leader Unit - Royal Guard (from Md Tank)
 
@@ -697,7 +691,7 @@
 
 ***
 
-## Sonja [Approval]
+## Sonja
 
 ### Statistics
 
@@ -706,7 +700,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Piercing vision {owned units}
+* **[Veteran Rank]** Luck is disabled {all units}
 * HP Hidden {owned units}
 * -1 Terrain Star {enemy units}
 * +50% counterattacks {owned units}
@@ -720,11 +714,13 @@
 ### Enhanced Intelligence (COP) [2*]
 
 * +1 vision {owned units}
+* Piercing vision {owned units}
 * -1 Terrain Star {enemy units}
 
 ### Counter Break (SCOP) [5*]
 
 * +2 vision {owned units}
+* Piercing vision {owned units}
 * -2 Terrain Stars {enemy units}
 * +50% counterattacks {owned units}
 
@@ -741,7 +737,7 @@
 
 ***
 
-## Sensei [Approval]
+## Sensei
 
 ### Statistics
 
@@ -750,6 +746,7 @@
 
 ### Daily Abilities (D2D)
 
+* **[Veteran Rank]** Lost units from destroyed loaded units convert 100% income to deployment funds
 * (+50/+0) {owned copter units}
 * (+40/+0) {owned soldier units}
 * +1 move {owned transport units}
@@ -757,20 +754,17 @@
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* Destroyed loaded units drop cargo if on legal tile (1 unit only)
-* Non-Commander enemy units lose all ranks
+* Loaded units drop cargo if on legal tile (1 unit only)
+* Spawned units are ready to move {owned units}
 
 ### Copter Command (COP) [2*]
 
-* **[Veteran Rank]** Spawns ready to move 9HP Infantry on all owned cities
-* Spawns ready to move 9HP Infantry on all owned bases 
+* Spawns inactive 9HP Infantry on all owned bases 
 * (+30/+0) {owned copter units}
-* Joined units give 2x funds back
 
-### Airborne Assault (SCOP) [5*]
+### Airborne Assault (SCOP) [6*]
 
-* **[Veteran Rank]** Spawns ready to move 9HP Mechs on all owned cities
-* Spawns ready to move 9HP Mechs on all owned bases
+* Spawns inactive 9HP Mechs on all owned bases
 * (+30/+0) {owned copter units}
 * All Loaded Transport Units receive the Launch Command
 
@@ -787,7 +781,7 @@
 
 ***
 
-## Grimm [Approval]
+## Grimm
 
 ### Statistics
 
@@ -835,7 +829,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+10/+0) {owned units}
+* **[Veteran Rank]** Disables Terrain Stars {enemy units}
 * (+10/+0) {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -874,12 +868,11 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Terrain Stars Disabled {enemy cities}
+* **[Veteran Rank]** Non-HQ Enemy Properties are 10 capture points
 * (+40/+0) on properties {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
-
-* Non-HQ Enemy Properties are 10 capture points 
+ 
 * Captures Disabled {enemy units}
 
 ### Urban Blight (COP) [3*]
@@ -915,13 +908,13 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Defense matches offense {owned units on roads}
+* **[Veteran Rank]** (+20/+0) {vs. enemy units with no defense stars}
 * (+20/+0) {owned units on roads}
 
 ### Commander Zone (COZ) [0~3 Range]
 
 * First-strike counterattacks {owned units on roads}
-* (+20/+0) {enemy units with no defense stars}
+* Defense matches offense {owned units on roads}
 
 ### Forced March (COP) [3*]
 
@@ -995,6 +988,7 @@
 
 ### Daily Abilities (D2D)
 
+* **[Veteran Rank]** During any power, -1 move {enemy units}
 * (+20/+20) {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -1007,7 +1001,6 @@
 
 ### Ex Machina (SCOP) [10*]
 
-* **[Veteran Rank]** -1 move {enemy units}
 * 1 [0~3] range 5 HP damage crippling bolt (highest combined HP or highest funds value)
 
 ### Leader Unit - Prism Tank (from Md Tank)
@@ -1021,7 +1014,7 @@
 
 ***
 
-## Adder [Approval]
+## Adder
 
 ### Statistics
 
@@ -1030,7 +1023,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​​​​​​​​
+* **[Veteran Rank]** First-strike counterattacks {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -1040,15 +1033,14 @@
 
 * +1 move {owned units}
 
-### Snake Bite (SCOP) [5*]
+### Sidewinder (SCOP) [5*]
 
 * +2 move {owned units}
-* First-strike counterattacks {owned units}
+* Reanimation {owned joined units}
 
 ### Leader Unit - Marauder (from Tank)
 
-* When this unit dies, it creates a 1 [0~2] range enemy crippling EMP bolt on itself
-* Incendiary Damage
+* Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​​​​​​​​
 
 ### Synergy
 
@@ -1056,7 +1048,7 @@
 
 ***
 
-## Lash [Approval]
+## Lash
 
 ### Statistics
 
@@ -1094,7 +1086,7 @@
 
 ***
 
-## Flak [Approval]
+## Flak
 
 ### Statistics
 
@@ -1104,10 +1096,9 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Negative Luck is turned into firepower bonuses
-* (+10/+0) {owned units)
+* **[Veteran Rank]** -10% counterattacks {owned units}
 * +15% positive luck
 * -10% negative luck
-* -10% counterattacks {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -1136,22 +1127,24 @@
 
 ***
 
-## Sturm [Approval]
+## Sturm
 
 ### Statistics
 
 * **[Hit]** Invasions
 * **[Miss]** Peace
+* AW1, strikes regardless of FOG
+* AW2, strikes only units in vision range
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+0/+40) {owned units}​​​​​​​
+* **[Veteran Rank]** Defense matches offense {owned units}​​​​​​​
 * Perfect Movement in non-snow weather {owned units}
 * (+20/-20) {owned units}
 
 ### Commander Zone (COZ) [0~0 Range]
 
-* CO Zone is 0 range
+* CO Zones are base 0 range
 
 ### None (COP) [0*]
 
@@ -1159,7 +1152,7 @@
 
 ### Meteor Strike (SCOP) [10*]
 
-* 1 [0~3] range 8 HP damage meteor (highest combined HP)
+* 1 [0~3] range 8 HP damage meteor (highest combined HP, highest unit value, or 2x indirect value)
 * (+20/+0) {owned units}
 
 ### Leader Unit - NukeTank (from NeoTank)
@@ -1176,7 +1169,7 @@
 
 ***
 
-## Brenner [Approval]
+## Brenner
 
 ### Statistics
 
@@ -1185,24 +1178,22 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Units offense matches their defense {owned units}
+* **[Veteran Rank]** Free Repairs {owned units}
 * (+0/+20) {owned units}
-* First-strike counterattacks {owned non-foot soldier units}
-* Allowed to repair and resupply at owned temp property {owned units}
+* Owned temp properties repair and resupply {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* Free Repairs {owned units}
+* Units offense matches their defense {owned units}
 * Resupplies {owned loaded units}
-* First-strike counterattacks {owned tank units}
 * 50% capture {owned non-foot soldier units}
+* Immune to non-combat damage {owned units} 
 
 ### First Aid (COP) [3*]
 
 * (+0/+20) {owned units}
 * 1 HP Heal {owned units}
 * +1 move {owned loaded units}
-* Immune to non-combat damage {owned units} 
 
 ### Lifeline (SCOP) [7*]
 
@@ -1232,7 +1223,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** 5 vision {owned ground units}
+* **[Veteran Rank]** 5 base vision {owned units}
 * (+10/+10) {owned ground units}
 * (+5/+0) per vision {owned units}
 
@@ -1264,7 +1255,7 @@
 
 ***
 
-## Will [Passing Approved]
+## Will
 
 ### Statistics
 
@@ -1273,13 +1264,15 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+1/+1) per owned unit {owned units)
+* **[Veteran Rank]** Secondary Weapons have priority {enemy units}
 * (+20/+0) {owned direct ground units}
-* -50% capture rate {enemy units on owned properties}
+* -50% primary weapon damage {enemy ranked units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* -50% primary weapon damage {enemy units}
+* Upgrading doesn't cause units to wait {owned units}
+* -50% capture rate {enemy units on owned properties}
+* First-strike counterattacks vs. enemy CO and Leader Units {owned units}
 
 ### Rally Cry (COP) [3*]
 
@@ -1291,8 +1284,8 @@
 
 * (+20/+20) {owned non-wait units}
 * +2 move {owned direct ground units}
-* +30% deployment costs {enemy properties}
-* Cripples {enemy units in any CO Zone}
+* +30% deployment costs {enemy units}
+* Cripples {enemy ranked units}
 
 ### Leader Unit - Scavenger (from Bike)
 
@@ -1308,7 +1301,7 @@
 
 ***
 
-## Isabella [Approval]
+## Isabella
 
 ### Statistics
 
@@ -1323,16 +1316,16 @@
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Disables Enemy Daily Abilities
 * Disables Enemy Commander Zones
+* -1 Terrain Star {enemy units}
 
-### Deep Strike (COP) [4*]
+### Deep Strike (COP) [5*]
 
 * +1 move {owned units}
 * +1 indirect range {owned units}
 * Reduces Terrain Stars by half {enemy units}
 
-### Overlord (SCOP) [7*]
+### Overlord (SCOP) [9*]
 
 * +2 direct move {owned units}
 * +2 indirect range {owned units}
@@ -1343,7 +1336,7 @@
 * [1~2] indirect range
 * 2 Infantry Movement
 * [AAIR] (Ground and Low-Air Damage)
-* First-strike counterattacks
+* First-strike counterattacks vs. soldiers
 
 ### Synergy
 
@@ -1355,7 +1348,7 @@
 
 ***
 
-## Greyfield [Approval]
+## Greyfield
 
 ### Statistics
 
@@ -1364,14 +1357,13 @@
 
 ### Daily Abilities (D2D) ​​​​​​​
 
-* **[Veteran Rank]** (+2%/+0%) for each unit killed (resets end of turn) {owned units}
+* **[Veteran Rank]** Enemy units can't repair or resupply
 * (+0%/+20%) {owned units that cost more than 10000G}
 * 1/2 primary ammo (rounded up) {owned units}
 
 ### Commander Zone (COZ) [0~3 Range] ​​​​​​​
 
 * Resupply Full {owned units}
-* Enemy units can't resupply
 
 ### Supply Chain (COP) [2*] ​​​​​​​
 
@@ -1383,7 +1375,6 @@
 
 * (+20%/+40%) {owned sea and air units}
 * +2 move {owned transport units}
-* Transport units are immune this turn
 * Killing an enemy unit reduces all enemies primary ammo by 1
 
 ### Leader Unit - Dreadnaught (from Battleship)
@@ -1398,7 +1389,7 @@
 
 ***
 
-## Waylon [Approval]
+## Waylon
 
 ### Statistics
 
@@ -1410,10 +1401,12 @@
 
 * **[Veteran Rank]** Air units have access to Terrain Stars
 * (+0/+20) {owned air units}
+* Morale Bar doesn't reset on CO Unit Death
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Enemy units (-20/-0) vs. owned air and ground units
+* (+0/+20) vs. enemy units of different type {owned units} 
+* Morale Bar Charges during powers
 
 ### Tactical Retreat (COP) [3*]
 
@@ -1426,7 +1419,7 @@
 * +2 move {owned units}
 * Wait Units Reanimate, but can't attack or assist {owned units}
 
-### Leader Unit - Albatross (from Bomber)
+### Leader Unit - Gremlin (from Stealth)
 
 * First-strike counterattacks
 
@@ -1440,7 +1433,7 @@
 
 ***
 
-## Forsythe [Approval]
+## Forsythe
 
 ### Statistics
 
@@ -1449,29 +1442,27 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Killing an enemy maxes out rank {owned units}
-* Morale Bar Charges during powers
+* **[Veteran Rank]** Owned units can rank up outside CO Zone 
+* (+10/+0) vs. more expensive enemy units {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* (+20/+20) {owned units}
+* (+10/+10) {owned units}
+* (+10/+10) vs. more expensive enemy units {owned units}
 
-### Cease Fire (COP) [2*]
+### Braveheart (COP) [2*]
 
-* Captures Reset {enemy units} 
-* Attacks Disabled {all players}
-* Can't use CO Powers {all players}
+* (+10/+0) vs. more expensive enemy units {owned units}
+* -1 rank {enemy units}
 
-### Field Promotion (SCOP) [5*]
+### Field Promotion (SCOP) [5*]  
 
-* CO Zones Disabled {enemy units}
-* Terrain Stars Disabled {all players}
-* -1 Rank {enemy units}
-* +1 Rank {owned units}
+* +1 rank {owned units}
+* -10% deployment costs {owned units}
+* First-strike counterattacks vs. more expensive enemy units {owned units}
 
 ### Leader Unit - Juggernaut (from Mech)
 
-* Killing this unit causes enemy to lose all morale
 * Minigun - [AAIR] (Ground, Low-Air, and Mid-Air Damage)
 * Loss of HP doesn't affect firepower
 
@@ -1490,30 +1481,35 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** -1 range {enemy indirect units}
+* **[Veteran Rank]** Hidden on properties {owned units}
+* **[Veteran Rank]** Enemy hidden units are always visible
 * (+20/+10) {owned sea or indirect units}
+* Vision can't be reduced {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
 * Hidden in Forests, Ruins and Reefs {owned indirect units}
-* Vision can't be reduced {owned units}
+* Indirect units can counterattack {owned units}
 
-### Long Shot (COP) [4*]
+### Long Shot (COP) [3*]
 
 * (+20/+0) {owned sea or indirect units}
 * +1 range {owned indirect units}
 * +1 move {owned sea units}
 
-### Bombardment (SCOP) [8*]
+### Double Shot (SCOP) [6*]
 
 * (+20/+20) {owned sea or indirect units}
 * +2 range {owned indirect units}
 * +2 move {owned sea units}
 * Reanimation {owned indirect units}
 
-### Leader Unit - Aegis Warship (from Destroyer)
+### Leader Unit - Missile Sub (from Submarine)
 
-* **[ACAR]** (Air damage)
+* [3~6] ballistic range
+* Unit is forced to surface when it attacks if dived
+* [SUBM] (Sea and undersea damage)
+* [MDTK] (Ground Damage)
 
 ### Synergy
 
@@ -1522,7 +1518,7 @@
 
 ***
 
-## Tasha [Approval]
+## Tasha
 
 ### Statistics
 
@@ -1532,7 +1528,6 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** (+10/+0) for each enemy unit killed this turn {owned units}
-* **[Veteran Rank]** Air movement bonus is doubled during powers {owned units}
 * (+20/+0) vs. non-retaliating enemy units {owned units}
 * (+20/+0) {owned air units}
 
@@ -1547,16 +1542,16 @@
 * -50% counterattack {enemy units}
 * (+20/+0) vs. non-retaliating enemy units {owned units}
 
-### Sonic Boom (SCOP) [6*]
+### Sonic Boom (SCOP) [7*]
 
 * +2 move {owned air units}
 * Enemy can't counterattack {enemy units}
 * (+20/+0) vs. non-retaliating enemy units {owned units}
+* 1 HP damage {enemy units}
 
-### Leader Unit - Thunderbolt (from Interceptor)
+### Leader Unit - Albatross (from Bomber)
 
-* [BMBR] (Sea and Ground Damage)
-* [FGTR] (Air Damage)
+* First-strike counterattacks
 
 ### Synergy
 
@@ -1569,35 +1564,38 @@
 
 ***
 
-## Tabitha [Approved]
+## Tabitha
 
 ### Statistics
 
 * **[Hit]** Breakfast in Bed
 * **[Miss]** Weak People
+* While she is active CO on any army, fire shows up as blue
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Targeted Powers and Abilities are Incendiary
-* **[Veteran Rank]** +2 HP Added Damage Targeted Powers and Abilities
+* **[Veteran Rank]** +2 HP Incendiary Damage Added to Targeted Non-Lethal Projectiles
 * Immune to Fire
+* (+10/+10) per rank {owned units}
 
 ### Commander Zone (COZ) [0~0 Range]
 
 * (+20/+20) {owned units}
-* (+15/+15) per CO Rank {owned units}
+* Incendiary Rounds {owned units}
 
 ### Firestorm (COP) [5*]
 
 * 1 [0~2] range 3 HP damage missile (highest combined HP, gunboat mult 0.5x)
 
-### Apocalypse (SCOP) [9*]
+### Apocalypses (SCOP) [9*]
 
 * 1 [0~3] range 6 HP damage bomb (highest combined HP, gunboat mult 0.5x)
+* Enemy unit tiles are set on fire
 
-### Leader Unit - Inferno Tank (from Heavy Tank)
+### Leader Unit - Dreadnaught (from Destroyer)
 
-* This unit has Incendiary Rounds
+* [BSHP] (Sea and Ground Damage)
+* 6 ammo
 
 ### Synergy
 
@@ -1605,7 +1603,7 @@
 
 ***
 
-## Penny [Approval]
+## Penny
 
 ### Statistics
 
@@ -1614,13 +1612,14 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** ​​​​​​​Activates FOW during enemies powers
+* **[Veteran Rank]** When enemy power activates, ​​​​​​​1 HP Damage {enemy units}
 * Immune to Weather
 * (+10/+10) {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
 * Immune to non-combat damage {owned units}
+* (+10/+10) {owned units during non-clear weather}
 
 ### Stormfront (COP) [4*]
 
@@ -1653,13 +1652,13 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+10/+10) {owned units}​​​​​​​
+* **[Veteran Rank]** +3 CO Zone Range {CO and Leader Units}
 * (+20/+20) {owned units}
 * +1 HP Repair Heal {owned units}
 
-### Commander Zone (COZ) [0~1 Range]
+### Commander Zone (COZ) [0~0 Range]
 
-* +2 HP Repair Heal {owned units}
+* +4 HP Repair Heal {owned units}
 
 ### None (COP) [0*]
 
@@ -1668,9 +1667,7 @@
 ### Fallout (SCOP) [10*]
 
 * +3 HP Repair Heal {owned units}
-* -1 HP Damage {enemy units}
-* (+10/+10) {owned units}
-* (-10/-10) {enemy units}
+* -3 HP Damage {enemy units}
 
 ### Leader Unit - Creeper (from Duster)
 
