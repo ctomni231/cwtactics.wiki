@@ -1497,7 +1497,7 @@
 * +1 range {owned indirect units}
 * +1 move {owned sea units}
 
-### Double Shot (SCOP) [6*]
+### Dead to Rights (SCOP) [7*]
 
 * (+20/+20) {owned sea or indirect units}
 * +2 range {owned indirect units}
