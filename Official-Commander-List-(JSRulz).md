@@ -46,7 +46,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Allied and Enemy CO Zones also count as Nell's CO Zone
+* **[Veteran Rank]** Enemy CO Zones also act as your Pocket Zone
 * +10% positive luck {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
@@ -577,7 +577,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** During allied powers, owned properties act like Communication Towers
+* **[Veteran Rank]** During powers, owned properties act like Communication Towers
 * His HQ counts as a Communication Tower
 * (+0%/+20%) vs. indirect attacks {owned units}
 
@@ -868,7 +868,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Non-HQ Enemy Properties are 10 capture points
+* **[Veteran Rank]** Non-HQ Enemy Properties are 10 max capture points
 * (+40/+0) on properties {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
@@ -878,7 +878,7 @@
 ### Urban Blight (COP) [3*]
 
 * (+40/+0) on properties {owned units}
-* -3 HP damage {enemy units}
+* -3 HP damage {enemy units on properties}
 
 ### High Society (SCOP) [6*]
 
@@ -908,7 +908,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** (+20/+0) {vs. enemy units with no defense stars}
+* **[Veteran Rank]** (+30/+0) {vs. enemy units with no defense stars}
 * (+20/+0) {owned units on roads}
 
 ### Commander Zone (COZ) [0~3 Range]
@@ -1038,7 +1038,7 @@
 * +2 move {owned units}
 * Reanimation {owned joined units}
 
-### Leader Unit - Marauder (from Tank)
+### Leader Unit - Viper (from Tank)
 
 * Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​​​​​​​​
 
@@ -1074,7 +1074,7 @@
 * Perfect Move {owned units}
 * Double Defense Stars {owned units}
 
-### Leader Unit - Spidertank (from Tank)
+### Leader Unit - Spider-tank (from Tank)
 
 * 5 move [Infantry Movement]
 
@@ -1096,7 +1096,6 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Negative Luck is turned into firepower bonuses
-* **[Veteran Rank]** -10% counterattacks {owned units}
 * +15% positive luck
 * -10% negative luck
 
@@ -1178,16 +1177,16 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Free Repairs {owned units}
+* **[Veteran Rank]** During powers, immune to non-combat damage {owned units}
 * (+0/+20) {owned units}
 * Owned temp properties repair and resupply {owned units}
+* Resupplies {owned units inside loaded units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
+* Free Repairs {owned units}
 * Units offense matches their defense {owned units}
-* Resupplies {owned loaded units}
 * 50% capture {owned non-foot soldier units}
-* Immune to non-combat damage {owned units} 
 
 ### First Aid (COP) [3*]
 
