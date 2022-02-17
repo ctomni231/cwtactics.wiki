@@ -409,7 +409,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Deployment funds powers effectiveness is doubled
+* **[Veteran Rank]** Deployment funds powers 200% effective
 * -20% deployment costs {owned units}
 * (-10/-0) {owned units}
 
@@ -517,7 +517,7 @@
 
 ### Leader Unit - Spirit (from Stealth)
 
-* This unit is able to fly through enemy units as though they were allied when hidden
+* **[Shadow]** Able to phase through enemy units {this unit when hidden}
 * [1~2] ballistic range
 
 ### Synergy
@@ -623,14 +623,14 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +1 move during powers {owned vehicle units}
-* **[Veteran Rank]** (-10%/+0%) {owned soldier units}
+* **[Veteran Rank]** +1 movement {owned vehicle units during powers}
 * (+20%/+0%) {owned vehicle units}
 * (-10%/+0%) {owned air and sea units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
 * Perfect Movement {owned vehicle units}
+* (-10%/+0%) {owned soldier units}
 
 ### Turbo Charge (COP) [3*]
 
@@ -669,14 +669,14 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +1 movement {owned units}
+* **[Veteran Rank]** Weather Immunity {owned units}
 * +20% deployment costs {owned units}
 * (+20/+20) {owned units}
 
 ### Commander Zone (COZ) [0~1 Range]
 
+* (+10/+10) {owned units}
 * +50% counterattacks {owned units}
-* (+10/+0) {vs. enemy leader and CO units}
 
 ### Morale Boost (COP) [4*]
 
@@ -720,14 +720,12 @@
 
 ### Enhanced Intelligence (COP) [2*]
 
-* +1 vision {owned units}
-* Piercing vision {owned units}
+* +1 piercing vision {owned units}
 * -1 Terrain Star {enemy units}
 
 ### Counter Break (SCOP) [5*]
 
-* +2 vision {owned units}
-* Piercing vision {owned units}
+* +2 piercing vision {owned units}
 * -2 Terrain Stars {enemy units}
 * +50% counterattacks {owned units}
 
@@ -995,7 +993,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** During any power, -1 move {enemy units}
+* **[Veteran Rank]** -1 move {enemy units during any power}
 * (+20/+20) {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -1112,13 +1110,11 @@
 
 ### Brute Force (COP) [3*]
 
-* (+10/+0) {owned units}
 * +25% positive luck
 * -10% negative luck
 
 ### Barbaric Blow (SCOP) [6*]
 
-* (+20/+0) {owned units}
 * +65% positive luck
 * -20% negative luck
 
@@ -1198,13 +1194,13 @@
 ### First Aid (COP) [3*]
 
 * (+0/+20) {owned units}
-* 1 HP Heal {owned units}
+* 1 HP Heal {owned units and owned units inside loaded units}
 * +1 move {owned loaded units}
 
 ### Lifeline (SCOP) [7*]
 
 * (+0/+40) {owned units}
-* 3 HP Heal {owned units}
+* 3 HP Heal {owned units and owned units inside loaded units}
 * +2 move {owned loaded units}
 * **[Cheat Death]** Units greater than .1HP remain at .1HP, ignoring destruction 
 
@@ -1363,7 +1359,7 @@
 
 ### Daily Abilities (D2D) ​​​​​​​
 
-* **[Veteran Rank]** Enemy units can't repair or resupply
+* **[Veteran Rank]** Repair Heal Disabled {enemy units}
 * (+0%/+20%) {owned units that cost more than 10000G}
 * 1/2 primary ammo (rounded up) {owned units}
 
@@ -1405,14 +1401,14 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Air units have access to Terrain Stars
+* **[Veteran Rank]** Morale Bar Charges during powers
 * (+0/+20) {owned air units}
 * Morale Bar doesn't reset on CO Unit Death
 
 ### Commander Zone (COZ) [0~2 Range]
 
 * (+0/+20) vs. enemy units of different type {owned units} 
-* Morale Bar Charges during powers
+* Air units have access to Terrain Stars
 
 ### Tactical Retreat (COP) [3*]
 
@@ -1553,7 +1549,7 @@
 * +2 move {owned air units}
 * Enemy can't counterattack {enemy units}
 * (+20/+0) vs. non-retaliating enemy units {owned units}
-* 1 HP damage {enemy units}
+* **[Shadow]** Able to phase through enemy units {air units}
 
 ### Leader Unit - Albatross (from Bomber)
 
@@ -1618,7 +1614,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** When enemy power activates, ​​​​​​​1 HP Damage {enemy units}
+* **[Veteran Rank]** When any power activates, ​​​​​​​1 HP Damage {enemy units}
 * Immune to Weather
 * (+10/+10) {owned units}
 
@@ -1658,13 +1654,13 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +3 CO Zone Range {CO and Leader Units}
+* **[Veteran Rank]** +2 HP Repair Heal {owned units in any Pocket CO Zone}
 * (+20/+20) {owned units}
 * +1 HP Repair Heal {owned units}
 
-### Commander Zone (COZ) [0~0 Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* +4 HP Repair Heal {owned units}
+* +2 HP Repair Heal {owned units}
 
 ### None (COP) [0*]
 
