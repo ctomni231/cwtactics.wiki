@@ -1159,7 +1159,7 @@
 
 ### Leader Unit - NukeTank (from NeoTank)
 
-* When this unit dies, it creates a 1 [0~2] range 5 HP explosion on itself that damages all units
+* When this unit dies, it creates a 1 [0~2] range 4 HP explosion on itself that damages all units
 
 ### Synergy
 
@@ -1589,12 +1589,12 @@
 
 * 1 [0~2] range 3 HP damage missile (highest combined HP, gunboat mult 0.5x)
 
-### Apocalypses (SCOP) [9*]
+### Apocalypse (SCOP) [9*]
 
 * 1 [0~3] range 6 HP damage bomb (highest combined HP, gunboat mult 0.5x)
 * Enemy unit tiles are set on fire
 
-### Leader Unit - Dreadnaught (from Destroyer)
+### Leader Unit - Armageddon (from Destroyer)
 
 * [BSHP] (Sea and Ground Damage)
 * 6 ammo
@@ -1673,8 +1673,8 @@
 
 ### Leader Unit - Creeper (from Duster)
 
-* When this unit dies, it creates a 1 [0~2] range 5 HP explosion on itself that heals allied units
-* Deleting this unit will also cause this to happen
+* When this unit gets deleted or dies, it creates a 1 [0~2] range 5 HP explosion on itself that heals allied units
+* This unit has free repairs
 
 ### Synergy
 
