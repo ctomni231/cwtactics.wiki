@@ -28,7 +28,7 @@
 * **Temporary Building Materials:** A player can build one temp building per the combined total of allied APC and Gunboat units on the battlefield
 * **Leader Unit Materials:** A player can upgrade or build one leader unit per the combined total of CO Unit Ranks and Labs on the battlefield
 
-* **Sphere of Influence:** Owning a Temporary Building causes all allied buildings to emit a Pocket CO Zone
+* **Sphere of Influence:** Owning a Temporary Building causes all allied buildings to emit a Pocket CO Zone of 0 range
 * **Sphere of Influence Improvement:** Each Temporary building owned past the first adds +1 Pocket CO Zone to all allied buildings
 * **CO Leader Unit Bonus:** Putting a CO in a Leader Unit causes HQs, Radars, and Labs to act as temporary buildings   
 
