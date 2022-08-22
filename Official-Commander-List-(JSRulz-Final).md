@@ -14,9 +14,9 @@
 * **Synergy:** Only active if both Commanders are loaded into Units. Allows activation of Tag (and Merge) Powers
 
 * **Pocket Zone:** Has abilities of the active CO Unit on the battlefield, or secondary CO Unit if active isn't out. Does nothing if no CO Unit out
-* **Flash Token:** When CO Unit kills enemy at maximum rank, it creates a Flash Token. Flash Token is destroyed if CO Unit is destroyed
-* **Flash Power:** At start of turn consumes 1 Flash Token to spread CO Zone over whole map for 1 day unless CO Unit is destroyed
-* **Dual Flash Power:** If 2 Flash Tokens activate in one day, it gives all Siege Abilities to all owned units for one day unless CO Unit is killed
+* **Flash Token:** When CO Unit kills enemy at maximum rank, it creates a Flash Token. Flash Token is destroyed if CO Unit isn't on battlefield
+* **Flash Power:** At start of turn consumes 1 Flash Token to spread CO Zone over whole map for 1 day unless CO Unit isn't on battlefield
+* **Dual Flash Power:** If 2 Flash Tokens activate in one day, it gives all Siege Abilities to all owned units for one day unless CO Unit isn't on battlefield
 
 * **Uneven Battle:** If a single CO faces Dual COs, the single CO activates a Flash token every power activation
 
