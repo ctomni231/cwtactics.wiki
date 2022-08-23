@@ -30,7 +30,9 @@
 
 * **Sphere of Influence:** Owning a Temporary Building causes all allied buildings to emit a Pocket CO Zone of 0 range
 * **Sphere of Influence Improvement:** Each Temporary building owned past the first adds +1 Pocket CO Zone to all allied buildings
-* **CO Leader Unit Bonus:** Putting a CO in a Leader Unit causes HQs, Radars, and Labs to act as temporary buildings   
+* **CO Leader Unit Bonus:** Putting a CO in a Leader Unit causes HQs, Radars, and Labs to act as temporary buildings
+
+* **Communication Towers:** Gives +2 attack, +2 defense, and +2 luck per tower
 
 ## Keywords
 
@@ -597,22 +599,24 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** During powers, owned properties act like Communication Towers
+* **[Veteran Rank]** Owned cities act like Communication Towers
 * His HQ counts as a Communication Tower
 * (+0%/+20%) vs. indirect attacks {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
 * Assist can't target in zone {owned units}
-* Communication Tower effects doubled {owned units}
+* Owned temporary buildings act like communication towers
 
 ### Iron Shield (COP) [3*]
 
+* Communication Tower effects doubled {owned units}
 * (+0%/+40%) vs. indirect attacks {owned units}
-* (+0%/+20%) {owned non-moved units} 
+* (+0%/+20%) {owned non-moved units}
 
 ### Royal Charge (SCOP) [6*]
 
+* Communication Tower effects tripled {owned units}
 * (+0%/+60%) vs. indirect attacks {owned units}
 * (+5%/+0%) per movement used {owned units}
 
