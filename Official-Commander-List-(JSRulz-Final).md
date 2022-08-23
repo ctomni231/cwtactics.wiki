@@ -484,7 +484,7 @@
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Damage drains the morale bar instead {enemy players}
+* Damage drains the morale bar instead while powers are active {enemy players}
 * +50% Conversion of Damage to Funds
 
 ### Market Crash (COP) [2*]
@@ -496,7 +496,7 @@
 
 * +50% Conversion of Damage to Funds
 * Gains income from all properties
-* Damage doesn't affect morale bar {enemy players}
+* Sets enemy morale bar to 0 {enemy players}
 
 ### Leader Unit - Snapper (from Anti-Tank)
 
@@ -780,7 +780,7 @@
 
 * **[Veteran Rank]** +2 HP {owned spawned units}
 * **[Veteran Rank]** Disables Negative D2D Effects
-* Double Morale charge {enemy units}
+* Enemy units have double morale charge in combat
 * (+50/+0) {owned copter units}
 * (+40/+0) {owned soldier units}
 * (-10/-0) {owned sea units}
@@ -793,12 +793,12 @@
 
 ### Copter Command (COP) [2*]
 
-* Spawns inactive 7HP Infantry on all owned bases 
+* Spawns inactive 7HP Infantry on all owned cities
 * (+30/+0) {owned copter units}
 
 ### Airborne Assault (SCOP) [6*]
 
-* Spawns inactive 7HP Mechs on all owned bases
+* Spawns inactive 7HP Mechs on all owned cities
 * (+30/+0) {owned copter units}
 * All Loaded Transport Units receive the Launch Command
 
@@ -1059,11 +1059,12 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Reanimation {owned joined units}
+* **[Veteran Rank]** Perfect movement {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* Perfect Movement {owned units}
+* -1 terrain movement (minimum 1) {owned units}
+* Reanimation {owned joined units}
 
 ### Sideslip (COP) [2*]
 
@@ -1350,7 +1351,7 @@
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Disables Enemy Commander Zones
+* Disables Enemy Commander Zone Abilities
 * -1 Terrain Star {enemy units}
 
 ### Deep Strike (COP) [5*]
