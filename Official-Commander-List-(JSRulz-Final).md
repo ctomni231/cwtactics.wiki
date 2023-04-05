@@ -10,7 +10,8 @@
 * **COZ:** Default Range [0~2]
 * **COP:** Default Boost (+10/+10) [+1 CO Zone when reached]
 * **SCOP:** Default Boost (+10/+10) [+2 CO Zone when reached]
-* **Synergy:** Only active if both Commanders are loaded into Units. Allows activation of Tag (and Merge) Powers
+* **Synergy:** Only active if both Commanders are loaded into Units. Allows activation of Tag (and Merge) Powers.
+* **Synergy CO Zone:** If COs are both on the field at once, each +/- 5% gives +/- 2 to all siege abilities
 * **CO Swap:** Switches the active CO with the secondary CO.
 * **Merge Power:** Activates both normal CO Powers at the same time. When turn ends, performs a CO Swap
 * **Tag Power:** Activates active super CO power first, then swaps COs and activates secondary COs super power
