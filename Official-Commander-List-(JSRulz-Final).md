@@ -1060,6 +1060,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Perfect movement {owned units}
+* **[Veteran Rank]** Movement doubled during powers {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -1102,18 +1103,20 @@
 * Terrain Stars can't be reduced {owned units}
 * +1 Terrain Star {owned units}
 
-### Terrain Tactics (COP) [4*] ​​​​​​​
+### Terrain Tactics (COP) [2*] ​​​​​​​
 
 * Perfect Move {owned units}
 * +1 Terrain Star {owned units}
 
-### Prime Tactics (SCOP) [7*] ​​​​​​​
+### Prime Tactics (SCOP) [6*] ​​​​​​​
 
 * Perfect Move {owned units}
 * Double Defense Stars {owned units}
 
-### Leader Unit - Spider-tank (from Tank)
+### Leader Unit - Spider-tank (from Recon)
 
+* **[TANK]** [Ground and Sea damage]
+* 6 Primary ammo
 * 5 move [Infantry Movement]
 
 ### Synergy
