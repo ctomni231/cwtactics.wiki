@@ -110,3 +110,49 @@
 * **[Eagle]** Air Lift [2*]
 * **[Hawke]** Shaky Alliance [1*]
 
+***
+
+# Black Hole
+
+***
+
+​​​​​​## Hawke
+
+### Statistics
+
+* **[Hit]** Black Coffee
+* **[Miss]** Incompetence
+* **[Specialty]** Everything
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Disables Terrain Stars {enemy units}
+* (+10/+0) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* HP Reduction doesn't affect damage output {owned units}
+* Luck is maximum if enemy < 1HP {owned units}
+
+### Black Wave (COP) [5*]
+
+* +1 HP Heal {owned units}
+* -1 HP Damage {enemy units}
+
+### Black Storm (SCOP) [9*]
+
+* +2 HP Heal {owned units}
+* -2 HP Damage {enemy units}
+
+### Leader Unit - IFV (from Recon)
+
+* [APC] Defenses
+* Can Load one foot-infantry unit
+* 6 (Bike Mud Tires - Tire B) Movement
+* 2 vision
+
+### Synergy
+
+* **[Andy]** Shaky Alliance [1*]
+* **[Lash]** Rebel Yell [1*]
+
