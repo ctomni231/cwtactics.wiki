@@ -161,6 +161,48 @@
 
 ***
 
+## Max
+
+### Statistics
+
+* **[Hit]** Weight Training
+* **[Miss]** Studying
+* **[Specialty]** Non-infantry Direct Units
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+30/+0) {owned non-soldier direct units}
+* **[Veteran Rank]** (-0/-20) vs. enemy indirect units {owned units}
+* (+20/+0) {owned non-soldier direct}
+* -1 range {owned indirect units}
+* (-10/-0) {owned indirect units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* (+30/+0) {owned non-soldier direct}
+
+### Max Force (COP) [3*]
+
+* (+30/+0) {owned non-soldier direct}
+* +1 move {owned non-soldier direct}
+
+### Max Blast (SCOP) [6*]
+
+* (+60/+0) {owned non-soldier direct}
+* +2 move {owned non-soldier direct}
+
+### Leader Unit - Heavy Recon (from Recon)
+
+* (Bike Mud Tire - Tire B) movement
+* 1 [MECH] Primary ammo
+
+### Synergy
+
+* [Andy] Power Wrench [1*]
+* [Grit] Big Country [2*]
+
+***
+
 # Black Hole
 
 ***
