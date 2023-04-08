@@ -112,6 +112,55 @@
 
 ***
 
+## Sami
+
+### Statistics
+
+* **[Hit]** Chocolate
+* **[Miss]** Cowards
+* **[Specialty]** Soldiers
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +100% capture rate {owned transport units}
+* +50% capture rate {owned soldier units}
+* (+20/+10) {soldier units}
+* (-10/-0) {non-soldier direct units}
+* +1 move {transport units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* HP Hidden {soldier units}
+* Capture Points Hidden {owned units}
+* Capture Points don't reset {non-allied buildings}
+
+### Double Time (COP) [3*]
+
+* (+20/+0) {soldier units}
+* +1 move {owned foot-soldier units}
+* Perfect Movement {soldier units}
+
+### Victory March (SCOP) [7*]
+
+* (+50/+0) {soldier units}
+* +2 move {owned foot-soldier units}
+* Perfect Movement {soldier units}
+* +150% Capture Rate {soldier units}
+
+### Leader Unit - Commando (from Mech)
+
+* 4 move
+* (+20/+20) vs. Land Vehicles
+* Hidden on [MNTN]
+* [RECN] Machine Gun
+
+### Synergy
+
+* **[Sonja]** Girl Power [1*]
+* **[Eagle]** Earth and Sky [3*]
+
+***
+
 # Black Hole
 
 ***
