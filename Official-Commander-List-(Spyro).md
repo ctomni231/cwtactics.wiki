@@ -93,6 +93,7 @@
 ### Hyper Repair (COP) [2*]
 
 * +2 HP Heal {owned units}
+* Resupplies {owned units}
 
 ### Hyper Upgrade (SCOP) [6*]  
 
