@@ -627,7 +627,7 @@
 * **[Veteran Rank]** Can build copters from owned cities
 * (+50/+0) {owned copter units}
 * (+40/+0) {owned soldier units}
-* (-10/-0) {owned sea units}
+* (-10/-0) {owned vehicle & sea units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
