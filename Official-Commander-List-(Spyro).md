@@ -526,6 +526,173 @@
 
 # Yellow Comet
 
+***
+
+## Kanbei
+
+### Statistics
+
+* **[Hit]** Sonja
+* **[Miss]** Computers
+* **[Specialty]** High Quality Units
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Steals base Defense Stars from enemy during combat {owned units}
+* +20% deployment costs {owned units}
+* (+20/+20) {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* (+10/+10) {owned units}
+
+### Morale Boost (COP) [4*]
+
+* (+20/+0) {owned units}
+* +25% counterattacks {owned units}
+
+### Samurai Spirit (SCOP) [7*]
+
+* (+20/+20) {owned units}
+* +50% counterattacks {owned units}
+
+### Leader Unit - Royal Guard (from Md Tank)
+
+* +100% counterattacks {this unit}
+
+### Synergy
+
+* **[Sonja]** Battle Standard [3*]
+* **[Javier]** Code of Honor [1*]
+
+***
+
+## Sonja
+
+### Statistics
+
+* **[Hit]** Computers
+* **[Miss]** Bugs
+* **[Specialty]** Intelligence
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -1 vision {enemy units}
+* **[Veteran Rank]** Units outside enemy vision range are hidden {owned units}
+* HP Hidden {owned units}
+* +50% counterattacks {owned units}
+* -1 Terrain Star {enemy units}
+* -5% negative luck {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +1 vision {owned units}​​​​​​​
+* +50% counterattacks {owned units}
+
+### Enhanced Intelligence (COP) [2*]
+
+* +1 piercing vision {owned units}
+* -1 Terrain Star {enemy units}
+
+### Counter Break (SCOP) [5*]
+
+* +2 piercing vision {owned units}
+* -2 Terrain Stars {enemy units}
+* First-strike counterattacks {owned units}
+
+### Leader Unit - Spyplane (from Bomber)
+
+* Loses weapons
+* +3 piercing vision {this unit}
+* Enemy units inside this units vision range can't counterattack
+
+### Synergy
+
+* **[Kanbei]** Battle Standard [3*]
+* **[Sami]** Girl Power [1*]
+* **[Lash]** Brainstorm [1*]
+
+***
+
+## Sensei
+
+### Statistics
+
+* **[Hit]** Lazy, Rainy Days
+* **[Miss]** Busy Malls
+* **[Specialty]** Copters and Soldiers
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +2 HP {owned spawned units}
+* **[Veteran Rank]** Can build copters from owned cities
+* (+50/+0) {owned copter units}
+* (+40/+0) {owned soldier units}
+* (-10/-0) {owned sea units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Loaded units drop cargo if on legal tile (1 unit only)
+* Spawned units are ready to move {owned units}
+* +1 move {owned transport units}
+
+### Copter Command (COP) [2*]
+
+* Spawns inactive 7HP Infantry on all owned cities
+* (+30/+0) {owned copter units}
+
+### Airborne Assault (SCOP) [6*]
+
+* Spawns inactive 7HP Mechs on all owned cities
+* (+30/+0) {owned copter units}
+* All Loaded Transport Units receive the Launch Command
+
+### Leader Unit - Chinook (from T-Copter)
+
+* [Mid-Air Copter]
+* [DUST] Primary (Ground, Low-Air, and Mid-Air damage)
+* Can load/unload one ground unit
+* Non-foot soldier units can only be loaded/unloaded on Airports and Temp Airports
+
+### Synergy
+
+* **[Hachi]** Grizzled Vets [2*]
+
+***
+
+## Grimm
+
+### Statistics
+
+* **[Hit]** Doughnuts
+* **[Miss]** Planning
+* **[Specialty]** Reckless Firepower
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Double strike (First strike attack, then normal attack) [uses 2x ammo] {owned units}
+* (+30/-20) {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Enemy can't counterattack
+* -50% counterattacks {owned units}
+
+### Knuckleduster (COP) [3*]
+
+* (+30/+0) {owned units}
+
+### Haymaker (SCOP) [6*]
+
+* (+60/+0) {owned units}
+
+### Leader Unit - AT Cycle (from Bike)
+
+* [MDTK] Primary (5 shots)
+
+### Synergy
+
+* **[Sensei]** Rolling Thunder [1*]
 
 ***
 
