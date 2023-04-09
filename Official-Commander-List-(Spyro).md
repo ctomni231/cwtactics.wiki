@@ -203,6 +203,51 @@
 
 ***
 
+## Jake
+
+### Statistics
+
+* **[Hit]** Clubbin'
+* **[Miss]** Easy Listening
+* **[Specialty]** Plains
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +2 Terrain Stars on plains or wastelands {owned units}
+* (+20/+20) {owned units on plain or wasteland tiles}
+* -10% deployment costs {owned vehicle units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* +1 indirect range {owned vehicle units}
+* +1 Terrain Star on plains or wastelands {owned units}
+
+### Beat Down (COP) [3*]
+
+* (+10/+10) {owned units on plains or wasteland tiles}
+* +1 indirect range {owned vehicle units}
+* +1 move {owned vehicle units}
+
+### Block Rock (SCOP) [6*]
+
+* (+30/+30) {owned units on plain or wasteland tiles}
+* +2 move {owned vehicle units}
+* +1 indirect range {owned vehicle units}
+* +2 terrain cost {enemy units on plains or wasteland tiles}
+
+### Leader Unit - Landship (from Recon)
+
+* [TANK] Primary ammo (6 shots)
+* 1/2 Move Reanimation after attacking 
+* 2x buffs on plains or wasteland tiles
+
+### Synergy
+
+* **[Rachel]** Orange Crush [2*]
+* **[Jess]** Heavy Metal [1*]
+
+***
+
 # Black Hole
 
 ***
