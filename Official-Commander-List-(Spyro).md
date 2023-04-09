@@ -638,12 +638,12 @@
 
 ### Copter Command (COP) [2*]
 
-* Spawns inactive 7HP Infantry on all owned cities
+* Can build 7HP Infantry on all owned cities
 * (+30/+0) {owned copter units}
 
 ### Airborne Assault (SCOP) [6*]
 
-* Spawns inactive 7HP Mechs on all owned cities
+* Can build 7HP Mechs on all owned cities
 * (+30/+0) {owned copter units}
 * All Loaded Transport Units receive the Launch Command
 
