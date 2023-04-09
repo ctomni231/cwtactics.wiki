@@ -214,7 +214,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** +2 Terrain Stars on plains or wastelands {owned units}
-* (+20/+20) {owned units on plain or wasteland tiles}
+* (+10/+10) {owned units on plain or wasteland tiles}
 * -10% deployment costs {owned vehicle units}
 
 ### Commander Zone (COZ) [0~3 Range]
@@ -224,7 +224,7 @@
 
 ### Beat Down (COP) [3*]
 
-* (+10/+10) {owned units on plains or wasteland tiles}
+* (+20/+20) {owned units on plains or wasteland tiles}
 * +1 indirect range {owned vehicle units}
 * +1 move {owned vehicle units}
 
@@ -235,11 +235,11 @@
 * +1 indirect range {owned vehicle units}
 * +2 terrain cost {enemy units on plains or wasteland tiles}
 
-### Leader Unit - Landship (from Recon)
+### Leader Unit - Landship (from Flame Tank)
 
 * [TANK] Primary ammo (6 shots)
 * 1/2 Move Reanimation after attacking 
-* 2x buffs on plains or wasteland tiles
+* (+10/+0) per terrain star on plains and wastelands
 
 ### Synergy
 
