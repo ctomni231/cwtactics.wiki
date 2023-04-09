@@ -56,19 +56,47 @@
 
 ### Ranking (Normal)
 
-* Guard (I): (+5/+5)
-* Elite (II): (+10/+10)
+* Guard (I): (+5/+0)
+* Elite (II): (+10/+0)
 * Veteran (V): (+20/+20)
 * Ace (A): (+40/+40) Pocket CO Zone {Boss Commanders Only}
 
-### Ranking (Alternate)
-
-* Guard (I): (+5/+5)
-* Elite (II): (+10/+10)
-* Veteran (V): (+15/+15)
-* Ace (A): (+20/+20)
-
 # Orange Star
+
+***
+
+## Nell
+
+### Statistics
+
+* **[Hit]** Willful Students
+* **[Miss]** Downtime
+* **[Specialty]** High Luck
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy CO Zones also act as your Pocket Zone
+* +15% positive luck {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* **[Cheat Death]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
+
+### Lucky Star (COP) [3*]
+
+* +35% positive luck {owned units}
+
+### Lady Luck (SCOP) [6*]
+
+* +75% positive luck {owned units}
+
+### Leader Unit - Jinx Tank (from Tank)
+
+* [Jinx] Adds negative luck to enemy equal to this units positive luck when in combat
+
+### Synergy
+
+* [Rachel] Windfall [3*]
 
 ***
 
@@ -123,7 +151,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +100% capture rate {owned transport units}
+* **[Veteran Rank]** Owned soldier loaded transport units can capture
 * +50% capture rate {owned soldier units}
 * (+20/+10) {soldier units}
 * (-10/-0) {non-soldier direct units}
@@ -201,6 +229,45 @@
 
 * [Andy] Power Wrench [1*]
 * [Grit] Big Country [2*]
+
+***
+
+## Hachi
+
+### Statistics
+
+* **[Hit]** Tea
+* **[Miss]** Medicine
+* **[Specialty]** Price Reduction
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -20% deployment costs during powers {owned units}
+* **[Veteran Rank]** Ground unit city deployment during powers {owned units}
+* -10% deployment costs {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Can resupply and repair from any property
+
+### Barter (COP) [3*]
+
+* -20% deployment costs {owned units}
+
+### Merchant Union (SCOP) [5*]
+
+* -20% deployment costs {owned units}
+* Reanimate {owned non-soldier units on properties}
+* Enemy properties disabled
+
+### Leader Unit - Smuggler (from Recon)
+
+* APC Resupply
+* Resupply disabled (enemy units adjacent to this unit)
+
+### Synergy
+
+* **[Sensei]** Grizzled Vets [2*]
 
 ***
 
