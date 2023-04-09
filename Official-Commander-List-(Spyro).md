@@ -828,7 +828,96 @@ Green Earth
 
 ***
 
+## Javier
+
+### Statistics
+
+* **[Hit]** Honor
+* **[Miss]** Retreating
+* **[Specialty]** Strong Defenses
+* Communication Towers give +2 to all Siege Abilities (+2 firepower, +2 defense, +2 luck per source)
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Owned cities count as temporary buildings
+* Owned temporary buildings act like communication towers
+* His HQ counts as a temporary building
+* (+0%/+20%) {owned non-moved units}
+* (+0%/+20%) vs. indirect attacks {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Assist can't target in zone {owned units}
+* (+0%/+20%) {owned units}
+
+### Iron Shield (COP) [3*]
+
+* Communication Tower effects doubled {owned units}
+* (+0%/+20%) vs. indirect attacks {owned units}
+* -50% counterattacks {enemy units}
+
+### Royal Charge (SCOP) [6*]
+
+* Communication Tower effects tripled {owned units}
+* (+0%/+20%) {owned units}
+* (+0%/+20%) vs. indirect attacks {owned units}
+* (+5%/+0%) per movement used {owned units}
+
+### Leader Unit - Chaperon (from Anti-Air)
+
+* 50% chance of indirect fire immunity during combat
+* Can always use Assist
+
+### Synergy
+
+* **[Kanbei]** Code of Honor [1*]
+* **[Jess]** Green Flash [1*]
+
+***
+
 # Black Hole
+
+***
+
+## Sturm
+
+### Statistics
+
+* **[Hit]** Invasions
+* **[Miss]** Peace
+* **[Specialty]** Overpower
+* AW1, strikes regardless of FOG [Meteor Strike power]
+* AW2, strikes only units in vision range [Meteor Strike Power]
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Targeted Non-Lethal Projectile Damage +2 HP
+* **[Veteran Rank]** (+30/+0) {owned units during powers}
+* Perfect Movement in clear weather {owned units}
+* CO Zone Range set to 0
+* (+20/-20) {owned units}
+
+### Commander Zone (COZ) [0~0 Range]
+
+* (+0/+40) {owned units}
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Meteor Strike (SCOP) [10*]
+
+* 1 [0~3] range 6 HP damage meteor (highest combined HP, highest unit value, or 2x indirect value)
+
+### Leader Unit - Invader Squad (from Mech)
+
+* [PIPE] Ground, Air, and Sea Damage
+* 6 Primary Ammo
+* Loses Secondary
+
+### Synergy
+
+* None
 
 ***
 
@@ -872,3 +961,39 @@ Green Earth
 * **[Andy]** Shaky Alliance [1*]
 * **[Lash]** Rebel Yell [1*]
 
+***
+
+## Adder
+
+### Statistics
+
+* **[Hit]** His Own Face
+* **[Miss]** Dirty Things
+* **[Speciality]** Extra Movement
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Perfect movement {owned units}
+* +50% Morale Bar charge
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​
+
+### Sideslip (COP) [2*]
+
+* +1 move {owned units}
+
+### Snakebite (SCOP) [5*]
+
+* +2 move {owned units}
+* (+20/+0) {owned units}
+
+### Leader Unit - Spirit (from Bomber)
+
+* Has Hide/Unhide Command​​​​​​​
+* First-strike counterattacks
+
+### Synergy
+
+* **[Koal]** Creepy Crawly [1*]
