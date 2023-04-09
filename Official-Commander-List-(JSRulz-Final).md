@@ -194,7 +194,7 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +50% capture rate {owned soldier units}
+* **[Veteran Rank]** Owned soldier loaded transport units can capture
 * +50% capture rate {owned soldier units}
 * (+20/+0) {soldier units}
 * (-10/-0) {non-soldier direct units}
@@ -209,6 +209,7 @@
 
 * (+20/+0) {soldier units}
 * +1 move {owned foot-soldier units}
+* +50% capture rate {owned soldier units}
 
 ### Victory March (SCOP) [8*]
 
