@@ -362,6 +362,173 @@
 
 ***
 
+# Blue Moon
+
+***
+
+## Olaf
+
+### Statistics
+
+* **[Hit]** Warm Boots
+* **[Miss]** Rain Clouds
+* **[Specialty]** Snow
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Weather during allied powers last 1 extra day​​
+* Snow Immunity
+* Snow Penalty​​​​​​ {in rainy weather}
+* (+20/+0) snowy weather {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +1 CO Zone Range in snowy weather {affects owned CO Unit and Leader Units}
+* +1 movement {owned units}
+
+### Blizzard (COP) [3*]
+
+* Snow Weather (1 day)
+
+### Winter Fury (SCOP) [7*]
+
+* Snow Weather (1 day)
+* -2 HP damage {enemy units}
+
+### Leader Unit - Tundra Tank (from Heavy Tank)
+
+* Hidden in Snow {this unit}
+
+### Synergy
+
+* **[Grit]** Snow Patrol [1*]
+
+***
+
+## Grit
+
+### Statistics
+
+* **[Hit]** Cats
+* **[Miss]** Rats
+* **[Specialty]** Indirect Combat
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** HP Reduction doesn't affect damage output {owned indirect units}
+* +1 range {owned indirect units}
+* (+20/+0) {owned indirect units}
+* (-10/+0) {owned direct units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* -1 blind spot range (minimum 1) {owned indirect units}
+* (+20/+0) vs. enemy units with terrain stars less than 2 {owned units}
+
+### Snipe Attack (COP) [3*]
+
+* +1 range {owned indirect units}
+* (+20/+0) {owned indirect units}
+
+### Super Snipe (SCOP) [6*]
+
+* +2 range {owned indirect units}
+* (+40/+0) {owned indirect units}
+
+### Leader Unit - Siege Cannon (from Artillery)
+
+* 4 move [tread]
+* 3 ammo
+* [3~7] indirect range
+
+### Synergy
+
+* **[Max]** Big Country [2*]
+* **[Olaf]** Snow Patrol [1*]
+
+***
+
+## Colin
+
+### Statistics
+
+* **[Hit]** Olaf and Grit
+* **[Miss]** Black Hole
+* **[Specialty]** Cheap Units
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Increases deployment funds by 50% during powers
+* -20% deployment costs {owned units}
+* (-10/-10) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Disables Negative D2D Effects
+
+### Gold Rush (COP) [2*]
+
+* Gains 50% funds per owned property 
+
+### Power of Money (SCOP) [6*]
+
+* (+1/+0) per 300G deployment funds
+
+### Leader Unit - Partisan (from Infantry)
+
+* Incendiary Rounds
+* 2x Morale Bar gain {this unit}
+
+### Synergy
+
+* **[Sasha]** Trust Fund [3*]
+
+***
+
+## Sasha
+
+### Statistics
+
+* **[Hit]** Truffles
+* **[Miss]** Pork Rinds
+* **[Specialty]** Extra War Funds
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy players can't use CO powers while powers are active
+* **[Veteran Rank]** Steals enemy deployment funds when you activate your power
+* +10% income {owned properties}
+* +50% Conversion of Damage to Funds
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +50% Conversion of Damage to Funds
+
+### Market Crash (COP) [4*]
+
+* Morale Bar Drained [(Current Funds / 50000G) * 100] {enemy players}​​​​​​​​​​​​​​
+
+### War Bonds (SCOP) [6*]
+
+* +50% Conversion of Damage to Funds
+* Gains income from all properties
+* Disable CO powers {enemy players}
+
+### Leader Unit - Snapper (from Anti-Tank)
+
+* (+10/+0) per filled star in her morale bar
+
+### Synergy
+
+* **[Colin]** Trust Fund [3*]
+
+***
+
+# Yellow Comet
+
+
+***
+
 # Black Hole
 
 ***
