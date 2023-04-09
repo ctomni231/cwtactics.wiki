@@ -624,7 +624,6 @@
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** +2 HP {owned spawned units}
 * **[Veteran Rank]** Can build copters from owned cities
 * (+50/+0) {owned copter units}
 * (+40/+0) {owned soldier units}
@@ -633,17 +632,16 @@
 ### Commander Zone (COZ) [0~3 Range]
 
 * Loaded units drop cargo if on legal tile (1 unit only)
-* Spawned units are ready to move {owned units}
 * +1 move {owned transport units}
 
 ### Copter Command (COP) [2*]
 
-* Can build 7HP Infantry on all owned cities
+* Can build 9HP Infantry on all owned cities for full price
 * (+30/+0) {owned copter units}
 
 ### Airborne Assault (SCOP) [6*]
 
-* Can build 7HP Mechs on all owned cities
+* Can build 9HP Mechs on all owned cities for full price
 * (+30/+0) {owned copter units}
 * All Loaded Transport Units receive the Launch Command
 
