@@ -694,6 +694,140 @@
 
 ***
 
+Green Earth
+
+***
+
+## Eagle
+
+### Statistics
+
+* **[Hit]** Lucky Goggles
+* **[Miss]** Swimming
+* **[Specialty]** Air Units
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy can't counterattack {owned air units}
+* (+20/+10) {owned air units}
+* -2 Daily Fuel {owned air units}
+* (-20/+0) {owned sea units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* Daily Fuel Drain Disabled {owned units}
+* -25% counterattacks {enemy units}
+
+### Lightning Drive (COP) [5*]
+
+* 1/2 firepower {owned units}
+* Reanimates {owned non-infantry units}
+
+### Lightning Strike (SCOP) [9*]
+
+* (+10/+20) {owned air units}
+* Reanimates {owned non-infantry units}
+
+### Leader Unit - Storm Fighter (from Stealth)
+
+* This unit has double strike
+
+### Synergy
+
+* **[Andy]** Airlift [2*]
+* **[Sami]** Earth and Sky [3*]
+* **[Drake]** Stormwatch [2*]
+
+***
+
+## Drake
+
+### Statistics
+
+* **[Hit]** The Sea
+* **[Miss]** Heights
+* **[Specialty]** Naval Units
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+30/+0) {owned units on water tiles and during rain}
+* Rain Immunity {owned units}
+* (+0/+20) {owned sea units}
+* (-20/-0) {owned air units}
+* +1 Move {owned sea units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* +2 Terrain Stars {owned units on water tiles and during rain}
+* Gains 50% income {enemy properties}
+
+### Tsunami (COP) [4*]
+
+* Rainy Weather (1 day)
+* -1 HP Damage {enemy units}
+
+### Typhoon (SCOP) [7*]
+
+* Rainy Weather (1 day)
+* -2 HP Damage {enemy units}
+* -50% remaining fuel drain {enemy units}
+
+### Leader Unit - Missile Sub (from Submarine)
+
+* [3~7] ballistic range
+* Unit is forced to surface when it attacks if dived
+* [SUBM] (Sea and undersea damage)
+* [MDTK] (Ground Damage)
+
+### Synergy
+
+* **[Eagle]** Stormwatch [2*]
+
+***
+
+## Jess
+
+### Statistics
+
+* **[Hit]** Dandelions
+* **[Miss]** Unfit Commanders
+* **[Specialty]** Vehicles
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +1 movement {owned vehicle units}
+* (+20%/+0%) {owned vehicle units}
+* (-10%/+0%) {owned non-vehicle units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Perfect Movement {owned vehicle units}
+* (+10%/+0%) {owned soldier units}
+
+### Turbo Charge (COP) [3*]
+
+* +1 move {owned vehicle units}
+* (+20%/+0%) {owned vehicle units)
+* Full Resupply {owned units}
+
+### Overdrive (SCOP) [6*]
+
+* +2 move {owned vehicle units}
+* (+40%/+0%) {owned vehicle units}
+* Full Resupply {owned units}
+
+### Leader Unit - Tank Hunter (from Tank Destroyer)
+
+* **[MDTK]** (Ground damage)
+* Attacks reduce enemy fuel by 1/2
+
+### Synergy
+
+* **[Jake]** Heavy Metal [1*]
+* **[Javier]** Green Flash [1*]
+
+***
+
 # Black Hole
 
 ***
