@@ -390,7 +390,7 @@
 
 * Snow Weather (1 day)
 
-### Winter Fury (SCOP) [7*]
+### Winter Fury (SCOP) [8*]
 
 * Snow Weather (1 day)
 * -2 HP damage {enemy units}
