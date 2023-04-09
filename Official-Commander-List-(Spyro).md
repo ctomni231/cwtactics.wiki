@@ -204,6 +204,52 @@
 
 ***
 
+## Rachel
+
+### Statistics
+
+* Fires Missiles from HQ or Lab
+* **[Hit]** Hard Work
+* **[Miss]** Excuses
+* **[Specialty]** Base Repair and Luck
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 `[Ex: 0~2 -> 0~3]`
+* **[Veteran Rank]** Free Repairs {owned units}
+* +1 repair rate {owned units}
+* [+5/+0] luck per terrain star {owned units}
+* Temporary Buildings 2000% build rate {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
+* Takes no luck damage from enemy units {owned units}
+* +1 repair rate {owned units}
+
+### Lucky Strike (COP) [4*]
+
+* [+30/+0] luck {owned units}
+* 1 [0~2] range 3 HP damage missile (highest combined HP, highest unit value, or highest capturing soldier & soldier concentration)
+
+### Covering Fire (SCOP) [8*]
+
+* [+60/+0] luck {owned units}
+* 1 [0~2] range 3 HP damage missile (highest combined HP)
+* 1 [0~2] range 3 HP damage missile (highest unit value)
+* 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
+
+### Leader Unit - SAM (from Missiles)
+
+* Enemy air attacks disabled inside this units attack range
+
+### Synergy
+
+* [Jake] Orange Crush [2*]
+* [Nell] Windfall [3*]
+
+***
+
 ## Jake
 
 ### Statistics
