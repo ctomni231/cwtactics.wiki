@@ -152,7 +152,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Owned soldier loaded transport units can capture
-* +50% capture rate {owned soldier units}
+* +30% capture rate {owned soldier units}
 * (+20/+10) {soldier units}
 * (-10/-0) {non-soldier direct units}
 * +1 move {transport units}
@@ -174,7 +174,7 @@
 * (+50/+0) {soldier units}
 * +2 move {owned foot-soldier units}
 * Perfect Movement {soldier units}
-* +150% Capture Rate {soldier units}
+* +170% Capture Rate {soldier units}
 
 ### Leader Unit - Commando (from Mech)
 
@@ -390,7 +390,7 @@
 
 * Snow Weather (1 day)
 
-### Winter Fury (SCOP) [8*]
+### Winter Fury (SCOP) [7*]
 
 * Snow Weather (1 day)
 * -2 HP damage {enemy units}
@@ -997,3 +997,45 @@ Green Earth
 ### Synergy
 
 * **[Koal]** Creepy Crawly [1*]
+
+***
+
+## Lash
+
+### Statistics
+
+* **[Hit]** Getting her way
+* **[Miss]** Not getting it
+* **[Specialty]** Terrain Offense
+
+### Daily Abilities (D2D) ​​​​​​​
+
+* **[Veteran Rank]** Gains additional (+10%/+0%) per defending enemy unit defense star
+* (+10%/+0%) per Defense Star {owned units}
+* HP Reduction doesn't affect terrain defense {owned units}
+
+### Commander Zone (COZ) [0~3 Range] ​​​​​​​
+
+* Terrain Stars can't be reduced {owned units}
+* +1 Terrain Star {owned units}
+
+### Terrain Tactics (COP) [4*] ​​​​​​​
+
+* Perfect Move {owned units}
+* +1 Terrain Star {owned units}
+
+### Prime Tactics (SCOP) [7*] ​​​​​​​
+
+* Perfect Move {owned units}
+* Double Defense Stars {owned units}
+
+### Leader Unit - Autotank (from Tank)
+
+* First-strike counterattacks
+
+### Synergy
+
+* **[Flak]** Bruise Cruise [1*]
+* **[Hawke]** Rebel Yell [1*]
+* **[Sonja]** Brainstorm [1*]
+
