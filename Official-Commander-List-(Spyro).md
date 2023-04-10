@@ -152,7 +152,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** Owned soldier loaded transport units can capture
-* +30% capture rate {owned soldier units}
+* +50% capture rate {owned soldier units}
 * (+20/+10) {soldier units}
 * (-10/-0) {non-soldier direct units}
 * +1 move {transport units}
@@ -174,7 +174,7 @@
 * (+50/+0) {soldier units}
 * +2 move {owned foot-soldier units}
 * Perfect Movement {soldier units}
-* +170% Capture Rate {soldier units}
+* +150% Capture Rate {soldier units}
 
 ### Leader Unit - Commando (from Mech)
 
@@ -1114,3 +1114,47 @@ Green Earth
 ### Synergy
 
 * None
+
+***
+
+## Kindle
+
+### Statistics
+
+* "Urban Rockets"
+* **[Hit]** Anything chic
+* **[Miss]** Anything passe
+* **[Specialty]** Urban Warfare
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy Properties are 15 max capture points
+* **[Veteran Rank]** Enemy units can't capture when enemy powers are active
+* (+40/+0) on properties {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+ 
+* Owned properties are 25 max capture points
+* Enemy units can't capture when allied powers are active
+
+### Urban Blight (COP) [3*]
+
+* (+40/+0) on properties {owned units}
+* -3 HP damage {enemy units on properties}
+
+### High Society (SCOP) [6*]
+
+* (+80/+0) on properties {owned units}
+* (+3/+0) for every owned property {owned units}
+
+### Leader Unit - Oynx Copter (from Battle Copter)
+
+* 5 move [Mid-Air Copter]
+* [PRNR] (Ground, Sea, Mid-Air, and Low-Air Damage)
+* Can also resupplies on Cities
+* Damage ignores terrain stars
+
+### Synergy
+
+* **[Koal]** Flash Point [1*]
+* **[Jugger]** Fireworks [1*]
