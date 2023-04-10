@@ -1158,3 +1158,142 @@ Green Earth
 
 * **[Koal]** Flash Point [1*]
 * **[Jugger]** Fireworks [1*]
+
+***
+
+## Koal
+
+### Statistics
+
+* **[Hit]** Proverbs, Ramen
+* **[Miss]** Fondue
+* **[Specialty]** Sand and Roads
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+30/+0) vs. enemy units with no defense stars {owned stars}
+* Sandstorm Immunity
+* (+20/+0) {owned units on roads}
+* (+10/+0) {owned units in sandstorm}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* First-strike counterattacks {owned units on roads}
+* Defense matches offense {owned units in sandstorm}
+
+### Forced March (COP) [4*]
+
+* Sandstorm Weather (1 day)
+* +1 move {owned units}
+* (+20/+0) {owned units on roads}
+
+### Trail of Woe (SCOP) [7*]
+
+* Sandstorm Weather (1 day)
+* +2 move {owned units}
+* (+20/+0) {owned units on roads}
+* (+20/+0) {owned units}
+
+### Leader Unit - Hot Tank (from Recon)
+
+* **[AAIR]** (Non-soldier ground damage)
+* Attacking doesn't cause this unit to wait
+
+### Synergy
+
+* **[Jugger]** Power Surge [2*]
+* **[Kindle]** Flash Point [1*]
+* **[Adder]** Creepy Crawly [1*]
+
+***
+
+## Jugger
+
+### Statistics
+
+* **[Hit]** Energy
+* **[Miss]** Static Electricity
+* **[Specialty]** Smarter Dispersion
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** All negative luck becomes positive luck
+* **[Veteran Rank]** HP Hidden {owned units}
+* +20% positive luck
+* -15% negative luck
+
+### Commander Zone (COZ) [0~3 Range]
+
+* HP Reduction doesn't affect luck {owned units}
+
+### Overclock (COP) [3*]
+
+* +25% positive luck
+* -10% negative luck
+
+### System Crash (SCOP) [7*]
+
+* +65% positive luck
+* -30% negative luck
+
+### Leader Unit - Missile Frigate (from Gunboat)
+
+* [1~3] Ballistic Range
+* 3 Ammo
+* **[ARTY]** (Ground and Sea Damage)
+
+### Synergy
+
+* **[Koal]** Power Surge [2*]
+* **[Kindle]** Fireworks [1*]
+
+***
+
+# 12th Battalion
+
+***
+
+## Brenner
+
+### Statistics
+
+* **[Hit]** Life
+* **[Miss]** Dishonor
+* **[Specialty]** Defensive Healing
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** During powers, immune to non-combat damage {owned units}
+* (+0/+20) {owned units}
+* Owned temp properties repair and resupply {owned units}
+* Resupplies {owned units inside loaded units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* +1 HP repair rate {owned units}
+* Free Repairs {owned units}
+* Units offense matches their defense {owned units}
+
+### First Aid (COP) [3*]
+
+* (+0/+20) {owned units}
+* +1 HP Heal {owned units and owned units inside loaded units}
+* +1 move {owned loaded units}
+
+### Lifeline (SCOP) [7*]
+
+* (+0/+40) {owned units}
+* +3 HP Heal {owned units and owned units inside loaded units}
+* +2 move {owned loaded units}
+* **[Cheat Death]** Units greater than .1HP remain at .1HP, ignoring destruction 
+
+### Leader Unit - Medic Tank (from Flame Tank)
+
+* [RECN] Secondary
+* Medic Strike does [0~2] +2 HP Heal {owned units}
+* Medic Tank loses Flame abilities
+
+### Synergy
+
+* [Lin] Heartbreak [1*]
+* [Will] Reinforce [1*]
