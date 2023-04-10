@@ -1297,3 +1297,127 @@ Green Earth
 
 * [Lin] Heartbreak [1*]
 * [Will] Reinforce [1*]
+
+***
+
+## Lin
+
+### Statistics
+
+* **[Hit]** Brenner, Teasing
+* **[Miss]** Flying
+* **[Specialty]** Ground & Intel Manipulation
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 5 base vision {owned units}
+* (+10/+10) {owned ground units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* HP Hidden {owned units}
+* (+10/+10) {owned ground units}
+
+### Night Vision (COP) [3*]
+
+* +1 piercing vision {owned ground units}
+* (+5/+0) per vision {owned ground units}
+
+### Covert Ops (SCOP) [7*]
+
+* +2 piercing vision {owned units}
+* (+5/+5) per vision {owned units}
+
+### Leader Unit - Spec Ops (from Mech)
+
+* Paralyzing Round Primary weapon
+
+### Synergy
+
+[Brenner] Heartbreak [3*]
+
+***
+
+## Will
+
+### Statistics
+
+* **[Hit]** Hope
+* **[Miss]** Giving Up
+* **[Specialty]** Direct Attack Ground Units
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -25% primary weapon damage {enemy units}
+* (+20/+0) {owned direct ground units}
+* -1 move {owned air and naval units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+20/+0) {owned non-wait units}
+* Upgrading doesn't cause units to wait {owned units}
+* -25% capture rate {enemy units on owned properties}
+
+### Rally Cry (COP) [3*]
+
+* (+20/+0) {owned direct ground units}
+* +1 move (owned direct ground units}
+
+### Last Stand (SCOP) [7*]
+
+* (+20/+0) {owned direct ground units}
+* +2 move {owned direct ground units}
+* Perfect Movement {owned direct ground units}
+
+### Leader Unit - Python Tank (from Tank)
+
+* First-strike counterattacks vs. enemy CO and Leader Units {this unit}
+* Double bonus from Pocket CO Zone {this unit}
+
+### Synergy
+
+* **[Brenner]** Reinforce [1*]
+* **[Isabella]** Rally Cry [2*]
+* **[Tasha]** New Era [2*]
+
+***
+
+## Isabella
+
+### Statistics
+
+* **[Hit]** Knowledge
+* **[Miss]** Stupidity
+* **[Specialty]** Everything
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** (+20/+20) {owned units}
+* **[Veteran Rank]** 2x power bonus
+* Loss of HP doesn't affect her capture rate {owned units}
+* Maximum Luck {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* -1 Terrain Star {enemy units}
+* Can't counterattack {enemy non-soldier units}
+
+### Reflect (COP) [4*]
+
+* (+10/+0) {owned units}
+* 20% HP Damage is applied to enemy units during attacks {owned units}
+
+### Deep Strike (SCOP) [8*]
+
+* +1 direct move {owned units}
+* +1 indirect range {owned units}
+* 40% HP Damage is applied to enemy units during attacks {owned units}
+
+### Leader Unit - Siege Anti-Tank (from Anti-Tank)
+
+* [PRNR] Ground, Air, and Ship Damage
+
+### Synergy
+
+* **[Will]** Morning Bloom [2*]
+
