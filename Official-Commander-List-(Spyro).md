@@ -1421,3 +1421,140 @@ Green Earth
 
 * **[Will]** Morning Bloom [2*]
 
+***
+
+# Lazurian Army
+
+***
+
+## Forsythe
+
+### Statistics
+
+* **[Hit]** Rules of War
+* **[Miss]** Tyrants
+* **[Specialty]** CO Zone and Firepower
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Can become Boss Rank in CO Zone
+* (+10/+0) vs. more expensive enemy units {owned units}
+* CO Zone does not grow
+
+### Commander Zone (COZ) [0~5 Range]
+
+* (+10/+10) {owned units}
+* (+10/+10) vs. more expensive enemy units {owned units}
+
+### Braveheart (COP) [2*]
+
+* (+10/+0) vs. more expensive enemy units {owned units}
+* -1 rank {enemy units}
+
+### Field Promotion (SCOP) [5*]  
+
+* +1 rank {owned units}
+* -10% deployment costs {owned units}
+* First-strike counterattacks vs. more expensive enemy units {owned units}
+
+### Leader Unit - Aegis Warship (from Battlecruiser [DSYR])
+
+* [PRNR] Ground, Air, and Sea Damage
+* 4-7 ballistic range
+
+### Synergy
+
+* **[Gage]** Stronghold [1*]
+
+***
+
+## Gage
+
+### Statistics
+
+* **[Hit]** Results
+* **[Miss]** Mistakes
+* **[Specialty]** Naval and Indirects
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Enemy hidden units are always visible
+* **[Veteran Rank]** No blind spot {owned indirect units}
+* (+20/+10) {owned sea or indirect units}
+* Vision can't be reduced {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* Hidden in Forest, Reefs, and Ruins {owned indirect units}
+* Can counterattack indirectly if able {owned indirect units}
+
+### Long Shot (COP) [3*]
+
+* (+20/+0) {owned sea or indirect units}
+* +1 range {owned indirect units}
+* +1 move {owned sea units}
+
+### Dead to Rights (SCOP) [7*]
+
+* (+20/+20) {owned sea or indirect units}
+* +2 range {owned indirect units}
+* +2 move {owned sea units}
+* Reanimation {owned indirect units}
+
+### Leader Unit - Sniper (from Infantry)
+
+* [1~2] indirect range
+* 2 Infantry Movement
+* [AAIR] (Ground and Low-Air Damage)
+* First-strike counterattacks vs. soldiers
+
+### Synergy
+
+* **[Forsythe]** Stronghold [1*]
+* **[Tasha]** Old Soldiers [1*]
+
+***
+
+## Tasha
+
+### Statistics
+
+* **[Hit]** Revenge
+* **[Miss]** Sympathy
+* **[Specialty]** Air Unit Attack
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Owned Air Units benefit from terrain bonuses
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* (+20/+0) {owned air units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* (+20/+20) {owned air units}
+* Can't repair {attacked enemy units}
+
+### Sonic Boom (COP) [3*]
+
+* +1 move {owned air units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* Can't counterattack {enemy units}
+
+### Fox One (SCOP) [7*]
+
+* +2 move {owned air units}
+* (+20/+0) vs. non-retaliating enemy units {owned units}
+* 1 [0~2] range 3 HP damage missile (highest unit value)
+* Disable Terrain Stars {enemy units}
+
+### Leader Unit - Strato Destroyer (from Bomber)
+
+* First-strike counterattacks
+* [STLH] Primary Air Damage
+
+### Synergy
+
+* **[Will]** Air Support [2*]
+* **[Gage]** Old Soldiers [1*]
+
+***
