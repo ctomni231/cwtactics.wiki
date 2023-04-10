@@ -1039,3 +1039,78 @@ Green Earth
 * **[Hawke]** Rebel Yell [1*]
 * **[Sonja]** Brainstorm [1*]
 
+***
+
+## Flak
+
+### Statistics
+
+* **[Hit]** Meat
+* **[Miss]** Veggies
+* **[Specialty]** Dispersion
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Negative Luck is turned into firepower bonuses
+* [+30%/-10%] luck
+
+### Commander Zone (COZ) [0~3 Range]
+
+* His luck values are inversely applied to enemy units
+
+### Brute Force (COP) [3*]
+
+* +25% positive luck
+* -10% negative luck
+
+### Barbaric Blow (SCOP) [6*]
+
+* +65% positive luck
+* -20% negative luck
+
+### AT Squad (from Mech)
+
+* [ATNK] Primary Weapon
+​​​​​​​* 5 Primary shots
+* No secondary weapon
+
+### Synergy
+
+* **[Lash]** Bruise Cruise [1*]
+
+***
+
+## Von Bolt
+
+### Statistics
+
+* **[Hit]** Long Life
+* **[Miss]** Young 'Uns
+* **[Specialty]** Everything
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** -1 move {enemy units during any power}
+* (+10/+10) {owned units}
+* +1 HP Heal {owned units adjacent to owned properties}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +1 terrain movement {enemy units}
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Ex Machina (SCOP) [10*]
+
+* 1 [0~3] range 5 HP damage crippling bolt (highest combined HP or highest funds value)
+
+### Leader Unit - Prism Tank (from NeoTank)
+
+* Loses Secondary Weapon
+* Absorbs HP damage this unit deals to the enemy
+
+### Synergy
+
+* None
