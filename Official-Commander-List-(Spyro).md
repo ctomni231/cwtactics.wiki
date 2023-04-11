@@ -1863,41 +1863,39 @@ Green Earth
 ### Synergy
 
 * **[Greyfield]** [*Reign of Terror]
+
 ***
-## Xabat [BH]
+## Cyrus [IDS]
 
 ### Statistics
 
-* **[Hit]** Swords
-* **[Miss]** Incompetence 
-* **[Specialty]** Fuel
+* **[Hit]** ??? 
+* **[Miss]** ???
+* **[Specialty]** ???
 
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** 
-* Steal 10 Fuel when attacking (enemy units)
-* [-10/-0] (Non-land units)
-
-### Commander Zone (COZ) [0~? Range]
-
 * 
 
+### Commander Zone (COZ) [0~2 Range]
 
-### Dark Inferno (COP) [3*]
+* [+0/+30] Soldiers, copters, transports, indirects
+* Capture Points +4
 
-* [+20/0] All units
-* Loses up to 20 fuel [Owned units)
-* Loses 0.1 HP per fuel from attacking (All units)
-*> Units cannot drop below 1 HP & 20 fuel x 0.1=2 HP
+
+### Safeguard (COP) [?*]
+
+* Increases capture points by 9
+* +1 move to Soldiers, copters, transports, indirects
 
 ### ??? (SCOP) [?*]
 
-* [+20/0] Akk
+*
 
 ### Leader Unit - ??? (from ???)
 
 *
-
 ### Synergy
 
 * **[Will]** [*]
@@ -1933,7 +1931,41 @@ Green Earth
 ### Leader Unit - ??? (from ???)
 
 *
+## Xabat [BH]
 
+### Statistics
+
+* **[Hit]** Swords
+* **[Miss]** Incompetence 
+* **[Specialty]** Fuel
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* Steal 10 Fuel when attacking (enemy units)
+* [-10/-0] (Non-land units)
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+
+### Dark Inferno (COP) [3*]
+
+* [+20/0] All units
+* Loses up to 20 fuel [Owned units)
+* Loses 0.1 HP per fuel from attacking (All units)
+* > Units cannot drop below 1 HP & 20 fuel x 0.1=2 HP
+
+### ??? (SCOP) [?*]
+
+* [+20/0] Akk
+
+### Leader Unit - ??? (from ???)
+
+*
+
+### Synergy
 ### Synergy
 
 * **[Adder]** [*]
