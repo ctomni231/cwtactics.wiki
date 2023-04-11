@@ -1369,7 +1369,7 @@ Green Earth
 * +2 move {owned direct ground units}
 * Perfect Movement {owned direct ground units}
 
-### Leader Unit - Python Tank (from Tank)
+### Leader Unit - Hydra Tank (from Tank)
 
 * First-strike counterattacks vs. enemy CO and Leader Units {this unit}
 * Double bonus from Pocket CO Zone {this unit}
