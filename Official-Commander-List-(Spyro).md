@@ -1806,13 +1806,13 @@ Green Earth
 
 ### Commander Zone (COZ) [0~2 Range]
 
-*[+50/0] All Units
-*[0%/-30%] luck
+* [+50/0] All Units
+* [0%/-30%] luck
 
 
 ### Desperation (COP) [?*]
 
-*[+60%/-20%] luck
+* [+60%/-20%] luck
 
 ### ??? (SCOP) [?*]
 
@@ -1849,8 +1849,8 @@ Green Earth
 
 ### Bloodbath (COP) [?*]
 
-*[+160/0] Direct-Attack Units
-*[+10%/0%] luck
+* [+160/0] Direct-Attack Units
+* [+10%/0%] luck
 
 ### ??? (SCOP) [?*]
 
@@ -1879,14 +1879,14 @@ Green Earth
 
 ### Commander Zone (COZ) [0~2 Range]
 
-*[+0/+30] Soldiers, copters, transports, indirects
-*Capture Points +4
+* [+0/+30] Soldiers, copters, transports, indirects
+* Capture Points +4
 
 
 ### Safeguard (COP) [?*]
 
-*Increases capture points by 9
-*+1 move to Soldiers, copters, transports, indirects
+* Increases capture points by 9
+* +1 move to Soldiers, copters, transports, indirects
 
 ### ??? (SCOP) [?*]
 
