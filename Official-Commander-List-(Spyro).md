@@ -1791,4 +1791,112 @@ Green Earth
 # Campaign
 
 ***
-Dav
+## Davis [NRA]
+
+### Statistics
+
+* **[Hit]** Winning Side
+* **[Miss]** Losing
+* **[Specialty]** Panicking or Bad Luck maybe
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~2 Range]
+
+*[+50/0] All Units
+*[0%/-30%] luck
+
+
+### Desperation (COP) [?*]
+
+*[+60%/-20%] luck
+
+### ??? (SCOP) [?*]
+
+*
+
+### Leader Unit - ??? (from ???)
+
+*
+
+### Synergy
+
+* **[Brenner]** [*]
+* **[Waylon]** [*]
+
+
+***
+## Drakov aka The Beast [NRA or the Deserters]
+
+### Statistics
+
+* **[Hit]** Pillaging 
+* **[Miss]** Goody Two Shoes 
+* **[Specialty]** Risky High Attack
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~2 Range]
+
+*[+80/-30] Direct-Attack Units
+
+
+### Bloodbath (COP) [?*]
+
+*[+160/0] Direct-Attack Units
+*[+10%/0%] luck
+
+### ??? (SCOP) [?*]
+
+*
+
+### Leader Unit - ??? (from ???)
+
+*
+
+### Synergy
+
+* **[Greyfield]** [*Reign of Terror]
+***
+## Cyrus [IDS]
+
+### Statistics
+
+* **[Hit]** ??? 
+* **[Miss]** ???
+* **[Specialty]** ???
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~2 Range]
+
+*[+0/+30] Soldiers, copters, transports, indirects
+*Capture Points +4
+
+
+### Safeguard (COP) [?*]
+
+*Increases capture points by 9
+*+1 move to Soldiers, copters, transports, indirects
+
+### ??? (SCOP) [?*]
+
+*
+
+### Leader Unit - ??? (from ???)
+
+*
+
+### Synergy
+
+* **[Will]** [*]
+
