@@ -1667,12 +1667,13 @@ Green Earth
 * **[Veteran Rank]** (+30/+30) {owned units in any Pocket CO Zone}
 * (+20/+20) {owned units}
 * Perfect Movement {owned soldier units}
-* +50% deployment costs {owned soldier units}
+* +20% deployment cost {owned soldier units}
 * CO Zone does not grow
 
 ### Commander Zone (COZ) [0~1 Range]
 
 * +3 HP Repair Heal {owned units}
+* +50% capture rate {owned soldier units}
 
 ### None (COP) [0*]
 
@@ -1692,3 +1693,90 @@ Green Earth
 ### Synergy
 
 * None
+
+***
+
+## Tabitha
+
+### Statistics
+
+* **[Hit]** Breakfast in Bed
+* **[Miss]** Weak People
+* **[Specialty]** Very High Firepower
+* While she is active CO on any army, fire shows up as blue
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +2 HP Heal {owned units on fire tiles}
+* Immune to Fire
+* Immune to Heatwave
+* (+20/+0) {owned units on fire tiles}
+
+### Commander Zone (COZ) [0~0 Range]
+
+* (+50/+50) {owned units}
+* Incendiary Rounds {owned units}
+* Perfect Movement {owned units on fire tiles}
+
+### Inferno Charge (COP) [5*]
+
+* (+30/+0) {owned units}
+* +1 move {owned units}
+* Anywhere a unit moves is set on fire {owned units}
+* Killing owned units creates a 1 [0~1] 1 damage explosion {enemy units}
+
+### Firestorm (SCOP) [9*]
+
+* 1 [0~2] range 4 HP damage bomb (highest combined HP, gunboat mult 0.5x)
+* All tiles on the map are set on fire
+
+### Leader Unit - Juggernaut (from Mech)
+
+* Minigun - [AAIR] (Ground, Low-Air, and Mid-Air Damage)
+* Loss of HP doesn't affect firepower
+* First-strike counterattacks
+
+### Synergy
+
+* **[Penny]** Weathervane [2*]
+
+***
+
+## Penny
+
+### Statistics
+
+* **[Hit]** Mr. Bear
+* **[Miss]** Broken Toys
+* **[Specialty]** Weather
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Killing enemy units creates a 1 [0~2] 2 damage explosion {enemy units}
+* Immune to Weather
+* (+10/+10) {owned units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+​​​​​​​+1 HP Repair Heal {owned units}
+* (+10/+10) {owned units during non-clear weather}
+
+### Stormfront (COP) [3*]
+
+* Random Weather for 1 day
+
+### Enigma (SCOP) [8*]
+
+* Random Weather for 3 days
+* (+10/+10) {owned units during non-clear weather}
+* -1 HP damage {enemy units}
+
+### Leader Unit - Spider-tank (from Recon)
+
+* **[TANK]** [Ground and Sea damage]
+* 6 Primary ammo
+* 5 move [Infantry Movement]
+
+### Synergy
+
+* **[Tabitha]** Weathervane [2*]
