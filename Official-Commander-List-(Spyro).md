@@ -1652,6 +1652,10 @@ Green Earth
 
 ***
 
+# IDS (Intelligent Defense Systems)
+
+***
+
 ## Caulder
 
 ### Statistics
@@ -1781,3 +1785,10 @@ Green Earth
 ### Synergy
 
 * **[Tabitha]** Weathervane [2*]
+
+***
+
+# Campaign
+
+***
+Dav
