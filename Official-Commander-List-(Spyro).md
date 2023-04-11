@@ -1525,7 +1525,7 @@ Green Earth
 
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Owned Air Units benefit from terrain bonuses
+* **[Veteran Rank]** (+5/+0) per filled star in enemies morale bar {owned units}
 * (+20/+0) vs. non-retaliating enemy units {owned units}
 * (+20/+0) {owned air units}
 
@@ -1558,3 +1558,137 @@ Green Earth
 * **[Gage]** Old Soldiers [1*]
 
 ***
+
+# NRA (New Rubinelle Army)
+
+***
+
+## Greyfield
+
+### Statistics
+
+* **[Hit]** Power
+* **[Miss]** Insubordinates
+* **[Specialty]** High-Tech Units and Supplies
+
+## Daily Abilities (D2D)
+
+* **[Veteran Rank]** Extra -2 Daily Fuel {all enemy units}
+* **[Veteran Rank]** Enemy units at 0 fuel are destroyed
+* (+10%/+20%) {owned units that cost more than 10000G}
+
+## Commander Zone (COZ) [0~3 Range]
+
+* (+0%/+20%) {owned sea and air units}
+* 2x fuel cost {enemy units}
+* Resupply Full {owned units}
+
+## Supply Raid (COP) [3*]
+
+* (+10%/+10%) {owned units that cost more than 10000G}
+* (+10%/+10%) {owned sea and air units}
+* -50% remaining fuel drain {enemy units}
+* -1 primary ammo {enemy units}
+
+## High Command (SCOP) [7*]
+
+* (+20%/+20%) {owned units that cost more than 10000G}
+* (+20%/+20%) {owned sea and air units}
+* -50% remaining fuel drain {enemy units}
+* Enemy units ammo reduced to 1
+
+### Leader Unit - Prime Battleship [Dreadnaught] (from Battleship)
+
+* Ballistic Movement
+* [BMBR] Primary Damage
+
+### Synergy
+
+* **[Waylon]** Wingmen [1*]
+
+***
+
+## Waylon
+
+### Statistics
+
+* **[Hit]** Living it up
+* **[Miss]** Responsibility
+* **[Specialty]** Hit and Run Tactics
+* Powers work similar to Eagle
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** Morale Bar Charges during powers
+* **[Veteran Rank]** Steals enemy terrain stars {owned air and indirect units}​​​​​​​​​​​​​​
+* (+0/+20) {owned air and indirect units}​​​​​​​​​​​​​​
+* Morale Bar doesn't reset on CO Unit Death
+
+### Commander Zone (COZ) [0~2 Range]
+
+* (+0/+20) vs. enemy units of different type {owned units} 
+* Owned Air Units benefit from terrain bonuses
+
+### Tactical Retreat (COP) [3*]
+
+* (+10/+30) {owned air and indirect units}​​​​​​​​​​​​​​
+* Wait Units Reanimate, but can only move and wait {owned units}
+
+### Bad Company (SCOP) [8*]
+
+* (+20/+60) {owned air and indirect units}​​​​​​​​​​​​​​
+* +2 move {owned units}
+* Wait Units Reanimate, but can't attack or assist {owned units}
+
+### Leader Unit - Zeppelin (from T-Copter)
+
+* [T-Copter] Defense
+* [Mid-Air] 4 move 
+* [2~4] indirect range
+
+### Synergy
+
+* [Greyfield] Wingmen [1*]
+
+***
+
+## Caulder
+
+### Statistics
+
+* **[Hit]** Experiments
+* **[Miss]** Ethics
+* **[Specialty]** Mad Scientist
+* Has Green Mist for the super power
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** +2 HP Repair Heal {owned units in any Pocket CO Zone}
+* **[Veteran Rank]** (+30/+30) {owned units in any Pocket CO Zone}
+* (+20/+20) {owned units}
+* Perfect Movement {owned soldier units}
+* +50% deployment costs {owned soldier units}
+* CO Zone does not grow
+
+### Commander Zone (COZ) [0~1 Range]
+
+* +3 HP Repair Heal {owned units}
+
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
+
+### Fallout (SCOP) [10*]
+
+* 1 [0~3] range 5 HP damage bomb (highest combined HP, highest unit value, or 2x indirect value)
+* (-20/-0) {enemy units}
+* +1 terrain movement {enemy units}
+
+### Leader Unit - Pulsatrix (from Bomber)
+
+* When this unit attacks, it instead creates a 1 [0~2] range 3 HP explosion on itself that damages enemy units
+* +1 HP Heal
+
+### Synergy
+
+* None
