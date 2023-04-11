@@ -1776,6 +1776,7 @@ Green Earth
 * **[TANK]** [Ground and Sea damage]
 * 6 Primary ammo
 * 5 move [Infantry Movement]
+* Hidden in non-clear weather
 
 ### Synergy
 
