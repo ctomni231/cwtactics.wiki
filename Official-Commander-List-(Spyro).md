@@ -1899,38 +1899,7 @@ Green Earth
 ### Synergy
 
 * **[Will]** [*]
-***
-## Cyrus [IDS]
 
-### Statistics
-
-* **[Hit]** ??? 
-* **[Miss]** ???
-* **[Specialty]** ???
-
-### Daily Abilities (D2D)
-
-* **[Veteran Rank]** 
-* 
-
-### Commander Zone (COZ) [0~2 Range]
-
-* [+0/+30] Soldiers, copters, transports, indirects
-* Capture Points +4
-
-
-### Safeguard (COP) [?*]
-
-* Increases capture points by 9
-* +1 move to Soldiers, copters, transports, indirects
-
-### ??? (SCOP) [?*]
-
-*
-
-### Leader Unit - ??? (from ???)
-
-*
 ## Xabat [BH]
 
 ### Statistics
@@ -1955,7 +1924,8 @@ Green Earth
 * [+20/0] All units
 * Loses up to 20 fuel [Owned units)
 * Loses 0.1 HP per fuel from attacking (All units)
-* > Units cannot drop below 1 HP & 20 fuel x 0.1=2 HP
+` Units cannot drop below 1 HP `
+` 20 fuel x 0.1=2 HP`
 
 ### ??? (SCOP) [?*]
 
