@@ -1762,7 +1762,7 @@ Green Earth
 
 ### Commander Zone (COZ) [0~3 Range]
 
-​​​​​​​+1 HP Repair Heal {owned units}
+* ​​​​​​​+1 HP Repair Heal {owned units}
 * (+10/+10) {owned units during non-clear weather}
 
 ### Stormfront (COP) [3*]
@@ -1785,3 +1785,216 @@ Green Earth
 ### Synergy
 
 * **[Tabitha]** Weathervane [2*]
+
+***
+
+# Campaign (Multiple Nations)
+
+***
+
+## Davis - NRA
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+## Drakov aka The Beast - NRA
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+## Cyrus - IDS
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+## ??? - Blue Moon
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+## ??? - Yellow Comet
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+
+## ??? - Green Earth
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+
