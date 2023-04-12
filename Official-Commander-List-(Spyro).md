@@ -1900,7 +1900,7 @@ Green Earth
 
 ***
 
-## ??? - Blue Moon
+## Amy - Blue Moon
 
 ### Statistics
 
@@ -1911,20 +1911,26 @@ Green Earth
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** 
-* 
+* [+20/0] (owned Naval)
+* coral & forest movement cost is always 1 during clear weather 
 
 ### Commander Zone (COZ) [0~? Range]
 
 
 * 
 
-### ??? (COP) [?*]
+### EMP Surge (COP) [3*]
 
-* 
+* +1 Indirect Naval Range (owned units)
+* +1 Direct Movement (owned units)
+* [-20/-0] (enemy non-soldier units)
 
-### ??? (SCOP) [?*]
+### Photon Discharge (SCOP) [6*]
 
-* 
+* +1 Naval Indirect Naval Range (owned units)
+* +1 Direct Movement (owned units)
+* Counterattacks Disabled (enemy non-soldier units)
+* [-30/-0] (enemy non soldier units)
 
 ### Leader Unit - ??? (from ???)
 
@@ -1936,7 +1942,7 @@ Green Earth
 
 ***
 
-## ??? - Yellow Comet
+## Meiyo - Yellow Comet
 
 ### Statistics
 
@@ -1947,20 +1953,23 @@ Green Earth
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** 
-* 
+* [+0/+20] Foot Soldiers
+* +1 Inner Range (min 1) [owned indirects]
+* Foot Soldier kills does not charge morale [owned foot soldiers]
 
 ### Commander Zone (COZ) [0~? Range]
 
 
 * 
 
-### ??? (COP) [?*]
+### Teikou (COP) [2*]
 
-* 
+* +1 Max Range [owned indirects]
 
-### ??? (SCOP) [?*]
+### Blockade (SCOP) [7*]
 
-* 
+* Soldiers [+10/10]
+* Units cannot move into indirects attack range [enemy units]
 
 ### Leader Unit - ??? (from ???)
 
@@ -2021,20 +2030,22 @@ Green Earth
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** 
-* 
+* [+20/+0] (enemy units with less HP)
 
 ### Commander Zone (COZ) [0~? Range]
 
 
 * 
 
-### ??? (COP) [?*]
+### Rampage (COP) [3*]
 
-* 
+* [+20/0] (owned units)
+* [+50/0] (enemy with less HP)
 
-### ??? (SCOP) [?*]
+### Scorched Earth (SCOP) [7*]
 
-* 
+* [+70/0] (enemy with less HP)
+* -1 HP damage {enemy units}
 
 ### Leader Unit - ??? (from ???)
 
@@ -2093,18 +2104,17 @@ Green Earth
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** 
+* [+2/0] per charged stars (owned units)
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +4 HP Repair Heal {owned units}
+
+### ??? (COP) [5*]
+
 * 
 
-### Commander Zone (COZ) [0~? Range]
-
-
-* 
-
-### ??? (COP) [?*]
-
-* 
-
-### ??? (SCOP) [?*]
+### ??? (SCOP) [9*]
 
 * 
 
