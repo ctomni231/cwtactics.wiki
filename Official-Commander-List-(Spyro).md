@@ -1972,7 +1972,7 @@ Green Earth
 
 ***
 
-## ??? - Green Earth
+## Dominic - Green Earth
 
 ### Statistics
 
@@ -1985,14 +1985,16 @@ Green Earth
 * **[Veteran Rank]** 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
+*  [+30/+10] {owned units that cost 10000G or less}
+* [+10/+20] {owned Direct Tank units)
 
-* 
+### Break Even (COP) [?*]
 
-### ??? (COP) [?*]
-
-* 
+* If enemy is higher HP or Rank it is raised to same as the enemy for that battle (owned units)
+* +1 move {owned units that cost 10000G or less}
+* Gain +1 Terrain Star on terrain with at least 1 star [owned ground units]
 
 ### ??? (SCOP) [?*]
 
