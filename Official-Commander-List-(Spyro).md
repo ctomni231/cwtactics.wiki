@@ -2006,4 +2006,110 @@ Green Earth
 
 * **[???]** ? [?*]
 
+***
 
+## Ember - BH
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+***
+
+## ??? - BH
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
+
+***
+
+## Faust - BH
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+### Daily Abilities (D2D)
+
+* **[Veteran Rank]** 
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+
+* 
+
+### ??? (COP) [?*]
+
+* 
+
+### ??? (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* **[???]** ? [?*]
