@@ -2097,26 +2097,30 @@ Green Earth
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** ???/Invasion
+* **[Miss]** ???/Peace
+* **[Specialty]** ???
 
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** 
 * [+2/0] per charged stars (owned units)
+* [+10%/0%] Luck
 
 ### Commander Zone (COZ) [0~2 Range]
 
 * +4 HP Repair Heal {owned units}
 
-### ??? (COP) [5*]
+### Dark Lightning (COP) [5*]
 
-* 
+* -1 HP damage {enemy units}
+* piercing vision (owned units)
 
-### ??? (SCOP) [9*]
+### Lightning Scythe (SCOP) [9*]
 
-* 
+* 5 [0~2] range 1 HP damage bomb (highest combined HP, capturing infantry 10x,  capturing mech & bike 5x)
+* 1 HP damage {enemy units}
+* piercing vision (owned units)
 
 ### Leader Unit - ??? (from ???)
 
