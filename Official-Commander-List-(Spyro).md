@@ -1540,11 +1540,11 @@ Green Earth
 * (+20/+0) vs. non-retaliating enemy units {owned units}
 * Can't counterattack {enemy units}
 
-### Fox One (SCOP) [7*]
+### Ultrasonic Wrath (SCOP) [7*]
 
 * +2 move {owned air units}
 * (+20/+0) vs. non-retaliating enemy units {owned units}
-* 1 [0~2] range 3 HP damage missile (highest unit value)
+* 1 HP Recoil Damage when attacked (owned units)
 * Disable Terrain Stars {enemy units}
 
 ### Leader Unit - Strato Destroyer (from Bomber)
