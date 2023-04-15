@@ -215,6 +215,8 @@
 
 ### Orange Star
 
+***
+
 #### Nell
 
 ##### Daily Abilities (D2D)
@@ -228,6 +230,8 @@
 ##### Lady Luck (SCOP) [6*]
 
 * [+80%/=0] Luck [0-99%]
+
+***
 
 #### Andy
 
@@ -244,6 +248,8 @@
 * [+20/+0] (All Units)
 * +1 Movement (All Units)
 * +5 HP Heal
+
+***
 
 #### Max
 
@@ -263,10 +269,11 @@
 * [+40/+0] (Non-Soldier Direct units)
 * +2 Movement (Non-Soldier Direct Units)
 
+***
 
 #### Sami
 
-#### Daily Abilities (D2D)
+##### Daily Abilities (D2D)
 
 * [+30/+0] (Soldier units)
 * +1 Movement (Transport Units)
@@ -286,3 +293,169 @@
 * +2 Movement (Soldier Units)
 * +1950% Capture Rate
 
+***
+
+#### Hachi
+
+##### Daily Abilities (D2D)
+
+* -10% Unit Price
+
+##### Barter (COP) [3*]
+
+* -40% Unit Price
+
+
+##### Merchant Union (SCOP) [5*]
+
+* -40% Unit Price
+* Allied Cites Act as Bases
+
+***
+
+### Blue Moon
+
+***
+
+#### Olaf
+
+##### Daily Abilities (D2D)
+
+* Clear Weather movement penalties in Snowy Weather 
+* Snow Weather movement penalties in Rainy Weather
+
+##### Blizzard (COP) [3*]
+
+* Causes Snow for 1 day.
+
+
+##### Winter Fury (SCOP) [7*]
+
+* Causes Snow for 1 day.
+* Deals 2 HP Damage
+
+***
+
+#### Grit
+
+##### Daily Abilities (D2D)
+
+* [+20/+0] (Indirect Units)
+* +1 Range (Indirect Units)
+* [-20/-0] (Non-Soldier Direct Units)
+
+##### Snipe Attack (COP) [3*]
+
+* [+30/+0] (Indirect Units)
+* +1 Range (Indirect Units)
+
+
+##### Super Snipe (SCOP) [6*]
+
+* [+30/+0] (Indirect Units)
+* +2 Range (Indirect Units)
+
+***
+
+#### Colin
+
+##### Daily Abilities (D2D)
+
+* [-10/+0] (Indirect Units)
+* -20% Unit Price
+
+##### Gold Rush (COP) [2*]
+
+* Funds Multiplied by 1.5 Times
+
+
+##### Power of Money (SCOP) [6*]
+
+* 100% + 1% per 300G Firepower multiplied to attack power.
+
+***
+Yellow Comet
+***
+
+#### Kanbei
+
+##### Daily Abilities (D2D)
+
+* [+30/+30] (All Units)
+* +20% Unit Price
+
+##### Morale Boost (COP) [4*]
+
+* [+20/+0] (All Units)
+
+##### Samurai Spirit (SCOP) [7*]
+
+* [+20/+20] (All Units)
+* +50% Counter Attack Strength
+
+***
+
+#### Sonja
+
+##### Daily Abilities (D2D)
+
+* +1 Vision (All Units)
+* +10% Bad Luck [(-9)-0%]
+* +50% Counter Attack Multiplier
+* Unit HP is Hidden 
+
+##### Enhanced Vision (COP) [3*]
+
+* +1 Vision (All Units)
+* Piercing Vision
+
+##### Counter Break (SCOP) [5*]
+
+* +1 Vision (All Units)
+* Piercing Vision
+* -50% Counter Attack Multiplayer
+* First-Strike Counter Attacks
+
+***
+
+#### Sensei
+
+##### Daily Abilities (D2D)
+
+* [+40/+0] (Foot Soldier Units)
+* [+50/+0] (Battle Copters)
+* +1 Movement (Transport Units)
+* [-10/-0] (Vehicle & Naval Units)
+
+##### Copter Command (COP) [2*]
+
+* [+25/+0] (Battle Copters)
+* 9 HP Infantry is created on each unoccupied allied city tile 
+
+##### Airborne Assault (SCOP) [6*]
+
+* [+25/+0] (Battle Copters)
+* 9 HP Mech is created on each unoccupied allied city tile 
+
+***
+Green Earth
+***
+
+#### Sensei
+
+##### Daily Abilities (D2D)
+
+* [+40/+0] (Foot Soldier Units)
+* [+50/+0] (Battle Copters)
+* +1 Movement (Transport Units)
+* [-10/-0] (Vehicle & Naval Units)
+
+##### Copter Command (COP) [2*]
+
+* [+25/+0] (Battle Copters)
+* 9 HP Infantry is created on each unoccupied allied city tile 
+
+##### Airborne Assault (SCOP) [6*]
+
+* [+25/+0] (Battle Copters)
+* 9 HP Mech is created on each unoccupied allied city tile 
