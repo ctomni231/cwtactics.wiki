@@ -441,21 +441,40 @@
 **Green Earth**
 ***
 
-#### Sensei
+#### Eagle
 
 ##### Daily Abilities (D2D)
 
-* [+40/+0] (Foot Soldier Units)
-* [+50/+0] (Battle Copters)
-* +1 Movement (Transport Units)
-* [-10/-0] (Vehicle & Naval Units)
+* [+15/+10] (Air Units)
+* -2 Daily Fuel
+* [-30/-0] (Naval Units)
 
-##### Copter Command (COP) [2*]
+##### Lightning Drive (COP) [3*]
 
-* [+25/+0] (Battle Copters)
-* 9 HP Infantry is created on each unoccupied allied city tile 
+* [+15/+10] (Air Units)
 
-##### Airborne Assault (SCOP) [6*]
+##### Lightning Strike (SCOP) [6*]
 
-* [+25/+0] (Battle Copters)
-* 9 HP Mech is created on each unoccupied allied city tile 
+* [+15/+10] (Air Units)
+* Non-Infantry Units that are currently in Wait mode are set to Active
+
+#### Drake
+
+##### Daily Abilities (D2D)
+
+* [+0/+10] (Naval Units)
+* +1 Movement (Naval Units)
+* [-30/-0] (Air Units
+*
+* +7% Increased Rain Chance
+*
+
+##### Tsunami (COP) [4*]
+
+* [+15/+10] (Air Units)
+
+##### Lightning Strike (SCOP) [6*]
+
+* [+15/+10] (Air Units)
+* Non-Infantry Units that are currently in Wait mode are set to Active
+
