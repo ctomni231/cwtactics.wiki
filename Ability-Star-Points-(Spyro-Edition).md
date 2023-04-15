@@ -40,6 +40,9 @@
 * Bank - If something goes over, something else must give up stars
 
 ## AW Abilities
-Andy
+Andy 
 ***
-
+D2D
+* None
+CO Power - 30,000
+* 2 HP Heal
