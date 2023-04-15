@@ -453,10 +453,12 @@
 
 * [+15/+10] (Air Units)
 
-##### Lightning Strike (SCOP) [6*]
+##### Lightning Strike (SCOP) [9*]
 
 * [+15/+10] (Air Units)
 * Non-Infantry Units that are currently in Wait mode are set to Active
+
+***
 
 #### Drake
 
@@ -464,17 +466,127 @@
 
 * [+0/+10] (Naval Units)
 * +1 Movement (Naval Units)
-* [-30/-0] (Air Units
-*
+* [-30/-0] (Air Units)
+* Clear weather movement penalties in Rainy weather
 * +7% Increased Rain Chance
-*
 
 ##### Tsunami (COP) [4*]
 
-* [+15/+10] (Air Units)
+* Deals 1 HP Damage
+* Enemy units lose 50% Fuel
 
-##### Lightning Strike (SCOP) [6*]
+##### Typhoon (SCOP) [7*]
 
-* [+15/+10] (Air Units)
-* Non-Infantry Units that are currently in Wait mode are set to Active
+* Deals 2 HP Damage
+* Enemy units lose 50% Fuel
+
+***
+
+#### Jess
+
+##### Daily Abilities (D2D)
+
+* [+10/+0] (Vehicle Units)
+* [-10/+0] (Non-vehicle Units)
+
+##### Turbo Charge (COP) [3*]
+
+* [+20/+0] (Vehicle Units)
+* +1 Movement (Vehicle Units)
+* Allied Units Recover all fuel & ammo
+
+##### Overdrive (SCOP) [6*]
+
+* [+40/+0] (Vehicle Units)
+* +2 Movement (Vehicle Units)
+* Allied Units Recover all fuel & ammo
+
+***
+**Black Hole**
+***
+
+#### Sturm
+
+##### Daily Abilities (D2D)
+
+* [+20/+20] (All Units)
+* Clear weather movement penalties in Rainy weather
+* Perfect Movement
+
+##### Meteor Strike (SCOP) [10*]
+
+* [+20/+20] (All Units)
+* 1 [0-2] Silo range 8 HP damage meteor (highest combined HP, highest unit value, or 2x indirect value)
+
+***
+
+#### Hawke
+
+##### Daily Abilities (D2D)
+
+* [+10/+0] (All Units)
+
+##### Black Wave (COP) [5*]
+
+* Deals 1 HP Damage
+* 1 HP Heal
+
+##### Black Storm (SCOP) [9*]
+
+* Deals 2 HP Damage
+* 2 HP Heal
+
+***
+
+#### Adder
+
+##### Daily Abilities (D2D)
+
+* None
+
+##### Sideslip (COP) [2*]
+
+* +1 Movement (All Units)
+
+##### Sidewinder (SCOP) [5*]
+
+* +2 Movement (All Units)
+
+***
+
+#### Lash
+
+##### Daily Abilities (D2D)
+
+* Firepower is 100 + [Terrain Stars + 10] (Ground & Naval Units)
+
+##### Terrain tactics (COP) [4*]
+
+* Clear weather movement penalties in Rainy weather
+* All movement penalties are reduced to 1.
+
+##### Prime Tactics (SCOP) [7*]
+
+* +100% Terrain Defense 
+* Clear weather movement penalties in Rainy weather
+* All movement penalties are reduced to 1.
+
+***
+
+#### Flak
+
+##### Daily Abilities (D2D)
+
+* +15% Luck
+
+##### Terrain tactics (COP) [4*]
+
+* Clear weather movement penalties in Rainy weather
+* All movement penalties are reduced to 1.
+
+##### Prime Tactics (SCOP) [7*]
+
+* +100% Terrain Defense 
+* Clear weather movement penalties in Rainy weather
+* All movement penalties are reduced to 1.
 
