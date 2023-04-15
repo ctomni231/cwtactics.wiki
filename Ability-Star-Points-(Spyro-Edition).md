@@ -40,6 +40,7 @@
 * Bank - If something goes over, something else must give up stars
 
 ## AW Abilities
+***
 
 ### Nell
 
@@ -61,6 +62,7 @@
 
 * +2 HP Heal
 
+***
 
 ### Max
 
@@ -75,6 +77,8 @@
 * +1 Movement (Non-Foot Soldier Direct Units)
 * +1 Movement (Transport Units)
 
+***
+
 ### Olaf
 
 #### Daily Abilities (D2D)
@@ -87,6 +91,7 @@
 
 * Causes Snow for 1 day.
 
+***
 
 ### Sami
 
@@ -103,6 +108,8 @@
 * [+20/+0] (Foot Soldier units)
 * +1 movement (Foot Soldier Units)
 
+***
+
 ### Grit
 
 #### Daily Abilities (D2D)
@@ -115,6 +122,8 @@
 * [+50/+0] (Indirect Units)
 * +2 Range (Indirect Units)
 
+***
+
 ### Kanbei
 
 #### Daily Abilities (D2D)
@@ -126,6 +135,7 @@
 
 * [+10/+0] (All-Around Damage [All Units])
 
+***
 
 ### Sonja
 
@@ -140,6 +150,7 @@
 * Piercing Vision
 * +2 Vision (All Units)
 
+***
 
 ### Eagle
 
@@ -154,6 +165,8 @@
 * All Units except Foot Soldiers can move again.
 * [-20/-30] (All-Around Damage [All Units])
 
+***
+
 ### Drake
 
 #### Daily Abilities (D2D)
@@ -167,6 +180,8 @@
 #### Tsunami (COP) [40,000 G]
 
 * Deals 1 HP Damage
+
+***
 
 ### Campaign Sturm
 
@@ -193,3 +208,79 @@
 
 * Meteor causes 4 HP Damage
 * [+0/+10] (All-Around Damage [All Units])
+
+***
+
+## AW 2 Abilities
+
+### Nell
+
+#### Daily Abilities (D2D)
+
+* [+10%/+0%] Luck [0-19%]
+
+#### Lucky Star (COP) [3*]
+
+* [+40%/=0] Luck [0-59%]
+
+#### Lady Luck (SCOP) [6*]
+
+* [+80%/=0] Luck [0-99%]
+
+### Andy
+
+#### Daily Abilities (D2D)
+
+* None
+
+#### Hyper Repair (COP) [3*]
+
+* +2 HP Heal
+
+#### Hyper Upgrade (SCOP) [6*]
+
+* [+20/+0] (All Units)
+* +1 Movement (All Units)
+* +5 HP Heal
+
+### Max
+
+#### Daily Abilities (D2D)
+
+* [+20/+0] (Non-Soldier Direct units)
+* [-10/+0] (Indirect Units)
+* -1 Range (Indirect Units)
+
+#### Max Force (COP) [3*]
+
+* [+20/+0] (Non-Soldier Direct units)
+* +1 Movement (Non-Soldier Direct Units)
+
+#### Hyper Upgrade (SCOP) [6*]
+
+* [+40/+0] (Non-Soldier Direct units)
+* +2 Movement (Non-Soldier Direct Units)
+
+
+### Sami
+
+#### Daily Abilities (D2D)
+
+* [+30/+0] (Soldier units)
+* +1 Movement (Transport Units)
+* [-10/-0] (Non-Soldier Direct Units)
+* -1 Range (Indirect Units)
+* +50% Capture Rate
+
+#### Max Force (COP) [3*]
+
+* [+20/+0] (Soldier units)
+* +1 Movement (Soldier Units)
+
+
+#### Hyper Upgrade (SCOP) [8*]
+
+* [+50/+0] (Soldier units)
+* +2 Movement (Soldier Units)
+* +1950% Capture Rate
+
