@@ -79,7 +79,6 @@
 
 #### Daily Abilities (D2D)
 
-* +7% Snowbringer Value
 * Clear movement costs in Snow.
 * Snow movement costs in Rain.)
 
