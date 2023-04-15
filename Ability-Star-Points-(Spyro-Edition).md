@@ -374,7 +374,7 @@
 * 100% + 1% per 300G Firepower multiplied to attack power.
 
 ***
-Yellow Comet
+**Yellow Comet**
 ***
 
 #### Kanbei
@@ -438,7 +438,7 @@ Yellow Comet
 * 9 HP Mech is created on each unoccupied allied city tile 
 
 ***
-Green Earth
+**Green Earth**
 ***
 
 #### Sensei
