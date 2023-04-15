@@ -40,13 +40,20 @@
 * Bank - If something goes over, something else must give up stars
 
 ## AW Abilities
-**Nell**
-***
+### Nell
+
+#### Daily Abilities (D2D)
+
+* 
+
+#### Lucky Star (COP) [3*]
+
+
 
 
 **Andy** 
 ***
-** D2D
+** D2D **
 * None
 CO Power - 30,000
 * 2 HP Heal
