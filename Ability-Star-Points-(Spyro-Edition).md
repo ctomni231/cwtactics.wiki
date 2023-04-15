@@ -40,22 +40,13 @@
 * Bank - If something goes over, something else must give up stars
 
 ## AW Abilities
-### Nell
-
-#### Daily Abilities (D2D)
-
-* (+10%/+0%) Luck (additional damage to an attack)
-
-#### Lucky Star (COP) [30,000 G]
-
-* (+40%/+0%) Luck (additional damage to an attack)
 
 ### Nell
 
 #### Daily Abilities (D2D)
-
+`(+0/+0) (All Units)`
 * (+10%/+0%) [0-19%] Luck (additional damage to an attack)
-`* (+0/+0) (All Units)`
+
 
 #### Lucky Star (COP) [30,000 G]
 
