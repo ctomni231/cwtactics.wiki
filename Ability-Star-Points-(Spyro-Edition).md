@@ -44,13 +44,12 @@
 ### Nell
 
 #### Daily Abilities (D2D)
-`(+0/+0) (All Units)`
-* (+10%/+0%) [0-19%] Luck (additional damage to an attack)
 
+* +10% Luck (additional damage to an attack) [0-19%]
 
 #### Lucky Star (COP) [30,000 G]
 
-* (+40%/+0%) [0-59%] Luck (additional damage to an attack)
+* +40% Luck (additional damage to an attack) [0-59%]
 
 ### Andy
 
@@ -66,8 +65,7 @@
 ### Max
 
 #### Daily Abilities (D2D)
-
-* [+50/+0] (non-foot soldier Direct Units)
+* [+50/+0] (Non-Foot Soldier Direct Units)
 * [-10/-10] (Indirect Units)
 * -1 Range (Indirect Units)
 
@@ -81,9 +79,10 @@
 
 #### Daily Abilities (D2D)
 
+* +7% Snowbringer Value
 * Clear movement costs in Snow.
 * Snow movement costs in Rain.)
-* 
+
 
 #### Blizzard (COP) [30,000 G]
 
@@ -94,10 +93,10 @@
 
 #### Daily Abilities (D2D)
 
-* 150% Capture Rate
+* +50% Capture Rate
 * [+20/+10] (Foot Soldier units)
 * +1 Movement (Transport Units)
-* [-10/-0] (Direct Units)
+* [-10/-0] (Non-Foot Soldier Direct Units)
 
 #### Double Time (COP) [25,000 G]
 
@@ -112,9 +111,86 @@
 * +1 Range (Indirect Units)
 * [-20/0] (Direct Units)
 
+#### Snipe Attack (COP) [30,000 G]
 
-#### Double Time (COP) [25,000 G]
+* [+50/+0] (Indirect Units)
+* +2 Range (Indirect Units)
 
-* Perfect Movement in all weather
-* [+20/+0] (Foot Soldier units)
-* +1 movement (Foot Soldier Units)
+### Kanbei
+
+#### Daily Abilities (D2D)
+
+* +20% Unit Price
+* [+20/+20] (All-Around Damage [All Units])
+
+#### Moral Boost (COP) [50,000 G]
+
+* [+10/+0] (All-Around Damage [All Units])
+
+
+### Sonja
+
+#### Daily Abilities (D2D)
+
+* +15% Luck (additional damage to attack), +15% Bad Luck (less damage to attack) [(-15)-9%]
+* Hidden HP (All Units)
+* +1 Vision (All Units)
+
+#### Enhanced Vision (COP) [30,000 G]
+
+* Piercing Vision
+* +2 Vision (All Units)
+
+
+### Eagle
+
+#### Daily Abilities (D2D)
+
+* -2 Air Fuel Consumption
+* [+15/+10] (Air Units)
+* [-20/-0] (Naval Units)
+
+#### Lightning Strike (COP) [50,000 G]
+
+* All Units except Foot Soldiers can move again.
+* [-20/-30] (All-Around Damage [All Units])
+
+### Drake
+
+#### Daily Abilities (D2D)
+
+* +7% Rainbringer
+* Clear Movement in Rain
+* +2 Terrain Stars (Naval Units)
+* +1 Move (Naval Units)
+* [-20/-0] (Air Units)
+
+#### Tsunami (COP) [40,000 G]
+
+* Deals 1 HP Damage
+
+### Campaign Sturm
+
+#### Daily Abilities (D2D)
+
+*Perfect Movement in Clear and Rain
+*Snow Regular Costs
+* [+30/-20] (All-Around Damage [All Units])
+
+#### Meteor Strike (COP) [50,000 G]
+
+* Meteor causes 8 HP Damage
+* [+20/+0] (All-Around Damage [All Units])
+
+### Versus Sturm
+
+#### Daily Abilities (D2D)
+
+*Perfect Movement in Clear and Rain
+*Snow Regular Costs
+* [-20/+20] (All-Around Damage [All Units])
+
+#### Meteor Strike (COP) [50,000 G]
+
+* Meteor causes 4 HP Damage
+* [+0/+10] (All-Around Damage [All Units])
