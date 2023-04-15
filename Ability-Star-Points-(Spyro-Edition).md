@@ -2,7 +2,7 @@
 
 ## Balance Metric
 
-* **D2D:** +10% offensive luck (all units)
+* **D2D:** +10% offensive luck {additional damage to an attack} (all units)
 * **COZ:** Default Range [0~3]
 * **COP:** Default Boost (+10/+10) [+1 CO Zone when reached]
 * **SCOP:** Default Boost (+10/+10) [+2 CO Zone when reached]
@@ -44,16 +44,85 @@
 
 #### Daily Abilities (D2D)
 
+* (+10%/+0%) Luck (additional damage to an attack)
+
+#### Lucky Star (COP) [30,000 G]
+
+* (+40%/+0%) Luck (additional damage to an attack)
+
+### Nell
+
+#### Daily Abilities (D2D)
+
+* (+10%/+0%) [0-19%] Luck (additional damage to an attack)
+
+#### Lucky Star (COP) [30,000 G]
+
+* (+40%/+0%) [0-59%] Luck (additional damage to an attack)
+
+### Andy
+
+#### Daily Abilities (D2D)
+
+* None
+
+#### Hyper Repair (COP) [30,000 G]
+
+* +2 HP Heal
+
+
+### Max
+
+#### Daily Abilities (D2D)
+
+* [+50/+0] (non-foot soldier Direct Units)
+* [-10/-10] (Indirect Units)
+* -1 Range (Indirect Units)
+
+#### Max Force (COP) [30,000 G]
+
+* [+20/+0] (Non-Foot Soldier Direct Units)
+* +1 Movement (Non-Foot Soldier Direct Units)
+* +1 Movement (Transport Units)
+
+### Olaf
+
+#### Daily Abilities (D2D)
+
+* Clear movement costs in Snow.
+* Snow movement costs in Rain.)
 * 
 
-#### Lucky Star (COP) [3*]
+#### Blizzard (COP) [30,000 G]
+
+* Causes Snow for 1 day.
 
 
+### Sami
+
+#### Daily Abilities (D2D)
+
+* 150% Capture Rate
+* [+20/+10] (Foot Soldier units)
+* +1 Movement (Transport Units)
+* [-10/-0] (Direct Units)
+
+#### Double Time (COP) [25,000 G]
+
+* Perfect Movement in all weather
+* [+20/+0] (Foot Soldier units)
+* +1 movement (Foot Soldier Units)
+
+### Grit
+
+#### Daily Abilities (D2D)
+
+* +1 Range (Indirect Units)
+* [-20/0] (Direct Units)
 
 
-**Andy** 
-***
-** D2D **
-* None
-CO Power - 30,000
-* 2 HP Heal
+#### Double Time (COP) [25,000 G]
+
+* Perfect Movement in all weather
+* [+20/+0] (Foot Soldier units)
+* +1 movement (Foot Soldier Units)
