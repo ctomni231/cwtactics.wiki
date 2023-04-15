@@ -285,6 +285,11 @@ A pretty comprehensive look at Artificial Intelligence by someone who started fr
 
 ---
 
+Building a Learning AI off the screen [BRAND NEW]
+* https://towardsdatascience.com/creating-ai-for-gameboy-part-4-q-learning-and-variations-2a0d35dd0b1c
+
+---
+
 # Artificial Intelligence Discussion - Building an effective prototype
 **By: JakeSamiRulz**
 
