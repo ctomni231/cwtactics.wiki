@@ -213,56 +213,58 @@
 
 ## AW 2 Abilities
 
-### Nell
+### Orange Star
 
-#### Daily Abilities (D2D)
+#### Nell
+
+##### Daily Abilities (D2D)
 
 * [+10%/+0%] Luck [0-19%]
 
-#### Lucky Star (COP) [3*]
+##### Lucky Star (COP) [3*]
 
 * [+40%/=0] Luck [0-59%]
 
-#### Lady Luck (SCOP) [6*]
+##### Lady Luck (SCOP) [6*]
 
 * [+80%/=0] Luck [0-99%]
 
-### Andy
+#### Andy
 
-#### Daily Abilities (D2D)
+##### Daily Abilities (D2D)
 
 * None
 
-#### Hyper Repair (COP) [3*]
+##### Hyper Repair (COP) [3*]
 
 * +2 HP Heal
 
-#### Hyper Upgrade (SCOP) [6*]
+##### Hyper Upgrade (SCOP) [6*]
 
 * [+20/+0] (All Units)
 * +1 Movement (All Units)
 * +5 HP Heal
 
-### Max
+#### Max
 
-#### Daily Abilities (D2D)
+##### Daily Abilities (D2D)
 
 * [+20/+0] (Non-Soldier Direct units)
 * [-10/+0] (Indirect Units)
 * -1 Range (Indirect Units)
 
-#### Max Force (COP) [3*]
+##### Max Force (COP) [3*]
 
 * [+20/+0] (Non-Soldier Direct units)
 * +1 Movement (Non-Soldier Direct Units)
 
-#### Hyper Upgrade (SCOP) [6*]
+##### Hyper Upgrade (SCOP) [6*]
 
 * [+40/+0] (Non-Soldier Direct units)
 * +2 Movement (Non-Soldier Direct Units)
 
 
-### Sami
+#### Sami
 
 #### Daily Abilities (D2D)
 
@@ -272,13 +274,13 @@
 * -1 Range (Indirect Units)
 * +50% Capture Rate
 
-#### Max Force (COP) [3*]
+##### Double Time (COP) [3*]
 
 * [+20/+0] (Soldier units)
 * +1 Movement (Soldier Units)
 
 
-#### Hyper Upgrade (SCOP) [8*]
+##### Victory March (SCOP) [8*]
 
 * [+50/+0] (Soldier units)
 * +2 Movement (Soldier Units)
