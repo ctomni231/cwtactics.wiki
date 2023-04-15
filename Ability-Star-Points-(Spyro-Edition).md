@@ -55,6 +55,7 @@
 #### Daily Abilities (D2D)
 
 * (+10%/+0%) [0-19%] Luck (additional damage to an attack)
+`* (+0/+0) (All Units)`
 
 #### Lucky Star (COP) [30,000 G]
 
