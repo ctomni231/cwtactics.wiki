@@ -42,7 +42,7 @@
 ## AW Abilities
 ***
 
-`Done`###Nell
+###Nell
 
 #### Daily Abilities (D2D)
 
@@ -52,7 +52,7 @@
 
 * +40% Luck (additional damage to an attack)
 
-`Done`### Andy
+### Andy
 
 #### Daily Abilities (D2D)
 
@@ -64,7 +64,7 @@
 
 ***
 
-`Done`### Max
+### Max
 
 #### Daily Abilities (D2D)
 * [+50/+0] (Non-Foot Soldier Direct Units)
