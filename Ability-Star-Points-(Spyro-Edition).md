@@ -42,7 +42,7 @@
 ## AW Abilities
 ***
 
-###Nell
+###**Nell**
 
 #### Daily Abilities (D2D)
 
@@ -52,7 +52,9 @@
 
 * +40% Luck (additional damage to an attack)
 
-### Andy
+***
+
+### **Andy**
 
 #### Daily Abilities (D2D)
 
