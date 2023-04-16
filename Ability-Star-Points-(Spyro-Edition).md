@@ -42,17 +42,17 @@
 ## AW Abilities
 ***
 
-### Nell
+`Done`###Nell
 
 #### Daily Abilities (D2D)
 
-* +10% Luck (additional damage to an attack) [0-19%]
+* +10% Luck (additional damage to an attack)
 
 #### Lucky Star (COP) [30,000 G]
 
-* +40% Luck (additional damage to an attack) [0-59%]
+* +40% Luck (additional damage to an attack)
 
-### Andy
+`Done`### Andy
 
 #### Daily Abilities (D2D)
 
@@ -64,7 +64,7 @@
 
 ***
 
-### Max
+`Done`### Max
 
 #### Daily Abilities (D2D)
 * [+50/+0] (Non-Foot Soldier Direct Units)
@@ -79,7 +79,7 @@
 
 ***
 
-### Olaf
+`Done`### Olaf
 
 #### Daily Abilities (D2D)
 
