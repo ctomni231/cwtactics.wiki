@@ -30,13 +30,13 @@
 * **Pocket Zone:** Has abilities of all allied CO Units on the battlefield. If no CO Units are out, this zone does nothing.
 * **Flash Token:** When CO Unit kills enemy at maximum rank, it creates a Flash Token. Flash Token is destroyed if CO Unit isn't on battlefield
 * **Flash Power:** At start of turn consumes 1 Flash Token to spread CO Zone over whole map for 1 day unless CO Unit isn't on battlefield
-* **Siege Flash Power:** If more than 1 Flash Token activates in one day, it gives +1 to all Siege Abilities per extra token on all owned units for one day unless CO Unit isn't on battlefield
+* **Siege Flash Power:** If more than 1 Flash Token activates in one day, it gives +5 to all Siege Abilities per extra token on all owned units for one day unless CO Unit isn't on battlefield
 
 * **Uneven Battle:** If a single CO faces Dual COs, the single CO activates a Flash token every power activation
 
-* **Siege Abilities:** Only active within the CO Zone, gives extra firepower, defense, and luck in zone
+* **Siege Abilities:** 50% siege global + 50% siege in CO zone for boosting attack, defense, and luck. Each +1 siege = +1% item boost.
 * **Defensive Siege:** +1 defense per unit with Base 5 vision {owned units}
-* **Luck Siege:** +1 luck per unit with 5+ vision {owned units}
+* **Luck Siege:** +1 positive luck per unit with 5+ vision {owned units}
 * **Offensive Siege:** +1 attack per naval unit {owned units}
 
 * **Seaplane Materials:** A player can build 4 Strikers per allied Aircraft Carrier on the battlefield
