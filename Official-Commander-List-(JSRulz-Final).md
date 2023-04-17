@@ -11,13 +11,20 @@
 * **COP:** Default Boost (+10/+10) [+1 CO Zone when reached]
 * **SCOP:** Default Boost (+10/+10) [+2 CO Zone when reached]
 * **Synergy:** Only active if both Commanders are loaded into Units. Allows activation of Tag (and Merge) Powers.
-* **Synergy CO Zone:** If COs are both on the field at once, each +/- 5% gives +/- 2 to all siege abilities
+* **Synergy CO Zone:** If COs are both on the field at once, each +/- 10% multiplies to the siege abilities
 * **CO Swap:** Switches the active CO with the secondary CO.
 * **Merge Power:** Activates both normal CO Powers at the same time. When turn ends, performs a CO Swap
 * **Tag Power:** Activates active super CO power first, then swaps COs and activates secondary COs super power
 
-* **Leader Unit:** Cost 1.5x base unit; Pocket CO Zone under unit; Can be upgraded or built only when CO Unit is on battlefield
+* **Leader Unit (Rank I):** Cost 1.5x base unit; Pocket CO Zone under unit; Can be upgraded or built only when CO Unit is on battlefield
 * **CO Unit:** Cost 0.5x unit cost to load CO Unit, must load on allied property. If CO Unit is killed, morale bar is set to 0.
+
+* **Sphere of Influence (Rank II):** Owning a Temporary Building causes all allied buildings to emit a Pocket CO Zone of 0 range
+* **Sphere of Influence Improvement:** Each extra Temporary building owned adds +1 Pocket CO Zone to all allied buildings
+* **CO Leader Unit Bonus:** Putting a CO in a Leader Unit gives +2 to all Siege Abilities (+2 attack, +2 defense, and +2 luck) and makes HQ count as a temporary building
+* **CO Leader Unit Rank Bonus:** +1 all Siege Abilities for each CO Leader Unit Rank (+1 attack, +1 defense, and +1 luck)
+
+* **Veteran Rank (Rank V):** Gives access to Veteran Rank abilities
 
 * **Rank Up:** Owned units rank up +1 by destroying enemy unit. Units can't rank up past owned CO Unit Rank. 
 * **Pocket Zone:** Has abilities of all allied CO Units on the battlefield. If no CO Units are out, this zone does nothing.
@@ -27,6 +34,7 @@
 
 * **Uneven Battle:** If a single CO faces Dual COs, the single CO activates a Flash token every power activation
 
+* **Siege Abilities:** Only active within the CO Zone, gives extra firepower, defense, and luck in zone
 * **Defensive Siege:** +1 defense per unit with Base 5 vision {owned units}
 * **Luck Siege:** +1 luck per unit with 5+ vision {owned units}
 * **Offensive Siege:** +1 attack per naval unit {owned units}
@@ -34,11 +42,6 @@
 * **Seaplane Materials:** A player can build 4 Strikers per allied Aircraft Carrier on the battlefield
 * **Temporary Building Materials:** A player can build one temp building per the combined total of allied APC and Gunboat units on the battlefield
 * **Leader Unit Materials:** A player can upgrade or build one leader unit per the combined total of CO Unit Ranks and Labs on the battlefield
-
-* **Sphere of Influence:** Owning a Temporary Building causes all allied buildings to emit a Pocket CO Zone of 0 range
-* **Sphere of Influence Improvement:** Each extra Temporary building owned adds +1 Pocket CO Zone to all allied buildings
-* **CO Leader Unit Bonus:** Putting a CO in a Leader Unit gives +2 to all Siege Abilities (+2 attack, +2 defense, and +2 luck) and makes HQ count as a temporary building
-* **CO Leader Unit Rank Bonus:** +1 all Siege Abilities for each CO Leader Unit Rank (+1 attack, +1 defense, and +1 luck)
 
 * **Communication Towers:** Gives +2 to all Siege Abilities (+2 attack, +2 defense, and +2 luck), counts as temporary building
 * **Radars:** Base 5 vision, gives +1 vision to all owned units and all owned properties on battlefield, counts as temporary building
