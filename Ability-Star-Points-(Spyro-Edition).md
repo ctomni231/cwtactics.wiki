@@ -90,7 +90,7 @@
 
 #### Blizzard (COP) [30,000 G]
 
-* Causes Snow for 1 day.
+* Snow falls for 1 day.
 
 ***
 
@@ -221,23 +221,23 @@
 
 ***
 
-#### Nell
+#### **Nell**
 
 ##### Daily Abilities (D2D)
 
-* [+10%/+0%] Luck [0-19%]
+* +10% Positive Luck
 
 ##### Lucky Star (COP) [3*]
 
-* [+40%/=0] Luck [0-59%]
+* +40% Positive Luck 
 
 ##### Lady Luck (SCOP) [6*]
 
-* [+80%/=0] Luck [0-99%]
+* +80% Positive Luck 
 
 ***
 
-#### Andy
+#### **Andy**
 
 ##### Daily Abilities (D2D)
 
@@ -249,13 +249,13 @@
 
 ##### Hyper Upgrade (SCOP) [6*]
 
+* +5 HP Heal
 * [+20/+0] (All Units)
 * +1 Movement (All Units)
-* +5 HP Heal
 
 ***
 
-#### Max
+#### **Max**
 
 ##### Daily Abilities (D2D)
 
@@ -268,21 +268,20 @@
 * [+20/+0] (Non-Soldier Direct units)
 * +1 Movement (Non-Soldier Direct Units)
 
-##### Hyper Upgrade (SCOP) [6*]
+##### Max Blast (SCOP) [6*]
 
 * [+40/+0] (Non-Soldier Direct units)
 * +2 Movement (Non-Soldier Direct Units)
 
 ***
 
-#### Sami
+#### **Sami**
 
 ##### Daily Abilities (D2D)
 
 * [+30/+0] (Soldier units)
 * +1 Movement (Transport Units)
 * [-10/-0] (Non-Soldier Direct Units)
-* -1 Range (Indirect Units)
 * +50% Capture Rate
 
 ##### Double Time (COP) [3*]
@@ -299,7 +298,7 @@
 
 ***
 
-#### Hachi
+#### **Hachi**
 
 ##### Daily Abilities (D2D)
 
@@ -313,7 +312,7 @@
 ##### Merchant Union (SCOP) [5*]
 
 * -40% Unit Price
-* Allied Cites Act as Bases
+* Cities become able to deploy ground units.
 
 ***
 
@@ -321,7 +320,7 @@
 
 ***
 
-#### Olaf
+#### **Olaf**
 
 ##### Daily Abilities (D2D)
 
@@ -330,17 +329,17 @@
 
 ##### Blizzard (COP) [3*]
 
-* Causes Snow for 1 day.
+* Snow falls for 1 day.
 
 
 ##### Winter Fury (SCOP) [7*]
 
-* Causes Snow for 1 day.
+* Snow falls for 1 day.
 * Deals 2 HP Damage
 
 ***
 
-#### Grit
+#### **Grit**
 
 ##### Daily Abilities (D2D)
 
@@ -361,27 +360,27 @@
 
 ***
 
-#### Colin
+#### **Colin**
 
 ##### Daily Abilities (D2D)
 
-* [-10/+0] (Indirect Units)
+* [-10/+0] (All Units)
 * -20% Unit Price
 
 ##### Gold Rush (COP) [2*]
 
-* Funds Multiplied by 1.5 Times
+* Current Funds are increased by +50%
 
 
 ##### Power of Money (SCOP) [6*]
 
-* 100% + 1% per 300G Firepower multiplied to attack power.
+* Firepower rises by 1% for every 300G funds he has available at the time of the power's activation.
 
 ***
 **Yellow Comet**
 ***
 
-#### Kanbei
+#### **Kanbei**
 
 ##### Daily Abilities (D2D)
 
@@ -399,14 +398,14 @@
 
 ***
 
-#### Sonja
+#### **Sonja**
 
 ##### Daily Abilities (D2D)
 
 * +1 Vision (All Units)
-* +10% Bad Luck [(-9)-0%]
-* +50% Counter Attack Multiplier
-* Unit HP is Hidden 
+* Unit HP is Hidden
+* +10% Negative Luck
+* +50% Counter Attack Stength
 
 ##### Enhanced Vision (COP) [3*]
 
@@ -417,12 +416,12 @@
 
 * +1 Vision (All Units)
 * Piercing Vision
-* -50% Counter Attack Multiplayer
-* First-Strike Counter Attacks
+* -50% Counter Attack Strength
+* Counterattacks happen before the enemy's attacks.
 
 ***
 
-#### Sensei
+#### **Sensei**
 
 ##### Daily Abilities (D2D)
 
@@ -434,12 +433,12 @@
 ##### Copter Command (COP) [2*]
 
 * [+25/+0] (Battle Copters)
-* 9 HP Infantry is created on each unoccupied allied city tile 
+* Infantry with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
 
 ##### Airborne Assault (SCOP) [6*]
 
 * [+25/+0] (Battle Copters)
-* 9 HP Mech is created on each unoccupied allied city tile 
+* Mech with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
 
 ***
 **Green Earth**
