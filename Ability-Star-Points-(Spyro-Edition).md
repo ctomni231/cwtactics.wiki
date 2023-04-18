@@ -217,6 +217,8 @@
 
 ## AW 2 Abilities
 
+***
+
 ### Orange Star
 
 ***
@@ -481,6 +483,7 @@
 
 * Deals 2 HP Damage
 * Enemy units lose 50% Fuel
+* Causes Rain for 1 day
 
 ***
 
@@ -585,9 +588,525 @@
 * +35% Luck
 * +10% Bad Luck
 
-##### Barbaric Blow (SCOP) [7*]
+##### Barbaric Blow (SCOP) [6*]
 
 * +75% Luck
 * +20% Bad Luck
 
+***
 
+## AW DS Abilities
+
+***
+
+### Orange Star
+
+***
+
+#### Nell
+
+##### Daily Abilities (D2D)
+
+* +10% Luck
+
+##### Lucky Star (COP) [3*]
+
+* +40% Luck 
+
+##### Lady Luck (SCOP) [6*]
+
+* +80% Luck 
+
+***
+
+#### Andy
+
+##### Daily Abilities (D2D)
+
+* None
+
+##### Hyper Repair (COP) [3*]
+
+* +2 HP Heal
+
+##### Hyper Upgrade (SCOP) [6*]
+
+* +5 HP Heal
+* [+20/+0] (All Units)
+* +1 Movement (All Units)
+
+***
+
+#### Max
+
+##### Daily Abilities (D2D)
+
+* [+20/+0] (Non-Soldier Direct units)
+* -1 Range (Indirect Units)
+
+##### Max Force (COP) [3*]
+
+* [+30/+0] (Non-Soldier Direct units)
+* +1 Movement (Non-Soldier Direct Units)
+
+##### Max Blast (SCOP) [6*]
+
+* [+50/+0] (Non-Soldier Direct units)
+* +2 Movement (Non-Soldier Direct Units)
+
+***
+
+#### Sami
+
+##### Daily Abilities (D2D)
+
+* [+20/+0] (Soldier units)
+* [-10/-0] (Non-Soldier Direct Units)
+* +50% Capture Rate
+
+##### Double Time (COP) [3*]
+
+* [+30/+0] (Soldier units)
+* +1 Movement (Soldier Units)
+
+##### Victory March (SCOP) [8*]
+
+* [+60/+0] (Soldier units)
+* +2 Movement (Soldier Units)
+* +1950% Capture Rate
+
+***
+
+#### Hachi
+
+##### Daily Abilities (D2D)
+
+* -10% Unit Price
+
+##### Barter (COP) [3*]
+
+* -40% Unit Price
+
+##### Merchant Union (SCOP) [5*]
+
+* -40% Unit Price
+* Cities become able to deploy ground units.
+
+***
+
+#### Jake
+
+##### Daily Abilities (D2D)
+
+* (+10%/+0) On Plains Tiles (All Units)
+
+##### Beat Down (COP) [3*]
+
+* (+20%/+0) On Plains Tiles (All Units)
+* +1 Range (Indirect Ground Units)
+
+##### Block Rock (SCOP) [6*]
+
+* (+40%/+0) On Plains Tiles (All Units)
+* +1 Range (Indirect Ground Units)
+* +2 Movement (All Ground Units)
+
+***
+
+#### Rachel
+
+##### Daily Abilities (D2D)
+
+* +1 Repair Rate
+
+##### Lucky Lass (COP) [3*]
+
+* +30% Luck
+
+##### Covering Fire (SCOP) [6*]
+
+* 1 [0~2] range 3 HP damage missile (highest combined HP, foot soldiers 2x, capturing foot soldiers 8x)
+* 1 [0~2] range 3 HP damage missile (highest unit value)
+* 1 [0~2] range 3 HP damage missile (highest combined HP)
+
+
+***
+
+### Blue Moon
+
+***
+
+#### Olaf
+
+##### Daily Abilities (D2D)
+
+* [+20/+0]% (snowy weather)
+* Standard Fuel Consumption (snowy weather)
+
+##### Blizzard (COP) [3*]
+
+* Snow falls for 2 days.
+
+
+##### Winter Fury (SCOP) [7*]
+
+* Snow falls for 2 days.
+* Deals 2 HP Damage
+
+***
+
+#### Grit
+
+##### Daily Abilities (D2D)
+
+* [+20/+0] (Indirect Units)
+* +1 Range (Indirect Units)
+* [-20/-0] (Non-Soldier Direct Units)
+
+##### Snipe Attack (COP) [3*]
+
+* [+30/+0] (Indirect Units)
+* +1 Range (Indirect Units)
+
+
+##### Super Snipe (SCOP) [6*]
+
+* [+30/+0] (Indirect Units)
+* +2 Range (Indirect Units)
+
+***
+
+#### Colin
+
+##### Daily Abilities (D2D)
+
+* [-10/+0] (All Units)
+* -20% Unit Price
+
+##### Gold Rush (COP) [2*]
+
+* Current Funds are increased by +50%
+
+##### Power of Money (SCOP) [6*]
+
+* Firepower rises by 1% for every 300G funds he has available at the time of the power's activation.
+
+***
+
+#### Sasha
+
+##### Daily Abilities (D2D)
+
+* +100G Income per day (all owned properties)
+
+##### Market Crash (COP) [2*]
+
+* Reduces all enemies' power charge by ((Current Funds / 50,000) x 100)%.
+
+##### War Bonds (SCOP) [6*]
+
+* +50% Conversion of Damage to Funds
+
+***
+**Yellow Comet**
+***
+
+#### Kanbei
+
+##### Daily Abilities (D2D)
+
+* [+20/+20] (All Units)
+* +20% Unit Price
+
+##### Morale Boost (COP) [4*]
+
+* [+30/+0] (All Units)
+
+##### Samurai Spirit (SCOP) [7*]
+
+* [+30/+30] (All Units)
+* +100% Counter Attack Strength
+
+***
+
+#### Sonja
+
+##### Daily Abilities (D2D)
+
+* +1 Vision (All Units)
+* Unit HP is Hidden
+* +5% Bad Luck
+* -1 Enemy terrain stars (min 0, reduced before Lash's star-doubling power).
+
+##### Enhanced Vision (COP) [3*]
+
+* +1 Vision (All Units)
+* Piercing Vision
+* -1 Enemy terrain stars (min 0, reduced before Lash's star-doubling power).
+
+##### Counter Break (SCOP) [5*]
+
+* +1 Vision (All Units)
+* Piercing Vision
+* -2 Enemy terrain stars (min 0, reduced before Lash's star-doubling power).
+* Counter-attacks strike first.
+
+***
+
+#### Sensei
+
+##### Daily Abilities (D2D)
+
+* [+10/+0] (Foot Soldier Units)
+* [+50/+0] (Battle Copters)
+* +1 Movement (Transport Units)
+* [-10/-0] (Naval Units)
+
+##### Copter Command (COP) [2*]
+
+* [+20/+0] (Battle Copters)
+* Infantry with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
+
+##### Airborne Assault (SCOP) [6*]
+
+* [+20/+0] (Battle Copters)
+* Mech with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
+
+***
+
+#### Grimm
+
+##### Daily Abilities (D2D)
+
+* [+30/-20] (All Units)
+
+##### Knuckleduster (COP) [3*]
+
+* [+20/+0] (All Units)
+
+##### Haymaker (SCOP) [6*]
+
+* [+50/+0] (All Units)
+
+
+***
+**Green Earth**
+***
+
+#### Eagle
+
+##### Daily Abilities (D2D)
+
+* [+20/+0] (Air Units)
+* -2 Daily Fuel
+* [-10/-0] (Naval Units)
+
+##### Lightning Drive (COP) [3*]
+
+* Non-Infantry Units that are currently in Wait mode are set to Active
+* 1/2  Firepower (reactivated units)
+
+##### Lightning Strike (SCOP) [9*]
+
+* Non-Infantry Units that are currently in Wait mode are set to Active
+
+***
+
+#### Drake
+
+##### Daily Abilities (D2D)
+
+* [+20/+0] (Naval Units)
+* [-10/-0] (Air Units)
+
+##### Tsunami (COP) [4*]
+
+* Deals 1 HP Damage
+* Enemy units lose 50% Fuel
+
+##### Typhoon (SCOP) [7*]
+
+* Deals 2 HP Damage
+* Enemy units lose 50% Fuel
+* Causes Rain for 1 day
+
+***
+
+#### Jess
+
+##### Daily Abilities (D2D)
+
+* [+20/+0] (Vehicle Units)
+* [-10/+0] (Air & Naval Units)
+
+##### Turbo Charge (COP) [3*]
+
+* [+20/+0] (Vehicle Units)
+* +1 Movement (Vehicle Units)
+* Allied Units Recover all fuel & ammo
+
+##### Overdrive (SCOP) [6*]
+
+* [+40/+0] (Vehicle Units)
+* +2 Movement (Vehicle Units)
+* Allied Units Recover all fuel & ammo
+
+***
+
+#### Javier
+
+##### Daily Abilities (D2D)
+
+* [+0/+20]% against Ranged Attacks
+* [+10/+10] per Comm. Tower
+
+##### Tower Shield (COP) [3*]
+
+* [+0/+40]% against Ranged Attacks
+* [+20/+20] per Comm. Tower
+
+##### Tower of Power (SCOP) [6*]
+
+* [+0/+60]% against Ranged Attacks
+* [+30/+30] per Comm. Tower
+
+
+***
+**Black Hole**
+***
+
+#### Von Bolt
+
+##### Daily Abilities (D2D)
+
+* [+10/+10] (All Units)
+
+##### Ex Machina (SCOP) [10*]
+
+* 1 [0~2] range 3 HP damage crippling bolt (highest combined HP or highest funds value)
+
+***
+
+#### Kindle
+
+##### Daily Abilities (D2D)
+
+* [+40/+0] (non-silo properties)
+
+##### Urban Blight (COP) [3*]
+
+* [+40/+0] (non-silo properties)
+* 3 HP of damage to Enemy Units (non-silo properties)
+
+##### High Society (SCOP) [6*]
+
+* [+80/+0] (non-silo properties)
+* [+3/+0]  (per owned Property)
+
+***
+
+#### Koal
+
+##### Daily Abilities (D2D)
+
+* [+10/+0] (Road Tiles)
+
+##### Forced March (COP) [3*]
+
+* [+10/+0] (Road Tiles)
+* +1 Movement (All Units)
+
+
+##### Trail of Woe (SCOP) [5*]
+
+* [+20/+0] (Road Tiles)
+* +2 Movement (All Units)
+
+***
+
+#### Jugger
+
+##### Daily Abilities (D2D)
+
+* +20% Luck
+* +15% Bad Luck
+
+##### Overclock (COP) [3*]
+
+* +35% Luck
+* +10% Bad Luck
+
+##### System Crash (SCOP) [7*]
+
+* +75% Luck
+* +30% Bad Luck
+
+***
+
+#### Hawke
+
+##### Daily Abilities (D2D)
+
+* [+10/+0] (All Units)
+
+##### Black Wave (COP) [5*]
+
+* Deals 1 HP Damage
+* 1 HP Heal
+
+##### Black Storm (SCOP) [9*]
+
+* Deals 2 HP Damage
+* 2 HP Heal
+
+***
+
+#### Adder
+
+##### Daily Abilities (D2D)
+
+* None
+
+##### Sideslip (COP) [2*]
+
+* +1 Movement (All Units)
+
+##### Sidewinder (SCOP) [5*]
+
+* +2 Movement (All Units)
+
+***
+
+#### Lash
+
+##### Daily Abilities (D2D)
+
+* Units gain 5% firepower per terrain star (Ground & Naval Units)
+
+##### Terrain tactics (COP) [4*]
+
+* Terrain movement set to 1 for clear and Rain (All Units)
+
+##### Prime Tactics (SCOP) [7*]
+
+* +100% Terrain Defense 
+* Terrain movement set to 1 for clear and Rain (All Units)
+
+***
+
+#### Flak
+
+##### Daily Abilities (D2D)
+
+* +15% Luck
+* +10% Bad Luck
+
+##### Brute Force (COP) [3*]
+
+* +35% Luck
+* +10% Bad Luck
+
+##### Barbaric Blow (SCOP) [6*]
+
+* +75% Luck
+* +30% Bad Luck
