@@ -4,8 +4,8 @@
 
 * **D2D:** +10% offensive luck {additional damage to an attack} (all units)
 * **COZ:** Default Range [0~3]
-* **COP:** Default Boost (+10/+10) [+1 CO Zone when reached]
-* **SCOP:** Default Boost (+10/+10) [+2 CO Zone when reached]
+* **COP:** Default Boost (+10/+10) or  [+10/-10] (AW1 All-Around Damage for All Units) [+1 CO Zone when reached]
+* **SCOP:** Default Boost (+10/+10) or [+10/-10] (AW1 All-Around Damage for All Units) [+2 CO Zone when reached]
 * **Leader:** Cost 1.5x base unit; Pocket CO Zone under unit
 
 ## Balance Stick
@@ -42,7 +42,7 @@
 ## AW Abilities
 ***
 
-###**Nell**
+### **Nell**
 
 #### Daily Abilities (D2D)
 
@@ -66,7 +66,7 @@
 
 ***
 
-### Max
+### **Max**
 
 #### Daily Abilities (D2D)
 * [+50/+0] (Non-Foot Soldier Direct Units)
@@ -81,13 +81,12 @@
 
 ***
 
-`Done`### Olaf
+### **Olaf**
 
 #### Daily Abilities (D2D)
 
 * Clear movement costs in Snow.
-* Snow movement costs in Rain.)
-
+* Snow movement costs in Rain.
 
 #### Blizzard (COP) [30,000 G]
 
@@ -95,7 +94,7 @@
 
 ***
 
-### Sami
+### **Sami**
 
 #### Daily Abilities (D2D)
 
@@ -106,13 +105,13 @@
 
 #### Double Time (COP) [25,000 G]
 
-* Perfect Movement in all weather
-* [+20/+0] (Foot Soldier units)
+* Terrain movement set to 1 in all weather (Foot Soldier Units)
+* [+20/+10] (Foot Soldier units)
 * +1 movement (Foot Soldier Units)
 
 ***
 
-### Grit
+### **Grit**
 
 #### Daily Abilities (D2D)
 
@@ -135,7 +134,7 @@
 
 #### Moral Boost (COP) [50,000 G]
 
-* [+10/+0] (All-Around Damage [All Units])
+* [+20/+10] (All-Around Damage [All Units])
 
 ***
 
