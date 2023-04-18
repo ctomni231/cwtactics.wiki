@@ -189,8 +189,8 @@
 
 #### Daily Abilities (D2D)
 
-*Terrain movement set to 1 for clear and Rain (All Units)
-*Snow Regular Costs
+* Terrain movement set to 1 for clear and Rain (All Units)
+* Snow Regular Costs
 * [+30/-20] (All-Around Damage [All Units])
 
 #### Meteor Strike (COP) [50,000 G]
@@ -204,8 +204,8 @@
 
 #### Daily Abilities (D2D)
 
-*Terrain movement set to 1 for clear and Rain (All Units)
-*Snow Regular Costs
+* Terrain movement set to 1 for clear and Rain (All Units)
+* Snow Regular Costs
 * [-20/+20] (All-Around Damage [All Units])
 
 #### Meteor Strike (COP) [50,000 G]
