@@ -125,7 +125,7 @@
 
 ***
 
-### Kanbei
+### **Kanbei**
 
 #### Daily Abilities (D2D)
 
@@ -138,11 +138,12 @@
 
 ***
 
-### Sonja
+### **Sonja**
 
 #### Daily Abilities (D2D)
 
-* +15% Luck (additional damage to attack), +15% Bad Luck (less damage to attack) [(-15)-9%]
+* +15% Luck (additional damage to attack)
+* +15% Bad Luck (less damage to attack)
 * Hidden HP (All Units)
 * +1 Vision (All Units)
 
@@ -153,7 +154,7 @@
 
 ***
 
-### Eagle
+### **Eagle**
 
 #### Daily Abilities (D2D)
 
@@ -168,7 +169,7 @@
 
 ***
 
-### Drake
+### **Drake**
 
 #### Daily Abilities (D2D)
 
@@ -184,31 +185,33 @@
 
 ***
 
-### Campaign Sturm
+### **Campaign Sturm**
 
 #### Daily Abilities (D2D)
 
-*Perfect Movement in Clear and Rain
+*Terrain movement set to 1 for clear and Rain (All Units)
 *Snow Regular Costs
 * [+30/-20] (All-Around Damage [All Units])
 
 #### Meteor Strike (COP) [50,000 G]
 
 * Meteor causes 8 HP Damage
-* [+20/+0] (All-Around Damage [All Units])
+* [+20/+10] (All-Around Damage [All Units])
 
-### Versus Sturm
+***
+
+### **Versus Sturm**
 
 #### Daily Abilities (D2D)
 
-*Perfect Movement in Clear and Rain
+*Terrain movement set to 1 for clear and Rain (All Units)
 *Snow Regular Costs
 * [-20/+20] (All-Around Damage [All Units])
 
 #### Meteor Strike (COP) [50,000 G]
 
 * Meteor causes 4 HP Damage
-* [+0/+10] (All-Around Damage [All Units])
+* [+10/+10] (All-Around Damage [All Units])
 
 ***
 
