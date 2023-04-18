@@ -42,7 +42,7 @@
 ## AW Abilities
 ***
 
-### **Nell**
+### Nell
 
 #### Daily Abilities (D2D)
 
@@ -54,7 +54,7 @@
 
 ***
 
-### **Andy**
+### Andy
 
 #### Daily Abilities (D2D)
 
@@ -66,7 +66,7 @@
 
 ***
 
-### **Max**
+### Max
 
 #### Daily Abilities (D2D)
 * [+50/+0] (Non-Foot Soldier Direct Units)
@@ -81,7 +81,7 @@
 
 ***
 
-### **Olaf**
+### Olaf
 
 #### Daily Abilities (D2D)
 
@@ -94,7 +94,7 @@
 
 ***
 
-### **Sami**
+### Sami
 
 #### Daily Abilities (D2D)
 
@@ -111,7 +111,7 @@
 
 ***
 
-### **Grit**
+### Grit
 
 #### Daily Abilities (D2D)
 
@@ -125,7 +125,7 @@
 
 ***
 
-### **Kanbei**
+### Kanbei
 
 #### Daily Abilities (D2D)
 
@@ -138,7 +138,7 @@
 
 ***
 
-### **Sonja**
+### Sonja
 
 #### Daily Abilities (D2D)
 
@@ -154,7 +154,7 @@
 
 ***
 
-### **Eagle**
+### Eagle
 
 #### Daily Abilities (D2D)
 
@@ -169,7 +169,7 @@
 
 ***
 
-### **Drake**
+### Drake
 
 #### Daily Abilities (D2D)
 
@@ -185,7 +185,7 @@
 
 ***
 
-### **Campaign Sturm**
+### Campaign Sturm
 
 #### Daily Abilities (D2D)
 
@@ -200,7 +200,7 @@
 
 ***
 
-### **Versus Sturm**
+### Versus Sturm
 
 #### Daily Abilities (D2D)
 
