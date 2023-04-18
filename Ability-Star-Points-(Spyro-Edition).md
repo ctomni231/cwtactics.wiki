@@ -221,23 +221,23 @@
 
 ***
 
-#### **Nell**
+#### Nell
 
 ##### Daily Abilities (D2D)
 
-* +10% Positive Luck
+* +10% Luck
 
 ##### Lucky Star (COP) [3*]
 
-* +40% Positive Luck 
+* +40% Luck 
 
 ##### Lady Luck (SCOP) [6*]
 
-* +80% Positive Luck 
+* +80% Luck 
 
 ***
 
-#### **Andy**
+#### Andy
 
 ##### Daily Abilities (D2D)
 
@@ -255,7 +255,7 @@
 
 ***
 
-#### **Max**
+#### Max
 
 ##### Daily Abilities (D2D)
 
@@ -275,7 +275,7 @@
 
 ***
 
-#### **Sami**
+#### Sami
 
 ##### Daily Abilities (D2D)
 
@@ -298,7 +298,7 @@
 
 ***
 
-#### **Hachi**
+#### Hachi
 
 ##### Daily Abilities (D2D)
 
@@ -320,7 +320,7 @@
 
 ***
 
-#### **Olaf**
+#### Olaf
 
 ##### Daily Abilities (D2D)
 
@@ -339,7 +339,7 @@
 
 ***
 
-#### **Grit**
+#### Grit
 
 ##### Daily Abilities (D2D)
 
@@ -360,7 +360,7 @@
 
 ***
 
-#### **Colin**
+#### Colin
 
 ##### Daily Abilities (D2D)
 
@@ -371,7 +371,6 @@
 
 * Current Funds are increased by +50%
 
-
 ##### Power of Money (SCOP) [6*]
 
 * Firepower rises by 1% for every 300G funds he has available at the time of the power's activation.
@@ -380,7 +379,7 @@
 **Yellow Comet**
 ***
 
-#### **Kanbei**
+#### Kanbei
 
 ##### Daily Abilities (D2D)
 
@@ -398,14 +397,14 @@
 
 ***
 
-#### **Sonja**
+#### Sonja
 
 ##### Daily Abilities (D2D)
 
 * +1 Vision (All Units)
 * Unit HP is Hidden
-* +10% Negative Luck
-* +50% Counter Attack Stength
+* +10% Bad Luck
+* +50% Counter Attack Strength
 
 ##### Enhanced Vision (COP) [3*]
 
@@ -421,7 +420,7 @@
 
 ***
 
-#### **Sensei**
+#### Sensei
 
 ##### Daily Abilities (D2D)
 
@@ -513,8 +512,8 @@
 ##### Daily Abilities (D2D)
 
 * [+20/+20] (All Units)
-* Clear weather movement penalties in Rainy weather
-* Perfect Movement
+* Terrain movement set to 1 for clear and Rain (All Units)
+* Snow Regular Costs
 
 ##### Meteor Strike (SCOP) [10*]
 
@@ -561,18 +560,16 @@
 
 ##### Daily Abilities (D2D)
 
-* Firepower is 100 + [Terrain Stars + 10] (Ground & Naval Units)
+* Units gain 10% firepower per terrain star (Ground & Naval Units)
 
 ##### Terrain tactics (COP) [4*]
 
-* Clear weather movement penalties in Rainy weather
-* All movement penalties are reduced to 1.
+* Terrain movement set to 1 for clear and Rain (All Units)
 
 ##### Prime Tactics (SCOP) [7*]
 
 * +100% Terrain Defense 
-* Clear weather movement penalties in Rainy weather
-* All movement penalties are reduced to 1.
+* Terrain movement set to 1 for clear and Rain (All Units)
 
 ***
 
@@ -580,16 +577,17 @@
 
 ##### Daily Abilities (D2D)
 
-* +15% Luck
+* +5% Luck
+* +10% Bad Luck
 
-##### Terrain tactics (COP) [4*]
+##### Brute Force (COP) [3*]
 
-* Clear weather movement penalties in Rainy weather
-* All movement penalties are reduced to 1.
+* +35% Luck
+* +10% Bad Luck
 
-##### Prime Tactics (SCOP) [7*]
+##### Barbaric Blow (SCOP) [7*]
 
-* +100% Terrain Defense 
-* Clear weather movement penalties in Rainy weather
-* All movement penalties are reduced to 1.
+* +75% Luck
+* +20% Bad Luck
+
 
