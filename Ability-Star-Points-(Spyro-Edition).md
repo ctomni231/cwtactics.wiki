@@ -1110,3 +1110,142 @@
 
 * +75% Luck
 * +30% Bad Luck
+
+***
+## AW DoR Abilities
+***
+
+### Will
+
+#### Commander Zone (COZ) [2~4 Range]
+
+* [+20/+0] (Direct-Attack Ground units)
+
+#### Rally Cry (COP)
+
+* +2 movement (Direct-Attack Ground units)
+
+***
+
+### Brenner
+
+#### Commander Zone (COZ) [3~5 Range]
+
+* [+0/+20] (All Units)
+
+#### Reinforce (COP)
+
+* +3 HP Heal
+
+***
+
+### Lin
+
+#### Commander Zone (COZ) [1~3 Range]
+
+* [+20/+20] (All Ground Units
+
+#### Scout (COP)
+
+* +2 Vision (ground Units)
+* Piercing vision (ground units)
+
+***
+
+### Isabella
+
+#### Commander Zone (COZ) [2~4 Range]
+
+* [+10/+10] (All Units)
+
+#### Deep Strike (COP)
+
+* +2 movement (All Units)
+* +2 Range (Indirect Units)
+
+***
+
+### Tasha
+
+#### Commander Zone (COZ) [1~3 Range]
+
+* [+40/+20] (Air Units)
+
+#### Sonic Boom (COP)
+
+* +2 Movement (Air Units)
+
+***
+
+### Gage
+
+#### Commander Zone (COZ) [2~4 Range]
+
+* [+20/+10] (Indirect & Naval Units)
+
+#### (COP)
+
+* +2 Range (Indirect Units)
+
+***
+
+### Forsythe
+
+#### Commander Zone (COZ) [5~5 Range]
+
+* [+10/+10] (All Units)
+
+***
+
+### Waylon
+
+#### Commander Zone (COZ) [2~4 Range]
+
+* [+20/+30] (Air Units)
+
+#### Wingman (COP)
+
+* [+0/+300] (Air Units)
+
+***
+
+### Greyfield
+
+#### Commander Zone (COZ) [3~5 Range]
+
+* [+10/+40] (Naval, Seaplanes and Copters)
+
+#### Supply Chain (COP)
+
+* Refills fuel, ammo and materials for all units.
+
+***
+
+### Penny
+
+#### Commander Zone (COZ) [3~5 Range]
+
+* All units are unaffected by weather conditions (even outside zone)
+
+#### Stormfront (COP)
+
+* Randomly changes the weather to Snow, Rain or Sandstorm. The weather lasts for 3 days.
+***
+
+### Tabitha
+
+#### Commander Zone (COZ) [0~2 Range]
+
+* [+50/+50] (all units)
+
+#### Firestorm (COP)
+
+*  1 [0~2] range 8 HP damage bomb (highest combined HP, gunboat mult 0.5x)
+***
+
+### Caulder
+
+#### Commander Zone (COZ) [3~5 Range]
+
+* [+50/+50] (All Units)
+* Regain 5 HP per turn (costs funds)
