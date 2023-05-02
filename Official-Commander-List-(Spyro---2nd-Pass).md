@@ -65,6 +65,126 @@
 
 ***
 
+## Nell
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* + 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Andy
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* + 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Max
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* + 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
 ## 
 
 ### Statistics
@@ -103,4 +223,162 @@
 
 * 
 
+***
 
+## Sami
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* + 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Hachi
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* + 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Jake
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* + 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Rachel
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* + 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
