@@ -65,7 +65,7 @@
 
 ***
 
-## Nell
+## 
 
 ### Statistics
 
@@ -79,7 +79,7 @@
 
 * 
 
-### Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [?~? Range]
 
 * 
 
@@ -98,4 +98,5 @@
 ### Synergy
 
 * 
+
 
