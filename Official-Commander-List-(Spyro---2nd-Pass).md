@@ -75,11 +75,15 @@
 
 * **[Veteran Rank]** 
 
-### Daily Abilities (D2D)
+### Daily Strengths (D2D)
 
 * 
 
-### Commander Zone (COZ) [?~? Range]
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
 
 * 
 
