@@ -93,7 +93,7 @@
 
 ### (SCOP) [?*]
 
-* + 
+* 
 
 ### Leader Unit - ??? (from ???)
 
@@ -133,7 +133,7 @@
 
 ### (SCOP) [?*]
 
-* + 
+* 
 
 ### Leader Unit - ??? (from ???)
 
@@ -183,45 +183,6 @@
 
 * 
 
-***
-
-## 
-
-### Statistics
-
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
-
-### Daily Strengths (D2D)
-
-* 
-
-### Daily Weaknesses (D2D)
-
-* 
-
-### Commander Zone (COZ) [0~? Range]
-
-* 
-
-###  (COP) [?*]
-
-* 
-
-### (SCOP) [?*]
-
-* + 
-
-### Leader Unit - ??? (from ???)
-
-* 
-
-### Synergy
-
-* 
 
 ***
 
@@ -253,7 +214,7 @@
 
 ### (SCOP) [?*]
 
-* + 
+* 
 
 ### Leader Unit - ??? (from ???)
 
@@ -293,7 +254,7 @@
 
 ### (SCOP) [?*]
 
-* + 
+* 
 
 ### Leader Unit - ??? (from ???)
 
@@ -333,7 +294,7 @@
 
 ### (SCOP) [?*]
 
-* + 
+* 
 
 ### Leader Unit - ??? (from ???)
 
@@ -373,7 +334,7 @@
 
 ### (SCOP) [?*]
 
-* + 
+* 
 
 ### Leader Unit - ??? (from ???)
 
@@ -382,3 +343,167 @@
 ### Synergy
 
 * 
+
+***
+# Blue Moon
+
+***
+
+## Olaf 
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Grit
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Colin
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+## Sasha
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
