@@ -109,8 +109,8 @@
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Mechanics
+* **[Miss]** Waking up Early
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
