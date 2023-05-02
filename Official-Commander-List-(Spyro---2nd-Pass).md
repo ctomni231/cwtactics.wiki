@@ -1421,3 +1421,341 @@
 ### Synergy
 
 * 
+
+***
+# Lazurian Army
+
+
+***
+
+## Tasha
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+
+***
+
+## Gage
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+
+***
+
+## Forsythe
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+# New Rubinelle Army
+
+***
+
+## Waylon
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+
+***
+
+## Greyfield
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+***
+
+# Intelligent Defense Systems
+
+
+***
+
+## Penny
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+
+***
+
+## Tabitha
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
+
+
+***
+
+## Caulder
+
+### Statistics
+
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
+
+### Daily Strengths (D2D)
+
+* 
+
+### Daily Weaknesses (D2D)
+
+* 
+
+### Commander Zone (COZ) [0~? Range]
+
+* 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
+* 
+
+### Leader Unit - ??? (from ???)
+
+* 
+
+### Synergy
+
+* 
