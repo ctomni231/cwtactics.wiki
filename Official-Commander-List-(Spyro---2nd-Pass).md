@@ -51,7 +51,7 @@
 * **Indirect:** (1~1+ range) Can only move or fire in a turn, not both
 * **Ballistic:** (1~1+ range) Can move and fire in same turn
 * **Hidden:** Enemy must be adjacent to see or attack this unit
-* **Immunity:** Causes that weather type to have +7% more chance to happen in random weather
+* **Immunity:** Causes that weather type to have +10% more chance to happen in any setting but is 15% in random weather. 
 * **Penalty:** Stacks these weather effects onto the D2D
 * **Stats:** Unit's fuel, move & vision
 * **Damage:** Unit's damage from damage table. 
@@ -61,7 +61,7 @@
 * Guard (I): (+5/+0)
 * Elite (II): (+10/+0)
 * Veteran (V): (+20/+20)
-* Ace (A): (+40/+40) Pocket CO Zone {Boss Commanders Only}
+* Ace (A): (+30/+30) Pocket CO Zone {Boss Commanders Only}
 
 # Orange Star
 
@@ -130,7 +130,7 @@
 
 * +1 HP Heal (owned units)
 
-###  Hyper Repair (COP) [3*]
+###  Hyper Repair (COP) [3~*]
 
 * +2 HP Heal (owned units)
 * Resupply fuel/ammo (owned units) 
@@ -331,7 +331,7 @@
 * +1 Repair Rate (owned units)
 * 1.5x Temp Building & Leader Unit Limit (owned units)
 * -50%  Cost to Leader and CO Unit (owned units)
-* 
+* Takes no luck damage from enemy units {owned units}
 
 ### Daily Weaknesses (D2D)
 
@@ -341,10 +341,12 @@
 
 * Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
 * +1 repair rate {owned units}
+* -20% Bad Luck {enemy units}
 
-###  (COP) [?*]
+###  Lucky Strike (COP) [3~*]
 
-* 
+* +30% Luck (owned units)
+* 1 [0~2] range 3 HP damage missile (highest unit value)
 
 ### (SCOP) [?*]
 
