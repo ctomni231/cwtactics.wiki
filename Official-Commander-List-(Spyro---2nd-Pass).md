@@ -53,6 +53,8 @@
 * **Hidden:** Enemy must be adjacent to see or attack this unit
 * **Immunity:** Causes that weather type to have +7% more chance to happen in random weather
 * **Penalty:** Stacks these weather effects onto the D2D
+* **Stats:** Unit's fuel, move & vision
+* **Damage:** Unit's damage from damage table. 
 
 ### Ranking (Normal)
 
@@ -111,33 +113,38 @@
 
 * **[Hit]** Mechanics
 * **[Miss]** Waking up Early
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Specialty]** Fixing & Building
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
+* Can Repair for +1 HP on neutral and enemy properties (owned units)
+* Temporary Buildings +2000% build rate {owned units}
+* -50% Repair Cost (owned units)
 
 ### Daily Weaknesses (D2D)
 
-* 
+* none
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* 
+* +1 HP Heal (owned units)
 
-###  (COP) [?*]
+###  Hyper Repair (COP) [3*]
 
-* 
+* +2 HP Heal (owned units)
+* Resupply fuel/ammo (owned units) 
 
-### (SCOP) [?*]
+### Hyper Upgrade (SCOP) [6*]
 
-* 
+* +5 HP Heal (0wned units)
+* (+20/+0) (owned units)
+* +1 move (owned units)
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Repair Tank (from APC)
 
-* 
+* [APCR] Stats
+* +1 HP Repair Heal (owned units adjacent to this unit)
 
 ### Synergy
 
