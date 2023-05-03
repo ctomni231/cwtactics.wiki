@@ -351,10 +351,9 @@
 ### Covering Fire (SCOP) [6~*]
 
 * [+5/+0] luck per terrain star {owned units}
-* 3 Missiles Launched from HQ or Lab.
-`Missile 1: 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)`
-`Missile 2: 1 [0~2] range 3 HP damage missile (highest unit value)`
-`Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)`
+* Missile 1: 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
+* Missile 2: 1 [0~2] range 3 HP damage missile (highest unit value)
+* Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)
  
 ### Leader Unit - ??? (from ???)
 
