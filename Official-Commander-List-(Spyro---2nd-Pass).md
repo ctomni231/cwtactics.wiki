@@ -124,7 +124,7 @@
 
 ### Daily Weaknesses (D2D)
 
-* none
+* None
 
 ### Commander Zone (COZ) [0~2 Range]
 
@@ -148,7 +148,9 @@
 
 ### Synergy
 
-* 
+* [Max] Power Wrench [1*]
+* [Hawke] Shaky Alliance [1*] 
+* [Eagle] Air Lift [2*]
 
 ***
 
