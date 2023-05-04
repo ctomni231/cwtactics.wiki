@@ -379,9 +379,9 @@ Property Types
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Clubbin' 
+* **[Miss]** Easy Listening
+* **[Specialty]** Plains
 
 * **[Veteran Rank]** 
 
