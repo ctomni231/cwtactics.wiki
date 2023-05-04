@@ -195,6 +195,7 @@ Unit Types - Sea
 
 * [APCR] Stats
 * +1 HP Repair Heal (owned units adjacent to this unit)
+* Repair cost a flat rate of 1000 G.
 
 ### Synergy
 
