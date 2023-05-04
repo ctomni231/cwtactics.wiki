@@ -108,6 +108,55 @@ Unit Types - Sea
     GNBT = Gunboat
     DSYR = Battle Cruiser
 
+Terrain Types
+
+    PLIN = Plain
+    FRST = Forest
+    MNTN = Mountain
+    RIVR = River
+    ROAD = Road
+    BRDG = Bridge
+    REEF = Reef
+    WTLD = Wasteland
+    RUIN = Ruins
+    SHOA = Shoals
+    SEAS = Seas
+    METR = Meteor
+    PLSM = Plasma
+    PLSP = Plasma Pipe
+    PSPS = Plasma Pipeseam
+    PIPE = Pipe
+    PIPR = Piperail
+    SWMP = Swamp
+    MIST = Mist
+    RSEA = Rough Seas
+    FIRE = Fire
+    LAVA = Meteor Lava
+    SKYS = Sky
+    SBRG = Suspension Bridge
+    NULL = Null
+
+Property Types
+
+    HQTR = Headquarters
+    CITY = City
+    BASE = Factory
+    APRT = Airport
+    PORT = Seaport
+    CMTR = Communication-Tower
+    SILO = Missile Silo
+    PLTF = Missile Silo Platform
+    RDAR = Radar
+    TAPT = Temporary Airport
+    TSPT = Temporary Seaport
+    RUBL = Rubble
+    PIPS = Pipeseam
+    STRH = Stronghold
+    LABS = Lab
+    QURY = Query
+    ORIG = Oil Rig
+    PSTN = Pipestation
+    WALL = Wall
 
 
 
