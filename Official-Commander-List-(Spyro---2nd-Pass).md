@@ -118,9 +118,10 @@
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
+* **[Veteran Rank]** Free HP Repairs Cost (owned units)
 * Can Repair for +1 HP on neutral and enemy properties (owned units) [civ Andy]
 * Temporary Buildings +2000% build rate {owned units} [civ Andy]
-* -50% HP Repair Rate Cost (owned units)
+* -50% HP Repairs Cost (owned units)
 
 ### Daily Weaknesses (D2D)
 
@@ -324,20 +325,20 @@
 * **[Specialty]** Diligence (Reducing cost/more efficient) 
 
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 [Ex: 0~2 -> 0~3]
+* **[Veteran Rank]** =50% Repair Rate Costs (owned units)
 
 ### Daily Strengths (D2D)
 
 * +1 Repair Rate (owned units)
 * 1.5x Temp Building & Leader Unit Limit (owned units)
 * -50%  Cost to Leader and CO Unit (owned units)
-* Takes no luck damage from enemy units {owned units}
 
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
 * +1 repair rate {owned units}
