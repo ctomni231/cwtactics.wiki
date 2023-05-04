@@ -63,6 +63,55 @@
 * Veteran (V): (+20/+20)
 * Ace (A): (+30/+30) Pocket CO Zone {Boss Commanders Only}
 
+Unit Types - Direct Land
+
+    INFT = Infantry
+    MECH = Mech
+    BIKE = Bike
+    RECN = Recon
+    AAIR = Anti-Air
+    APCR = APC Rig
+    TANK = Tank
+    MDTK = Medium Tank
+    NTNK = Neotank
+    WRTK = Mega Wartank
+    OOZM = Oozium
+    FLRE = Flame Tank
+
+Unit Types - Indirect Land
+
+    ARTY = Artillery
+    RCKT = Rockets
+    MISS = Missiles
+    PRNR = Piperunner
+    ATNK = Anti-Tank
+  
+
+Unit Types - Air
+
+    TCTR = Transport-Helicopter
+    BCTR = Battle-Helicopter
+    FGTR = Jet Fighter
+    BMBR = Bomber
+    STLH = Stealth
+    SEAP = Seaplane
+    DUST = Duster
+
+Unit Types - Sea
+
+    BSHP = Battleship
+    CRUS = Cruiser
+    SUBM = Submarine
+    LNDR = Lander
+    BKBT = Black Patrol-Boat
+    ACAR = Aircraft-Carrier
+    GNBT = Gunboat
+    DSYR = Battle Cruiser
+
+
+
+
+
 # Orange Star
 
 ***
@@ -326,7 +375,7 @@
 
 
 * **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 `[Ex: 0~2 -> 0~3]`
-* **[Veteran Rank]** =50% Repair Rate Costs (owned units)
+* **[Veteran Rank]** -50% Repair Rate Costs (owned units)
 
 ### Daily Strengths (D2D)
 
@@ -357,9 +406,11 @@
 * Missile 2: 1 [0~2] range 3 HP damage missile (highest unit value)
 * Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)
  
-### Leader Unit - ??? (from ???)
+### Leader Unit - Guidance Missiles  (from Missiles)
 
-* 
+* [MISS] Stats & Offensive Damage
+* [MECH] Defenses 
+* All Enemy Air & Indirect attacks disabled inside this units attack range
 
 ### Synergy
 
