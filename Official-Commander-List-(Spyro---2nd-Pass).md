@@ -325,7 +325,7 @@
 * **[Specialty]** Diligence (Reducing cost/more efficient) 
 
 
-* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 [Ex: 0~2 -> 0~3]
+* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 `Ex: 0~2 -> 0~3`
 * **[Veteran Rank]** =50% Repair Rate Costs (owned units)
 
 ### Daily Strengths (D2D)
