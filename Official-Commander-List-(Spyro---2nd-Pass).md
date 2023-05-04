@@ -373,14 +373,11 @@ Unit Types - Sea
 * **[Miss]** Excuses
 * **[Specialty]** Diligence (Reducing cost/more efficient) 
 
-
-* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 `[Ex: 0~2 -> 0~3]`
-* **[Veteran Rank]** -50% Repair Rate Costs (owned units)
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Player used Non-Lethal Projectiles does +2 additional HP Damage. (enemy units)
 * +1 Repair Rate (owned units)
-* 1.5x Temp Building & Leader Unit Limit (owned units)
+* 1.5x Temp Building & Leader Unit Limit [Rounds Down] (owned units)
 * -50%  Cost to Leader and CO Unit (owned units)
 * Takes no luck damage from enemy units {owned units}
 
@@ -390,9 +387,9 @@ Unit Types - Sea
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
+* **[Veteran Rank]** Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
 * +1 repair rate {owned units}
-* -20% Bad Luck {enemy units}
+* -10% Bad Luck {enemy units}
 
 ###  Lucky Strike (COP) [3~*]
 
