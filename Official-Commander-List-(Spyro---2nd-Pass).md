@@ -381,37 +381,49 @@ Property Types
 
 * **[Hit]** Clubbin' 
 * **[Miss]** Easy Listening
-* **[Specialty]** Plains
-
-* **[Veteran Rank]** 
+* **[Specialty]** Plains & Vehicles
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** +1 Range (owned Vehicle Indirect Units)
+* [+20/+0] On Plains & Wastelands (Owned Units)
+* [+10/+0] Vehicle Units (Owned units)
+* +1 Terrain Star to Plains & Wastelands (owned units)
+* +1 Range (Owned Vehicle Indirect Units)
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~3 Range]
 
-* 
+* **[Veteran Rank]** 20% chance to cripple on plains or wastelands (enemy units)
+* First-Strike Counter Attacks (Owned Vehicle units)
+* When an owned indirect hits a unit, creates a 1 [0~1] 2 HP damage explosion {enemy units}
 
-###  (COP) [?*]
+###  Beat Down (COP) [3*]
 
-* 
+* [+10/+0] On Plains & Wastelands (Owned Units)
+* +1 Range (Owned Vehicle Indirect Units)
 
-### (SCOP) [?*]
+### Block Rock (SCOP) [6*]
 
-* 
+* [+30/+0] On Plains & Wastelands (Owned Units)
+* +1 Range (Owned Vehicle Indirect Units)
+* +2 Move (Owned Vehicle units)
 
-### Leader Unit - ??? (from ???)
 
-* 
+### Leader Unit - Cheetah Tank (from Medium Tank)
+
+* [NTNK] Stats
+* [MDTK] Primary & Secondary
+* +1 Movement when starting on plains or wastelands
+* Perfect Movement
 
 ### Synergy
 
-* 
+* [Jess] Heavy Metal [1*]
+* [Rachel] Orange Crush [2*]
 
 ***
 
@@ -461,7 +473,8 @@ Property Types
 
 ### Synergy
 
-* 
+* [Jake] Orange Crush [2*]
+* [Nell] Windfall [3*]
 
 ***
 # Blue Moon
