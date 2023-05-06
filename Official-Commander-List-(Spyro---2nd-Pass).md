@@ -173,11 +173,11 @@ Property Types
 * **[Miss]** Downtime
 * **[Specialty]** High Luck
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** Always attack with max luck (owned units)
 
 ### Daily Strengths (D2D)
 
-* +10% Luck
+* +15% Luck (owned units)
 
 ### Daily Weaknesses (D2D)
 
@@ -185,15 +185,15 @@ Property Types
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* 
+* [Cheat Death] Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
 
-###  (COP) [?*]
+### Lucky Star (COP) [3*]
 
-* 
+* +40% Luck
 
-### (SCOP) [?*]
+### Lady Luck (SCOP) [6*]
 
-* 
+* +80% Luck
 
 ### Leader Unit - ??? (from ???)
 
