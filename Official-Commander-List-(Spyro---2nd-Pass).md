@@ -346,35 +346,43 @@ Property Types
 * **[Miss]** 
 * **[Specialty]** 
 
-* **[Veteran Rank]** 
+
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** -20% Deployment Cost during powers
+* -10% deployment cost (owned units)
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~1 Range]
 
-* 
+*  Repair & resupply any property for free
+*  +5% Deployment Cost (enemy units) [OS civ]
 
-###  (COP) [?*]
+### Barter (COP) [3*]
 
-* 
+* -20% Deployment cost (owned units)
 
-### (SCOP) [?*]
+### Merchant Union (SCOP) [6*]
 
-* 
+* **[Veteran Rank]** City Deployment at -50% Deployment Cost
+* -20% Deployment cost (owned units)
+* City Deployment at +50% Deployment Cost (ground units)
 
-### Leader Unit - ??? (from ???)
 
-* 
+### Leader Unit - Smuggler (from Recon)
+
+* [TANK] Stats &  +1 to Vision
+* [ARTY] Primary Weapon {TOW Missile} (enemy vehicle units)
+* [TANK] Secondary {MG} (all viable enemies)
+* [APC] Resupply with a limit of 1
 
 ### Synergy
 
-* 
+* [Sensei] Grizzled Vets [1*]
 
 ***
 
