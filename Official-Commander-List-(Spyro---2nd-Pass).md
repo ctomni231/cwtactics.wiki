@@ -186,6 +186,7 @@ Property Types
 ### Commander Zone (COZ) [0~3 Range]
 
 * [Cheat Death] Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
+* Enemy CO Zones also act as your Pocket Zone
 
 ### Lucky Star (COP) [3*]
 
@@ -195,9 +196,9 @@ Property Types
 
 * +80% Luck
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Jinx Tank (from Tank)
 
-* 
+* [Jinx] Adds negative luck to enemy equal to this units positive luck when in combat
 
 ### Synergy
 
