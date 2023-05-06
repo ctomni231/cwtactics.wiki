@@ -196,13 +196,15 @@ Property Types
 
 * +80% Luck
 
-### Leader Unit - Jinx Tank (from Tank)
+### Leader Unit - Jinx Artillery (from Artilery)
 
-* [Jinx] Adds negative luck to enemy equal to this units positive luck when in combat
+* [ARTY] Stats & Damage
+* [ARTY] Range: 2~3 -> 2~5 [gameboy wars 3 arty]
+* [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
 
 ### Synergy
 
-* 
+* [Nell] Windfall [3*]
 
 ***
 
