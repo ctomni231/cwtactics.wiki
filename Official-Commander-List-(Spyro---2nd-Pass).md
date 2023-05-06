@@ -198,8 +198,8 @@ Property Types
 
 ### Leader Unit - Jinx Artillery (from Artilery)
 
-* [ARTY] Stats & Damage
-* [ARTY] Range: [2~3] → [2~5] (gameboy wars 3 arty)
+*  [ARTY] Stats & Damage
+*  [ARTY] Range: [2-3] → [2-5] (gameboy wars 3 arty)
 * [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
 
 ### Synergy
@@ -372,13 +372,13 @@ Property Types
 * -20% Deployment cost (owned units)
 * City Deployment at +50% Deployment Cost (ground units)
 
-
 ### Leader Unit - Smuggler (from Recon)
 
 * [TANK] Stats &  +1 to Vision
 * [ARTY] Primary Weapon {TOW Missile} (enemy vehicle units)
 * [TANK] Secondary {MG} (all viable enemies)
 * [APC] Resupply with a limit of 1
+* Free Repair & resupply any property
 
 ### Synergy
 
