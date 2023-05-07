@@ -351,13 +351,13 @@ Property Types
 
 ### Daily Strengths (D2D)
 
-* 
+* -10% Deployment Cost
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~1 Range]
 
 * 
 
