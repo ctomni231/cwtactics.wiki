@@ -346,30 +346,29 @@ Property Types
 * **[Miss]** Medicene
 * **[Specialty]** Price Control
 
+
+* **[Veteran Rank]** 
+
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** -20% Deployment Cost during powers
-* -10% deployment cost (owned units)
+* 
 
 ### Daily Weaknesses (D2D)
 
-* [
-
-### Commander Zone (COZ) [0~1 Range]
-
-* 
-*  
-
-### Barter (COP) [3*]
-
-* -20% Deployment cost (owned units)
 * 
 
-### Merchant Union (SCOP) [6*]
+### Commander Zone (COZ) [0~? Range]
 
-* **[Veteran Rank]** City Deployment at -50% Deployment Cost+10% Deploy Cost (Enemy Units)
-* -20% Deployment cost (owned units)
-* City Deployment at +50% Deployment Cost (ground units)
+* 
+
+###  Barter (COP) [3~*]
+
+* -20% Deployment Price (Owned units)
+
+### Merchant Union (SCOP) [6~*]
+
+* +10% Deployment Price (enemy units)
+* City Deployment at +30% Deployment Cost (owned ground units)
 
 ### Leader Unit - Smuggler (from Recon)
 
