@@ -342,11 +342,9 @@ Property Types
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-
+* **[Hit]** Tea
+* **[Miss]** Medicene
+* **[Specialty]** Price Control
 
 ### Daily Strengths (D2D)
 
@@ -355,20 +353,21 @@ Property Types
 
 ### Daily Weaknesses (D2D)
 
-* None
+* [
 
 ### Commander Zone (COZ) [0~1 Range]
 
-*  Repair & resupply any property for free
-*  +5% Deployment Cost (enemy units) [OS civ]
+* 
+*  
 
 ### Barter (COP) [3*]
 
 * -20% Deployment cost (owned units)
+* 
 
 ### Merchant Union (SCOP) [6*]
 
-* **[Veteran Rank]** City Deployment at -50% Deployment Cost
+* **[Veteran Rank]** City Deployment at -50% Deployment Cost+10% Deploy Cost (Enemy Units)
 * -20% Deployment cost (owned units)
 * City Deployment at +50% Deployment Cost (ground units)
 
@@ -377,7 +376,7 @@ Property Types
 * [TANK] Stats &  +1 to Vision
 * [ARTY] Primary Weapon {TOW Missile} (enemy vehicle units)
 * [TANK] Secondary {MG} (all viable enemies)
-* [APC] Resupply with a limit of 1
+* [APC] Resupply with a limit of 1 before needs to be resupplied
 * Free Repair & resupply any property
 
 ### Synergy
@@ -1037,7 +1036,7 @@ Property Types
 ### Statistics
 
 * **[Hit]** 
-* **[Miss]** 
+* **[Miss]** Ladybugs They are Scary
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
