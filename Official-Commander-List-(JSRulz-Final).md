@@ -320,6 +320,7 @@
 
 * **[Veteran Rank]** Upon enemy power activation, cripples enemy units on plains or wastelands
 * (+10/+0) {owned units on plain or wasteland tiles}
+* Perfect Movement on plain or wasteland times {owned units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -335,7 +336,7 @@
 
 * (+30/+0) {owned units on plain or wasteland tiles}
 * +2 move {owned vehicle units}
-* +2 terrain cost in plains and wastelands {enemy units}
+* +1 terrain cost in plains and wastelands {enemy units}
 
 ### Leader Unit - Hawkeye (from Missiles)
 
