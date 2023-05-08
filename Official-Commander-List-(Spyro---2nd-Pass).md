@@ -210,8 +210,8 @@ CO Zone: 4 Spaces
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Always attack with max luck (owned units)
-* +15% Luck (owned units)
+* **[Veteran Rank]** Always attack with max luck {owned units}
+* +15% Luck {owned units}
 
 ### Daily Weaknesses (D2D)
 
@@ -219,22 +219,22 @@ CO Zone: 4 Spaces
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* [Cheat Death] Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction (owned units)
-* Enemy CO Zones also act as your Pocket Zone (owned units)
+* [Cheat Death] Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction {owned units}
+* Enemy CO Zones also act as your Pocket Zone
 
 ### Lucky Star (COP) [3*]
 
-* +40% Luck (owned units)
+* +40% Luck {owned units}
 
 ### Lady Luck (SCOP) [6*]
 
-* +80% Luck (owned units)
+* +80% Luck {owned units}
 
 ### Leader Unit - Jinx Artillery (from Artilery)
 
 *  [ARTY] Stats & Damage
-*  [ARTY] Range: [2-3] → [2-5] (gameboy wars 3 arty)
-* [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range (owned units)
+*  [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
+* [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
 
 ### Synergy
 
@@ -253,10 +253,10 @@ CO Zone: 4 Spaces
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
-* **[Veteran Rank]** Free HP Repairs Cost (owned units)
-* Can Repair for +1 HP on neutral and enemy properties (owned units) [civ Andy]
+* **[Veteran Rank]** Free HP Repairs Cost {owned units}
+* Can Repair for +1 HP on neutral and enemy properties {owned units} [civ Andy]
 * Temporary Buildings +2000% build rate {owned units} [civ Andy]
-* -50% HP Repairs Cost (owned units)
+* -50% HP Repairs Cost {owned units}
 
 ### Daily Weaknesses (D2D)
 
@@ -264,24 +264,24 @@ CO Zone: 4 Spaces
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* +1 HP Heal (owned units)
+* +1 HP Heal {owned units}
 
 ###  Hyper Repair (COP) [3~*]
 
-* +2 HP Heal (owned units)
-* Resupply fuel/ammo (owned units) 
+* +2 HP Heal {owned units}
+* Resupply fuel/ammo {owned units} 
 
 ### Hyper Upgrade (SCOP) [6*]
 
-* +5 HP Heal (owned units)
-* (+20/+0) (owned units)
-* +1 move (owned units)
+* +5 HP Heal {owned units}
+* (+20/+0) {owned units}
+* +1 move {owned units}
 
 ### Leader Unit - Repair Tank (from APC)
 
 * [APCR] Stats
-* +1 HP Repair Heal (owned units adjacent to this unit)
-* Repair cost a flat rate of 1000 G. (owned units)
+* +1 HP Repair Heal {owned units adjacent to this unit}
+* Repair costs a flat rate of 1000 G. 
 
 ### Synergy
 
@@ -295,33 +295,36 @@ CO Zone: 4 Spaces
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Hit]** Weight Training
+* **[Miss]** Studying
+* **[Specialty]** Non-Soldier Direct Units
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** (+30/+0) {owned non-soldier direct units}
+* **[Veteran Rank]** (-0/-20) vs. enemy indirect units {owned units}
+* (+20/+0) {owned non-soldier direct units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/-0] {owned indirect units}
+* -1 Range {owned Indirect Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~1 Range]
 
-* 
+* [+30/+0] {owned Direct-vehicle units}
 
-###  (COP) [?*]
+### Max Force (COP) [3*]
 
-* 
+* [+20/+0] {owned non-soldier direct units}
+* +1 movement {owned non-soldier direct units & transport units}
 
-### (SCOP) [?*]
+### Max Blast (SCOP) [6*]
 
-* + 
+* [+50/+0] {owned non-soldier direct units}
+* +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - War Tank (from MD Tank)
 
 * 
 
@@ -382,12 +385,12 @@ CO Zone: 4 Spaces
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** -20% Deployment Cost during Powers (owned units)
-* -10% Deployment Cost (owned units)
+* **[Veteran Rank]** -20% Deployment Cost during Powers {owned units}
+* -10% Deployment Cost {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* [-0/-10] (owned units) [needs a weakness] 
+* [-0/-10] {owned units} [needs a weakness] 
 
 ### Commander Zone (COZ) [0~1]
 
@@ -395,19 +398,19 @@ CO Zone: 4 Spaces
 
 ###  Barter (COP) [3~*]
 
-* -20% Deployment Price (Owned units)
+* -20% Deployment Price {Owned units}
 
 ### Merchant Union (SCOP) [6~*]
 
-* **[Veteran Rank]**  -30% Deployment cost for City Deployment (owned units)
-* +10% Deployment Price (enemy units)
+* **[Veteran Rank]**  -30% Deployment cost for City Deployment {owned units}
+* +10% Deployment Price {enemy units}
 * Can build ground units at +30% Deployment Cost
 
 ### Leader Unit - Smuggler (from Recon)
 
 * [TANK] Stats &  +1 to Vision
-* [ARTY] Primary Weapon {TOW Missile} (enemy vehicle units)
-* [TANK] Secondary {MG} (all viable enemies)
+* [ARTY] Primary Weapon (TOW Missile) {only vehicle targets}
+* [TANK] Secondary (MG) {all viable targets}
 * [APC] Resupply with a limit of 1 before needs to be resupplied
 * Free Repair & resupply any property 
 
@@ -427,11 +430,11 @@ CO Zone: 4 Spaces
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +1 Range (owned Vehicle Indirect Units)
-* [+20/+0] On Plains & Wastelands (Owned Units)
-* [+10/+0] Vehicle Units (Owned units)
-* +1 Terrain Star to Plains & Wastelands (owned units)
-* +1 Range (Owned Vehicle Indirect Units)
+* **[Veteran Rank]** +1 Range {owned Vehicle Indirect Units)
+* [+20/+0] On Plains & Wastelands {Owned Units}
+* [+10/+0] Vehicle Units {Owned units}
+* +1 Terrain Star to Plains & Wastelands {owned units}
+* +1 Range {Owned Vehicle Indirect Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -439,20 +442,20 @@ CO Zone: 4 Spaces
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* **[Veteran Rank]** 20% chance to cripple on plains or wastelands (enemy units)
-* First-Strike Counter Attacks (Owned Vehicle units)
+* **[Veteran Rank]** 20% chance to cripple on plains or wastelands {enemy units}
+* First-Strike Counter Attacks {Owned Vehicle units}
 * When an owned indirect hits a unit, creates a 1 [0~1] 2 HP damage explosion {enemy units}
 
 ###  Beat Down (COP) [3*]
 
-* [+10/+0] On Plains & Wastelands (Owned Units)
-* +1 Range (Owned Vehicle Indirect Units)
+* [+10/+0] On Plains & Wastelands {Owned Units}
+* +1 Range {Owned Vehicle Indirect Units}
 
 ### Block Rock (SCOP) [6*]
 
-* [+30/+0] On Plains & Wastelands (Owned Units)
-* +1 Range (Owned Vehicle Indirect Units)
-* +2 Move (Owned Vehicle units)
+* [+30/+0] On Plains & Wastelands {Owned Units}
+* +1 Range {Owned Vehicle Indirect Units}
+* +2 Move {Owned Vehicle units}
 
 
 ### Leader Unit - Cheetah Tank (from Medium Tank)
@@ -479,10 +482,10 @@ CO Zone: 4 Spaces
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Player used Non-Lethal Projectiles does +2 additional HP Damage. (enemy units)
-* +1 Repair Rate (owned units)
-* 1.5x Temp Building & Leader Unit Limit [Rounds Down] (owned units)
-* -50%  Cost to Leader and CO Unit (owned units)
+* **[Veteran Rank]** Player used Non-Lethal Projectiles does +2 additional HP Damage. {enemy units}
+* +1 Repair Rate {owned units}
+* 1.5x Temp Building & Leader Unit Limit (Rounds Down) {owned units}
+* -50%  Cost to Leader and CO Unit {owned units}
 * Takes no luck damage from enemy units {owned units}
 
 ### Daily Weaknesses (D2D)
@@ -497,7 +500,7 @@ CO Zone: 4 Spaces
 
 ###  Lucky Strike (COP) [3~*]
 
-* +30% Luck (owned units)
+* +30% Luck {owned units}
 * 1 [0~2] range 3 HP damage missile (highest unit value)
 
 ### Covering Fire (SCOP) [6~*]
