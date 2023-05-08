@@ -39,6 +39,25 @@
 * Leader = (1* +/- 2*)
 * Bank - If something goes over, something else must give up stars
 
+## AW1 - AWDS Power Ratings
+
+Class | Units Contained
+-- | --
+Soldiers | Infantry, Mech
+Vehicle Units | Tank, Medium Tank, Neotank, Megatank, Recon, Anti-Air, Artillery, Rockets, Missiles, Piperunner, APC
+Aerial Units | Fighter, Bomber, Battle Copter, Transport Copter, Stealth, Black Bomb
+Naval Units | Battleship, Cruiser, Submarine, Lander, Black Boat, Carrier
+Direct Combat Units | Tank, Medium Tank, Neotank, Megatank, Recon, Anti-Air, Fighter, Bomber, Battle Copter, Stealth, Cruiser, Submarine
+Indirect Combat Units | Artillery, Rockets, Missiles, Piperunner, Battleship, Carrier
+Transports | APC, Transport Copter, Lander
+
+* 1 Star (Advance Wars) => 10,000 G
+* 1 star (Advance Wars 2) => 9000 G.
+* 1 Star (Advance Wars DS) => 50 Points 
+* Weather => Clear, Snow, Rain, Sandstorm
+
+
+
 ## AW Abilities
 ***
 
@@ -46,11 +65,11 @@
 
 #### Daily Abilities (D2D)
 
-* +10% Luck (additional damage to an attack) 
+* +10% Luck (additional damage to an attack) = 0.75*
 
 #### Lucky Star (COP) [30,000 G]
 
-* +40% Luck (additional damage to an attack) 
+* +40% Luck (additional damage to an attack) = 3*
 
 ***
 
@@ -62,7 +81,7 @@
 
 #### Hyper Repair (COP) [30,000 G]
 
-* +2 HP Heal
+* +2 HP Heal = 1.5*
 
 ***
 
