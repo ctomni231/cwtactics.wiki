@@ -159,6 +159,41 @@ Property Types
     WALL = Wall
 
 
+CO Zone: 0 Spaces
+* Hawke
+
+CO Zone: 1 Spaces
+* Max
+* Hachi
+
+CO Zone: 2 Spaces
+* Rachel
+* Sami
+* Nell
+* Olaf
+* Grit
+* Colin
+* Sasha
+* Kanbei
+* Sensei
+* Grimm
+* Eagle
+* Jess
+* Javier
+* Lash
+* Von Bolt
+* Koal
+
+CO Zone: 3 Spaces
+* Andy
+* Jake
+* Sonja
+* Drake
+* Kindle
+
+CO Zone: 4 Spaces
+* Adder
+
 
 
 # Orange Star
