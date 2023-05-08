@@ -238,7 +238,7 @@ Property Types
 
 ### Hyper Upgrade (SCOP) [6*]
 
-* +5 HP Heal (0wned units)
+* +5 HP Heal (owned units)
 * (+20/+0) (owned units)
 * +1 move (owned units)
 
@@ -342,8 +342,8 @@ Property Types
 ### Statistics
 
 * **[Hit]** Tea
-* **[Miss]** Medicene
-* **[Specialty]** Price Control
+* **[Miss]** Medicine
+* **[Specialty]** Price Control & City Deployment
 
 ### Daily Strengths (D2D)
 
@@ -352,13 +352,11 @@ Property Types
 
 ### Daily Weaknesses (D2D)
 
-* None
+* [-0/-10] (owned units) [needs a weakness] 
 
-### Commander Zone (COZ) [0~1 or 0~2 Range]
+### Commander Zone (COZ) [0~1]
 
-* Enemy can't deploy units 
-* Enemy properties disabled
-* Free Repair & resupply any property but enemy pays for them.
+* Can build ground units & copters from owned cities at +10% deployment cost
 
 ###  Barter (COP) [3~*]
 
@@ -368,7 +366,7 @@ Property Types
 
 * **[Veteran Rank]**  -30% Deployment cost for City Deployment (owned units)
 * +10% Deployment Price (enemy units)
-* City Deployment at +30% Deployment Cost (owned ground units)
+* Can build ground units at +30% Deployment Cost
 
 ### Leader Unit - Smuggler (from Recon)
 
@@ -376,6 +374,7 @@ Property Types
 * [ARTY] Primary Weapon {TOW Missile} (enemy vehicle units)
 * [TANK] Secondary {MG} (all viable enemies)
 * [APC] Resupply with a limit of 1 before needs to be resupplied
+* Free Repair & resupply any property 
 
 ### Synergy
 
