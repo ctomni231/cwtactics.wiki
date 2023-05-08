@@ -83,7 +83,7 @@
 
 ## Firepower
 
-* [O] +10% firepower - 1*
+_* [AW1] +10% firepower - 1*_
 * [O] +1% firepower per 300G. - 6*
 * [O] +10% counterattack - 0.5*
 * [O] First-strike Counterattacks - 2.5*
@@ -105,7 +105,7 @@
 
 ## Defense
 
-* [O] +10% defense (AW2) - 2*
+_* [AW1] +10% defense (AW2) - 2*_
 * [O] -1 terrain star - 1.5*
 * [O] +1 terrain star - 2*
 * [O] Double terrain stars - 3*
@@ -117,9 +117,9 @@
 
 ## Intelligence/Luck
 
-* [O] +1 vision - 1.5*
+_* [AW1] +1 vision - 1.5*_
 * [O] Piercing Vision - 0.675*
-* [O] +10% luck - 1.25*
+_* [AW1] +10% luck - 1.25*_
 * [C] [Jinx] Adds negative luck to enemy equal to this units positive luck in combat - 4.6875*
 * [C] Negative Luck becomes Positive Luck - 6.25*
 * [C] +10% Luck Armor (Defensive Luck) - 2.5*
@@ -134,8 +134,8 @@
 
 ## Movement/Extra Turn
 
-* [O] +1 movement - 2*
-* [O] Perfect Movement - 4*
+_* [AW1] +1 movement - 2*_
+_* [AW1] Perfect Movement - 4*_
 * [O] Reanimation (all units) - 10* [GameBreaking]
 * [C] Non-Attack Reanimation - 7.5* 
 * [C] Attack Reanimation - 2.5*
@@ -148,7 +148,7 @@
 
 ## CO Zone/Range
 
-* [O] +1 indirect range - 3*
+_* [AW1] +1 indirect range - 3*_
 * [C] +1 direct range - 4.5*
 * [C] -1 inner range (Minimum one) - 2.25*
 * [C] +1 Targeted Power and Ability Range - 1.5*
@@ -164,7 +164,7 @@
 ## Economy/Joining
 
 * [O] -10% deployment costs - 1*
-* [O] +10% deployment funds - 1*
+_* [AW1] +10% deployment funds - 1*_
 * [O] +10% income (Sasha D2D) - 0.75*
 * [O] +10% damage to funds (Platinum Attack) - 1.25*
 * [C] 2x join funds - 1.5*
@@ -173,7 +173,7 @@
 
 ## Healing/Direct Damage
 
-* [O] +1 HP Heal - 1.5*
+_* [AW1] +1 HP Heal - 1.5*_
 * [O] +1 HP Damage - 3*
 * [O] +1 Repair Rate (Rachel) - 0.3*
 * [O] +1 Repair Heal (Caulder) - 0.75*
@@ -190,7 +190,7 @@
 ## Building, Supplies and Cargo
 
 * [O] +2000% capture rate - 6.6* [GameBreaking] [Approved Twice]
-* [O] +10% capture rate - 0.033*
+_* [AW1] +10% capture rate - 0.033*_
 * [C] +10% build rate - 0.0165*
 * [C] Captures Reset - 1* [GameBreaking]
 * [C] Capture Points don't reset - 1.32* [Bannable]
@@ -215,8 +215,8 @@
 
 ## Weather/Tile Abilities
 
-* [O] Single Weather - 3*
-* [O] Single Weather Immunity - 2.25*
+_* [AW1] Single Weather - 3*_
+_* [AW1] Single Weather Immunity - 2.25*_
 * [O] Random Weather - 4.5*
 * [C] Weather lasts +1 day - 3* [GameBreaking]
 * [C] Weather Penalties Doubled - 6* [Gamebreaking]
