@@ -173,10 +173,9 @@ Property Types
 * **[Miss]** Downtime
 * **[Specialty]** High Luck
 
-* **[Veteran Rank]** Always attack with max luck (owned units)
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Always attack with max luck (owned units)
 * +15% Luck (owned units)
 
 ### Daily Weaknesses (D2D)
@@ -185,22 +184,22 @@ Property Types
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* [Cheat Death] Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
-* Enemy CO Zones also act as your Pocket Zone
+* [Cheat Death] Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction (owned units)
+* Enemy CO Zones also act as your Pocket Zone (owned units)
 
 ### Lucky Star (COP) [3*]
 
-* +40% Luck
+* +40% Luck (owned units)
 
 ### Lady Luck (SCOP) [6*]
 
-* +80% Luck
+* +80% Luck (owned units)
 
 ### Leader Unit - Jinx Artillery (from Artilery)
 
 *  [ARTY] Stats & Damage
 *  [ARTY] Range: [2-3] → [2-5] (gameboy wars 3 arty)
-* [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
+* [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range (owned units)
 
 ### Synergy
 
@@ -247,7 +246,7 @@ Property Types
 
 * [APCR] Stats
 * +1 HP Repair Heal (owned units adjacent to this unit)
-* Repair cost a flat rate of 1000 G.
+* Repair cost a flat rate of 1000 G. (owned units)
 
 ### Synergy
 
@@ -349,7 +348,7 @@ Property Types
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** -20% Deployment Cost during Powers (owned units)
-* -10% Deployment Cost
+* -10% Deployment Cost (owned units)
 
 ### Daily Weaknesses (D2D)
 
