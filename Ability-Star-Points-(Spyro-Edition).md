@@ -46,11 +46,11 @@
 
 #### Daily Abilities (D2D)
 
-* +10% Luck (additional damage to an attack) = (0.75)*
+* +10% Luck (additional damage to an attack) 
 
 #### Lucky Star (COP) [30,000 G]
 
-* +40% Luck (additional damage to an attack) = (3)*
+* +40% Luck (additional damage to an attack) 
 
 ***
 
@@ -229,11 +229,11 @@
 
 * +10% Luck
 
-##### Lucky Star (COP) [3*]
+##### Lucky Star (COP) [3*] [27,000 G]
 
 * +40% Luck 
 
-##### Lady Luck (SCOP) [6*]
+##### Lady Luck (SCOP) [6*] [54,000 G]
 
 * +80% Luck 
 
@@ -245,11 +245,11 @@
 
 * None
 
-##### Hyper Repair (COP) [3*]
+##### Hyper Repair (COP) [3*] [27,000 G]
 
 * +2 HP Heal
 
-##### Hyper Upgrade (SCOP) [6*]
+##### Hyper Upgrade (SCOP) [6*] [54,000 G]
 
 * +5 HP Heal
 * [+20/+0] (All Units)
@@ -265,12 +265,12 @@
 * [-10/+0] (Indirect Units)
 * -1 Range (Indirect Units)
 
-##### Max Force (COP) [3*]
+##### Max Force (COP) [3*] [27,000 G]
 
 * [+20/+0] (Non-Soldier Direct units)
 * +1 Movement (Non-Soldier Direct Units)
 
-##### Max Blast (SCOP) [6*]
+##### Max Blast (SCOP) [6*] [54,000 G]
 
 * [+40/+0] (Non-Soldier Direct units)
 * +2 Movement (Non-Soldier Direct Units)
@@ -286,13 +286,13 @@
 * [-10/-0] (Non-Soldier Direct Units)
 * +50% Capture Rate
 
-##### Double Time (COP) [3*]
+##### Double Time (COP) [3*] [27,000 G]
 
 * [+20/+0] (Soldier units)
 * +1 Movement (Soldier Units)
 
 
-##### Victory March (SCOP) [8*]
+##### Victory March (SCOP) [8*] [72,000 G]
 
 * [+50/+0] (Soldier units)
 * +2 Movement (Soldier Units)
@@ -306,12 +306,12 @@
 
 * -10% Unit Price
 
-##### Barter (COP) [3*]
+##### Barter (COP) [3*] [27,000 G]
 
 * -40% Unit Price
 
 
-##### Merchant Union (SCOP) [5*]
+##### Merchant Union (SCOP) [5*] [45,000 G]
 
 * -40% Unit Price
 * Cities become able to deploy ground units.
@@ -329,12 +329,12 @@
 * Clear Weather movement penalties in Snowy Weather 
 * Snow Weather movement penalties in Rainy Weather
 
-##### Blizzard (COP) [3*]
+##### Blizzard (COP) [3*] [27,000 G]
 
 * Snow falls for 1 day.
 
 
-##### Winter Fury (SCOP) [7*]
+##### Winter Fury (SCOP) [7*] [63,000 G]
 
 * Snow falls for 1 day.
 * Deals 2 HP Damage
@@ -349,13 +349,13 @@
 * +1 Range (Indirect Units)
 * [-20/-0] (Non-Soldier Direct Units)
 
-##### Snipe Attack (COP) [3*]
+##### Snipe Attack (COP) [3*] [27,000 G]
 
 * [+30/+0] (Indirect Units)
 * +1 Range (Indirect Units)
 
 
-##### Super Snipe (SCOP) [6*]
+##### Super Snipe (SCOP) [6*] [54,000 G]
 
 * [+30/+0] (Indirect Units)
 * +2 Range (Indirect Units)
@@ -369,11 +369,11 @@
 * [-10/+0] (All Units)
 * -20% Unit Price
 
-##### Gold Rush (COP) [2*]
+##### Gold Rush (COP) [2*] [18,000 G]
 
 * Current Funds are increased by +50%
 
-##### Power of Money (SCOP) [6*]
+##### Power of Money (SCOP) [6*] [54,000 G]
 
 * Firepower rises by 1% for every 300G funds he has available at the time of the power's activation.
 
@@ -388,11 +388,11 @@
 * [+30/+30] (All Units)
 * +20% Unit Price
 
-##### Morale Boost (COP) [4*]
+##### Morale Boost (COP) [4*] [36,000 G]
 
 * [+20/+0] (All Units)
 
-##### Samurai Spirit (SCOP) [7*]
+##### Samurai Spirit (SCOP) [7*] [54,000 G]
 
 * [+20/+20] (All Units)
 * +50% Counter Attack Strength
@@ -408,12 +408,12 @@
 * +10% Bad Luck
 * +50% Counter Attack Strength
 
-##### Enhanced Vision (COP) [3*]
+##### Enhanced Vision (COP) [3*] [27,000 G]
 
 * +1 Vision (All Units)
 * Piercing Vision
 
-##### Counter Break (SCOP) [5*]
+##### Counter Break (SCOP) [5*] [45,000 G]
 
 * +1 Vision (All Units)
 * Piercing Vision
@@ -431,12 +431,12 @@
 * +1 Movement (Transport Units)
 * [-10/-0] (Vehicle & Naval Units)
 
-##### Copter Command (COP) [2*]
+##### Copter Command (COP) [2*] [18,000 G]
 
 * [+25/+0] (Battle Copters)
 * Infantry with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
 
-##### Airborne Assault (SCOP) [6*]
+##### Airborne Assault (SCOP) [6*] [54,000 G]
 
 * [+25/+0] (Battle Copters)
 * Mech with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
@@ -453,11 +453,11 @@
 * -2 Daily Fuel
 * [-30/-0] (Naval Units)
 
-##### Lightning Drive (COP) [3*]
+##### Lightning Drive (COP) [3*] [27,000 G]
 
 * [+15/+10] (Air Units)
 
-##### Lightning Strike (SCOP) [9*]
+##### Lightning Strike (SCOP) [9*] [81,000 G]
 
 * [+15/+10] (Air Units)
 * Non-Infantry Units that are currently in Wait mode are set to Active
@@ -474,12 +474,12 @@
 * Clear weather movement penalties in Rainy weather
 * +7% Increased Rain Chance
 
-##### Tsunami (COP) [4*]
+##### Tsunami (COP) [4*] [36,000 G]
 
 * Deals 1 HP Damage
 * Enemy units lose 50% Fuel
 
-##### Typhoon (SCOP) [7*]
+##### Typhoon (SCOP) [7*] [63,000 G]
 
 * Deals 2 HP Damage
 * Enemy units lose 50% Fuel
@@ -494,13 +494,13 @@
 * [+10/+0] (Vehicle Units)
 * [-10/+0] (Non-vehicle Units)
 
-##### Turbo Charge (COP) [3*]
+##### Turbo Charge (COP) [3*] [27,000 G]
 
 * [+20/+0] (Vehicle Units)
 * +1 Movement (Vehicle Units)
 * Allied Units Recover all fuel & ammo
 
-##### Overdrive (SCOP) [6*]
+##### Overdrive (SCOP) [6*] [54,000 G]
 
 * [+40/+0] (Vehicle Units)
 * +2 Movement (Vehicle Units)
@@ -518,7 +518,7 @@
 * Terrain movement set to 1 for clear and Rain (All Units)
 * Snow Regular Costs
 
-##### Meteor Strike (SCOP) [10*]
+##### Meteor Strike (SCOP) [10*] [90,000 G]
 
 * [+20/+20] (All Units)
 * 1 [0-2] Silo range 8 HP damage meteor (highest combined HP, highest unit value, or 2x indirect value)
@@ -531,12 +531,12 @@
 
 * [+10/+0] (All Units)
 
-##### Black Wave (COP) [5*]
+##### Black Wave (COP) [5*] [45,000 G]
 
 * Deals 1 HP Damage
 * 1 HP Heal
 
-##### Black Storm (SCOP) [9*]
+##### Black Storm (SCOP) [9*] [81,000 G]
 
 * Deals 2 HP Damage
 * 2 HP Heal
@@ -549,11 +549,11 @@
 
 * None
 
-##### Sideslip (COP) [2*]
+##### Sideslip (COP) [2*] [18,000 G]
 
 * +1 Movement (All Units)
 
-##### Sidewinder (SCOP) [5*]
+##### Sidewinder (SCOP) [5*] [45,000 G]
 
 * +2 Movement (All Units)
 
@@ -565,11 +565,11 @@
 
 * Units gain 10% firepower per terrain star (Ground & Naval Units)
 
-##### Terrain tactics (COP) [4*]
+##### Terrain tactics (COP) [4*] [36,000 G]
 
 * Terrain movement set to 1 for clear and Rain (All Units)
 
-##### Prime Tactics (SCOP) [7*]
+##### Prime Tactics (SCOP) [7*] [63,000 G]
 
 * +100% Terrain Defense 
 * Terrain movement set to 1 for clear and Rain (All Units)
@@ -583,12 +583,12 @@
 * +5% Luck
 * +10% Bad Luck
 
-##### Brute Force (COP) [3*]
+##### Brute Force (COP) [3*] [27,000 G]
 
 * +35% Luck
 * +10% Bad Luck
 
-##### Barbaric Blow (SCOP) [6*]
+##### Barbaric Blow (SCOP) [6*] [54,000 G]
 
 * +75% Luck
 * +20% Bad Luck
@@ -609,11 +609,11 @@
 
 * +10% Luck
 
-##### Lucky Star (COP) [3*]
-
+##### Lucky Star (COP) [3*] [150 Points]
+ 
 * +40% Luck 
 
-##### Lady Luck (SCOP) [6*]
+##### Lady Luck (SCOP) [6*] [300 Points]
 
 * +80% Luck 
 
@@ -625,11 +625,11 @@
 
 * None
 
-##### Hyper Repair (COP) [3*]
+##### Hyper Repair (COP) [3*] [150 Points]
 
 * +2 HP Heal
 
-##### Hyper Upgrade (SCOP) [6*]
+##### Hyper Upgrade (SCOP) [6*] [300 Points]
 
 * +5 HP Heal
 * [+20/+0] (All Units)
@@ -644,12 +644,12 @@
 * [+20/+0] (Non-Soldier Direct units)
 * -1 Range (Indirect Units)
 
-##### Max Force (COP) [3*]
+##### Max Force (COP) [3*] [150 Points]
 
 * [+30/+0] (Non-Soldier Direct units)
 * +1 Movement (Non-Soldier Direct Units)
 
-##### Max Blast (SCOP) [6*]
+##### Max Blast (SCOP) [6*] [300 Points]
 
 * [+50/+0] (Non-Soldier Direct units)
 * +2 Movement (Non-Soldier Direct Units)
@@ -664,12 +664,12 @@
 * [-10/-0] (Non-Soldier Direct Units)
 * +50% Capture Rate
 
-##### Double Time (COP) [3*]
+##### Double Time (COP) [3*] [150 Points]
 
 * [+30/+0] (Soldier units)
 * +1 Movement (Soldier Units)
 
-##### Victory March (SCOP) [8*]
+##### Victory March (SCOP) [8*] [400 Points]
 
 * [+60/+0] (Soldier units)
 * +2 Movement (Soldier Units)
@@ -683,11 +683,11 @@
 
 * -10% Unit Price
 
-##### Barter (COP) [3*]
+##### Barter (COP) [3*] [150 Points]
 
 * -40% Unit Price
 
-##### Merchant Union (SCOP) [5*]
+##### Merchant Union (SCOP) [5*] [250 Points]
 
 * -40% Unit Price
 * Cities become able to deploy ground units.
@@ -700,12 +700,12 @@
 
 * (+10%/+0) On Plains Tiles (All Units)
 
-##### Beat Down (COP) [3*]
+##### Beat Down (COP) [3*] [150 Points]
 
 * (+20%/+0) On Plains Tiles (All Units)
 * +1 Range (Indirect Ground Units)
 
-##### Block Rock (SCOP) [6*]
+##### Block Rock (SCOP) [6*] [300 Points]
 
 * (+40%/+0) On Plains Tiles (All Units)
 * +1 Range (Indirect Ground Units)
@@ -719,11 +719,11 @@
 
 * +1 Repair Rate
 
-##### Lucky Lass (COP) [3*]
+##### Lucky Lass (COP) [3*] [150 Points]
 
 * +30% Luck
 
-##### Covering Fire (SCOP) [6*]
+##### Covering Fire (SCOP) [6*] [300 Points]
 
 * 1 [0~2] range 3 HP damage missile (highest combined HP, foot soldiers 2x, capturing foot soldiers 8x)
 * 1 [0~2] range 3 HP damage missile (highest unit value)
@@ -743,12 +743,12 @@
 * [+20/+0]% (snowy weather)
 * Standard Fuel Consumption (snowy weather)
 
-##### Blizzard (COP) [3*]
+##### Blizzard (COP) [3*] [150 Points]
 
 * Snow falls for 2 days.
 
 
-##### Winter Fury (SCOP) [7*]
+##### Winter Fury (SCOP) [7*] [350 Points]
 
 * Snow falls for 2 days.
 * Deals 2 HP Damage
@@ -763,13 +763,13 @@
 * +1 Range (Indirect Units)
 * [-20/-0] (Non-Soldier Direct Units)
 
-##### Snipe Attack (COP) [3*]
+##### Snipe Attack (COP) [3*] [150 Points]
 
 * [+30/+0] (Indirect Units)
 * +1 Range (Indirect Units)
 
 
-##### Super Snipe (SCOP) [6*]
+##### Super Snipe (SCOP) [6*] [300 Points]
 
 * [+30/+0] (Indirect Units)
 * +2 Range (Indirect Units)
@@ -783,11 +783,11 @@
 * [-10/+0] (All Units)
 * -20% Unit Price
 
-##### Gold Rush (COP) [2*]
+##### Gold Rush (COP) [2*] [100 Points]
 
 * Current Funds are increased by +50%
 
-##### Power of Money (SCOP) [6*]
+##### Power of Money (SCOP) [6*] [300 Points]
 
 * Firepower rises by 1% for every 300G funds he has available at the time of the power's activation.
 
@@ -799,11 +799,11 @@
 
 * +100G Income per day (all owned properties)
 
-##### Market Crash (COP) [2*]
+##### Market Crash (COP) [2*] [100 Points]
 
 * Reduces all enemies' power charge by ((Current Funds / 50,000) x 100)%.
 
-##### War Bonds (SCOP) [6*]
+##### War Bonds (SCOP) [6*] [300 Points]
 
 * +50% Conversion of Damage to Funds
 
@@ -818,11 +818,11 @@
 * [+20/+20] (All Units)
 * +20% Unit Price
 
-##### Morale Boost (COP) [4*]
+##### Morale Boost (COP) [4*] [200 Points]
 
 * [+30/+0] (All Units)
 
-##### Samurai Spirit (SCOP) [7*]
+##### Samurai Spirit (SCOP) [7*] [350 Points]
 
 * [+30/+30] (All Units)
 * +100% Counter Attack Strength
@@ -838,13 +838,13 @@
 * +5% Bad Luck
 * -1 Enemy terrain stars (min 0, reduced before Lash's star-doubling power).
 
-##### Enhanced Vision (COP) [3*]
+##### Enhanced Vision (COP) [3*] [150 Points]
 
 * +1 Vision (All Units)
 * Piercing Vision
 * -1 Enemy terrain stars (min 0, reduced before Lash's star-doubling power).
 
-##### Counter Break (SCOP) [5*]
+##### Counter Break (SCOP) [5*] [250 Points]
 
 * +1 Vision (All Units)
 * Piercing Vision
@@ -862,12 +862,12 @@
 * +1 Movement (Transport Units)
 * [-10/-0] (Naval Units)
 
-##### Copter Command (COP) [2*]
+##### Copter Command (COP) [2*] [100 Points]
 
 * [+20/+0] (Battle Copters)
 * Infantry with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
 
-##### Airborne Assault (SCOP) [6*]
+##### Airborne Assault (SCOP) [6*] [300 Points]
 
 * [+20/+0] (Battle Copters)
 * Mech with 9 HP appear in each unoccupied owned city, starting from the NW (until the unit cap is reached). 
@@ -880,11 +880,11 @@
 
 * [+30/-20] (All Units)
 
-##### Knuckleduster (COP) [3*]
+##### Knuckleduster (COP) [3*] [150 Points]
 
 * [+20/+0] (All Units)
 
-##### Haymaker (SCOP) [6*]
+##### Haymaker (SCOP) [6*] [300 Points]
 
 * [+50/+0] (All Units)
 
@@ -901,12 +901,12 @@
 * -2 Daily Fuel
 * [-10/-0] (Naval Units)
 
-##### Lightning Drive (COP) [3*]
+##### Lightning Drive (COP) [3*] [150 Points]
 
 * Non-Infantry Units that are currently in Wait mode are set to Active
 * 1/2  Firepower (reactivated units)
 
-##### Lightning Strike (SCOP) [9*]
+##### Lightning Strike (SCOP) [9*] [450 Points]
 
 * Non-Infantry Units that are currently in Wait mode are set to Active
 
@@ -919,12 +919,12 @@
 * [+20/+0] (Naval Units)
 * [-10/-0] (Air Units)
 
-##### Tsunami (COP) [4*]
+##### Tsunami (COP) [4*] [200 Points]
 
 * Deals 1 HP Damage
 * Enemy units lose 50% Fuel
 
-##### Typhoon (SCOP) [7*]
+##### Typhoon (SCOP) [7*] [350 Points]
 
 * Deals 2 HP Damage
 * Enemy units lose 50% Fuel
@@ -939,13 +939,13 @@
 * [+20/+0] (Vehicle Units)
 * [-10/+0] (Air & Naval Units)
 
-##### Turbo Charge (COP) [3*]
+##### Turbo Charge (COP) [3*] [150 Points]
 
 * [+20/+0] (Vehicle Units)
 * +1 Movement (Vehicle Units)
 * Allied Units Recover all fuel & ammo
 
-##### Overdrive (SCOP) [6*]
+##### Overdrive (SCOP) [6*] [300 Points]
 
 * [+40/+0] (Vehicle Units)
 * +2 Movement (Vehicle Units)
@@ -960,12 +960,12 @@
 * [+0/+20]% against Ranged Attacks
 * [+10/+10] per Comm. Tower
 
-##### Tower Shield (COP) [3*]
+##### Tower Shield (COP) [3*] [150 Points]
 
 * [+0/+40]% against Ranged Attacks
 * [+20/+20] per Comm. Tower
 
-##### Tower of Power (SCOP) [6*]
+##### Tower of Power (SCOP) [6*] [300 Points]
 
 * [+0/+60]% against Ranged Attacks
 * [+30/+30] per Comm. Tower
@@ -980,8 +980,8 @@
 ##### Daily Abilities (D2D)
 
 * [+10/+10] (All Units)
-
-##### Ex Machina (SCOP) [10*]
+ 
+##### Ex Machina (SCOP) [10*] [500 Points]
 
 * 1 [0~2] range 3 HP damage crippling bolt (highest combined HP or highest funds value)
 
@@ -993,12 +993,12 @@
 
 * [+40/+0] (non-silo properties)
 
-##### Urban Blight (COP) [3*]
+##### Urban Blight (COP) [3*] [150 Points]
 
 * [+40/+0] (non-silo properties)
 * 3 HP of damage to Enemy Units (non-silo properties)
 
-##### High Society (SCOP) [6*]
+##### High Society (SCOP) [6*] [300 Points]
 
 * [+80/+0] (non-silo properties)
 * [+3/+0]  (per owned Property)
@@ -1011,13 +1011,13 @@
 
 * [+10/+0] (Road Tiles)
 
-##### Forced March (COP) [3*]
+##### Forced March (COP) [3*] [150 Points]
 
 * [+10/+0] (Road Tiles)
 * +1 Movement (All Units)
 
 
-##### Trail of Woe (SCOP) [5*]
+##### Trail of Woe (SCOP) [5*] [250 Points]
 
 * [+20/+0] (Road Tiles)
 * +2 Movement (All Units)
@@ -1031,12 +1031,12 @@
 * +20% Luck
 * +15% Bad Luck
 
-##### Overclock (COP) [3*]
+##### Overclock (COP) [3*] [150 Points]
 
 * +35% Luck
 * +10% Bad Luck
 
-##### System Crash (SCOP) [7*]
+##### System Crash (SCOP) [7*] [350 Points]
 
 * +75% Luck
 * +30% Bad Luck
@@ -1049,12 +1049,12 @@
 
 * [+10/+0] (All Units)
 
-##### Black Wave (COP) [5*]
+##### Black Wave (COP) [5*] [250 Points]
 
 * Deals 1 HP Damage
 * 1 HP Heal
 
-##### Black Storm (SCOP) [9*]
+##### Black Storm (SCOP) [9*] [450 Points]
 
 * Deals 2 HP Damage
 * 2 HP Heal
@@ -1067,11 +1067,11 @@
 
 * None
 
-##### Sideslip (COP) [2*]
+##### Sideslip (COP) [2*] [100 Points]
 
 * +1 Movement (All Units)
 
-##### Sidewinder (SCOP) [5*]
+##### Sidewinder (SCOP) [5*] [250 Points]
 
 * +2 Movement (All Units)
 
@@ -1083,11 +1083,11 @@
 
 * Units gain 5% firepower per terrain star (Ground & Naval Units)
 
-##### Terrain tactics (COP) [4*]
+##### Terrain tactics (COP) [4*] [200 Points]
 
 * Terrain movement set to 1 for clear and Rain (All Units)
 
-##### Prime Tactics (SCOP) [7*]
+##### Prime Tactics (SCOP) [7*] [350 Points]
 
 * +100% Terrain Defense 
 * Terrain movement set to 1 for clear and Rain (All Units)
@@ -1101,12 +1101,12 @@
 * +15% Luck
 * +10% Bad Luck
 
-##### Brute Force (COP) [3*]
+##### Brute Force (COP) [3*] [150 Points]
 
 * +35% Luck
 * +10% Bad Luck
 
-##### Barbaric Blow (SCOP) [6*]
+##### Barbaric Blow (SCOP) [6*] [300 Points]
 
 * +75% Luck
 * +30% Bad Luck
@@ -1121,7 +1121,7 @@
 
 * [+20/+0] (Direct-Attack Ground units)
 
-#### Rally Cry (COP)
+#### Rally Cry (COP) [60 Points Damage]
 
 * +2 movement (Direct-Attack Ground units)
 
@@ -1133,7 +1133,7 @@
 
 * [+0/+20] (All Units)
 
-#### Reinforce (COP)
+#### Reinforce (COP) [60 Points Damage]
 
 * +3 HP Heal
 
@@ -1158,7 +1158,7 @@
 
 * [+10/+10] (All Units)
 
-#### Deep Strike (COP)
+#### Deep Strike (COP) [60 Points Damage]
 
 * +2 movement (All Units)
 * +2 Range (Indirect Units)
@@ -1171,7 +1171,7 @@
 
 * [+40/+20] (Air Units)
 
-#### Sonic Boom (COP)
+#### Sonic Boom (COP) [60 Points Damage]
 
 * +2 Movement (Air Units)
 
@@ -1183,7 +1183,7 @@
 
 * [+20/+10] (Indirect & Naval Units)
 
-#### (COP)
+#### Longshot (COP) [60 Points Damage]
 
 * +2 Range (Indirect Units)
 
@@ -1203,7 +1203,7 @@
 
 * [+20/+30] (Air Units)
 
-#### Wingman (COP)
+#### Wingman (COP) [60 Points Damage]
 
 * [+0/+300] (Air Units)
 
@@ -1215,7 +1215,7 @@
 
 * [+10/+40] (Naval, Seaplanes and Copters)
 
-#### Supply Chain (COP)
+#### Supply Chain (COP) [60 Points Damage]
 
 * Refills fuel, ammo and materials for all units.
 
@@ -1227,7 +1227,7 @@
 
 * All units are unaffected by weather conditions (even outside zone)
 
-#### Stormfront (COP)
+#### Stormfront (COP) [60 Points Damage]
 
 * Randomly changes the weather to Snow, Rain or Sandstorm. The weather lasts for 3 days.
 ***
@@ -1238,7 +1238,7 @@
 
 * [+50/+50] (all units)
 
-#### Firestorm (COP)
+#### Firestorm (COP) [60 Points Damage]
 
 *  1 [0~2] range 8 HP damage bomb (highest combined HP, gunboat mult 0.5x)
 ***
