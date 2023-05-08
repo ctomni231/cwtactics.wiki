@@ -347,19 +347,23 @@ Property Types
 * **[Specialty]** Price Control
 
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** -20% Deployment Cost during Powers (owned units)
+* **[Veteran Rank]**  -30% Deployment cost for City Deployment (owned units)
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** -20% Deployment Cost during Powers (owned units)
 * -10% Deployment Cost
 
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~1 Range]
+### Commander Zone (COZ) [0~1 or 0~2 Range]
 
-* 
+* Enemy can't deploy units 
+* Enemy properties disabled
+* Free Repair & resupply any property but enemy pays for them.
 
 ###  Barter (COP) [3~*]
 
@@ -367,6 +371,7 @@ Property Types
 
 ### Merchant Union (SCOP) [6~*]
 
+* **[Veteran Rank]**  -30% Deployment cost for City Deployment (owned units)
 * +10% Deployment Price (enemy units)
 * City Deployment at +30% Deployment Cost (owned ground units)
 
@@ -376,7 +381,6 @@ Property Types
 * [ARTY] Primary Weapon {TOW Missile} (enemy vehicle units)
 * [TANK] Secondary {MG} (all viable enemies)
 * [APC] Resupply with a limit of 1 before needs to be resupplied
-* Free Repair & resupply any property
 
 ### Synergy
 
