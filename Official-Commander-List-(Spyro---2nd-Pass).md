@@ -344,29 +344,36 @@ CO Zone: 4 Spaces
 
 * **[Hit]** Chocolate
 * **[Miss]** Cowards
-* **[Specialty]** Soldiers
+* **[Specialty]** Soldiers & Transports
 
+* **[Veteran Rank]** 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
+* +30% Capture Rate {Owned Soldier Units (includes bikes)}
+* [+20/+10] {Owned Soldier Units (includes bikes)}
 * 
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/-0] {owned non-soldier direct units}
+*
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* 
+* [+0/+10] {Owned Soldier Units}
 
-###  (COP) [?*]
+### Double Time (COP) [3*]
 
-* 
+* Perfect Movement {Owned Soldier Units}
 
-### (SCOP) [?*]
 
-* 
+### Victory March (SCOP) [8*]
+
+* Capture Rate {Owned Soldier Units}
+* Perfect Movement {Owned Soldier Units}
+
 
 ### Leader Unit - ??? (from ???)
 
