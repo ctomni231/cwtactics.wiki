@@ -302,7 +302,7 @@ CO Zone: 4 Spaces
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** (+30/+0) {owned non-soldier direct units}
-* **[Veteran Rank]** (-0/-20) vs. enemy indirect units {owned units}
+* **[Veteran Rank]** (-0/-10) (indirect units)
 * (+20/+0) {owned non-soldier direct units}
 
 ### Daily Weaknesses (D2D)
@@ -313,6 +313,7 @@ CO Zone: 4 Spaces
 ### Commander Zone (COZ) [0~1 Range]
 
 * [+30/+0] {owned Direct-vehicle units}
+* (-0/-20) vs. enemy indirect units
 
 ### Max Force (COP) [3*]
 
@@ -324,9 +325,11 @@ CO Zone: 4 Spaces
 * [+50/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - War Tank (from MD Tank)
+### Leader Unit - Battle Tank (from MD Tank)
 
-* 
+* [NTNK] Stats
+* [WRTK] Defense
+
 
 ### Synergy
 
