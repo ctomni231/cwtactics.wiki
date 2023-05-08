@@ -333,8 +333,8 @@ CO Zone: 4 Spaces
 
 ### Synergy
 
-* 
-
+* [Max] Power Wrench [1*]
+* [Grit] Big Country [2*]
 
 ***
 
@@ -342,9 +342,9 @@ CO Zone: 4 Spaces
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Chocolate
+* **[Miss]** Cowards
+* **[Specialty]** Soldiers
 
 * **[Veteran Rank]** 
 
