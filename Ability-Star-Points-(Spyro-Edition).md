@@ -65,11 +65,11 @@ Transports | APC, Transport Copter, Lander
 
 #### Daily Abilities (D2D)
 
-* +10% Luck (additional damage to an attack) = 0.75*
+* +10% Luck (additional damage to an attack) 
 
 #### Lucky Star (COP) [30,000 G]
 
-* +40% Luck (additional damage to an attack) = 3*
+* +40% Luck (additional damage to an attack)
 
 ***
 
@@ -81,7 +81,7 @@ Transports | APC, Transport Copter, Lander
 
 #### Hyper Repair (COP) [30,000 G]
 
-* +2 HP Heal = 1.5*
+* +2 HP Heal 
 
 ***
 
@@ -94,7 +94,7 @@ Transports | APC, Transport Copter, Lander
 
 #### Max Force (COP) [30,000 G]
 
-* [+20/+0] (Non-Foot Soldier Direct Units)
+* [+20/+0] (Non-Foot Soldier Direct Units) 
 * +1 Movement (Non-Foot Soldier Direct Units)
 * +1 Movement (Transport Units)
 
