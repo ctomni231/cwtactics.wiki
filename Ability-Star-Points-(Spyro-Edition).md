@@ -46,11 +46,11 @@
 
 #### Daily Abilities (D2D)
 
-* +10% Luck (additional damage to an attack)
+* +10% Luck (additional damage to an attack) = (0.75)*
 
 #### Lucky Star (COP) [30,000 G]
 
-* +40% Luck (additional damage to an attack)
+* +40% Luck (additional damage to an attack) = (3)*
 
 ***
 
