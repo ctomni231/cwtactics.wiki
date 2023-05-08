@@ -346,10 +346,6 @@ Property Types
 * **[Miss]** Medicene
 * **[Specialty]** Price Control
 
-
-* **[Veteran Rank]** -20% Deployment Cost during Powers (owned units)
-* **[Veteran Rank]**  -30% Deployment cost for City Deployment (owned units)
-
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** -20% Deployment Cost during Powers (owned units)
