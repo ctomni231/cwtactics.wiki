@@ -48,7 +48,7 @@
 * Primary: None
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
-## FLRE - Flame Tank (Flare) [Direct Land Vehicle Recon Incendiary Off-Tank - Niche]
+## FTNK - Flame Tank (Flare) [Direct Land Vehicle Scout Incendiary Off-Tank - Niche]
 
 * Build: 5000 G. (Factory)
 * Movement: 5 (Tank - Treads)
@@ -145,7 +145,7 @@
 * Primary: {1~1} Cannon [5 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
-## MISS - Missiles [Indirect Land Vehicle Recon - Niche]
+## MISS - Missiles [Indirect Land Vehicle Scout - Niche]
 
 * Build: 12000 G. (Factory)
 * Movement: 4 (Tyre - Tire A)
@@ -366,7 +366,7 @@
 * Ability - Supply: Restores fuel and ammo to loaded [Copter] units
 * Ability - Drop: Ability to drop [Copter] units on their legal terrain
 
-## SUBM - Submarine [Direct Sea Sub Ship Recon - Sea Niche]
+## SUBM - Submarine [Direct Sea Sub Ship Scout - Sea Niche]
 
 * Build: [18000 G.] 20000 G. (Seaport)
 * Movement: 6 (Ship - Sea)
