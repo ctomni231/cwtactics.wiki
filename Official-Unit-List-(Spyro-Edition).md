@@ -401,7 +401,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Niche) | (Direct [AI], Air, Biplane)
-Cost (Build): | 5000 G | (Carrier Only)
+Cost (Build): | 7500 G | (Carrier Only)
 Movement (Class): | 8 | (Biplane/Mid Air)
 Vision (Extra): | 4 | 
 Fuel (Extra): | 40 | (-5 Daily)
