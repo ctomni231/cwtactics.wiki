@@ -16,7 +16,7 @@
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 * Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
 
-## BIKE - Bike [Direct Land Vehicle Soldier - Soldiers Core]
+## BIKE - Bike [Direct Land Bike Vehicle Soldier - Soldiers Core]
 
 * Build: 2500 G. (Factory)
 * Movement: 5 (Bike - Tire B)
