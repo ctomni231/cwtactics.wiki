@@ -66,7 +66,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Niche) | (Land, Mobile Soldier, [Direct])
+Competitive Name (Tags) | Troops (Niche) | (Land, Vehicle Soldier, [Direct])
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tire [Tire B])
 Fuel: | 70
@@ -137,6 +137,22 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Weapon 1: | Vulcan | 1-1 | Direct | 6
 Weapon 2: | None |  |  | 
 
+## TANK - Tank
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Core | (Land, Direct, Vehicle, Tank)
+Cost (Build): | 7000 G. | (Base/Factory)
+Movement (Class): | 6 | (Tread/Tank)
+Fuel: | 70
+Vision (Extra): | 3 | 
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Cannon | 1-1 | Direct | 6
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 
 ## APCR - Armored Personnel Carrier Rig [Direct Land Vehicle Transport - Transport Core]
