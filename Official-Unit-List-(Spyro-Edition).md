@@ -29,7 +29,7 @@ Weapon 2: | ??? | ??? | ??? | ???
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Core) | (Land, Foot Soldier, [Direct])
+Competitive Name (Tags) | Troops (Core) | (Direct [AI], Land, Foot Soldier)
 Cost (Build): | 1,000 G. | (Base/Factory)
 Movement (Class): | 3 | (Foot/Infantry)
 Fuel: | 99
@@ -48,7 +48,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Niche) | (Land, Foot Soldier, [Direct])
+Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Foot Soldier)
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 2 | (Mech)
 Fuel: | 70
@@ -66,7 +66,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Niche) | (Land, Vehicle Soldier, Bike, [Direct])
+Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Vehicle Soldier, Bike)
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tire [Tire B])
 Fuel: | 70
@@ -84,7 +84,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Niche | (Land, Direct, Vehicle)
+Competitive Name (Tags) | Niche | (Direct [AI], Scout, Land, Vehicle)
 Cost (Build): | 4000 G. | (Base/Factory)
 Movement (Class): | 8 | (Tire [Tire A])
 Fuel: | 80
@@ -101,7 +101,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Niche | (Land, Direct, Vehicle, Incendiary Off-Tank)
+Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle, Incendiary Off-Tank)
 Cost (Build): | 5000 G. | (Base/Factory)
 Movement (Class): | 5 | (Treads/Tank)
 Fuel: | 60
@@ -124,7 +124,7 @@ Weapon 2: | Incendiary Grenades | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Core | (Land, Direct, Vehicle, Off-Tank)
+Competitive Name (Tags) | Core | (Direct [AI], Land, Vehicle, Off-Tank)
 Cost (Build): | 8000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
 Fuel: | 60
@@ -153,6 +153,94 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 ---| --- | --- | --- | --- |
 Weapon 1: | Cannon | 1-1 | Direct | 6
 Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+
+## MDTK - Medium Tank
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
+Cost (Build): | 16000 G | (Base/Factory)
+Movement (Class): | 5 | (Tread/Tank)
+Fuel: | 50
+Vision (Extra): | 1 | 
+Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Cannon | 1-1 | Direct | 5
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+
+## NTNK - Neotank
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
+Cost (Build): | 22000 G. | (Base/Factory)
+Movement (Class): | 6 | (Tread/Tank)
+Fuel: | 99
+Vision (Extra): | 1 | 
+Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | New Cannon | 1-1 | Direct | 6
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+
+## MTNK - Megatank
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Leader Niche | (Direct [AI], Land, Vehicle, Tank)
+Cost (Build): | 28000 G. | (Base/Factory)
+Movement (Class): | 4 | (Tread/Tank)
+Fuel: | 50
+Vision (Extra): | 1 | 
+Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Megacannon | 1-1 | Direct | 3
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+
+## TDYR - Tank Destroyer
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle)
+Cost (Build): | 12000 G. | (Base/Factory)
+Movement (Class): | 5 | (Mud Tires [Tire B])
+Fuel: | 50
+Vision (Extra): | 2 | 
+Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | AT Cannon | 1-1 | Direct | 6
+Weapon 2: | None |  |  | 
+
+## ATNK - Anti-Tank
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle)
+Cost (Build): | 11000 G. | (Base/Factory)
+Movement (Class): | 4 | (Mud Tire [Tire B])
+Fuel: | 50
+Vision (Extra): | 2 | 
+Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | AT Cannon | 1-3 | Direct | 6
+Weapon 2: | None |  |  | 
+
+
+
 
 
 ## APCR - Armored Personnel Carrier Rig [Direct Land Vehicle Transport - Transport Core]
@@ -187,17 +275,6 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 * Primary: {2~3} Cannon [6 ammo]
 * Secondary: None
 
-## TANK - Tank [Direct Land Vehicle Tank = Core]
-
-* Build: 7000 G. (Factory)
-* Movement: 6 (Tank - Tread)
-* Fuel: 70
-* Vision: 3
-* Star Value: 50 {1.0}
-* Primary: {1~1} Cannon [6 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-
-
 ## ATNK - Anti-Tank [Indirect Land Vehicle - Niche]
 
 * Build: 11000 G. (Factory)
@@ -208,25 +285,6 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 * Primary: {1~3} Flak Cannon [6 ammo]
 * Secondary: None
 
-## TDYR - Tank Destroyer [Direct Land Vehicle - Niche]
-
-* Build: 12000 G. (Factory)
-* Movement: 5 (Tank - Tread)
-* Fuel: 50
-* Vision: 2
-* Star Value: 80 {1.6}
-* Primary: {1~1} Cannon [6 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-
-## MDTK - Medium Tank [Direct Land Vehicle Tank - Tech]
-
-* Build: 12000 G. (Factory)
-* Movement: 5 (Tank - Tread)
-* Fuel: 50
-* Vision: 2
-* Star Value: 80 {1.6}
-* Primary: {1~1} Cannon [5 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
 
 ## MISS - Missiles [Indirect Land Vehicle Recon - Niche]
 
@@ -248,16 +306,6 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 * Primary: {3~5} Rockets [5 ammo]
 * Secondary: None
 
-## NTNK - Neotank [Direct Land Vehicle Tank - Tech]
-
-* Build: 16000 G. (Factory)
-* Movement: 6 (Tank - Tread)
-* Fuel: 99
-* Vision: 2
-* Star Value: 90 {1.8}
-* Primary: {1~1} New Cannon [6 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-
 ## PRNR - Piperunner [Indirect Land Vehicle Pipe - Niche]
 
 * Build: 20000 G. (Factory)
@@ -276,16 +324,6 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 * Vision: 1
 * Star Value: 100 {2.1}
 * Primary: {1~1} Battle Cannon [4 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-
-## MTNK - Megatank [Direct Land Vehicle Tank - Leader Niche]
-
-* Build: 28000 G. (Factory)
-* Movement: 4 (Tank - Tread)
-* Fuel: 50
-* Vision: 1
-* Star Value: 110 {2.2}
-* Primary: {1~1} Mega Cannon [3 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
 # Air Units
