@@ -201,7 +201,7 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1 [ID]: | [ATCN] AT Cannon | 1-1 | Direct | 6
+Weapon 1 [ID]: | [CANN] AT Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## ATNK - Anti-Tank
@@ -218,7 +218,7 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1 [ID]: | [ATCN] AT Cannon | 1-3 | Indirect | 6
+Weapon 1 [ID]: | [CANN] AT Cannon | 1-3 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## ARTY - Artillery
@@ -319,28 +319,6 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
 # Air Units
-## ID - Unit Name
-
-**Name** | **Info/Value** | **(Extra Info/Values)**
- ---| --- | ---
-Competitive Name (Tags) | ??? | (???)
-Cost (Build): | ??? | (???)
-Movement (Class): | ??? | (???)
-Vision (Extra): | ??? | (???)
-Fuel (Extra): | ?? | (???)
-Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
-Ability (Description): | ??? | (???)
-
-### Weapons
-| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
----| --- | --- | --- | --- |
-Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
-Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
-
-### Special - ???
-
-*
-
 ## FGTR - Fighter (Jet)
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
@@ -433,70 +411,62 @@ Ability (Description): | Sea Resupply | (Can resupply on Seaports/Temporary Seap
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [BOMB] 1-1 | Direct | 3 | 
+Weapon 1: [ID] | [BOMB] Bombs | 1-1 | Direct | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## ID - Unit Name
+## BCTR - Battle Copter or B-Copter
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | ??? | (???)
-Cost (Build): | ??? | (???)
-Movement (Class): | ??? | (???)
-Vision (Extra): | ??? | (???)
-Fuel (Extra): | ?? | (???)
-Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
-Ability (Description): | ??? | (???)
+Competitive Name (Tags) | Core | (Direct [AI], Air, Copter)
+Cost (Build): | 9000 G. | (Airport)
+Movement (Class): | 6 | (Copter/Low Air)
+Vision (Extra): | 3 | 
+Fuel (Extra): | 99 | (-2 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
-Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
+Weapon 1 [ID]: | [MISL] Missiles | 1-1 | Direct | 6
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-### Special - ???
+## TCTR - Transport Copter or T-Copter
 
-*
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Transport (Core) | (Direct [AI], Copter, Transport)
+Cost (Build): | 5000 G. | (Airport)
+Movement (Class): | 6 | (Copter/Low Air)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 99 | (-2 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
+Ability 1 (Description): | Load | (Ability to pick up [Foot Soldier] units [1 capacity])
+Ability 2 (Description): | Drop | (Ability to drop [Foot Soldier] units on their legal terrain
 
-BCTR - Battle Copter [Direct Air Copter - Core]
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
-    Build: 9000 G. (Airport)
-    Movement: 6 (Copter - Low Air)
-    Fuel: 99 (-2 Daily)
-    Vision: 2
-    Star Value: 60 {1.2}
-    Primary: {1~1} Missiles [6 ammo]
-    Secondary: {1~1} Machine Gun [Infinite ammo]
+## BKBM - Black Bomb
 
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Direct, Air, Nuke)
+Cost (Build): | 25000 G. | (Airport)
+Movement (Class): | 9 | (Biplane/Mid Air)
+Vision (Extra): | 1 | 
+Fuel (Extra): | 45 | (-5 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 30 Points | (0.6)
+Ability (Description): | _**Special - Explode (Below Weapon)**_ | 
 
-
-## TCTR - Transport Copter [Direct Air Copter Transport - Transport Core]
-
-* Build: 5000 G. (Airport)
-* Movement: 6 (Copter - Low Air)
-* Fuel: 99 (-2 Daily)
-* Vision: 1
-* Star Value: 50 {1.0}
-* Primary: None
-* Secondary: None
-* Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
-* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
-
-
-
-
-
-
-## BKBM - Blackbomb Nuke [Direct Air Nuke - Niche]
-
-* Build: 25000 G. (Airport)
-* Movement: 9 (Biplane - Mid Air)
-* Fuel: 45 (-5 Daily)
-* Vision: 1
-* Star Value: 30 {0.6}
-* Primary: None
-* Secondary: None
-* Ability: _**Special - Explode (Below)**_
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ### Special - Explode
 
@@ -519,8 +489,8 @@ Ability (Description): | ??? | (???)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [???] ??? | ??? | ??? | 
-Weapon 2: [ID] | [???] ??? | ??? | ??? | 
+Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
+Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
 
 ### Special - ???
 
