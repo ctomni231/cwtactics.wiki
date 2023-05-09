@@ -236,26 +236,97 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | AT Cannon | 1-3 | Direct | 6
+Weapon 1: | AT Cannon | 1-3 | Indirect | 6
 Weapon 2: | None |  |  | 
 
+## ARTY - Artillery
 
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Core | (Indirect [AI], Land, Vehicle)
+Cost (Build): | 6000 G. | (Base/Factory)
+Movement (Class): | 5 | (Tread/Tank)
+Fuel: | 50
+Vision (Extra): | 1 | 
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Cannon | 2-3 | Indirect | 6
+Weapon 2: | None |  |  | 
 
+## RCKT - Rockets
 
-## APCR - Armored Personnel Carrier Rig [Direct Land Vehicle Transport - Transport Core]
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Tech | (Indirect [AI], Land, Vehicle)
+Cost (Build): | 15000 G. | (Base/Factory)
+Movement (Class): | 5 | (Tire [Tire A])
+Fuel: | 50
+Vision (Extra): | 1 | 
+Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 
-* Build: 5000 G. (Factory)
-* Movement: 6 (Tank - Tread)
-* Fuel: 70
-* Vision: 1
-* Star Value: 40 {0.8}
-* Primary: None
-* Secondary: None
-* Ability - Supply: At start of turn and/or as command, restores fuel and ammo to all owned units in a {1~1} range
-* Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
-* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
-* Ability: _**Special - Build (Below)**_
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Rockets | 3-5 | Indirect | 5
+Weapon 2: | None |  |  | 
+
+## MISS - Missiles
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Indirect [AI], Scout, Land, Vehicle)
+Cost (Build): | 12000 G | (Base/Factory)
+Movement (Class): | 5 | (Tire [Tire A])
+Fuel: | 50
+Vision (Extra): | 5 | 
+Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Missiles | 3-6 | Indirect | 5
+Weapon 2: | None |  |  | 
+
+## PRNR - Piperunner
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle, Pipe)
+Cost (Build): | 20000 G. | (Base/Factory)
+Movement (Class): | 9 | (Pipe/Piperunner)
+Fuel: | 99
+Vision (Extra): | 4 | 
+Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Pipe Cannon | 2-5 | Indirect | 6
+Weapon 2: | None |  |  | 
+
+## APCR - Armored Personnel Carrier or Rig
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Transport (Core) | (Direct [AI], Land, Vehicle, Transport)
+Cost (Build): | 5000 G. | (Base/Factory)
+Movement (Class): | 6 | (Tread/Tank)
+Fuel: | 70
+Vision (Extra): | 1 | 
+Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
+Ability 1 (Description): | Supply | (At start of turn and/or as command, restores fuel and ammo to all owned units in a {1~1} range)
+Ability 2 (Description): | Load | (Ability to pick up [Foot Soldier] units (1 capacity))
+Ability 3 (Description): | Drop | (Ability to drop [Foot Soldier] units on their legal terrain)
+Ability 4 (Description): | _**Special - Build (Bottom)**_ | 
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | None |  |  | 
+Weapon 2: | None |  |  | 
 
 ### Special - Build
 
@@ -265,69 +336,18 @@ Weapon 2: | None |  |  |
 * HP is sapped from unit after structure is built
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
-## ARTY - Artillery [Indirect Land Vehicle - Core]
-
-* Build: 6000 G. (Factory)
-* Movement: 5 (Tank - Tread)
-* Fuel: 50
-* Vision: 3
-* Star Value: 50 {1.0}
-* Primary: {2~3} Cannon [6 ammo]
-* Secondary: None
-
-## ATNK - Anti-Tank [Indirect Land Vehicle - Niche]
-
-* Build: 11000 G. (Factory)
-* Movement: 4 (Bike - Tire B)
-* Fuel: 50
-* Vision: 2
-* Star Value: [50] {1.0}
-* Primary: {1~3} Flak Cannon [6 ammo]
-* Secondary: None
-
-
-## MISS - Missiles [Indirect Land Vehicle Recon - Niche]
-
-* Build: 12000 G. (Factory)
-* Movement: 4 (Tyre - Tire A)
-* Fuel: 50
-* Vision: 5
-* Star Value: 70 {1.4}
-* Primary: {3~6} Missiles [5 ammo]
-* Secondary: None
-
-## RCKT - Rocket [Indirect Land Vehicle = Tech]
-
-* Build: 15000 G. (Factory)
-* Movement: 5 (Tyre - Tire A)
-* Fuel: 50
-* Vision: 3
-* Star Value: 70 {1.4}
-* Primary: {3~5} Rockets [5 ammo]
-* Secondary: None
-
-## PRNR - Piperunner [Indirect Land Vehicle Pipe - Niche]
-
-* Build: 20000 G. (Factory)
-* Movement: 9 (Pipeline - Pipe)
-* Fuel: 99
-* Vision: 4
-* Star Value: 100 {2.0}
-* Primary: {2~5} Pipe Cannon [6 ammo]
-* Secondary: None
-
-## WTNK - War Heavy-tank [Direct Land Vehicle Tank - Tech]
-
-* Build: 22000 G. (Factory)
-* Movement: 5 (Tank - Tread)
-* Fuel: 50
-* Vision: 1
-* Star Value: 100 {2.1}
-* Primary: {1~1} Battle Cannon [4 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-
 # Air Units
+## ID - Unit Name
 
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | ??? | (???)
+Cost (Build): | ??? | (???)
+Movement (Class): | ??? | (???)
+Fuel: | ??
+Vision (Extra): | ??? | (???)
+Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
+Ability (Description): | ??? | (???)
 ## TCTR - Transport Copter [Direct Air Copter Transport - Transport Core]
 
 * Build: 5000 G. (Airport)
@@ -426,7 +446,17 @@ Weapon 2: | None |  |  |
 * Explosion is non-lethal (can't kill units)
 
 # Sea Units
+## ID - Unit Name
 
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | ??? | (???)
+Cost (Build): | ??? | (???)
+Movement (Class): | ??? | (???)
+Fuel: | ??
+Vision (Extra): | ??? | (???)
+Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
+Ability (Description): | ??? | (???)
 ## GNBT - Patrol Gunboat [Direct Sea Transport - Transport Core]
 
 * Build: 6000 G. (Seaport)
@@ -541,6 +571,18 @@ Weapon 2: | None |  |  |
 * Ability - Build: Able to build [SEAP - Strikers] for 1/2 cost
 
 # Campaign
+## ID - Unit Name
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | ??? | (???)
+Cost (Build): | ??? | (???)
+Movement (Class): | ??? | (???)
+Fuel: | ??
+Vision (Extra): | ??? | (???)
+Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
+Ability (Description): | ??? | (???)
+
 
 ## OOZM - Oozium-238 [Direct Land Slime - Campaign Niche]
 
@@ -553,3 +595,13 @@ Weapon 2: | None |  |  |
 * Secondary: None
 * Ability - Consume: Destroys any unit it moves onto
 * Ability - Immunity: Immune to Commander Damage Effects, Commander Healing Effects, and Missile Silos 
+
+## WTNK - War Heavy-tank [Direct Land Vehicle Tank - Tech]
+
+* Build: 22000 G. (Factory)
+* Movement: 5 (Tank - Tread)
+* Fuel: 50
+* Vision: 1
+* Star Value: 100 {2.1}
+* Primary: {1~1} Battle Cannon [4 ammo]
+* Secondary: {1~1} Machine Gun [Infinite ammo]
