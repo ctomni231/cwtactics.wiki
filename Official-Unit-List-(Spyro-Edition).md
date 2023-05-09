@@ -66,7 +66,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Niche) | (Land, Vehicle Soldier, [Direct])
+Competitive Name (Tags) | Troops (Niche) | (Land, Vehicle Soldier, Bike, [Direct])
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tire [Tire B])
 Fuel: | 70
