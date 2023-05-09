@@ -4,27 +4,6 @@
 ***
 
 # Land Units
-## ID - Unit Name
-
-**Name** | **Info/Value** | **(Extra Info/Values)**
- ---| --- | ---
-Competitive Name (Tags) | ??? | (???)
-Cost (Build): | ??? | (???)
-Movement (Class): | ??? | (???)
-Fuel: | ??
-Vision (Extra): | ??? | (???)
-Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
-Ability (Description): | ??? | (???)
-
-### Weapons
-| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
----| --- | --- | --- | --- |
-Weapon 1: | ??? | ??? | ??? | ???
-Weapon 2: | ??? | ??? | ??? | ???
-
-### Special
-* 
-
 ## INFT - Infantry
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
