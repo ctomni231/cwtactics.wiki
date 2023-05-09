@@ -1,6 +1,5 @@
 ![Custom Wars Tactics](https://i.imgur.com/dfAqrqs.png)
 
-* Destroyer has 3 piercing vision
 
 # CWT Unit Classes
 ***
@@ -401,7 +400,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Niche) | (Direct [AI], Air, Biplane)
-Cost (Build): | 7500 G | (Carrier Only)
+Cost (Build): | 15000 G | (Carrier Only)
 Movement (Class): | 8 | (Biplane/Mid Air)
 Vision (Extra): | 4 | 
 Fuel (Extra): | 40 | (-5 Daily)
@@ -413,6 +412,30 @@ Ability (Description): | Sea Resupply | (Can resupply on Seaports/Temporary Seap
 ---| --- | --- | --- | --- |
 Weapon 1: [ID] | [BOMB] Bombs | 1-1 | Direct | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
+
+## BKBM - Black Bomb
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Direct, Air, Nuke)
+Cost (Build): | 25000 G. | (Airport)
+Movement (Class): | 9 | (Biplane/Mid Air)
+Vision (Extra): | 1 | 
+Fuel (Extra): | 45 | (-5 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 30 Points | (0.6)
+Ability (Description): | _**Special - Explode (Below Weapon)**_ | 
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+### Special - Explode
+
+* Unit destroys itself damaging all units in a {0~3} radius by 5HP
+* Explosion is non-lethal (can't kill units)
+
 
 ## BCTR - Battle Copter or B-Copter
 
@@ -450,29 +473,6 @@ Ability 2 (Description): | Drop | (Ability to drop [Foot Soldier] units on their
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## BKBM - Black Bomb
-
-**Name** | **Info/Value** | **(Extra Info/Values)**
- ---| --- | ---
-Competitive Name (Tags) | Niche | (Direct, Air, Nuke)
-Cost (Build): | 25000 G. | (Airport)
-Movement (Class): | 9 | (Biplane/Mid Air)
-Vision (Extra): | 1 | 
-Fuel (Extra): | 45 | (-5 Daily)
-Star Value (Points/50 Points = 1 Star Value): | 30 Points | (0.6)
-Ability (Description): | _**Special - Explode (Below Weapon)**_ | 
-
-### Weapons
-| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
----| --- | --- | --- | --- |
-Weapon 1 [ID]: | [NONE] None |  |  | 
-Weapon 2 [ID]: | [NONE] None |  |  | 
-
-### Special - Explode
-
-* Unit destroys itself damaging all units in a {0~3} radius by 5HP
-* Explosion is non-lethal (can't kill units)
-
 # Sea Units
 ## ID - Unit Name
 
@@ -495,6 +495,68 @@ Weapon 2 [ID]: | [???] ??? | ??? | ??? |
 ### Special - ???
 
 *
+
+## BSHP - Battleship or B-Ship
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Sea (Tech) | (Indirect [AI], Sea, Ship)
+Cost (Build): | 25000 G | (Seaport)
+Movement (Class): | 5 | (Ship/Sea)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 99 | (-1 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [CANN] Cannon | 2-6 | Indirect | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+## ACAR - (Aircraft) Carrier
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Sea (Niche) | (Indirect [AI], Sea, Ship)
+Cost (Build): | 25000 G. | (Seaport)
+Movement (Class): | 5 | (Ship/Sea)
+Vision (Extra): | 4 | 
+Fuel (Extra): | 99 | (-1 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
+Ability 1 (Description): | Load: | (Ability to pick up [Air] units (2 capacity))
+Ability 2 (Description): | Supply | (Repairs 2HP and restores fuel and ammo to loaded [Air] units)
+Ability 3 (Description): | Drop | (Ability to drop [Air] units on their legal terrain)
+Ability 4 (Description): | Launch | (Ability to launch [Air] units from this unit allowing them to perform their actions)
+Ability 5 (Description): | Build | (Able to build [SEAP - Seaplanes] for 1/2 cost)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [MISL] Missiles | 3-8 | Indirect | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+## DSYR - Destroyer
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Sea (Core) | (Indirect [AI], Ballistic, Sea, Ship)
+Cost (Build): | 22000 G. | (Seaport)
+Movement (Class): | 7 | (Ship/Sea)
+Vision (Extra): | 3 | (Piercing vision)
+Fuel (Extra): | 80 | (-1 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
+Ability (Description): | Spotlight | (Vision has piercing vision so can see dived and hidden units in its vision range)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [MISL] Cruise Missiles | 2-4 | Indirect | 3 
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+
+
+
+
 
 ## GNBT - Patrol Gunboat [Direct Sea Transport - Transport Core]
 
@@ -584,30 +646,9 @@ Weapon 2 [ID]: | [???] ??? | ??? | ??? |
 * Primary: {3~5} Cannon [3 ammo]
 * Secondary: None
 
-## BSHP - Battleship [Indirect Sea Ship = Sea Tech]
 
-* Build: [25000 G.] 28000 G. (Seaport)
-* Movement: 5 (Ship - Sea)
-* Fuel: 99 (-1 Daily)
-* Vision: 2
-* Star Value: 110 {2.2}
-* Primary: {2~6} Cannon [6 ammo]
-* Secondary: None
 
-## ACAR - Aircraft Carrier [Indirect Sea Ship - Sea Niche]
 
-* Build: [25000 G.] 28000 G. (Seaport)
-* Movement: 5 (Ship - Sea)
-* Fuel: 99 (-1 Daily)
-* Vision: 4
-* Star Value: 110 {2.2}
-* Primary: {3~8} Missiles [6 ammo]
-* Secondary: None
-* Ability - Load: Ability to pick up [Air] units (2 capacity)
-* Ability - Supply: Repairs 2HP and restores fuel and ammo to loaded [Air] units
-* Ability - Drop: Ability to drop [Air] units on their legal terrain
-* Ability - Launch: Ability to launch [Air] units from this unit allowing them to perform their actions
-* Ability - Build: Able to build [SEAP - Strikers] for 1/2 cost
 
 # Campaign
 ## ID - Unit Name
