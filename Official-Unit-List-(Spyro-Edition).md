@@ -1,5 +1,7 @@
 ![Custom Wars Tactics](https://i.imgur.com/dfAqrqs.png)
 
+* Destroyer has 3 piercing vision
+
 # CWT Unit Classes
 ***
 
