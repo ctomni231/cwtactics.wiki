@@ -6,7 +6,7 @@
 # Land Units
 ## ID - Unit Name
 
-**Name** | **Value** | **(Extra Info/Values)**
+**Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | ??? | (???)
 Cost (Build): | ??? | (???)
@@ -14,7 +14,7 @@ Movement (Class): | ??? | (???)
 Fuel: | ??
 Vision (Extra): | ??? | (???)
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
-Ability (Description): ??? | (???)
+Ability (Description): | ??? | (???)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
@@ -22,43 +22,66 @@ Ability (Description): ??? | (???)
 Weapon 1: | ??? | ??? | ??? | ???
 Weapon 2: | ??? | ??? | ??? | ???
 
+### Special
+* 
+
+## INFT - Infantry
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Troops (Core) | (Land, Foot Soldier, Direct*)
+Cost (Build): | 1,000 G. | (Base/Factory)
+Movement (Class): | 3 | (Foot/Infantry)
+Fuel: | 99
+Vision (Extra): | 2 | (+3 on MNTN)
+Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
+Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | None |  |  | 
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 
+## MECH - Mech or Mechanized Infantry
 
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Troops (Nich) | (Land, Foot Soldier, Direct*)
+Cost (Build): | 3000 G. | (Base/Factory)
+Movement (Class): | 2 | (Mech)
+Fuel: | 70
+Vision (Extra): | 2 | (+3 on MNTN)
+Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
+Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Bazooka | 1-1 | Direct | 3
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
-## INFT - Infantry [Direct Land Foot Soldier = Soldiers Core]
+## BIKE - Bike or Motorbike
 
-* Build: 1000 G. (Factory)
-* Movement: 3 (Foot - Infantry)
-* Fuel: 99
-* Vision: 2 (+3 on Mountain - MNTN)
-* Star Value: 20 {0.4}
-* Primary: None
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Troops (Niche) | (Land, Foot Soldier, Direct*)
+Cost (Build): | 3000 G. | (Base/Factory)
+Movement (Class): | 5 | (Mud Tire [Tire B])
+Fuel: | 70
+Vision (Extra): | 2 | 
+Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
+Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
-## BIKE - Bike [Direct Land Vehicle Soldier - Soldiers Core]
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | None |  |  | 
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
-* Build: 2500 G. (Factory)
-* Movement: 5 (Bike - Tire B)
-* Fuel: 70
-* Vision: 2
-* Star Value: [20] {0.4}
-* Primary: None
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
-
-## MECH - Mechanized Infantry [Direct Land Foot Soldier - Soldiers Niche]
-
-* Build: 3000 G. (Factory)
-* Movement: 2 (Mech)
-* Fuel: 70
-* Vision: 2 (+3 on Mountain - MNTN)
-* Star Value: 20 {0.4}
-* Primary: {1~1} Bazooka [3 ammo] 
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
+### Special
+* Upgrading this unit it will lose Foot Soldier/Infantry Classification and become a vehicle. 
 
 ## RECN - Reconnaissance [Direct Land Vehicle Recon - Niche]
 
