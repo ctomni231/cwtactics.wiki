@@ -22,8 +22,8 @@ Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [NONE] None |  |  | 
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## MECH - Mech or Mechanized Infantry
 
@@ -40,8 +40,8 @@ Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [BZAT] Bazooka | 1-1 | Direct | 3
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [BZAT] Bazooka | 1-1 | Direct | 3
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## BIKE - Bike or Motorbike
 
@@ -58,8 +58,8 @@ Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [NONE] None |  |  | 
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 
 ## RECN - Recon
@@ -76,8 +76,8 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [NONE] None |  |  | 
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## FTNK - Flame Tank (Flare)
 
@@ -94,8 +94,8 @@ Ability (Description): | Mortar | Can launch Mortars to change the battlefield.
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1:[ID] | _**Special - Mortar (Below)**_ | 1-5 | Command | 3 (Mortars)
-Weapon 2:[ID] | [IGRN] Incendiary Grenades | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | _**Special - Mortar (Below)**_ | 1-5 | Command | 3 (Mortars)
+Weapon 2 [ID]: | [GRND] Incendiary Grenades | 1-1 | Direct | Infinite
 
 ### Special - [MRTR] Mortar
 * Uses the Mortar Command. 
@@ -116,8 +116,8 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [VLCN] Vulcan | 1-1 | Direct | 6
-Weapon 2: [ID] | [NONE] None |  |  | 
+Weapon 1 [ID]: | [VLCN] Vulcan | 1-1 | Direct | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## TANK - Tank
 
@@ -133,8 +133,8 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [CANN] Cannon | 1-1 | Direct | 6
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [CANN] Cannon | 1-1 | Direct | 6
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## MDTK - Medium Tank
 
@@ -150,8 +150,8 @@ Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [CANN] Cannon | 1-1 | Direct | 5
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [CANN] Cannon | 1-1 | Direct | 5
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## NTNK - Neotank
 
@@ -167,8 +167,8 @@ Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [CANN] New Cannon | 1-1 | Direct | 6
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [CANN] New Cannon | 1-1 | Direct | 6
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## MTNK - Megatank
 
@@ -184,8 +184,8 @@ Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [CANN] Megacannon | 1-1 | Direct | 3
-Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+Weapon 1 [ID]: | [CANN] Megacannon | 1-1 | Direct | 3
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## TDYR - Tank Destroyer
 
@@ -201,8 +201,8 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [ATCN] AT Cannon | 1-1 | Direct | 6
-Weapon 2: [ID] | [NONE] None |  |  | 
+Weapon 1 [ID]: | [ATCN] AT Cannon | 1-1 | Direct | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## ATNK - Anti-Tank
 
@@ -218,8 +218,8 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [ATCN] AT Cannon | 1-3 | Indirect | 6
-Weapon 2: [ID] | [NONE] None |  |  | 
+Weapon 1 [ID]: | [ATCN] AT Cannon | 1-3 | Indirect | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## ARTY - Artillery
 
@@ -235,8 +235,8 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [CANN] Cannon | 2-3 | Indirect | 6
-Weapon 2: [ID] | [NONE] None |  |  | 
+Weapon 1 [ID]: | [CANN] Cannon | 2-3 | Indirect | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## RCKT - Rockets
 
@@ -252,8 +252,8 @@ Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID]| [RCKT] Rockets | 3-5 | Indirect | 5
-Weapon 2: [ID] | [NONE] None |  |  |  
+Weapon 1 [ID]: | [RCKT] Rockets | 3-5 | Indirect | 5
+Weapon 2 [ID]: | [NONE] None |  |  |  
 
 ## MISS - Missiles
 
@@ -269,8 +269,8 @@ Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [MISL] Missiles | 3-6 | Indirect | 5
-Weapon 2: [ID] | [NONE] None |  |  | 
+Weapon 1 [ID]: | [MISL] Missiles | 3-6 | Indirect | 5
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## PRNR - Piperunner
 
@@ -286,8 +286,8 @@ Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID]| [CANN] Pipe Cannon | 2-5 | Indirect | 6
-Weapon 2: [ID] | [NONE] None |  |  |  
+Weapon 1 [ID]: | [CANN] Pipe Cannon | 2-5 | Indirect | 6
+Weapon 2 [ID]: | [NONE] None |  |  |  
 
 ## APCR - Armored Personnel Carrier or Rig
 
@@ -302,13 +302,13 @@ Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
 Ability 1 (Description): | Supply | (At start of turn and/or as command, restores fuel and ammo to all owned units in a {1~1} range)
 Ability 2 (Description): | Load | (Ability to pick up [Foot Soldier] units (1 capacity))
 Ability 3 (Description): | Drop | (Ability to drop [Foot Soldier] units on their legal terrain)
-Ability 4 (Description): | _**Special - Build (Bottom)**_ | 
+Ability 4 (Description): | _**Special - Build (Below Weapons)**_ | 
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [NONE] None |  |  | 
-Weapon 2: [ID] | [NONE] None |  |  | 
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ### Special - Build
 
@@ -319,36 +319,155 @@ Weapon 2: [ID] | [NONE] None |  |  |
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
 # Air Units
-## FGTR - Fighter (Jet) 
+## ID - Unit Name
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Niche | (Direct [AI], Air, Jet)
-Cost (Build): | 180000 G or 20000 G | (Jet/High Air)
-Movement (Class): | ??? | (Jet/High Air)
+Competitive Name (Tags) | ??? | (???)
+Cost (Build): | ??? | (???)
+Movement (Class): | ??? | (???)
 Vision (Extra): | ??? | (???)
-Fuel: | ??
+Fuel (Extra): | ?? | (???)
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
 Ability (Description): | ??? | (???)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [???] ??? | ??? | ??? | 
-Weapon 2: [ID] | [???] ??? | ??? | ??? | 
+Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
+Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
 
 ### Special - ???
 
 *
-## FGTR - Interceptor Fighter Jet [Direct Air Jetplane - Niche]
 
-* Build: 20000 G. (Airport)
-* Movement: 9 (Jetplane - High Air)
-* Fuel: 99 (-5 Daily)
-* Vision: 5
-* Star Value: 90 {1.8}
-* Primary: {1~1} Missiles [6 ammo]
-* Secondary: None
+## FGTR - Fighter (Jet)
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Direct [AI], Air, Jet)
+Cost (Build): | 18000 G | (Airport)
+Movement (Class): | 9 | (Jet/High Air)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 99 | (-5 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [MISL] Missiles | 1-1 | Direct | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+
+## BMBR - Bomber
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Tech | (Direct [AI], Air, Jet)
+Cost (Build): | 20000 G. | (Airport)
+Movement (Class): | 7 | (Jet/High Air)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 99 | (-5 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [BOMB] Bombs | 1-1 | Direct | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+## STLH - Unit Name
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Direct [AI], Air, Jet)
+Cost (Build): | 22000 G. | (Airport)
+Movement (Class): | 6 | (Jet/High Air)
+Vision (Extra): | 4 | 
+Fuel (Extra): | 60 | (-5 Daily [-8 Hidden])
+Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
+Ability 1 (Description): | _**Special - Hide (Below Weapons)**__ | 
+Ability 2 (Description): | Appear | (Reverts all changes from 'Special - Hide' ability)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [MISL] Omni-Missiles | 1-1 | Direct | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+### Special- Hide
+
+* Can only be seen by adjacent enemy or sitting on enemy property
+* Can only be attacked by other [Jetplane - High Air] units
+* Increases daily fuel usage by 3 (-8 daily fuel total)
+
+## DUST - Duster
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Tech | (Direct [AI], Scout, Air, Biplane)
+Cost (Build): | 13000 G. | (Airport)
+Movement (Class): | 7 | (Biplane/Mid Air)
+Vision (Extra): | 5 | 
+Fuel (Extra): | 99 | (-5 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [MGUN] Gatling Gun | 1-1 | Direct | 9
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+## SEAP - Seaplane
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Sea (Niche) | (Direct [AI], Air, Biplane)
+Cost (Build): | 5000 G | (Carrier Only)
+Movement (Class): | 8 | (Biplane/Mid Air)
+Vision (Extra): | 4 | 
+Fuel (Extra): | 40 | (-5 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
+Ability (Description): | Sea Resupply | (Can resupply on Seaports/Temporary Seaports)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: [ID] | [BOMB] 1-1 | Direct | 3 | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+## ID - Unit Name
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | ??? | (???)
+Cost (Build): | ??? | (???)
+Movement (Class): | ??? | (???)
+Vision (Extra): | ??? | (???)
+Fuel (Extra): | ?? | (???)
+Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
+Ability (Description): | ??? | (???)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
+Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
+
+### Special - ???
+
+*
+
+BCTR - Battle Copter [Direct Air Copter - Core]
+
+    Build: 9000 G. (Airport)
+    Movement: 6 (Copter - Low Air)
+    Fuel: 99 (-2 Daily)
+    Vision: 2
+    Star Value: 60 {1.2}
+    Primary: {1~1} Missiles [6 ammo]
+    Secondary: {1~1} Machine Gun [Infinite ammo]
+
 
 
 ## TCTR - Transport Copter [Direct Air Copter Transport - Transport Core]
@@ -363,65 +482,10 @@ Weapon 2: [ID] | [???] ??? | ??? | ??? |
 * Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
 * Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
 
-## BCTR - Battle Copter [Direct Air Copter - Core]
-
-* Build: 9000 G. (Airport)
-* Movement: 6 (Copter - Low Air)
-* Fuel: 99 (-2 Daily)
-* Vision: 2
-* Star Value: 60 {1.2}
-* Primary: {1~1} Missiles [6 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
-
-## DUST - Duster [Direct Air Biplane - Tech]
-
-* Build: 13000 G. (Airport)
-* Movement: 8 (Biplane - Mid Air)
-* Fuel: 99 (-5 Daily)
-* Vision: 4
-* Star Value: [70] {1.4}
-* Primary: {1~1} Machine Gun [9 ammo]
-* Secondary: None
-
-## SEAP - Striker Seaplane [Direct Air Biplane - Sea Niche]
-
-* Build: 15000 G. (Airport/Carrier)
-* Movement: 7 (Biplane - Mid Air)
-* Fuel: 40 (-5 Daily)
-* Vision: 4
-* Star Value: [80] {1.6}
-* Primary: {1~1} Mole Missiles [3 ammo]
-* Secondary: None
-* Ability: Can resupply on Seaports/Temporary Seaports
 
 
-## BMBR - Bomber [Direct Air Jetplane = Tech]
 
-* Build: 20000 G. (Airport)
-* Movement: 7 (Jetplane - High Air)
-* Fuel: 99 (-5 Daily)
-* Vision: 3
-* Star Value: 90 {1.8}
-* Primary: {1~1} Bombs [6 ammo]
-* Secondary: None
 
-## STLH - Stealth [Direct Air Jetplane - Niche]
-
-* Build: 22000 G. (Airport)
-* Movement: 6 (Jetplane - High Air)
-* Fuel: 60 (-5 Daily [-8 while hidden])
-* Vision: 4
-* Star Value: 100 {2.0}
-* Primary: {1~1} Omni-Missile [6 ammo]
-* Secondary: None
-* Ability: _**Special - Hide (Below)**_
-* Ability - Appear: Reverts all changes from 'Special - Hide' ability
-
-### Special - Hide
-
-* Can only be seen by adjacent enemy or sitting on enemy property
-* Can only be attacked by other [Jetplane - High Air] units
-* Increases daily fuel usage by 3 (-8 daily fuel total)
 
 ## BKBM - Blackbomb Nuke [Direct Air Nuke - Niche]
 
@@ -448,7 +512,7 @@ Competitive Name (Tags) | ??? | (???)
 Cost (Build): | ??? | (???)
 Movement (Class): | ??? | (???)
 Vision (Extra): | ??? | (???)
-Fuel: | ??
+Fuel (Extra): | ?? | (???)
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
 Ability (Description): | ??? | (???)
 
@@ -584,7 +648,7 @@ Competitive Name (Tags) | ??? | (???)
 Cost (Build): | ??? | (???)
 Movement (Class): | ??? | (???)
 Vision (Extra): | ??? | (???)
-Fuel: | ??
+Fuel (Extra): | ?? | (???)
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
 Ability (Description): | ??? | (???)
 
