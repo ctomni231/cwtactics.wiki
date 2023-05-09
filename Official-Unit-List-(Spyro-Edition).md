@@ -4,6 +4,28 @@
 ***
 
 # Land Units
+## ID - Unit Name
+
+**Name** | **Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | ??? | (???)
+Cost (Build): | ??? | (???)
+Movement (Class): | ??? | (???)
+Fuel: | ??
+Vision (Extra): | ??? | (???)
+Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
+Ability (Description): ??? | (???)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | ??? | ??? | ??? | ???
+Weapon 2: | ??? | ??? | ??? | ???
+
+
+
+
+
 
 ## INFT - Infantry [Direct Land Foot Soldier = Soldiers Core]
 
