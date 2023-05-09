@@ -15,7 +15,7 @@ Competitive Name (Tags) | Troops (Core) | (Direct [AI], Land, Foot Soldier)
 Cost (Build): | 1,000 G. | (Base/Factory)
 Movement (Class): | 3 | (Foot/Infantry)
 Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
-Fuel: | 99
+Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
@@ -33,7 +33,7 @@ Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Foot Soldier)
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 2 | (Mech)
 Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
-Fuel: | 70
+Fuel (Extra):| 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
@@ -51,7 +51,7 @@ Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Vehicle Soldier, 
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tire [Tire B])
 Vision (Extra): | 2 | 
-Fuel: | 70
+Fuel (Extra):| 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
@@ -70,7 +70,7 @@ Competitive Name (Tags) | Niche | (Direct [AI], Scout, Land, Vehicle)
 Cost (Build): | 4000 G. | (Base/Factory)
 Movement (Class): | 8 | (Tire [Tire A])
 Vision (Extra): | 5 | 
-Fuel: | 80
+Fuel (Extra): | 80 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
@@ -86,8 +86,8 @@ Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle, Incendiary, Off-Tank)
 Cost (Build): | 5000 G. | (Base/Factory)
 Movement (Class): | 5 | (Treads/Tank)
-Fuel: | 60
 Vision (Extra): | 2 | 
+Fuel (Extra):| 60 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Ability (Description): | Mortar | Can launch Mortars to change the battlefield.
 
@@ -110,7 +110,7 @@ Competitive Name (Tags) | Core | (Direct [AI], Land, Vehicle, Off-Tank)
 Cost (Build): | 8000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
 Vision (Extra): | 2 | 
-Fuel: | 60
+Fuel (Extra): | 60 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
@@ -127,7 +127,7 @@ Competitive Name (Tags) | Core | (Land, Direct, Vehicle, Tank)
 Cost (Build): | 7000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
 Vision (Extra): | 3 | 
-Fuel: | 70
+Fuel (Extra): | 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
@@ -144,7 +144,7 @@ Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
 Cost (Build): | 16000 G | (Base/Factory)
 Movement (Class): | 5 | (Tread/Tank)
 Vision (Extra): | 1 | 
-Fuel: | 50
+Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
 
 ### Weapons
@@ -161,7 +161,7 @@ Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
 Cost (Build): | 22000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
 Vision (Extra): | 1 | 
-Fuel: | 99
+Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 
 ### Weapons
@@ -178,7 +178,7 @@ Competitive Name (Tags) | Leader Niche or Honor | (Direct [AI], Land, Vehicle, T
 Cost (Build): | 28000 G. | (Base/Factory)
 Movement (Class): | 4 | (Tread/Tank)
 Vision (Extra): | 1 | 
-Fuel: | 50
+Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
 
 ### Weapons
@@ -195,7 +195,7 @@ Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle)
 Cost (Build): | 12000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tires [Tire B])
 Vision (Extra): | 2 | 
-Fuel: | 50
+Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 
 ### Weapons
@@ -212,7 +212,7 @@ Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle)
 Cost (Build): | 11000 G. | (Base/Factory)
 Movement (Class): | 4 | (Mud Tire [Tire B])
 Vision (Extra): | 2 | 
-Fuel: | 50
+Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 
 ### Weapons
@@ -229,7 +229,7 @@ Competitive Name (Tags) | Core | (Indirect [AI], Land, Vehicle)
 Cost (Build): | 6000 G. | (Base/Factory)
 Movement (Class): | 5 | (Tread/Tank)
 Vision (Extra): | 1 | 
-Fuel: | 50
+Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
@@ -246,7 +246,7 @@ Competitive Name (Tags) | Tech | (Indirect [AI], Land, Vehicle)
 Cost (Build): | 15000 G. | (Base/Factory)
 Movement (Class): | 5 | (Tire [Tire A])
 Vision (Extra): | 1 | 
-Fuel: | 50
+Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 
 ### Weapons
@@ -263,7 +263,7 @@ Competitive Name (Tags) | Niche | (Indirect [AI], Scout, Land, Vehicle)
 Cost (Build): | 12000 G | (Base/Factory)
 Movement (Class): | 5 | (Tire [Tire A])
 Vision (Extra): | 5 | 
-Fuel: | 50
+Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 
 ### Weapons
@@ -280,7 +280,7 @@ Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle, Pipe)
 Cost (Build): | 20000 G. | (Base/Factory)
 Movement (Class): | 9 | (Pipe/Piperunner)
 Vision (Extra): | 4 | 
-Fuel: | 99
+Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
 
 ### Weapons
@@ -297,7 +297,7 @@ Competitive Name (Tags) | Transport (Core) | (Direct [AI], Land, Vehicle, Transp
 Cost (Build): | 5000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
 Vision (Extra): | 1 | 
-Fuel: | 70
+Fuel (Extra): | 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
 Ability 1 (Description): | Supply | (At start of turn and/or as command, restores fuel and ammo to all owned units in a {1~1} range)
 Ability 2 (Description): | Load | (Ability to pick up [Foot Soldier] units (1 capacity))
@@ -319,13 +319,13 @@ Weapon 2: [ID] | [NONE] None |  |  |
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
 # Air Units
-## ID - Unit Name
+## FGTR - Fighter (Jet) 
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | ??? | (???)
-Cost (Build): | ??? | (???)
-Movement (Class): | ??? | (???)
+Competitive Name (Tags) | Niche | (Direct [AI], Air, Jet)
+Cost (Build): | 180000 G or 20000 G | (Jet/High Air)
+Movement (Class): | ??? | (Jet/High Air)
 Vision (Extra): | ??? | (???)
 Fuel: | ??
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
@@ -340,6 +340,16 @@ Weapon 2: [ID] | [???] ??? | ??? | ??? |
 ### Special - ???
 
 *
+## FGTR - Interceptor Fighter Jet [Direct Air Jetplane - Niche]
+
+* Build: 20000 G. (Airport)
+* Movement: 9 (Jetplane - High Air)
+* Fuel: 99 (-5 Daily)
+* Vision: 5
+* Star Value: 90 {1.8}
+* Primary: {1~1} Missiles [6 ammo]
+* Secondary: None
+
 
 ## TCTR - Transport Copter [Direct Air Copter Transport - Transport Core]
 
@@ -384,15 +394,6 @@ Weapon 2: [ID] | [???] ??? | ??? | ??? |
 * Secondary: None
 * Ability: Can resupply on Seaports/Temporary Seaports
 
-## FGTR - Interceptor Fighter Jet [Direct Air Jetplane - Niche]
-
-* Build: 20000 G. (Airport)
-* Movement: 9 (Jetplane - High Air)
-* Fuel: 99 (-5 Daily)
-* Vision: 5
-* Star Value: 90 {1.8}
-* Primary: {1~1} Missiles [6 ammo]
-* Secondary: None
 
 ## BMBR - Bomber [Direct Air Jetplane = Tech]
 
