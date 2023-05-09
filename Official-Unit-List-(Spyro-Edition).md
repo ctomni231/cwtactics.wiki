@@ -29,7 +29,7 @@ Weapon 2: | ??? | ??? | ??? | ???
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Core) | (Land, Foot Soldier, Direct*)
+Competitive Name (Tags) | Troops (Core) | (Land, Foot Soldier, [Direct])
 Cost (Build): | 1,000 G. | (Base/Factory)
 Movement (Class): | 3 | (Foot/Infantry)
 Fuel: | 99
@@ -48,7 +48,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Nich) | (Land, Foot Soldier, Direct*)
+Competitive Name (Tags) | Troops (Niche) | (Land, Foot Soldier, [Direct])
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 2 | (Mech)
 Fuel: | 70
@@ -66,7 +66,7 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Troops (Niche) | (Land, Foot Soldier, Direct*)
+Competitive Name (Tags) | Troops (Niche) | (Land, Mobile Soldier, [Direct])
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tire [Tire B])
 Fuel: | 70
@@ -80,33 +80,64 @@ Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point
 Weapon 1: | None |  |  | 
 Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
-### Special
-* Upgrading this unit it will lose Foot Soldier/Infantry Classification and become a vehicle. 
+## RECN - Recon
 
-## RECN - Reconnaissance [Direct Land Vehicle Recon - Niche]
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Land, Direct, Vehicle)
+Cost (Build): | 4000 G. | (Base/Factory)
+Movement (Class): | 8 | (Tire [Tire A])
+Fuel: | 80
+Vision (Extra): | 5 | 
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
-* Build: 4000 G. (Factory)
-* Movement: 8 (Tyre - Tire A)
-* Fuel: 80
-* Vision: 5
-* Star Value: 50 {1.0}
-* Primary: None
-* Secondary: {1~1} Machine Gun [Infinite ammo]
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | None |  |  | 
+Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 
-## FLRE - Flame Tank (Flare) [Direct Land Vehicle Recon Incendiary Off-Tank - Niche]
+## FTNK - Flame Tank (Flare)
 
-* Build: 5000 G. (Factory)
-* Movement: 5 (Tank - Treads)
-* Fuel: 60
-* Vision: 2
-* Star Value: [50] {1.0}
-* Primary: _**Special - Flare Mortar (Below)**_
-* Secondary: {1~1} Flamethrower/Incendiary Gun [Infinite ammo]
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Niche | (Land, Direct, Vehicle, Incendiary Off-Tank)
+Cost (Build): | 5000 G. | (Base/Factory)
+Movement (Class): | 5 | (Treads/Tank)
+Fuel: | 60
+Vision (Extra): | 2 | 
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
+Ability (Description): | Mortar | Can launch Mortars to change the battlefield.
 
-### Special - Flare Mortar
-* {1~5} Flare/Mortar [3 ammo]
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | _**Special - Flare Mortar (Below)**_ | 1-5 | Command | 3 (Mortars)
+Weapon 2: | Incendiary Grenades | 1-1 | Direct | Infinite
+
+### Special - Flare/Mortar
+* Uses the Mortar Command. 
 * Creates a flame tile that reduces terrain stars to 0 and highlights {0~2} piercing vision spaces around said tile for all players
 * Flame tile is affected by weather
+
+## AAIR - Anti-Air (Tank)
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Core | (Land, Direct, Vehicle, Off-Tank)
+Cost (Build): | 8000 G. | (Base/Factory)
+Movement (Class): | 6 | (Tread/Tank)
+Fuel: | 60
+Vision (Extra): | 2 | 
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: | Vulcan | 1-1 | Direct | 6
+Weapon 2: | None |  |  | 
+
+
 
 ## APCR - Armored Personnel Carrier Rig [Direct Land Vehicle Transport - Transport Core]
 
@@ -150,15 +181,6 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 * Primary: {1~1} Cannon [6 ammo]
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 
-## AAIR - Anti-Air [Direct Land Vehicle Off-Tank - Core]
-
-* Build: 8000 G. (Factory)
-* Movement: 6 (Tank - Tread)
-* Fuel: 60
-* Vision: 3
-* Star Value: 50 {1.0}
-* Primary: {1~1} Vulcan [6 ammo]
-* Secondary: None
 
 ## ATNK - Anti-Tank [Indirect Land Vehicle - Niche]
 
