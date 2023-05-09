@@ -389,7 +389,7 @@
 * Build: [22000 G.] 25000 G. (Seaport)
 * Movement: 5 (Ship - Sea)
 * Fuel: 50 (-1 Daily)
-* Vision: 3
+* Vision: 3 Piercing Vision
 * Star Value: 100 {2.0}
 * Primary: {3~5} Cannon [3 ammo]
 * Secondary: None
