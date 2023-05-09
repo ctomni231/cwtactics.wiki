@@ -6,6 +6,7 @@
 ***
 
 # Land Units
+
 ## INFT - Infantry
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
@@ -13,17 +14,16 @@
 Competitive Name (Tags) | Troops (Core) | (Direct [AI], Land, Foot Soldier)
 Cost (Build): | 1,000 G. | (Base/Factory)
 Movement (Class): | 3 | (Foot/Infantry)
+Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
 Fuel: | 99
-Vision (Extra): | 2 | (+3 on MNTN)
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | None |  |  | 
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
-
+Weapon 1: [ID] | [NONE] None |  |  | 
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## MECH - Mech or Mechanized Infantry
 
@@ -32,16 +32,16 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Foot Soldier)
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 2 | (Mech)
+Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
 Fuel: | 70
-Vision (Extra): | 2 | (+3 on MNTN)
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Bazooka | 1-1 | Direct | 3
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+Weapon 1: [ID] | [BZAT] Bazooka | 1-1 | Direct | 3
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## BIKE - Bike or Motorbike
 
@@ -50,16 +50,17 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Vehicle Soldier, Bike)
 Cost (Build): | 3000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tire [Tire B])
-Fuel: | 70
 Vision (Extra): | 2 | 
+Fuel: | 70
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | None |  |  | 
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+Weapon 1: [ID] | [NONE] None |  |  | 
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+
 
 ## RECN - Recon
 
@@ -68,21 +69,21 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Niche | (Direct [AI], Scout, Land, Vehicle)
 Cost (Build): | 4000 G. | (Base/Factory)
 Movement (Class): | 8 | (Tire [Tire A])
-Fuel: | 80
 Vision (Extra): | 5 | 
+Fuel: | 80
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | None |  |  | 
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+Weapon 1: [ID] | [NONE] None |  |  | 
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## FTNK - Flame Tank (Flare)
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle, Incendiary Off-Tank)
+Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle, Incendiary, Off-Tank)
 Cost (Build): | 5000 G. | (Base/Factory)
 Movement (Class): | 5 | (Treads/Tank)
 Fuel: | 60
@@ -93,10 +94,10 @@ Ability (Description): | Mortar | Can launch Mortars to change the battlefield.
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | _**Special - Flare Mortar (Below)**_ | 1-5 | Command | 3 (Mortars)
-Weapon 2: | Incendiary Grenades | 1-1 | Direct | Infinite
+Weapon 1:[ID] | _**Special - Mortar (Below)**_ | 1-5 | Command | 3 (Mortars)
+Weapon 2:[ID] | [IGRN] Incendiary Grenades | 1-1 | Direct | Infinite
 
-### Special - Flare/Mortar
+### Special - [MRTR] Mortar
 * Uses the Mortar Command. 
 * Creates a flame tile that reduces terrain stars to 0 and highlights {0~2} piercing vision spaces around said tile for all players
 * Flame tile is affected by weather
@@ -108,15 +109,15 @@ Weapon 2: | Incendiary Grenades | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Core | (Direct [AI], Land, Vehicle, Off-Tank)
 Cost (Build): | 8000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
-Fuel: | 60
 Vision (Extra): | 2 | 
+Fuel: | 60
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Vulcan | 1-1 | Direct | 6
-Weapon 2: | None |  |  | 
+Weapon 1: [ID] | [VLCN] Vulcan | 1-1 | Direct | 6
+Weapon 2: [ID] | [NONE] None |  |  | 
 
 ## TANK - Tank
 
@@ -125,15 +126,15 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | Core | (Land, Direct, Vehicle, Tank)
 Cost (Build): | 7000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
-Fuel: | 70
 Vision (Extra): | 3 | 
+Fuel: | 70
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Cannon | 1-1 | Direct | 6
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+Weapon 1: [ID] | [CANN] Cannon | 1-1 | Direct | 6
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## MDTK - Medium Tank
 
@@ -142,15 +143,15 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
 Cost (Build): | 16000 G | (Base/Factory)
 Movement (Class): | 5 | (Tread/Tank)
-Fuel: | 50
 Vision (Extra): | 1 | 
+Fuel: | 50
 Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Cannon | 1-1 | Direct | 5
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+Weapon 1: [ID] | [CANN] Cannon | 1-1 | Direct | 5
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## NTNK - Neotank
 
@@ -159,32 +160,32 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
 Cost (Build): | 22000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
-Fuel: | 99
 Vision (Extra): | 1 | 
+Fuel: | 99
 Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | New Cannon | 1-1 | Direct | 6
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+Weapon 1: [ID] | [CANN] New Cannon | 1-1 | Direct | 6
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## MTNK - Megatank
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Leader Niche | (Direct [AI], Land, Vehicle, Tank)
+Competitive Name (Tags) | Leader Niche or Honor | (Direct [AI], Land, Vehicle, Tank)
 Cost (Build): | 28000 G. | (Base/Factory)
 Movement (Class): | 4 | (Tread/Tank)
-Fuel: | 50
 Vision (Extra): | 1 | 
+Fuel: | 50
 Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Megacannon | 1-1 | Direct | 3
-Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
+Weapon 1: [ID] | [CANN] Megacannon | 1-1 | Direct | 3
+Weapon 2: [ID] | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## TDYR - Tank Destroyer
 
@@ -193,15 +194,15 @@ Weapon 2: | Machine Gun | 1-1 | Direct | Infinite
 Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle)
 Cost (Build): | 12000 G. | (Base/Factory)
 Movement (Class): | 5 | (Mud Tires [Tire B])
-Fuel: | 50
 Vision (Extra): | 2 | 
+Fuel: | 50
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | AT Cannon | 1-1 | Direct | 6
-Weapon 2: | None |  |  | 
+Weapon 1: [ID] | [ATCN] AT Cannon | 1-1 | Direct | 6
+Weapon 2: [ID] | [NONE] None |  |  | 
 
 ## ATNK - Anti-Tank
 
@@ -210,15 +211,15 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle)
 Cost (Build): | 11000 G. | (Base/Factory)
 Movement (Class): | 4 | (Mud Tire [Tire B])
-Fuel: | 50
 Vision (Extra): | 2 | 
+Fuel: | 50
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | AT Cannon | 1-3 | Indirect | 6
-Weapon 2: | None |  |  | 
+Weapon 1: [ID] | [ATCN] AT Cannon | 1-3 | Indirect | 6
+Weapon 2: [ID] | [NONE] None |  |  | 
 
 ## ARTY - Artillery
 
@@ -227,15 +228,15 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | Core | (Indirect [AI], Land, Vehicle)
 Cost (Build): | 6000 G. | (Base/Factory)
 Movement (Class): | 5 | (Tread/Tank)
-Fuel: | 50
 Vision (Extra): | 1 | 
+Fuel: | 50
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Cannon | 2-3 | Indirect | 6
-Weapon 2: | None |  |  | 
+Weapon 1: [ID] | [CANN] Cannon | 2-3 | Indirect | 6
+Weapon 2: [ID] | [NONE] None |  |  | 
 
 ## RCKT - Rockets
 
@@ -244,15 +245,15 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | Tech | (Indirect [AI], Land, Vehicle)
 Cost (Build): | 15000 G. | (Base/Factory)
 Movement (Class): | 5 | (Tire [Tire A])
-Fuel: | 50
 Vision (Extra): | 1 | 
+Fuel: | 50
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Rockets | 3-5 | Indirect | 5
-Weapon 2: | None |  |  | 
+Weapon 1: [ID]| [RCKT] Rockets | 3-5 | Indirect | 5
+Weapon 2: [ID] | [NONE] None |  |  |  
 
 ## MISS - Missiles
 
@@ -261,15 +262,15 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | Niche | (Indirect [AI], Scout, Land, Vehicle)
 Cost (Build): | 12000 G | (Base/Factory)
 Movement (Class): | 5 | (Tire [Tire A])
-Fuel: | 50
 Vision (Extra): | 5 | 
+Fuel: | 50
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Missiles | 3-6 | Indirect | 5
-Weapon 2: | None |  |  | 
+Weapon 1: [ID] | [MISL] Missiles | 3-6 | Indirect | 5
+Weapon 2: [ID] | [NONE] None |  |  | 
 
 ## PRNR - Piperunner
 
@@ -278,15 +279,15 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle, Pipe)
 Cost (Build): | 20000 G. | (Base/Factory)
 Movement (Class): | 9 | (Pipe/Piperunner)
-Fuel: | 99
 Vision (Extra): | 4 | 
+Fuel: | 99
 Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | Pipe Cannon | 2-5 | Indirect | 6
-Weapon 2: | None |  |  | 
+Weapon 1: [ID]| [CANN] Pipe Cannon | 2-5 | Indirect | 6
+Weapon 2: [ID] | [NONE] None |  |  |  
 
 ## APCR - Armored Personnel Carrier or Rig
 
@@ -295,8 +296,8 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | Transport (Core) | (Direct [AI], Land, Vehicle, Transport)
 Cost (Build): | 5000 G. | (Base/Factory)
 Movement (Class): | 6 | (Tread/Tank)
-Fuel: | 70
 Vision (Extra): | 1 | 
+Fuel: | 70
 Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
 Ability 1 (Description): | Supply | (At start of turn and/or as command, restores fuel and ammo to all owned units in a {1~1} range)
 Ability 2 (Description): | Load | (Ability to pick up [Foot Soldier] units (1 capacity))
@@ -306,8 +307,8 @@ Ability 4 (Description): | _**Special - Build (Bottom)**_ |
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: | None |  |  | 
-Weapon 2: | None |  |  | 
+Weapon 1: [ID] | [NONE] None |  |  | 
+Weapon 2: [ID] | [NONE] None |  |  | 
 
 ### Special - Build
 
@@ -325,10 +326,21 @@ Weapon 2: | None |  |  |
 Competitive Name (Tags) | ??? | (???)
 Cost (Build): | ??? | (???)
 Movement (Class): | ??? | (???)
-Fuel: | ??
 Vision (Extra): | ??? | (???)
+Fuel: | ??
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
 Ability (Description): | ??? | (???)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: [ID] | [???] ??? | ??? | ??? | 
+Weapon 2: [ID] | [???] ??? | ??? | ??? | 
+
+### Special - ???
+
+*
+
 ## TCTR - Transport Copter [Direct Air Copter Transport - Transport Core]
 
 * Build: 5000 G. (Airport)
@@ -434,10 +446,21 @@ Ability (Description): | ??? | (???)
 Competitive Name (Tags) | ??? | (???)
 Cost (Build): | ??? | (???)
 Movement (Class): | ??? | (???)
-Fuel: | ??
 Vision (Extra): | ??? | (???)
+Fuel: | ??
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
 Ability (Description): | ??? | (???)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: [ID] | [???] ??? | ??? | ??? | 
+Weapon 2: [ID] | [???] ??? | ??? | ??? | 
+
+### Special - ???
+
+*
+
 ## GNBT - Patrol Gunboat [Direct Sea Transport - Transport Core]
 
 * Build: 6000 G. (Seaport)
@@ -559,10 +582,20 @@ Ability (Description): | ??? | (???)
 Competitive Name (Tags) | ??? | (???)
 Cost (Build): | ??? | (???)
 Movement (Class): | ??? | (???)
-Fuel: | ??
 Vision (Extra): | ??? | (???)
+Fuel: | ??
 Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
 Ability (Description): | ??? | (???)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1: [ID] | [???] ??? | ??? | ??? | 
+Weapon 2: [ID] | [???] ??? | ??? | ??? | 
+
+### Special - ???
+
+*
 
 
 ## OOZM - Oozium-238 [Direct Land Slime - Campaign Niche]
