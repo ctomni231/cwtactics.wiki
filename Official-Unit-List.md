@@ -38,7 +38,7 @@
 * Secondary: {1~1} Machine Gun [Infinite ammo]
 * Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
 
-## RECN - Reconnaissance [Direct Land Vehicle Recon - Niche]
+## RECN - Reconnaissance [Direct Land Vehicle Scout - Niche]
 
 * Build: 4000 G. (Factory)
 * Movement: 8 (Tyre - Tire A)
