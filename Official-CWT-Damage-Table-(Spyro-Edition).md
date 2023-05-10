@@ -1,5 +1,5 @@
 
-
+| Attacking ↓ | Defending → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | MTNK | TYDY | ATNK | ARTY | RCKT | MISS | PRNR | APCR | FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | OOZM | Dived | Hidden |
 
 
 
