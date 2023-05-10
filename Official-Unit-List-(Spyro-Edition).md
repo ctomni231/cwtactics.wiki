@@ -646,28 +646,6 @@ Weapon 1 [ID]: | [NONE] None |  |  |
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 # Campaign
-## ID - Unit Name
-
-**Name** | **Info/Value** | **(Extra Info/Values)**
- ---| --- | ---
-Competitive Name (Tags) | ??? | (???)
-Cost (Build): | ??? | (???)
-Movement (Class): | ??? | (???)
-Vision (Extra): | ??? | (???)
-Fuel (Extra): | ?? | (???)
-Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
-Ability (Description): | ??? | (???)
-
-### Weapons
-| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
----| --- | --- | --- | --- |
-Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
-Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
-
-### Special - ???
-
-*
-
 ## OOZM - Oozium or Oozium-238
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
