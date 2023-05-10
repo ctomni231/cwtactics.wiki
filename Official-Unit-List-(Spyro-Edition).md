@@ -474,28 +474,6 @@ Weapon 1 [ID]: | [NONE] None |  |  |
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 # Sea Units
-## ID - Unit Name
-
-**Name** | **Info/Value** | **(Extra Info/Values)**
- ---| --- | ---
-Competitive Name (Tags) | ??? | (???)
-Cost (Build): | ??? | (???)
-Movement (Class): | ??? | (???)
-Vision (Extra): | ??? | (???)
-Fuel (Extra): | ?? | (???)
-Star Value (Points/50 Points = 1 Star Value): | ??? Points | (???)
-Ability (Description): | ??? | (???)
-
-### Weapons
-| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
----| --- | --- | --- | --- |
-Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
-Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
-
-### Special - ???
-
-*
-
 ## BSHP - Battleship or B-Ship
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
@@ -518,7 +496,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Niche) | (Indirect [AI], Sea, Ship)
-Cost (Build): | 25000 G. | (Seaport)
+Cost (Build): | 22000 G. | (Seaport)
 Movement (Class): | 5 | (Ship/Sea)
 Vision (Extra): | 4 | 
 Fuel (Extra): | 99 | (-1 Daily)
@@ -540,8 +518,8 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Core) | (Indirect [AI], Ballistic, Sea, Ship)
-Cost (Build): | 22000 G. | (Seaport)
-Movement (Class): | 7 | (Ship/Sea)
+Cost (Build): | 20000 G. | (Seaport)
+Movement (Class): | 6 | (Ship/Sea)
 Vision (Extra): | 3 | (Piercing vision)
 Fuel (Extra): | 80 | (-1 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
@@ -553,37 +531,91 @@ Ability (Description): | Spotlight | (Vision has piercing vision so can see dive
 Weapon 1 [ID]: | [MISL] Cruise Missiles | 2-4 | Indirect | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
+## CRUS - Cruiser
 
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Sea (Core) | (Direct [AI], Sea, Ship)
+Cost (Build): | 14000 G. | (Seaport)
+Movement (Class): | 6 | (Ship/Sea)
+Vision (Extra): | 3 | 
+Fuel (Extra): | 99 | (-1)
+Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
+Ability 1 (Description): | Load | (Ability to pick up [Copter] units (2 capacity))
+Ability 2 (Description): | Supply | (Restores fuel and ammo to loaded [Copter] units)
+Ability 3 (Description): | Drop | (Ability to drop [Copter] units on their legal terrain)
 
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [MISL] Anti-Sub Missiles | 1-1 | Direct | 9
+Weapon 2 [ID]: | [AGUN] Anti-Air Gun | 1-1 | Direct | Infinite
 
+## SUBM - Submarine or Sub
 
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Sea (Niche) | (Direct [AI], Scout, Sea, Ship, Sub)
+Cost (Build): | 18000 G. | (Seaport)
+Movement (Class): | 5 | (Ship/Sea)
+Vision (Extra): | 5 | 
+Fuel (Extra): | 60 | (-1 Daily [-5 while hidden])
+Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
+Ability 1 (Description): | _**Special - Dive (Below Weapon)**_ | 
+Ability 2 (Description): | Surface | (Reverts all changes from 'Special - Dive' ability)
 
-## GNBT - Patrol Gunboat [Direct Sea Transport - Transport Core]
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [TORP] Torpedoes | 1-1 | Direct | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
-* Build: 6000 G. (Seaport)
-* Movement: 7 (Naval Transport - Lander)
-* Fuel: 99 (-1 Daily)
-* Vision: 2
-* Star Value: [50] {1.0}
-* Primary: {1~1} Anti-Ship Missile [1 ammo]
-* Secondary: {1~1} Chain Gun [Infinite ammo]
-* Ability - Load: Ability to pick up [Foot Soldier] units (1 capacity)
-* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
-* Ability - Capture: Captures Neutral or Enemy Properties 1 point by current HP
+### Special - Dive
 
-## BKBT - Blackboat [Direct Sea Transport - Transport Core]
+* Can only be seen by adjacent enemy or sitting on enemy property
+* Can only be attacked by Direct Sea (and Striker) units
+* Increases daily fuel usage by 4 (-5 daily fuel total)
 
-* Build: 7500 G. (Seaport)
-* Movement: 7 (Naval Transport - Lander)
-* Fuel: 60 (-1 Daily)
-* Vision: 1
-* Star Value: 50 {1.0}
-* Primary: None
-* Secondary: None
-* Ability - Load: Ability to pick up [Foot Soldier] units (2 capacity)
-* Ability - Drop: Ability to drop [Foot Soldier] units on their legal terrain
-* Ability - Repair: Restores fuel, ammo, and 1 HP to a single owned unit in {1~1} range
-* Ability: _**Special - Build (Below)**_
+## GNBT - (Patrol) Gunboat
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Transport (Niche) | (Direct [AI], Sea, Transport)
+Cost (Build): | 6000 G. | (Seaport)
+Movement (Class): | 7 | (Transport)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 99 | 
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
+Ability 1 (Description): | Load | (Ability to pick up [Foot Soldier] units (1 capacity))
+Ability 2 (Description): | Drop | (Ability to drop [Foot Soldier] units on their legal terrain)
+Ability 3 (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [MISL] Missile | 1-1 | Direct | 1 
+Weapon 2 [ID]: | [MGUN] Boat Gun | 1-1 | Direct | Infinite
+
+## BKBT - Blackboat
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Transport (Niche) | (Direct [AI], Sea, Transport)
+Cost (Build): | 7500 G. | (Seaport)
+Movement (Class): | 7 | (Transport)
+Vision (Extra): | 1 | 
+Fuel (Extra): | 60 | (-1 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
+Ability 1 (Description): | Load | (Ability to pick up [Foot Soldier] units (2 capacity))
+Ability 2 (Description): | Drop| (Ability to drop [Foot Soldier] units on their legal terrain)
+Ability 3 (Description): | Repair | (Restores fuel, ammo, and 1 HP to a single owned unit in {1~1} range)
+Ability 4 (Description): |  _**Special - Build (Below Weapons)**_ | 
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ### Special - Build
 
@@ -593,62 +625,24 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 * HP is sapped from unit after structure is built
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
-## LNDR - Lander [Direct Sea Transport - Transport Core]
+## LNDR - Lander
 
-* Build: [9000 G.] 10000 G. (Seaport)
-* Movement: 6 (Naval Transport - Lander)
-* Fuel: 99 (-1 Daily)
-* Vision: 1
-* Star Value: 60 {1.2}
-* Primary: None
-* Secondary: None
-* Ability - Load: Ability to pick up [Land] units (2 capacity)
-* Ability - Drop: Ability to drop [Land] units on their legal terrain
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Transport (Core) | (Direct [AI], Sea, Transport)
+Cost (Build): | 10000 G | (Seaport)
+Movement (Class): | 6 | (Transport)
+Vision (Extra): | 1 | 
+Fuel (Extra): | 99 | (-1 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
+Ability 1 (Description): | Load | (Ability to pick up [Land] units (2 capacity))
+Ability 2 (Description): | Drop | (Ability to drop [Land] units on their legal terrain)
 
-## CRUS - Cruiser [Direct Sea Ship - Sea Core]
-
-* Build: [14000 G.] 16000 G. (Seaport)
-* Movement: 6 (Ship - Sea)
-* Fuel: 99 (-1 Daily)
-* Vision: 5
-* Star Value: 80 {1.6}
-* Primary: {1~1} Missiles [9 ammo]
-* Secondary: {1~1} Anti-Air Gun [Infinite ammo]
-* Ability - Load: Ability to pick up [Copter] units (2 capacity)
-* Ability - Supply: Restores fuel and ammo to loaded [Copter] units
-* Ability - Drop: Ability to drop [Copter] units on their legal terrain
-
-## SUBM - Submarine [Direct Sea Sub Ship Recon - Sea Niche]
-
-* Build: [18000 G.] 20000 G. (Seaport)
-* Movement: 6 (Ship - Sea)
-* Fuel: 70 (-1 Daily [-5 while hidden])
-* Vision: 5
-* Star Value: 90 {1.8}
-* Primary: {1~1} Torpedo [6 ammo]
-* Secondary: None
-* Ability: _**Special - Dive (Below)**_
-* Ability - Surface: Reverts all changes from 'Special - Dive' ability
-
-### Special - Dive
-
-* Can only be seen by adjacent enemy or sitting on enemy property
-* Can only be attacked by Direct Sea (and Striker) units
-* Increases daily fuel usage by 4 (-5 daily fuel total)
-
-## DSYR - Destroyer [Indirect Ballistic Sea Ship - Sea Core]
-
-* Build: [22000 G.] 25000 G. (Seaport)
-* Movement: 5 (Ship - Sea)
-* Fuel: 50 (-1 Daily)
-* Vision: 3
-* Star Value: 100 {2.0}
-* Primary: {3~5} Cannon [3 ammo]
-* Secondary: None
-
-
-
-
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
 # Campaign
 ## ID - Unit Name
