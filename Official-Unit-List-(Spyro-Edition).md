@@ -88,7 +88,7 @@ Movement (Class): | 5 | (Treads/Tank)
 Vision (Extra): | 2 | 
 Fuel (Extra):| 60 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
-Ability (Description): | Mortar | Can launch Mortars to change the battlefield.
+Ability (Description): | Mortar | (Can launch Mortars to change the battlefield.)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
@@ -213,6 +213,7 @@ Movement (Class): | 4 | (Mud Tire [Tire B])
 Vision (Extra): | 2 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
+Ability (Description): | Counter | (Can counterattack when attacked by a direct attack.)
 
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
@@ -660,32 +661,109 @@ Ability (Description): | ??? | (???)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [???] ??? | ??? | ??? | 
-Weapon 2: [ID] | [???] ??? | ??? | ??? | 
+Weapon 1 [ID]: | [???] ??? | ??? | ??? | 
+Weapon 2 [ID]: | [???] ??? | ??? | ??? | 
 
 ### Special - ???
 
 *
 
+## OOZM - Oozium or Oozium-238
 
-## OOZM - Oozium-238 [Direct Land Slime - Campaign Niche]
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Campaign (Nice) | (Direct [AI], Land, Slime)
+Cost (Build): | --- | (11000 G. in Base/Factory, HQ, or Lab)
+Movement (Class): | 1 | (Slim/Oozium)
+Vision (Extra): | 1 | 
+Fuel (Extra): | Infinite | 
+Star Value (Points/50 Points = 1 Star Value): | 150 Points | (3.0)
+Ability 1 (Description): | Consume | (Destroys any unit it moves onto)
+Ability 2 (Description): | Immunity | (Immune to Commander Damage Effects, Commander Healing Effects, and Missile Silos )
 
-* Build: N/A (11000 G. - Factory)
-* Movement: 1 (Slime - Oozium)
-* Fuel: 99
-* Vision: 1
-* Star Value: 150 {3.0}
-* Primary: None
-* Secondary: None
-* Ability - Consume: Destroys any unit it moves onto
-* Ability - Immunity: Immune to Commander Damage Effects, Commander Healing Effects, and Missile Silos 
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## WTNK - War Heavy-tank [Direct Land Vehicle Tank - Tech]
+## IRCN - Imperial Recon (Heavy Recon)
 
-* Build: 22000 G. (Factory)
-* Movement: 5 (Tank - Tread)
-* Fuel: 50
-* Vision: 1
-* Star Value: 100 {2.1}
-* Primary: {1~1} Battle Cannon [4 ammo]
-* Secondary: {1~1} Machine Gun [Infinite ammo]
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Campaign (Core) | (Direct [AI], Land, Vehicle)
+Cost (Build): | 5500 G. | (Base/Factory)
+Movement (Class): | 6 | (Mud Tire [Tire B])
+Vision (Extra): | 4 | 
+Fuel (Extra): | 70 | 
+Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [BZAT] TOW Missile | 1-1 | Direct | 1 
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
+
+## ITNK - Imperial Tank
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Campaign (Tech) | (Land, Direct, Vehicle, Tank)
+Cost (Build): | 12000 G. | (Base/Factory)
+Movement (Class): | 5 | (Tread/Tank)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 50 | 
+Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [CANN] Cannon | 1-1 | Direct | 5
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite 
+
+## WTNK - War Tank or Heavy Tank
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Campaign (Tech) | (Land, Direct, Vehicle, Tank)
+Cost (Build): | 22000 G. | (Base/Factory)
+Movement (Class): | 4 | (Tread/Tank)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 50 | 
+Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
+Ability (Description): | Counter | (Can counterattack when attacked by a direct attack.)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [CANN] HT Cannon | 1-2 | Indirect | 5 
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite 
+
+## ICTR - Imperial Copter
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Campaign (Core) | (Direct [AI], Air, Copter)
+Cost (Build): | 9000 G. | (Copter/Low Air)
+Movement (Class): | 6 | 
+Vision (Extra): | 2 | 
+Fuel (Extra): | 99 | (-2 Daily)
+Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
+Ability (Description): | ??? | (???)
+
+## ITCR - Interceptor
+
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags) | Campaign (Niche) | (Direct [AI], Scout, Air, Jet)
+Cost (Build): | 20000 G. | (Airport)
+Movement (Class): | 9 | (Jet/High Air)
+Vision (Extra): | 5 | 
+Fuel (Extra): | 99 | 
+Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
+
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [TORP] Mole Missiles | 1-1 | Direct | 6
+Weapon 2 [ID]: | [NONE] None |  |  | 
