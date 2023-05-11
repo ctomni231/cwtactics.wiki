@@ -1,6 +1,34 @@
 ## Soldiers 
 | ATK ↓ | DEF → | INFT | MECH | BIKE |
 | --- | --- | --- | --- | --- | 
+| INFT |
+| MECH |
+| BIKE |
+| RECN | 
+| TDYR | 
+| ATNK | 
+| ARTY | 
+| RCKT | 
+| MISS |
+| PRNR | 
+| FTNK | 
+| AAIR | 
+| TANK | 
+| MDTK | 
+| NTNK | 
+| WTNK | 
+| FGTR | 
+| BMBR | 
+| STLH | 
+| DUST | 
+| SEAP | 
+| BCTR | 
+| BSHP |
+| ACAR | 
+| DSYR | 
+| CRUS | 
+| SUBM |
+| GNBT |
 ## Light Vehicles
 | ATK ↓ | DEF → | RECN | TDYR | ATNK | ARTY | RCKT | MISS | PRNR | APCR |
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
@@ -8,26 +36,13 @@
 | ATK ↓ | DEF → | FTNK | AAIR | TANK | MDTK | NTNK | WTNK |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 ## Air
-| ATK ↓ | DEF → |
-
+| ATK ↓ | DEF → | FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ## Sea
-| ATK ↓ | DEF → |
-
+| ATK ↓ | DEF → | BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ## Custom/Campaign
-| ATK ↓ | DEF → |
-
+| ATK ↓ | DEF → | OOZM |
+| --- | --- | --- |
 ## 
 | ATK ↓ | DEF → |
-
-
-| ATK ↓ | ATK → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | MTNK | 
- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-
-| ATK ↓ | ATK → | TYDY | ATNK | ARTY | RCKT | MISS |  PRNR | APCR | FGTR | BMBR | STLH | 
- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-
-| ATK ↓ | DEF → |  DUST | SEAP | BKBM | BCTR | TCTR | BSHP | ACAR | DSYR | CRUS | SUBM |
- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-
-| ATK ↓ | DEF → | GNBT | BKBT | LNDR | OOZM | Dived | Hidden |
- | --- | --- | --- | --- | --- | --- | --- | --- | 
