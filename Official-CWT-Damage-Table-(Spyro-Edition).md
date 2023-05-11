@@ -1,6 +1,9 @@
-## Soldiers & Light Vehicles
-| ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | TDYR | ATNK | ARTY | RCKT | MISS | PRNR | APCR |
- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+## Soldiers 
+| ATK ↓ | DEF → | INFT | MECH | BIKE |
+| --- | --- | --- | --- | --- | 
+## Light Vehicles
+| ATK ↓ | DEF → | RECN | TDYR | ATNK | ARTY | RCKT | MISS | PRNR | APCR |
+ | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 ## Heavy Vehicles
 | ATK ↓ | DEF → | FTNK | AAIR | TANK | MDTK | NTNK | WTNK |
 | --- | --- | --- | --- | --- | --- | --- | --- |
