@@ -1,15 +1,21 @@
 ## Soldiers & Direct Light Vehicle
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | APCR |
 | --- | --- | --- | --- | --- | --- | --- | 
-| **INFT** | W1: NONE |
-| **INFT** | W2: MGUN |
-| **MECH** | W1: BZCN |
-| **MECH** | W2: MGUN |
-| **BIKE** | W1: NONE |
-| **BIKE** | W2: MGUN |
-| **RECN** | 
-| **FTNK** | 
-| **AAIR** | 
+| **INFT** | Weapon 1: None |
+| **INFT** | Weapon 2: MGUN |
+||
+| **MECH** | Weapon 1: BZCN |
+| **MECH** | Weapon 2: MGUN |
+||
+| **BIKE** | Weapon 1: None |
+| **BIKE** | Weapon 2: MGUN |
+||
+| **RECN** | Weapon 1: NONE |
+| **RECN** | Weapon 2: MGUN |
+||
+| **FTNK** | Weapon 1: NPLM | Napalm Command |||||||||
+| **FTNK** | Weapon 2: BMGD |
+| **AAIR** | Weapon 1: VLCN |
 | **TANK** | 
 | **MDTK** | 
 | **NTNK** | 
