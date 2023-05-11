@@ -1,9 +1,12 @@
 ## Soldiers & Direct Light Vehicle
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | APCR |
 | --- | --- | --- | --- | --- | --- | --- | 
-| **INFT** | 
-| **MECH** | 
-| **BIKE** | 
+| **INFT** | W1: NONE |
+| **INFT** | W2: MGUN |
+| **MECH** | W1: BZCN |
+| **MECH** | W2: MGUN |
+| **BIKE** | W1: NONE |
+| **BIKE** | W2: MGUN |
 | **RECN** | 
 | **FTNK** | 
 | **AAIR** | 
