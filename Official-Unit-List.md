@@ -350,7 +350,7 @@ Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1 [ID]: | [BOMB] Bombs | 1-1 | Direct | 6
+Weapon 1 [ID]: | [BMGD] Bombs | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 ## STLH - Stealth (Fighter)
