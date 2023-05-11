@@ -5,7 +5,7 @@
 
 # Land Units
 
-## INFT - Infantry [Done]
+## INFT - Infantry
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -23,7 +23,7 @@ Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## MECH - Mech or Mechanized Infantry [Done]
+## MECH - Mech or Mechanized Infantry
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -41,7 +41,7 @@ Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point
 Weapon 1 [ID]: | [BZCN] Bazooka | 1-1 | Direct | 3
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## BIKE - Bike or Motorbike [Done]
+## BIKE - Bike or Motorbike
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -60,7 +60,7 @@ Weapon 1 [ID]: | [NONE] None |  |  |
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 
-## RECN - Recon [Done]
+## RECN - Recon
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -77,7 +77,7 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## FTNK - Flame Tank (Flare) [Done]
+## FTNK - Flame Tank (Flare)
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -100,7 +100,7 @@ Weapon 2 [ID]: | [BMGD] Incendiary Grenades | 1-1 | Direct | Infinite
 * Creates a flame tile that reduces terrain stars to 0 and highlights {0~2} piercing vision spaces around said tile for all players
 * Flame tile is affected by weather
 
-## AAIR - Anti-Air (Tank) [Done]
+## AAIR - Anti-Air (Tank)
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -117,7 +117,7 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Weapon 1 [ID]: | [VLCN] Vulcan | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## TANK - Tank [Done]
+## TANK - Tank
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -134,7 +134,7 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Weapon 1 [ID]: | [BZCN] Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## MDTK - Medium Tank [Done]
+## MDTK - Medium Tank
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -151,7 +151,7 @@ Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
 Weapon 1 [ID]: | [BZCN] Cannon | 1-1 | Direct | 5
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## NTNK - Neotank [Done]
+## NTNK - Neotank
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -168,7 +168,7 @@ Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 Weapon 1 [ID]: | [BZCN] New Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## MTNK - Megatank [Done]
+## WTNK - Megatank
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -185,7 +185,7 @@ Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
 Weapon 1 [ID]: | [BZCN] Megacannon | 1-1 | Direct | 3
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## TDYR - Tank Destroyer [Done]
+## TDYR - Tank Destroyer
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -202,7 +202,7 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 Weapon 1 [ID]: | [SHRP] AT Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## ATNK - Anti-Tank [Done]
+## ATNK - Anti-Tank
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -220,7 +220,7 @@ Ability (Description): | Counter | (Can counterattack when attacked by a direct 
 Weapon 1 [ID]: | [SHRP] AT Cannon | 1-3 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## ARTY - Artillery [Done]
+## ARTY - Artillery
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -237,7 +237,7 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Weapon 1 [ID]: | [BZCN] Cannon | 2-3 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## RCKT - Rockets [Done]
+## RCKT - Rockets
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -254,7 +254,7 @@ Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 Weapon 1 [ID]: | [MISL] Rockets | 3-5 | Indirect | 5
 Weapon 2 [ID]: | [NONE] None |  |  |  
 
-## MISS - Missiles [Done]
+## MISS - Missiles
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -271,7 +271,7 @@ Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 Weapon 1 [ID]: | [MISL] Missiles | 3-6 | Indirect | 5
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## PRNR - Piperunner [Done]
+## PRNR - Piperunner
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -288,7 +288,7 @@ Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
 Weapon 1 [ID]: | [BZCN] Pipe Cannon | 2-5 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  |  
 
-## APCR - Armored Personnel Carrier or Rig [Done]
+## APCR - Armored Personnel Carrier or Rig
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -318,7 +318,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
 # Air Units
-## FGTR - Fighter (Jet) [Done]
+## FGTR - Fighter (Jet)
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -336,7 +336,7 @@ Weapon 1 [ID]: | [MISL] Missiles | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 
-## BMBR - Bomber [Done]
+## BMBR - Bomber
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -353,7 +353,7 @@ Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 Weapon 1 [ID]: | [BOMB] Bombs | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## STLH - Stealth (Fighter) [Done]
+## STLH - Stealth (Fighter)
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -378,7 +378,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 * Can only be attacked by other [Jetplane - High Air] units
 * Increases daily fuel usage by 3 (-8 daily fuel total)
 
-## DUST - Duster [Done]
+## DUST - Duster
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -395,7 +395,7 @@ Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 Weapon 1 [ID]: | [MGUN] Twin Machine Guns | 1-1 | Direct | 9
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## SEAP - Seaplane [Done]
+## SEAP - Seaplane
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -413,7 +413,7 @@ Ability (Description): | Sea Resupply | (Can resupply on Seaports/Temporary Seap
 Weapon 1: [ID] | [BMGD] Bombs | 1-1 | Direct | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## BKBM - Black Bomb [Done]
+## BKBM - Black Bomb
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -437,7 +437,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 * Explosion is non-lethal (can't kill units)
 
 
-## BCTR - Battle Copter or B-Copter [Done]
+## BCTR - Battle Copter or B-Copter
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -474,7 +474,7 @@ Weapon 1 [ID]: | [NONE] None |  |  |
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 # Sea Units
-## BSHP - Battleship or B-Ship [Done]
+## BSHP - Battleship or B-Ship
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -491,7 +491,7 @@ Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
 Weapon 1 [ID]: | [BZCN] Cannon | 2-6 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## ACAR - (Aircraft) Carrier [Done]
+## ACAR - (Aircraft) Carrier
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -513,7 +513,7 @@ Ability 5 (Description): | Build | (Able to build [SEAP - Seaplanes] for 1/2 cos
 Weapon 1 [ID]: | [MISL] Missiles | 3-8 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## DSYR - Destroyer [Done]
+## DSYR - Destroyer
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -531,7 +531,7 @@ Ability (Description): | Spotlight | (Vision has piercing vision so can see dive
 Weapon 1 [ID]: | [MISL] Cruise Missiles | 3-5 | Indirect | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## CRUS - Cruiser [Done]
+## CRUS - Cruiser
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -551,7 +551,7 @@ Ability 3 (Description): | Drop | (Ability to drop [Copter] units on their legal
 Weapon 1 [ID]: | [MISL] Anti-Sub Missiles | 1-1 | Direct | 9
 Weapon 2 [ID]: | [VLCN] Anti-Air Gun | 1-1 | Direct | Infinite
 
-## SUBM - Submarine or Sub [Done]
+## SUBM - Submarine or Sub
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -576,7 +576,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 * Can only be attacked by Direct Sea (and Striker) units
 * Increases daily fuel usage by 4 (-5 daily fuel total)
 
-## GNBT - (Patrol) Gunboat [Done]
+## GNBT - (Patrol) Gunboat
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -596,7 +596,7 @@ Ability 3 (Description): | Capture | (Captures Neutral or Enemy Properties 1 poi
 Weapon 1 [ID]: | [MISL] Missile | 1-1 | Direct | 1 
 Weapon 2 [ID]: | [MGUN] Boat Gun | 1-1 | Direct | Infinite
 
-## BKBT - Blackboat [Done]
+## BKBT - Blackboat
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -625,7 +625,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 * HP is sapped from unit after structure is built
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
-## LNDR - Lander [Done]
+## LNDR - Lander
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -651,7 +651,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
  ---| --- | ---
 Competitive Name (Tags) | Campaign (Nice) | (Direct [AI], Land, Slime)
 Cost (Build): | --- | (11000 G. in Base/Factory, HQ, or Lab)
-Movement (Class): | 1 | (Slim/Oozium)
+Movement (Class): | 1 | (Slime/Oozium)
 Vision (Extra): | 1 | 
 Fuel (Extra): | Infinite | 
 Star Value (Points/50 Points = 1 Star Value): | 150 Points | (3.0)
