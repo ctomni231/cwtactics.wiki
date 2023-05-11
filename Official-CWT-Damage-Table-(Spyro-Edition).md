@@ -1,12 +1,12 @@
 
-| Attacking ↓ | Defending → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | MTNK | 
+| ATK ↓ | ATK → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | MTNK | 
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 
-| Attacking ↓ | Defending → | TYDY | ATNK | ARTY | RCKT | MISS |  PRNR | APCR | FGTR | BMBR | STLH | 
+| ATK ↓ | ATK → | TYDY | ATNK | ARTY | RCKT | MISS |  PRNR | APCR | FGTR | BMBR | STLH | 
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 
-| Attacking ↓ | Defending → |  DUST | SEAP | BKBM | BCTR | TCTR | BSHP | ACAR | DSYR | CRUS | SUBM |
+| ATK ↓ | DEF → |  DUST | SEAP | BKBM | BCTR | TCTR | BSHP | ACAR | DSYR | CRUS | SUBM |
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 
-| Attacking ↓ | Defending → | GNBT | BKBT | LNDR | OOZM | Dived | Hidden |
+| ATK ↓ | DEF → | GNBT | BKBT | LNDR | OOZM | Dived | Hidden |
  | --- | --- | --- | --- | --- | --- | --- | --- | 
