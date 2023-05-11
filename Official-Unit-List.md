@@ -454,7 +454,7 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 Weapon 1 [ID]: | [MISL] Missiles | 1-1 | Direct | 6
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## TCTR - Transport Copter or T-Copter [Done]
+## TCTR - Transport Copter or T-Copter
 
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
