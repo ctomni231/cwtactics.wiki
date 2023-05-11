@@ -1,35 +1,66 @@
 ## Soldiers & Direct Light Vehicle
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | APCR |
 | --- | --- | --- | --- | --- | --- | --- | 
-| **INFT** | Weapon 1: None |
+| **INFT** | Weapon 1: NONE |
 | **INFT** | Weapon 2: MGUN |
 ||
 | **MECH** | Weapon 1: BZCN |
 | **MECH** | Weapon 2: MGUN |
 ||
-| **BIKE** | Weapon 1: None |
+| **BIKE** | Weapon 1: NONE |
 | **BIKE** | Weapon 2: MGUN |
 ||
 | **RECN** | Weapon 1: NONE |
 | **RECN** | Weapon 2: MGUN |
 ||
-| **FTNK** | Weapon 1: NPLM | Napalm Command |||||||||
+| **FTNK** | Weapon 1: NONE | 
 | **FTNK** | Weapon 2: BMGD |
+||
 | **AAIR** | Weapon 1: VLCN |
-| **TANK** | 
-| **MDTK** | 
-| **NTNK** | 
-| **WTNK** | 
-| **TDYR** | 
-| **ATNK** | 
-| **ARTY** | 
-| **RCKT** | 
-| **MISS** | 
-| **PRNR** | 
-| **FGTR** | 
-| **BMBR** | 
-| **STLH** | 
+| **AAIR** | Weapon 2: NONE |
+||
+| **TANK** | Weapon 1: BZCN |
+| **TANK** | Weapon 2: MGUN |
+||
+| **MDTK** | Weapon 1: BZCN |
+| **MDTK** | Weapon 2: MGUN |
+||
+| **NTNK** | Weapon 1: BZCN |
+| **NTNK** | Weapon 2: MGUN |
+||
+| **WTNK** | Weapon 1: BZCN |
+| **WTNK** | Weapon 2: MGUN |
+||
+| **TDYR** | Weapon 1: SHRP |
+| **TDYR** | Weapon 2: NONE |
+||
+| **ATNK** | Weapon 1: SHRP |
+| **ATNK** | Weapon 2: NONE |
+||
+| **ARTY** | Weapon 1: BZCN |
+| **ARTY** | Weapon 2: NONE |
+||
+| **RCKT** | Weapon 1: MISL |
+| **RCKT** | Weapon 2: NONE |
+||
+| **MISS** | Weapon 1: MISL |
+| **MISS** | Weapon 2: NONE |
+||
+| **PRNR** | Weapon 1: BZCN |
+| **PRNR** | Weapon 2: NONE | 
+||
+| **FGTR** | Weapon 1: MISL |
+| **FGTR** | Weapon 2: NONE | 
+||
+| **BMBR** | Weapon 1: BMGD |
+| **BMBR** | Weapon 2: NONE |
+||
+| **STLH** | Weapon 1: MISL |
+| **STLH** | Weapon 2: NONE |
+||
 | **DUST** | 
+| **DUST** | 
+||
 | **SEAP** | 
 | **BCTR** | 
 | **BSHP** | 
