@@ -1,8 +1,8 @@
 ## Soldiers & Direct Vehicles
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | APCR | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TDYR |
 | --- | --- | --- | --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- | --- |
-| **[INFT]** | Weapon 1: NONE None |
-| **Infantry** | Weapon 2: MGUN Machine Gun | 
+| **[INFT]** | Weapon 1: [NONE] None |
+| **Infantry** | Weapon 2: [MGUN] Machine Gun | 
 ||
 | **[MECH]** | Weapon 1: [BZCN] Bazooka |
 | **Mech** | Weapon 2: [MGUN] Machine Gun |
@@ -88,8 +88,8 @@
 ## Indirect Vehicles & Air
 | ATK ↓ | DEF → | ATNK | ARTY | RCKT | MISS | PRNR | FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR |
  | --- | --- |  --- | --- | --- | --- | --- |  --- | --- |  --- | --- | --- | --- | --- | --- |
-| **[INFT]** | Weapon 1: NONE None |
-| **Infantry** | Weapon 2: MGUN Machine Gun | 
+| **[INFT]** | Weapon 1: [NONE] None |
+| **Infantry** | Weapon 2: [MGUN] Machine Gun | 
 ||
 | **[MECH]** | Weapon 1: [BZCN] Bazooka |
 | **Mech** | Weapon 2: [MGUN] Machine Gun |
@@ -175,8 +175,8 @@
 ## Sea &
 | ATK ↓ | DEF → | BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **[INFT]** | Weapon 1: NONE None |
-| **Infantry** | Weapon 2: MGUN Machine Gun | 
+| **[INFT]** | Weapon 1: [NONE] None |
+| **Infantry** | Weapon 2: [MGUN] Machine Gun | 
 ||
 | **[MECH]** | Weapon 1: [BZCN] Bazooka |
 | **Mech** | Weapon 2: [MGUN] Machine Gun |
