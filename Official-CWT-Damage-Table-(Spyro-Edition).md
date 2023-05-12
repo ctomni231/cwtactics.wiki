@@ -59,16 +59,31 @@
 | **STLH** | Weapon 2: NONE |
 ||
 | **DUST** | Weapon 1: MGUN |
-| **DUST** | 
+| **DUST** | Weapon 2: NONE |
 ||
-| **SEAP** | 
-| **BCTR** | 
-| **BSHP** | 
-| **ACAR** | 
-| **DSYR** | 
-| **CRUS** | 
-| **SUBM** | 
-| **GNBT** | 
+| **SEAP** | Weapon 1: MISL |
+| **SEAP** | Weapon 2: NONE |
+||
+| **BCTR** | Weapon 1: MISL |
+| **BCTR** | Weapon 2: MGUN |
+||
+| **BSHP** | Weapon 1: BZCN |
+| **BSHP** | Weapon 2: None |
+||
+| **ACAR** | Weapon 1: MISL |
+| **ACAR** | Weapon 2: None |
+||
+| **DSYR** | Weapon 1: MISL |
+| **DSYR** | Weapon 2: NONE |
+||
+| **CRUS** | Weapon 1: MISL |
+| **CRUS** | Weapon 2: VLCN |
+||
+| **SUBM** | Weapon 1: TORP |
+| **SUBM** | Weapon 2: NONE |
+||
+| **GNBT** | Weapon 1: MISL |
+| **GNBT** | Weapon 2: MGUN |
 
 ## Direct Heavy Vehicles
 | ATK ↓ | DEF → | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TDYR |
