@@ -58,7 +58,7 @@
 | **STLH** | Weapon 1: MISL |
 | **STLH** | Weapon 2: NONE |
 ||
-| **DUST** | 
+| **DUST** | Weapon 1: MGUN |
 | **DUST** | 
 ||
 | **SEAP** | 
