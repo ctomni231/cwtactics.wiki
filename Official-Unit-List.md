@@ -5,8 +5,8 @@
 
 # Land Units
 
-## INFT - Infantry
 
+## INFT - Infantry
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Troops (Core) | (Direct [AI], Land, Foot Soldier)
@@ -16,15 +16,14 @@ Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
 Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## MECH - Mech or Mechanized Infantry
 
+## MECH - Mech or Mechanized Infantry
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Foot Soldier)
@@ -34,15 +33,14 @@ Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
 Fuel (Extra):| 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] Bazooka | 1-1 | Direct | 3
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## BIKE - Bike or Motorbike
 
+## BIKE - Bike or Motorbike
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Troops (Niche) | (Direct [AI], Land, Vehicle Soldier, Bike)
@@ -52,7 +50,6 @@ Vision (Extra): | 2 |
 Fuel (Extra):| 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
 Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
@@ -61,7 +58,6 @@ Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 
 ## RECN - Recon
-
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Direct [AI], Scout, Land, Vehicle)
@@ -70,15 +66,14 @@ Movement (Class): | 8 | (Tire [Tire A])
 Vision (Extra): | 5 | 
 Fuel (Extra): | 80 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## FTNK - Flame Tank (Flare)
 
+## FTNK - Flame Tank (Flare)
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle, Incendiary, Off-Tank)
@@ -88,20 +83,18 @@ Vision (Extra): | 2 |
 Fuel (Extra):| 60 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Ability (Description): | Napalm | (Can launch Napalm to change the battlefield.)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | _**Special - Napalm (Below)**_ | 1-5 | Command | 3 (Napalm)
 Weapon 2 [ID]: | [BMGD] Incendiary Grenades | 1-1 | Direct | Infinite
-
 ### Special - [NPLM] Napalm
 * Uses the Napalm Command. 
 * Creates a flame tile that reduces terrain stars to 0 and highlights {0~2} piercing vision spaces around said tile for all players
 * Flame tile is affected by weather
 
-## AAIR - Anti-Air (Tank)
 
+## AAIR - Anti-Air (Tank)
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Core | (Direct [AI], Land, Vehicle, Off-Tank)
@@ -110,15 +103,14 @@ Movement (Class): | 6 | (Tread/Tank)
 Vision (Extra): | 2 | 
 Fuel (Extra): | 60 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [VLCN] Vulcan | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## TANK - Tank
 
+## TANK - Tank
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Core | (Land, Direct, Vehicle, Tank)
@@ -127,15 +119,14 @@ Movement (Class): | 6 | (Tread/Tank)
 Vision (Extra): | 3 | 
 Fuel (Extra): | 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## MDTK - Medium Tank
 
+## MDTK - Medium Tank
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
@@ -144,15 +135,14 @@ Movement (Class): | 5 | (Tread/Tank)
 Vision (Extra): | 1 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] Cannon | 1-1 | Direct | 5
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## NTNK - Neotank
 
+## NTNK - Neotank
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Tech | (Direct [AI], Land, Vehicle, Tank)
@@ -161,15 +151,14 @@ Movement (Class): | 6 | (Tread/Tank)
 Vision (Extra): | 1 | 
 Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] New Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## WTNK - Megatank
 
+## WTNK - Megatank
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Leader Niche or Honor | (Direct [AI], Land, Vehicle, Tank)
@@ -178,15 +167,14 @@ Movement (Class): | 4 | (Tread/Tank)
 Vision (Extra): | 1 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] Megacannon | 1-1 | Direct | 3
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## TDYR - Tank Destroyer
 
+## TDYR - Tank Destroyer
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle)
@@ -195,15 +183,14 @@ Movement (Class): | 5 | (Mud Tires [Tire B])
 Vision (Extra): | 2 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [SHRP] AT Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## ATNK - Anti-Tank
 
+## ATNK - Anti-Tank
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle)
@@ -213,15 +200,14 @@ Vision (Extra): | 2 |
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 Ability (Description): | Counter | (Can counterattack when attacked by a direct attack.)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [SHRP] AT Cannon | 1-3 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## ARTY - Artillery
 
+## ARTY - Artillery
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Core | (Indirect [AI], Land, Vehicle)
@@ -230,15 +216,14 @@ Movement (Class): | 5 | (Tread/Tank)
 Vision (Extra): | 1 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] Cannon | 2-3 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## RCKT - Rockets
 
+## RCKT - Rockets
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Tech | (Indirect [AI], Land, Vehicle)
@@ -247,15 +232,14 @@ Movement (Class): | 5 | (Tire [Tire A])
 Vision (Extra): | 1 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Rockets | 3-5 | Indirect | 5
 Weapon 2 [ID]: | [NONE] None |  |  |  
 
-## MISS - Missiles
 
+## MISS - Missiles
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Indirect [AI], Scout, Land, Vehicle)
@@ -264,15 +248,14 @@ Movement (Class): | 5 | (Tire [Tire A])
 Vision (Extra): | 5 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Missiles | 3-6 | Indirect | 5
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## PRNR - Piperunner
 
+## PRNR - Piperunner
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Indirect [AI], Land, Vehicle, Pipe)
@@ -281,15 +264,14 @@ Movement (Class): | 9 | (Pipe/Piperunner)
 Vision (Extra): | 4 | 
 Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] Pipe Cannon | 2-5 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  |  
 
-## APCR - Armored Personnel Carrier or Rig
 
+## APCR - Armored Personnel Carrier or Rig
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Transport (Core) | (Direct [AI], Land, Vehicle, Transport)
@@ -302,24 +284,22 @@ Ability 1 (Description): | Supply | (At start of turn and/or as command, restore
 Ability 2 (Description): | Load | (Ability to pick up [Foot Soldier] units (1 capacity))
 Ability 3 (Description): | Drop | (Ability to drop [Foot Soldier] units on their legal terrain)
 Ability 4 (Description): | _**Special - Build (Below Weapons)**_ | 
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [NONE] None |  |  | 
-
 ### Special - Build
-
 * Able to deploy temporary buildings at the cost of HP (can't kill unit)
 * Unit Must be at 10 HP to start temporary structures
 * Builds Temporary properties 1 point by current HP (affected by capture rates)
 * HP is sapped from unit after structure is built
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
-# Air Units
-## FGTR - Fighter (Jet)
 
+# Air Units
+
+## FGTR - Fighter (Jet)
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Direct [AI], Air, Jet)
@@ -328,7 +308,6 @@ Movement (Class): | 9 | (Jet/High Air)
 Vision (Extra): | 2 | 
 Fuel (Extra): | 99 | (-5 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
@@ -337,7 +316,6 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 
 
 ## BMBR - Bomber
-
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Tech | (Direct [AI], Air, Jet)
@@ -346,15 +324,14 @@ Movement (Class): | 7 | (Jet/High Air)
 Vision (Extra): | 2 | 
 Fuel (Extra): | 99 | (-5 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BMGD] Bombs | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## STLH - Stealth (Fighter)
 
+## STLH - Stealth (Fighter)
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Direct [AI], Air, Jet)
@@ -365,21 +342,18 @@ Fuel (Extra): | 60 | (-5 Daily [-8 Hidden])
 Star Value (Points/50 Points = 1 Star Value): | 100 Points | (2.0)
 Ability 1 (Description): | _**Special - Hide (Below Weapons)**__ | 
 Ability 2 (Description): | Appear | (Reverts all changes from 'Special - Hide' ability)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Omni-Missiles | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
-
 ### Special- Hide
-
 * Can only be seen by adjacent enemy or sitting on enemy property
 * Can only be attacked by other [Jetplane - High Air] units
 * Increases daily fuel usage by 3 (-8 daily fuel total)
 
-## DUST - Duster
 
+## DUST - Duster
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Tech | (Direct [AI], Scout, Air, Biplane)
@@ -388,15 +362,14 @@ Movement (Class): | 7 | (Biplane/Mid Air)
 Vision (Extra): | 5 | 
 Fuel (Extra): | 99 | (-5 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MGUN] Twin Machine Guns | 1-1 | Direct | 9
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## SEAP - Seaplane
 
+## SEAP - Seaplane
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Niche) | (Direct [AI], Air, Biplane)
@@ -406,15 +379,14 @@ Vision (Extra): | 4 |
 Fuel (Extra): | 40 | (-5 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
 Ability (Description): | Sea Resupply | (Can resupply on Seaports/Temporary Seaports)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1: [ID] | [MISL] Missiles | 1-1 | Direct | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## BKBM - Black Bomb
 
+## BKBM - Black Bomb
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Direct, Air, Nuke)
@@ -424,21 +396,17 @@ Vision (Extra): | 1 |
 Fuel (Extra): | 45 | (-5 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 30 Points | (0.6)
 Ability (Description): | _**Special - Explode (Below Weapon)**_ | 
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [NONE] None |  |  | 
-
 ### Special - Explode
-
 * Unit destroys itself damaging all units in a {0~3} radius by 5HP
 * Explosion is non-lethal (can't kill units)
 
 
 ## BCTR - Battle Copter or B-Copter
-
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Core | (Direct [AI], Air, Copter)
@@ -447,15 +415,14 @@ Movement (Class): | 6 | (Copter/Low Air)
 Vision (Extra): | 3 | 
 Fuel (Extra): | 99 | (-2 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Missiles | 1-1 | Direct | 6
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
-## TCTR - Transport Copter or T-Copter
 
+## TCTR - Transport Copter or T-Copter
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Transport (Core) | (Direct [AI], Copter, Transport)
@@ -466,7 +433,6 @@ Fuel (Extra): | 99 | (-2 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Ability 1 (Description): | Load | (Ability to pick up [Foot Soldier] units [1 capacity])
 Ability 2 (Description): | Drop | (Ability to drop [Foot Soldier] units on their legal terrain
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
@@ -474,8 +440,8 @@ Weapon 1 [ID]: | [NONE] None |  |  |
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 # Sea Units
-## BSHP - Battleship or B-Ship
 
+## BSHP - Battleship or B-Ship
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Tech) | (Indirect [AI], Sea, Ship)
@@ -484,15 +450,14 @@ Movement (Class): | 5 | (Ship/Sea)
 Vision (Extra): | 2 | 
 Fuel (Extra): | 99 | (-1 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 110 Points | (2.2)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [BZCN] Cannon | 2-6 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## ACAR - (Aircraft) Carrier
 
+## ACAR - (Aircraft) Carrier
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Niche) | (Indirect [AI], Sea, Ship)
@@ -506,15 +471,14 @@ Ability 2 (Description): | Supply | (Repairs 2HP and restores fuel and ammo to l
 Ability 3 (Description): | Drop | (Ability to drop [Air] units on their legal terrain)
 Ability 4 (Description): | Launch | (Ability to launch [Air] units from this unit allowing them to perform their actions)
 Ability 5 (Description): | Build | (Able to build [SEAP - Seaplanes] for 1/2 cost)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Missiles | 3-8 | Indirect | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## DSYR - Destroyer
 
+## DSYR - Destroyer
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Core) | (Indirect [AI], Ballistic, Sea, Ship)
@@ -524,15 +488,14 @@ Vision (Extra): | 3 | (Piercing vision)
 Fuel (Extra): | 80 | (-1 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 Ability (Description): | Spotlight | (Vision has piercing vision so can see dived and hidden units in its vision range)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Cruise Missiles | 3-5 | Indirect | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-## CRUS - Cruiser
 
+## CRUS - Cruiser
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Core) | (Direct [AI], Sea, Ship)
@@ -544,15 +507,14 @@ Star Value (Points/50 Points = 1 Star Value): | 80 Points | (1.6)
 Ability 1 (Description): | Load | (Ability to pick up [Copter] units (2 capacity))
 Ability 2 (Description): | Supply | (Restores fuel and ammo to loaded [Copter] units)
 Ability 3 (Description): | Drop | (Ability to drop [Copter] units on their legal terrain)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Anti-Sub Missiles | 1-1 | Direct | 9
 Weapon 2 [ID]: | [VLCN] Anti-Air Gun | 1-1 | Direct | Infinite
 
-## SUBM - Submarine or Sub
 
+## SUBM - Submarine or Sub
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Sea (Niche) | (Direct [AI], Scout, Sea, Ship, Sub)
@@ -563,21 +525,18 @@ Fuel (Extra): | 60 | (-1 Daily [-5 while hidden])
 Star Value (Points/50 Points = 1 Star Value): | 90 Points | (1.8)
 Ability 1 (Description): | _**Special - Dive (Below Weapon)**_ | 
 Ability 2 (Description): | Surface | (Reverts all changes from 'Special - Dive' ability)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [TORP] Torpedoes | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
-
 ### Special - Dive
-
 * Can only be seen by adjacent enemy or sitting on enemy property
 * Can only be attacked by Direct Sea (and Striker) units
 * Increases daily fuel usage by 4 (-5 daily fuel total)
 
-## GNBT - (Patrol) Gunboat
 
+## GNBT - (Patrol) Gunboat
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Transport (Niche) | (Direct [AI], Sea, Transport)
@@ -589,15 +548,14 @@ Star Value (Points/50 Points = 1 Star Value): | 50 Points | (1.0)
 Ability 1 (Description): | Load | (Ability to pick up [Foot Soldier] units (1 capacity))
 Ability 2 (Description): | Drop | (Ability to drop [Foot Soldier] units on their legal terrain)
 Ability 3 (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [MISL] Missile | 1-1 | Direct | 1 
 Weapon 2 [ID]: | [MGUN] Boat Gun | 1-1 | Direct | Infinite
 
-## BKBT - Blackboat
 
+## BKBT - Blackboat
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Transport (Niche) | (Direct [AI], Sea, Transport)
@@ -610,23 +568,20 @@ Ability 1 (Description): | Load | (Ability to pick up [Foot Soldier] units (2 ca
 Ability 2 (Description): | Drop| (Ability to drop [Foot Soldier] units on their legal terrain)
 Ability 3 (Description): | Repair | (Restores fuel, ammo, and 1 HP to a single owned unit in {1~1} range)
 Ability 4 (Description): |  _**Special - Build (Below Weapons)**_ | 
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [NONE] None |  |  | 
-
 ### Special - Build
-
 * Able to deploy temporary buildings at the cost of HP (can't kill unit)
 * Unit Must be at 10 HP to start temporary structures
 * Builds Temporary properties 1 point by current HP (affected by capture rates)
 * HP is sapped from unit after structure is built
 * Replaces materials from Advance Wars Days of Ruin/Dark Conflict
 
-## LNDR - Lander
 
+## LNDR - Lander
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Transport (Core) | (Direct [AI], Sea, Transport)
@@ -637,16 +592,16 @@ Fuel (Extra): | 99 | (-1 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 Ability 1 (Description): | Load | (Ability to pick up [Land] units (2 capacity))
 Ability 2 (Description): | Drop | (Ability to drop [Land] units on their legal terrain)
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
-# Campaign
-## OOZM - Oozium or Oozium-238
 
+# Campaign
+
+## OOZM - Oozium or Oozium-238
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags) | Campaign (Nice) | (Direct [AI], Land, Slime)
@@ -657,7 +612,6 @@ Fuel (Extra): | Infinite |
 Star Value (Points/50 Points = 1 Star Value): | 150 Points | (3.0)
 Ability 1 (Description): | Consume | (Destroys any unit it moves onto)
 Ability 2 (Description): | Immunity | (Immune to Commander Damage Effects, Commander Healing Effects, and Missile Silos )
-
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
