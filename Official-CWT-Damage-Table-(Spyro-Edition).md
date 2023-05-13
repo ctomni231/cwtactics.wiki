@@ -4,23 +4,23 @@
 # Ground Direct
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | WPN1: NONE |
+| **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN2: MGUN |
 ||
 | **MECH** | WPN1: BZCN |
 | **MECH** | WPN2: MGUN |
 ||
-| **BIKE** | WPN1: NONE |
+| **BIKE** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **BIKE** | WPN2: MGUN |
 ||
-| **RECN** | WPN1: NONE |
+| **RECN** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **RECN** | WPN2: MGUN |
 ||
-| **FTNK** | WPN1: NONE | 
+| **FTNK** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **FTNK** | WPN2: BMGD |
 ||
 | **AAIR** | WPN1: VLCN |
-| **AAIR**| WPN2: NONE |
+| **AAIR**| WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **TANK** | WPN1: BZCN |
 | **TANK** | WPN2: MGUN |
@@ -35,55 +35,55 @@
 | **WTNK** | WPN2: MGUN |
 ||
 | **TDYR** | WPN1: SHRP |
-| **TDYR** | WPN2: NONE |
+| **TDYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ATNK** | WPN1: SHRP |
-| **ATNK* | WPN2: NONE |
+| **ATNK* | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ARTY** | WPN1: BZCN |
-| **ARTY** | WPN2: NONE |
+| **ARTY** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **RCKT** | WPN1: MISL |
-| **RCKT** | WPN2: NONE |
+| **RCKT** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **MISS** | WPN1: MISL |
-| **MISS** | WPN2: NONE |
+| **MISS** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **PRNR** | WPN1: BZCN |
-| **PRNR**  | WPN2: NONE | 
+| **PRNR**  | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **FGTR** | WPN1: MISL |
-| **FGTR** | WPN2: NONE | 
+| **FGTR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **BMBR** | WPN1: BMGD |
-| **BMBR** | WPN2: NONE |
+| **BMBR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **STLH** | WPN1: MISL |
-| **STLH** | WPN2: NONE |
+| **STLH** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **DUST** | WPN1: MGUN |
-| **DUST** | WPN2: NONE |
+| **DUST** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **SEAP** | WPN1: MISL |
-| **SEAP**  | WPN2: NONE |
+| **SEAP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **BCTR** | WPN1: MISL |
 | **BCTR** | WPN2: MGUN |
 ||
 | **BSHP** | WPN1: BZCN |
-| **BSHP** | WPN2: None |
+| **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ACAR** | WPN1: MISL |
-| **ACAR** | WPN2: None |
+| **ACAR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **DSYR** | WPN1: MISL |
-| **DSYR** | WPN2: NONE |
+| **DSYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **CRUS** | WPN1: MISL |
 | **CRUS** | WPN2: VLCN |
 ||
 | **SUBM** | WPN1: TORP |
-| **SUBM** | WPN2: NONE |
+| **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **GNBT** | WPN1: MISL |
 | **GNBT** | WPN2: MGUN |
@@ -91,23 +91,23 @@
 ## Ground Indirect & Non-Copter Air
 | ATK ↓ | DEF → | ATNK | ARTY | RCKT | MISS | PRNR | FGTR | BMBR | STLH | DUST | SEAP | BKBM |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | WPN1: NONE |
+| **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN2: MGUN |
 ||
 | **MECH** | WPN1: BZCN |
 | **MECH** | WPN2: MGUN |
 ||
-| **BIKE** | WPN1: NONE |
+| **BIKE** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **BIKE** | WPN2: MGUN |
 ||
-| **RECN** | WPN1: NONE |
+| **RECN** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **RECN** | WPN2: MGUN |
 ||
-| **FTNK** | WPN1: NONE | 
+| **FTNK** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **FTNK** | WPN2: BMGD |
 ||
 | **AAIR** | WPN1: VLCN |
-| **AAIR**| WPN2: NONE |
+| **AAIR**| WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **TANK** | WPN1: BZCN |
 | **TANK** | WPN2: MGUN |
@@ -122,55 +122,55 @@
 | **WTNK** | WPN2: MGUN |
 ||
 | **TDYR** | WPN1: SHRP |
-| **TDYR** | WPN2: NONE |
+| **TDYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ATNK** | WPN1: SHRP |
-| **ATNK* | WPN2: NONE |
+| **ATNK* | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ARTY** | WPN1: BZCN |
-| **ARTY** | WPN2: NONE |
+| **ARTY** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **RCKT** | WPN1: MISL |
-| **RCKT** | WPN2: NONE |
+| **RCKT** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **MISS** | WPN1: MISL |
-| **MISS** | WPN2: NONE |
+| **MISS** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **PRNR** | WPN1: BZCN |
-| **PRNR**  | WPN2: NONE | 
+| **PRNR**  | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **FGTR** | WPN1: MISL |
-| **FGTR** | WPN2: NONE | 
+| **FGTR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **BMBR** | WPN1: BMGD |
-| **BMBR** | WPN2: NONE |
+| **BMBR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **STLH** | WPN1: MISL |
-| **STLH** | WPN2: NONE |
+| **STLH** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **DUST** | WPN1: MGUN |
-| **DUST** | WPN2: NONE |
+| **DUST** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **SEAP** | WPN1: MISL |
-| **SEAP**  | WPN2: NONE |
+| **SEAP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **BCTR** | WPN1: MISL |
 | **BCTR** | WPN2: MGUN |
 ||
 | **BSHP** | WPN1: BZCN |
-| **BSHP** | WPN2: None |
+| **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ACAR** | WPN1: MISL |
-| **ACAR** | WPN2: None |
+| **ACAR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **DSYR** | WPN1: MISL |
-| **DSYR** | WPN2: NONE |
+| **DSYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **CRUS** | WPN1: MISL |
 | **CRUS** | WPN2: VLCN |
 ||
 | **SUBM** | WPN1: TORP |
-| **SUBM** | WPN2: NONE |
+| **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **GNBT** | WPN1: MISL |
 | **GNBT** | WPN2: MGUN |
@@ -178,23 +178,23 @@
 ## Copter Air & Naval
  | ATK ↓ | DEF → | BCTR | TCTR | BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | WPN1: NONE |
+| **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN2: MGUN |
 ||
 | **MECH** | WPN1: BZCN |
 | **MECH** | WPN2: MGUN |
 ||
-| **BIKE** | WPN1: NONE |
+| **BIKE** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **BIKE** | WPN2: MGUN |
 ||
-| **RECN** | WPN1: NONE |
+| **RECN** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **RECN** | WPN2: MGUN |
 ||
-| **FTNK** | WPN1: NONE | 
+| **FTNK** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **FTNK** | WPN2: BMGD |
 ||
 | **AAIR** | WPN1: VLCN |
-| **AAIR**| WPN2: NONE |
+| **AAIR**| WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **TANK** | WPN1: BZCN |
 | **TANK** | WPN2: MGUN |
@@ -209,55 +209,55 @@
 | **WTNK** | WPN2: MGUN |
 ||
 | **TDYR** | WPN1: SHRP |
-| **TDYR** | WPN2: NONE |
+| **TDYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ATNK** | WPN1: SHRP |
-| **ATNK* | WPN2: NONE |
+| **ATNK* | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ARTY** | WPN1: BZCN |
-| **ARTY** | WPN2: NONE |
+| **ARTY** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **RCKT** | WPN1: MISL |
-| **RCKT** | WPN2: NONE |
+| **RCKT** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **MISS** | WPN1: MISL |
-| **MISS** | WPN2: NONE |
+| **MISS** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **PRNR** | WPN1: BZCN |
-| **PRNR**  | WPN2: NONE | 
+| **PRNR**  | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **FGTR** | WPN1: MISL |
-| **FGTR** | WPN2: NONE | 
+| **FGTR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **BMBR** | WPN1: BMGD |
-| **BMBR** | WPN2: NONE |
+| **BMBR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **STLH** | WPN1: MISL |
-| **STLH** | WPN2: NONE |
+| **STLH** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **DUST** | WPN1: MGUN |
-| **DUST** | WPN2: NONE |
+| **DUST** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **SEAP** | WPN1: MISL |
-| **SEAP**  | WPN2: NONE |
+| **SEAP** | WPN2: NONE |
 ||
 | **BCTR** | WPN1: MISL |
 | **BCTR** | WPN2: MGUN |
 ||
 | **BSHP** | WPN1: BZCN |
-| **BSHP** | WPN2: None |
+| **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ACAR** | WPN1: MISL |
-| **ACAR** | WPN2: None |
+| **ACAR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **DSYR** | WPN1: MISL |
-| **DSYR** | WPN2: NONE |
+| **DSYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **CRUS** | WPN1: MISL |
 | **CRUS** | WPN2: VLCN |
 ||
 | **SUBM** | WPN1: TORP |
-| **SUBM** | WPN2: NONE |
+| **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **GNBT** | WPN1: MISL |
 | **GNBT** | WPN2: MGUN |
@@ -332,10 +332,10 @@
 | **BCTR** | Weapon 2: MGUN |
 ||
 | **BSHP** | Weapon 1: BZCN |
-| **BSHP** | Weapon 2: None |
+| **BSHP** | Weapon 2: NONE |
 ||
 | **ACAR** | Weapon 1: MISL |
-| **ACAR** | Weapon 2: None |
+| **ACAR** | Weapon 2: NONE |
 ||
 | **DSYR** | Weapon 1: MISL |
 | **DSYR** | Weapon 2: NONE |
