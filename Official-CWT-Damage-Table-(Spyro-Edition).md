@@ -179,16 +179,16 @@
  | ATK ↓ | DEF → |  FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | 
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **INFT** | WPN2: MGUN |
+| **INFT** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **MECH** | WPN1: BZCN |
-| **MECH** | WPN2: MGUN |
+| **MECH** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **BIKE** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **BIKE** | WPN2: MGUN |
+| **BIKE** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **RECN** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **RECN** | WPN2: MGUN |
+| **RECN** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **FTNK** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **FTNK** | WPN2: BMGD |
@@ -197,21 +197,21 @@
 | **AAIR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **TANK** | WPN1: BZCN |
-| **TANK** | WPN2: MGUN |
+| **TANK** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **MDTK** | WPN1: BZCN |
-| **MDTK** | WPN2: MGUN |
+| **MDTK** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **NTNK** | WPN1: BZCN |
-| **NTNK** | WPN2: MGUN |
+| **NTNK** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **WTNK** | WPN1: BZCN |
-| **WTNK** | WPN2: MGUN |
+| **WTNK** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **TDYR** | WPN1: SHRP |
 | **TDYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **ATNK** | WPN1: SHRP |
+| **ATNK** | WPN1: SHRP | --- | --- | --- | --- | --- | --- |  |  | 
 | **ATNK** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **ARTY** | WPN1: BZCN |
@@ -242,7 +242,7 @@
 | **SEAP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **BCTR** | WPN1: MISL |
-| **BCTR** | WPN2: MGUN |
+| **BCTR** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 ||
 | **BSHP** | WPN1: BZCN |
 | **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
@@ -260,7 +260,7 @@
 | **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **GNBT** | WPN1: MISL |
-| **GNBT** | WPN2: MGUN |
+| **GNBT** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
 
 ## Naval
  | ATK ↓ | DEF → | BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
