@@ -2,10 +2,10 @@
 
 
 # Ground Direct
-| ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY | APC |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | WPN2: MGUN |
+| **INFT** | WPN2: MGUN | 
 ||
 | **MECH** | WPN1: BZCN |
 | **MECH** | WPN2: MGUN |
