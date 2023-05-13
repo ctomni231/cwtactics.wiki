@@ -35,22 +35,22 @@
 | **Mega** | WPN2: MGUN |
 ||
 | **TDYR** | WPN1: SHRP |
-| **TDYR** | WPN2: NONE |
+| **T Dest** | WPN2: NONE |
 ||
 | **ATNK** | WPN1: SHRP |
 | **ATNK** | WPN2: NONE |
 ||
 | **ARTY** | WPN1: BZCN |
-| **ARTY** | WPN2: NONE |
+| **Artly** | WPN2: NONE |
 ||
 | **RCKT** | WPN1: MISL |
-| **RCKT** | WPN2: NONE |
+| **Rckts** | WPN2: NONE |
 ||
 | **MISS** | WPN1: MISL |
-| **MISS** | WPN2: NONE |
+| **Mssls* | WPN2: NONE |
 ||
 | **PRNR** | WPN1: BZCN |
-| **PRNR** | WPN2: NONE | 
+| **Runner** | WPN2: NONE | 
 ||
 | **FGTR** | WPN1: MISL |
 | **FGTR** | WPN2: NONE | 
