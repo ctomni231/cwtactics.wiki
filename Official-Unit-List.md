@@ -179,8 +179,8 @@ Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
  ---| --- | ---
 Competitive Name (Tags) | Niche | (Direct [AI], Land, Vehicle)
 Cost (Build): | 12000 G. | (Base/Factory)
-Movement (Class): | 5 | (Mud Tires [Tire B])
-Vision (Extra): | 2 | 
+Movement (Class): | 6 | (Mud Tires [Tire B])
+Vision (Extra): | 3 | 
 Fuel (Extra): | 50 | 
 Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 ### Weapons
