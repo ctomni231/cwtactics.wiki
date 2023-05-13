@@ -1,16 +1,16 @@
 
 
 
-
+# Ground Direct
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | WEPN 1: NONE |
-| **INFT** | WEPN 2: MGUN |
+| **INFT** | 1: NONE |
+| **Infantry** | 2: MGUN |
 ||
-| **MECH** | WEPN 1: BZCN |
-| **MECH** | WEPN 2: MGUN |
+| **MECH** | 1: BZCN |
+| **MECH** | 2: MGUN |
 ||
-| **BIKE** | WEPN 1: NONE |
+| **BIKE** | 1: NONE |
 | **BIKE** | WEPN 2: MGUN |
 ||
 | **RECN** | WEPN 1: NONE |
@@ -174,6 +174,11 @@
 ||
 | **GNBT** | Weapon 1: MISL |
 | **GNBT** | Weapon 2: MGUN | 
+
+
+
+
+
 
 ## Custom/Campaign
 | ATK ↓ | DEF → | OOZM |
