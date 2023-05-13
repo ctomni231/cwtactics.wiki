@@ -11,7 +11,7 @@
 | **Bike** | Weapon 2: [MGUN] Machine Gun | 65 | 55 | 55 | 18 | 20 |
 ||
 | **[RECN]** | Weapon 1: [NONE] None | - | - | - | - | - | 
-| **Recon** | Weapon 2: [MGUN] Machine Gun |
+| **Recon** | Weapon 2: [MGUN] Machine Gun | 75 | 65 | 65 | 35 | 45 |
 ||
 | **[FTNK]** | Weapon 1: [NONE] None | - | - | - | - | - | 
 | **Flame Tank** | Weapon 2: [BMGD] Incendiary Grenades| 
