@@ -5,7 +5,7 @@
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN1: NONE |
-| **Inftry** | WPN2: MGUN |
+| **Infntry** | WPN2: MGUN |
 ||
 | **MECH** | WPN1: BZCN |
 | **Mech** | WPN2: MGUN |
@@ -17,10 +17,10 @@
 | **Recon** | WPN2: MGUN |
 ||
 | **FTNK** | WPN1: NONE | 
-| **Flame** | WPN2: BMGD |
+| **Flame TK** | WPN2: BMGD |
 ||
 | **AAIR** | WPN1: VLCN |
-| **A-Air** | WPN2: NONE |
+| **Anti-Air** | WPN2: NONE |
 ||
 | **TANK** | WPN1: BZCN |
 | **Tank** | WPN2: MGUN |
@@ -29,43 +29,43 @@
 | **MD Tank** | WPN2: MGUN |
 ||
 | **NTNK** | WPN1: BZCN |
-| **Neo** | WPN2: MGUN |
+| **Neo TK** | WPN2: MGUN |
 ||
 | **WTNK** | WPN1: BZCN |
-| **Mega** | WPN2: MGUN |
+| **Mega TK** | WPN2: MGUN |
 ||
 | **TDYR** | WPN1: SHRP |
-| **T Dest** | WPN2: NONE |
+| **TK Dest** | WPN2: NONE |
 ||
 | **ATNK** | WPN1: SHRP |
-| **ATNK** | WPN2: NONE |
+| **Anti-TK** | WPN2: NONE |
 ||
 | **ARTY** | WPN1: BZCN |
-| **Artly** | WPN2: NONE |
+| **Artlry** | WPN2: NONE |
 ||
 | **RCKT** | WPN1: MISL |
-| **Rckts** | WPN2: NONE |
+| **Rockets** | WPN2: NONE |
 ||
 | **MISS** | WPN1: MISL |
-| **Mssls** | WPN2: NONE |
+| **Missiles** | WPN2: NONE |
 ||
 | **PRNR** | WPN1: BZCN |
 | **Runner** | WPN2: NONE | 
 ||
 | **FGTR** | WPN1: MISL |
-| **Fghtr** | WPN2: NONE | 
+| **Fighter** | WPN2: NONE | 
 ||
 | **BMBR** | WPN1: BMGD |
-| **Bmbr** | WPN2: NONE |
+| **Bomber** | WPN2: NONE |
 ||
 | **STLH** | WPN1: MISL |
-| **Stlth** | WPN2: NONE |
+| **Stealth** | WPN2: NONE |
 ||
 | **DUST** | WPN1: MGUN |
-| **DUST** | WPN2: NONE |
+| **Duster** | WPN2: NONE |
 ||
 | **SEAP** | WPN1: MISL |
-| **SEAP** | WPN2: NONE |
+| **SeaPl** | WPN2: NONE |
 ||
 | **BCTR** | WPN1: MISL |
 | **B Cptr** | WPN2: MGUN |
@@ -77,7 +77,7 @@
 | **Carrier** | WPN2: None |
 ||
 | **DSYR** | WPN1: MISL |
-| **Destr** | WPN2: NONE |
+| **Destroy** | WPN2: NONE |
 ||
 | **CRUS** | WPN1: MISL |
 | **Cruiser** | WPN2: VLCN |
