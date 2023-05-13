@@ -47,19 +47,19 @@
 | **Rckts** | WPN2: NONE |
 ||
 | **MISS** | WPN1: MISL |
-| **Mssls* | WPN2: NONE |
+| **Mssls** | WPN2: NONE |
 ||
 | **PRNR** | WPN1: BZCN |
 | **Runner** | WPN2: NONE | 
 ||
 | **FGTR** | WPN1: MISL |
-| **FGTR** | WPN2: NONE | 
+| **Fghtr** | WPN2: NONE | 
 ||
 | **BMBR** | WPN1: BMGD |
-| **BMBR** | WPN2: NONE |
+| **Bmbr** | WPN2: NONE |
 ||
 | **STLH** | WPN1: MISL |
-| **STLH** | WPN2: NONE |
+| **Stlth** | WPN2: NONE |
 ||
 | **DUST** | WPN1: MGUN |
 | **DUST** | WPN2: NONE |
@@ -68,25 +68,25 @@
 | **SEAP** | WPN2: NONE |
 ||
 | **BCTR** | WPN1: MISL |
-| **BCTR** | WPN2: MGUN |
+| **B Cptr** | WPN2: MGUN |
 ||
 | **BSHP** | WPN1: BZCN |
-| **BSHP** | WPN2: None |
+| **B Shp** | WPN2: None |
 ||
 | **ACAR** | WPN1: MISL |
-| **ACAR** | WPN2: None |
+| **Carrier** | WPN2: None |
 ||
 | **DSYR** | WPN1: MISL |
-| **DSYR** | WPN2: NONE |
+| **Destr** | WPN2: NONE |
 ||
 | **CRUS** | WPN1: MISL |
-| **CRUS** | WPN2: VLCN |
+| **Cruiser** | WPN2: VLCN |
 ||
 | **SUBM** | WPN1: TORP |
-| **SUBM** | WPN2: NONE |
+| **Sub** | WPN2: NONE |
 ||
 | **GNBT** | WPN1: MISL |
-| **GNBT** | WPN2: MGUN |
+| **G Boat** | WPN2: MGUN |
 
 ## Non-Unit
 | ATK ↓ | DEF → |
