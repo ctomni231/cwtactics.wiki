@@ -2,13 +2,13 @@
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | APCR |
 | --- | --- | --- | --- | --- | --- | --- | 
 | **[INFT]** | Weapon 1: [NONE] None | - | - | - | - | - | 
-| **Infantry** | Weapon 2: [MGUN] Machine Gun |
+| **Infantry** | Weapon 2: [MGUN] Machine Gun | 55 | 45 | 45 | 12 | 14 |
 ||
-| **[MECH]** | Weapon 1: [BZCN] Bazooka |
-| **Mech** | Weapon 2: [MGUN] Machine Gun |
+| **[MECH]** | Weapon 1: [BZCN] Bazooka | - | - | - | 85 | 75 |
+| **Mech** | Weapon 2: [MGUN] Machine Gun | 65 | 55 | 55 | 18 | 20 |
 ||
 | **[BIKE]** | Weapon 1: [NONE] None | - | - | - | - | - | 
-| **Bike** | Weapon 2: [MGUN] Machine Gun|
+| **Bike** | Weapon 2: [MGUN] Machine Gun | 65 | 55 | 55 | 18 | 20 |
 ||
 | **[RECN]** | Weapon 1: [NONE] None | - | - | - | - | - | 
 | **Recon** | Weapon 2: [MGUN] Machine Gun |
