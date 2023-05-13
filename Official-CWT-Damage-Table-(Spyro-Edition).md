@@ -4,89 +4,89 @@
 
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | Weapon 1: NONE |
-| **INFT** | Weapon 2: MGUN |
+| **INFT** | WEPN 1: NONE |
+| **INFT** | WEPN 2: MGUN |
 ||
-| **MECH** | Weapon 1: BZCN |
-| **MECH** | Weapon 2: MGUN |
+| **MECH** | WEPN 1: BZCN |
+| **MECH** | WEPN 2: MGUN |
 ||
-| **BIKE** | Weapon 1: NONE |
-| **BIKE** | Weapon 2: MGUN |
+| **BIKE** | WEPN 1: NONE |
+| **BIKE** | WEPN 2: MGUN |
 ||
-| **RECN** | Weapon 1: NONE |
-| **RECN** | Weapon 2: MGUN |
+| **RECN** | WEPN 1: NONE |
+| **RECN** | WEPN 2: MGUN |
 ||
-| **FTNK** | Weapon 1: NONE | 
-| **FTNK** | Weapon 2: BMGD |
+| **FTNK** | WEPN 1: NONE | 
+| **FTNK** | WEPN 2: BMGD |
 ||
-| **AAIR** | Weapon 1: VLCN |
-| **AAIR** | Weapon 2: NONE |
+| **AAIR** | WEPN 1: VLCN |
+| **AAIR** | WEPN 2: NONE |
 ||
-| **TANK** | Weapon 1: BZCN |
-| **TANK** | Weapon 2: MGUN |
+| **TANK** | WEPN 1: BZCN |
+| **TANK** | WEPN 2: MGUN |
 ||
-| **MDTK** | Weapon 1: BZCN |
-| **MDTK** | Weapon 2: MGUN |
+| **MDTK** | WEPN 1: BZCN |
+| **MDTK** | WEPN 2: MGUN |
 ||
-| **NTNK** | Weapon 1: BZCN |
-| **NTNK** | Weapon 2: MGUN |
+| **NTNK** | WEPN 1: BZCN |
+| **NTNK** | WEPN 2: MGUN |
 ||
-| **WTNK** | Weapon 1: BZCN |
-| **WTNK** | Weapon 2: MGUN |
+| **WTNK** | WEPN 1: BZCN |
+| **WTNK** | WEPN 2: MGUN |
 ||
-| **TDYR** | Weapon 1: SHRP |
-| **TDYR** | Weapon 2: NONE |
+| **TDYR** | WEPN 1: SHRP |
+| **TDYR** | WEPN 2: NONE |
 ||
-| **ATNK** | Weapon 1: SHRP |
-| **ATNK** | Weapon 2: NONE |
+| **ATNK** | WEPN 1: SHRP |
+| **ATNK** | WEPN 2: NONE |
 ||
-| **ARTY** | Weapon 1: BZCN |
-| **ARTY** | Weapon 2: NONE |
+| **ARTY** | WEPN 1: BZCN |
+| **ARTY** | WEPN 2: NONE |
 ||
-| **RCKT** | Weapon 1: MISL |
-| **RCKT** | Weapon 2: NONE |
+| **RCKT** | WEPN 1: MISL |
+| **RCKT** | WEPN 2: NONE |
 ||
-| **MISS** | Weapon 1: MISL |
-| **MISS** | Weapon 2: NONE |
+| **MISS** | WEPN 1: MISL |
+| **MISS** | WEPN 2: NONE |
 ||
-| **PRNR** | Weapon 1: BZCN |
-| **PRNR** | Weapon 2: NONE | 
+| **PRNR** | WEPN 1: BZCN |
+| **PRNR** | WEPN 2: NONE | 
 ||
-| **FGTR** | Weapon 1: MISL |
-| **FGTR** | Weapon 2: NONE | 
+| **FGTR** | WEPN 1: MISL |
+| **FGTR** | WEPN 2: NONE | 
 ||
-| **BMBR** | Weapon 1: BMGD |
-| **BMBR** | Weapon 2: NONE |
+| **BMBR** | WEPN 1: BMGD |
+| **BMBR** | WEPN 2: NONE |
 ||
-| **STLH** | Weapon 1: MISL |
-| **STLH** | Weapon 2: NONE |
+| **STLH** | WEPN 1: MISL |
+| **STLH** | WEPN 2: NONE |
 ||
-| **DUST** | Weapon 1: MGUN |
-| **DUST** | Weapon 2: NONE |
+| **DUST** | WEPN 1: MGUN |
+| **DUST** | WEPN 2: NONE |
 ||
-| **SEAP** | Weapon 1: MISL |
-| **SEAP** | Weapon 2: NONE |
+| **SEAP** | WEPN 1: MISL |
+| **SEAP** | WEPN 2: NONE |
 ||
-| **BCTR** | Weapon 1: MISL |
-| **BCTR** | Weapon 2: MGUN |
+| **BCTR** | WEPN 1: MISL |
+| **BCTR** | WEPN 2: MGUN |
 ||
-| **BSHP** | Weapon 1: BZCN |
-| **BSHP** | Weapon 2: None |
+| **BSHP** | WEPN 1: BZCN |
+| **BSHP** | WEPN 2: None |
 ||
-| **ACAR** | Weapon 1: MISL |
-| **ACAR** | Weapon 2: None |
+| **ACAR** | WEPN 1: MISL |
+| **ACAR** | WEPN 2: None |
 ||
-| **DSYR** | Weapon 1: MISL |
-| **DSYR** | Weapon 2: NONE |
+| **DSYR** | WEPN 1: MISL |
+| **DSYR** | WEPN 2: NONE |
 ||
-| **CRUS** | Weapon 1: MISL |
-| **CRUS** | Weapon 2: VLCN |
+| **CRUS** | WEPN 1: MISL |
+| **CRUS** | WEPN 2: VLCN |
 ||
-| **SUBM** | Weapon 1: TORP |
-| **SUBM** | Weapon 2: NONE |
+| **SUBM** | WEPN 1: TORP |
+| **SUBM** | WEPN 2: NONE |
 ||
-| **GNBT** | Weapon 1: MISL |
-| **GNBT** | Weapon 2: MGUN |
+| **GNBT** | WEPN 1: MISL |
+| **GNBT** | WEPN 2: MGUN |
 
 ## Non-Unit
 | ATK ↓ | DEF → |
