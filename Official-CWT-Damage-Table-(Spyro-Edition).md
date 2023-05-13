@@ -17,7 +17,7 @@
 | **Recon** | WPN2: MGUN |
 ||
 | **FTNK** | WPN1: NONE | 
-| **Flame TK** | WPN2: BMGD |
+| **Flame** | WPN2: BMGD |
 ||
 | **AAIR** | WPN1: VLCN |
 | **Anti-Air** | WPN2: NONE |
