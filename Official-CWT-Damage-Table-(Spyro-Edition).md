@@ -5,88 +5,88 @@
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN1: NONE |
-| **Infntry** | WPN2: MGUN |
+| **INFT** | WPN2: MGUN |
 ||
 | **MECH** | WPN1: BZCN |
-| **Mech** | WPN2: MGUN |
+| **MECH** | WPN2: MGUN |
 ||
 | **BIKE** | WPN1: NONE |
-| **Bike** | WPN2: MGUN |
+| **BIKE** | WPN2: MGUN |
 ||
 | **RECN** | WPN1: NONE |
-| **Recon** | WPN2: MGUN |
+| **RECN** | WPN2: MGUN |
 ||
 | **FTNK** | WPN1: NONE | 
-| **Flame** | WPN2: BMGD |
+| **FTNK** | WPN2: BMGD |
 ||
 | **AAIR** | WPN1: VLCN |
-| **Anti-Air** | WPN2: NONE |
+| **AAIR**| WPN2: NONE |
 ||
 | **TANK** | WPN1: BZCN |
-| **Tank** | WPN2: MGUN |
+| **TANK** | WPN2: MGUN |
 ||
 | **MDTK** | WPN1: BZCN |
-| **MD Tank** | WPN2: MGUN |
+| **MDTK** | WPN2: MGUN |
 ||
 | **NTNK** | WPN1: BZCN |
-| **Neo TK** | WPN2: MGUN |
+| **NTNK** | WPN2: MGUN |
 ||
 | **WTNK** | WPN1: BZCN |
-| **Mega TK** | WPN2: MGUN |
+| **WTNK** | WPN2: MGUN |
 ||
 | **TDYR** | WPN1: SHRP |
-| **TK Dest** | WPN2: NONE |
+| **TDYR** | WPN2: NONE |
 ||
 | **ATNK** | WPN1: SHRP |
-| **Anti-TK** | WPN2: NONE |
+| **ATNK* | WPN2: NONE |
 ||
 | **ARTY** | WPN1: BZCN |
-| **Artlry** | WPN2: NONE |
+| **ARTY** | WPN2: NONE |
 ||
 | **RCKT** | WPN1: MISL |
-| **Rockets** | WPN2: NONE |
+| **RCKT** | WPN2: NONE |
 ||
 | **MISS** | WPN1: MISL |
-| **Missiles** | WPN2: NONE |
+| **MISS** | WPN2: NONE |
 ||
 | **PRNR** | WPN1: BZCN |
-| **Runner** | WPN2: NONE | 
+| **PRNR**  | WPN2: NONE | 
 ||
 | **FGTR** | WPN1: MISL |
-| **Fighter** | WPN2: NONE | 
+| **FGTR** | WPN2: NONE | 
 ||
 | **BMBR** | WPN1: BMGD |
-| **Bomber** | WPN2: NONE |
+| **BMBR** | WPN2: NONE |
 ||
 | **STLH** | WPN1: MISL |
-| **Stealth** | WPN2: NONE |
+| **STLH** | WPN2: NONE |
 ||
 | **DUST** | WPN1: MGUN |
-| **Duster** | WPN2: NONE |
+| **DUST** | WPN2: NONE |
 ||
 | **SEAP** | WPN1: MISL |
-| **SeaPl** | WPN2: NONE |
+| **SEAP**  | WPN2: NONE |
 ||
 | **BCTR** | WPN1: MISL |
-| **B Cptr** | WPN2: MGUN |
+| **BCTR** | WPN2: MGUN |
 ||
 | **BSHP** | WPN1: BZCN |
-| **B Shp** | WPN2: None |
+| **BSHP** | WPN2: None |
 ||
 | **ACAR** | WPN1: MISL |
-| **Carrier** | WPN2: None |
+| **ACAR** | WPN2: None |
 ||
 | **DSYR** | WPN1: MISL |
-| **Destroy** | WPN2: NONE |
+| **DSYR** | WPN2: NONE |
 ||
 | **CRUS** | WPN1: MISL |
-| **Cruiser** | WPN2: VLCN |
+| **CRUS** | WPN2: VLCN |
 ||
 | **SUBM** | WPN1: TORP |
-| **Sub** | WPN2: NONE |
+| **SUBM** | WPN2: NONE |
 ||
 | **GNBT** | WPN1: MISL |
-| **G Boat** | WPN2: MGUN |
+| **GNBT** | WPN2: MGUN |
 
 ## Non-Unit
 | ATK ↓ | DEF → |
