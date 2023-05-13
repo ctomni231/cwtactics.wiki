@@ -2,9 +2,9 @@
 
 
 # Ground Direct
-| ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY | APC |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **INFT** | WPN2: MGUN | 
 ||
 | **MECH** | WPN1: BZCN |
@@ -88,9 +88,9 @@
 | **GNBT** | WPN1: MISL |
 | **GNBT** | WPN2: MGUN |
 
-## Ground Indirect & Non-Copter Air
-| ATK ↓ | DEF → | ATNK | ARTY | RCKT | MISS | PRNR | FGTR | BMBR | STLH | DUST | SEAP | BKBM |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+## Ground Indirect, Transport & Non-Copter Air
+| ATK ↓ | DEF → | ATNK | ARTY | RCKT | MISS | PRNR | APCR | FGTR | BMBR | STLH | DUST | SEAP | BKBM |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN2: MGUN |
 ||
