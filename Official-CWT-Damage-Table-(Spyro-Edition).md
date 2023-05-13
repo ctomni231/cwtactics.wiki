@@ -17,22 +17,22 @@
 | **Recon** | WPN2: MGUN |
 ||
 | **FTNK** | WPN1: NONE | 
-| **FTNK** | WPN2: BMGD |
+| **Flame** | WPN2: BMGD |
 ||
 | **AAIR** | WPN1: VLCN |
-| **AAIR** | WPN2: NONE |
+| **A-Air** | WPN2: NONE |
 ||
 | **TANK** | WPN1: BZCN |
-| **TANK** | WPN2: MGUN |
+| **Tank** | WPN2: MGUN |
 ||
 | **MDTK** | WPN1: BZCN |
-| **MDTK** | WPN2: MGUN |
+| **MD Tank** | WPN2: MGUN |
 ||
 | **NTNK** | WPN1: BZCN |
-| **NTNK** | WPN2: MGUN |
+| **Neo** | WPN2: MGUN |
 ||
 | **WTNK** | WPN1: BZCN |
-| **WTNK** | WPN2: MGUN |
+| **Mega** | WPN2: MGUN |
 ||
 | **TDYR** | WPN1: SHRP |
 | **TDYR** | WPN2: NONE |
