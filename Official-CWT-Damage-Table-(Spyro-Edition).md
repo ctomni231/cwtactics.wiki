@@ -351,7 +351,7 @@
 
 
 ## Custom/Campaign
-| ATK ↓ | DEF → | OOZM |
+| ATK ↓ | DEF → | OOZM | 
 | --- | --- | --- |
 | **INFT** | Weapon 1: NONE |
 | **INFT** | Weapon 2: MGUN |
