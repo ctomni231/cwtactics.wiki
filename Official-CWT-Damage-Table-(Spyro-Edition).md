@@ -5,7 +5,7 @@
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **INFT** | WPN2: MGUN |  |  |  |  |  |  |  |  |  |  |  | 
+| **INFT** | WPN2: MGUN | 55 | 45 | 45 | 12 | 10 | 5 | 5 | 1 | 1 | 1 | ??? | 
 ||
 | **MECH** | WPN1: BZCN | --- | --- |  |  |  |  |  |  |  |  |  | 
 | **MECH** | WPN2: MGUN | |  |  |  |  |  |  |  |  |  |  | 
@@ -92,7 +92,7 @@
 | ATK ↓ | DEF → | ATNK | ARTY | RCKT | MISS | PRNR | APCR |
 | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **INFT** | WPN1: NONE | --- | --- | --- | --- | --- | --- | 
-| **INFT** | WPN2: MGUN | |  |  |  |  |  | 
+| **INFT** | WPN2: MGUN | 30 | 15 | 25 | 25 | 5 | 14 | 
 ||
 | **MECH** | WPN1: BZCN | |  |  |  |  |  | 
 | **MECH** | WPN2: MGUN | |  |  |  |  |  | 
