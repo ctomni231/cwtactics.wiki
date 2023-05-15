@@ -84,6 +84,12 @@
 ||
 | **GNBT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **GBoat** | WPN2: MGUN | 80 | 70 | 70 | 60 | 50 | 45 | 10 | 05 | 01 | 01 | 35 | 
+||
+| **ITNK** | WPN1: BZCN |
+| **ImpTK** | WPN2: MGUN |
+||
+| **ICTR** | WPN1: MISS |
+| **ImpCtr** | WPN2: MGUN |
 
 ## Ground Indirect & Ground Transport
 | ATK ↓ | DEF → | ATNK | ARTY | RCKT | MISS | PRNR | APCR |
@@ -177,6 +183,7 @@
 ||
 | **ICTR** | WPN1: MISS |
 | **ImpCtr** | WPN2: MGUN |
+
 ## Air
  | ATK ↓ | DEF → | FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | 
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -263,6 +270,12 @@
 ||
 | **GNBT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **GNBT** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | 35 | 45 | 
+||
+| **ITNK** | WPN1: BZCN |
+| **ImpTK** | WPN2: MGUN |
+||
+| **ICTR** | WPN1: MISS |
+| **ImpCtr** | WPN2: MGUN |
 
 ## Naval
  | ATK ↓ | DEF → | BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
@@ -350,7 +363,12 @@
 ||
 | **GNBT** | WPN1: MISL | 35 | 35 | 35 | 35 | 35 | 75 | 55 | 55 | 
 | **GBoat** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | --- | --- | 
-
+||
+| **ITNK** | WPN1: BZCN |
+| **ImpTK** | WPN2: MGUN |
+||
+| **ICTR** | WPN1: MISS |
+| **ImpCtr** | WPN2: MGUN |
 
 ## Custom/Campaign
 | ATK ↓ | DEF → | OOZM | ITNK | ICTR |
@@ -438,6 +456,12 @@
 ||
 | **GNBT** | Weapon 1: MISL | --- |
 | **GBoat** | Weapon 2: MGUN | 20 |
+||
+| **ITNK** | WPN1: BZCN |
+| **ImpTK** | WPN2: MGUN |
+||
+| **ICTR** | WPN1: MISS |
+| **ImpCtr** | WPN2: MGUN |
 
 ## Special Status, Terrain & Inventions
 | ATK ↓ | DEF → | DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | NEST |
@@ -525,3 +549,9 @@
 ||
 | **GNBT** | Weapon 1: MISL | --- | --- | 35 | --- | --- | --- | --- | --- |
 | **GBoat** | Weapon 2: MGUN | --- | --- | 05 | --- |  --- | --- | --- | --- |
+||
+| **ITNK** | WPN1: BZCN |
+| **ImpTK** | WPN2: MGUN |
+||
+| **ICTR** | WPN1: MISS |
+| **ImpCtr** | WPN2: MGUN |
