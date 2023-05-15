@@ -70,23 +70,23 @@
 | **BCTR** | WPN1: MISL | --- | --- | --- | 55 | 55 | 25 | 55 | 25 | 20 | 10 | 55 | 
 | **B-Ctr** | WPN2: MGUN | 75 | 75 | 75 | 30 | 30 | 06 | 06 | 01 | 01 | 01 | 30 | 
 ||
-| **BSHP** | WPN1: BZCN | |  |  |  |  |  |  |  |  |  |  | 
-| **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **BSHP** | WPN1: BZCN | 95 | 90 | 90 | 90 | 90 | 85 | 80 | 55 | 50 | 25 | 90 | 
+| **B-Shp** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **ACAR** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **ACAR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Carr** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **DSYR** | WPN1: MISL | |  |  |  |  |  |  |  |  |  |  | 
-| **DSYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **DSYR** | WPN1: MISL | 75 | 70 | 70 | 70 | 70 | 65 | 65 | 40 | 35 | 15 | 75 | 
+| **Dest** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **CRUS** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **CRUS** | WPN2: VLCN | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Crusr** | WPN2: VLCN | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **SUBM** | WPN1: TORP | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Sub** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
 | **GNBT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **GNBT** | WPN2: MGUN | |  |  |  |  |  |  |  |  |  |  | 
+| **GBoat** | WPN2: MGUN | 80 | 70 | 70 | 60 | 50 | 45 | 10 | 05 | 01 | 01 | 35 | 
 
 ## Ground Indirect & Ground Transport
 | ATK ↓ | DEF → | ATNK | ARTY | RCKT | MISS | PRNR | APCR |
@@ -157,23 +157,23 @@
 | **BCTR** | WPN1: MISL | 35 | 65 | 65 | 65 | 55 | 60 | 
 | **B-Ctr** | WPN2: MGUN | 01 | 25 | 35 | 35 | 06 | 20 | 
 ||
-| **BSHP** | WPN1: BZCN | |  |  |  |  |  | 
-| **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
+| **BSHP** | WPN1: BZCN | 75 | 80 | 90 | 90 | 80 | 80 | 
+| **B-Shp** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
 ||
 | **ACAR** | WPN1: MISL | --- | --- | --- | --- | --- | --- | 
-| **ACAR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
+| **Carr** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
 ||
-| **DSYR** | WPN1: MISL | |  |  |  |  |  |
-| **DSYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
+| **DSYR** | WPN1: MISL | 55 | 70 | 75 | 75 | 65 | 70 |
+| **Dest** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
 ||
 | **CRUS** | WPN1: MISL | --- | --- | --- | --- | --- | --- | 
-| **CRUS** | WPN2: VLCN | --- | --- | --- | --- | --- | --- | 
+| **Crusr** | WPN2: VLCN | --- | --- | --- | --- | --- | --- | 
 ||
 | **SUBM** | WPN1: TORP | --- | --- | --- | --- | --- | --- | 
-| **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
+| **Sub** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
 ||
 | **GNBT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | 
-| **GNBT** | WPN2: MGUN | |  |  |  |  |  |
+| **GBoat** | WPN2: MGUN | 25 | 45 | 55 | 55 | 10 | 45 |
 
 ## Air
  | ATK ↓ | DEF → |  FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | 
@@ -245,22 +245,22 @@
 | **B-Ctr** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | 65 | 95 | 
 ||
 | **BSHP** | WPN1: BZCN | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **B-Shp** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **ACAR** | WPN1: MISL | |  |  |  |  |  |  |  | 
-| **ACAR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **ACAR** | WPN1: MISL | 85 | 100 | 100 | 100 | 100 | 120 | 105 | 105 | 
+| **Carr** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **DSYR** | WPN1: MISL | --- | --- | --- | --- | --- | --- |  |  | 
-| **DSYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **DSYR** | WPN1: MISL | --- | --- | --- | --- | --- | --- | 75 | 75 | 
+| **Dest** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **CRUS** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **CRUS** | WPN2: VLCN | |  |  |  |  |  |  |  | 
+| **Crusr** | WPN2: VLCN | 85 | 100 | 100 | 100 | 100 | 120 | 105 | 105 | 
 ||
 | **SUBM** | WPN1: TORP | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **GNBT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | 
-| **GNBT** | WPN2: MGUN | --- | --- | --- | --- | --- | --- |  |  | 
+| **GNBT** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | 35 | 45 | 
 
 ## Naval
  | ATK ↓ | DEF → | BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
@@ -331,108 +331,108 @@
 | **BCTR** | WPN1: MISL | 25 | 25 | 25 | 55 | 25 | 55 | 25 | 25 | 
 | **B-Ctr** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **BSHP** | WPN1: BZCN | |  |  |  |  |  |  |  | 
-| **BSHP** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **BSHP** | WPN1: BZCN | 50 | 60 | 80 | 95 | 95 | 95 | 95 | 95 | 
+| **B-Shp** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
 | **ACAR** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- |
-| **ACAR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **Carr** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **DSYR** | WPN1: MISL | |  |  |  |  |  |  |  | 
-| **DSYR** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **DSYR** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- |  
+| **Dest** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **CRUS** | WPN1: MISL | |  |  |  |  |  |  |  | 
-| **CRUS** | WPN2: VLCN | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **CRUS** | WPN1: MISL | 05 | 05 | 25 | 25 | 90 | 45 | 25 | 25 | 
+| **Crusr** | WPN2: VLCN | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **SUBM** | WPN1: TORP | |  |  |  |  |  |  |  | 
+| **SUBM** | WPN1: TORP | 65 | 105 | 85 | 25 | 55 | 105 | 95 | 95 | 
 | **SUBM** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **GNBT** | WPN1: MISL | |  |  |  |  |  |  |  | 
+| **GNBT** | WPN1: MISL | 35 | 35 | 35 | 35 | 35 | 75 | 55 | 55 | 
 | **GNBT** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | --- | --- | 
 
 
 ## Custom/Campaign
 | ATK ↓ | DEF → | OOZM | 
 | --- | --- | --- |
-| **INFT** | Weapon 1: NONE |
-| **INFT** | Weapon 2: MGUN |
+| **INFT** | Weapon 1: NONE | --- | 
+| **INFT** | Weapon 2: MGUN | 20 |
 ||
-| **MECH** | Weapon 1: BZCN |
-| **MECH** | Weapon 2: MGUN |
+| **MECH** | Weapon 1: BZCN | 30 |
+| **MECH** | Weapon 2: MGUN | 20 |
 ||
-| **BIKE** | Weapon 1: NONE |
-| **BIKE** | Weapon 2: MGUN |
+| **BIKE** | Weapon 1: NONE | --- |
+| **BIKE** | Weapon 2: MGUN | 20 |
 ||
-| **RECN** | Weapon 1: NONE |
-| **RECN** | Weapon 2: MGUN |
+| **RECN** | Weapon 1: NONE | --- |
+| **RECN** | Weapon 2: MGUN | 20 |
 ||
-| **FTNK** | Weapon 1: NONE | 
-| **FTNK** | Weapon 2: BMGD |
+| **FTNK** | Weapon 1: NONE | --- |
+| **FTNK** | Weapon 2: BMGD | 45 |
 ||
-| **AAIR** | Weapon 1: VLCN |
-| **AAIR** | Weapon 2: NONE |
+| **AAIR** | Weapon 1: VLCN | 30 |
+| **AAIR** | Weapon 2: NONE | --- |
 ||
-| **TANK** | Weapon 1: BZCN |
-| **TANK** | Weapon 2: MGUN |
+| **TANK** | Weapon 1: BZCN | 20 |
+| **TANK** | Weapon 2: MGUN | 20 |
 ||
-| **MDTK** | Weapon 1: BZCN |
-| **MDTK** | Weapon 2: MGUN |
+| **MDTK** | Weapon 1: BZCN | 30 |
+| **MDTK** | Weapon 2: MGUN | 20 |
 ||
-| **NTNK** | Weapon 1: BZCN |
-| **NTNK** | Weapon 2: MGUN |
+| **NTNK** | Weapon 1: BZCN | 35 |
+| **NTNK** | Weapon 2: MGUN | 20 |
 ||
-| **WTNK** | Weapon 1: BZCN |
-| **WTNK** | Weapon 2: MGUN |
+| **WTNK** | Weapon 1: BZCN | 45 |
+| **WTNK** | Weapon 2: MGUN | 20 |
 ||
-| **TDYR** | Weapon 1: SHRP |
-| **TDYR** | Weapon 2: NONE |
+| **TDYR** | Weapon 1: SHRP | 25 |
+| **TDYR** | Weapon 2: NONE | --- |
 ||
-| **ATNK** | Weapon 1: SHRP |
-| **ATNK** | Weapon 2: NONE |
+| **ATNK** | Weapon 1: SHRP | 25 |
+| **ATNK** | Weapon 2: NONE | --- |
 ||
-| **ARTY** | Weapon 1: BZCN |
-| **ARTY** | Weapon 2: NONE |
+| **ARTY** | Weapon 1: BZCN | 05 |
+| **ARTY** | Weapon 2: NONE | --- |
 ||
-| **RCKT** | Weapon 1: MISL |
-| **RCKT** | Weapon 2: NONE |
+| **RCKT** | Weapon 1: MISL | 15 |
+| **RCKT** | Weapon 2: NONE | --- |
 ||
-| **MISS** | Weapon 1: MISL |
-| **MISS** | Weapon 2: NONE |
+| **MISS** | Weapon 1: MISL | --- |
+| **MISS** | Weapon 2: NONE | --- |
 ||
-| **PRNR** | Weapon 1: BZCN |
-| **PRNR** | Weapon 2: NONE | 
+| **PRNR** | Weapon 1: BZCN | 15 |
+| **PRNR** | Weapon 2: NONE | --- |
 ||
-| **FGTR** | Weapon 1: MISL |
-| **FGTR** | Weapon 2: NONE | 
+| **FGTR** | Weapon 1: MISL | --- |
+| **FGTR** | Weapon 2: NONE | --- |
 ||
-| **BMBR** | Weapon 1: BMGD |
-| **BMBR** | Weapon 2: NONE |
+| **BMBR** | Weapon 1: BMGD | 35 |
+| **BMBR** | Weapon 2: NONE | --- |
 ||
-| **STLH** | Weapon 1: MISL |
-| **STLH** | Weapon 2: NONE |
+| **STLH** | Weapon 1: MISL | 30 |
+| **STLH** | Weapon 2: NONE | --- |
 ||
-| **DUST** | Weapon 1: MGUN |
-| **DUST** | Weapon 2: NONE |
+| **DUST** | Weapon 1: MGUN | 20 |
+| **DUST** | Weapon 2: NONE | --- |
 ||
-| **SEAP** | Weapon 1: MISL |
-| **SEAP** | Weapon 2: NONE |
+| **SEAP** | Weapon 1: MISL | 25 |
+| **SEAP** | Weapon 2: NONE | --- |
 ||
-| **BCTR** | Weapon 1: MISL |
-| **BCTR** | Weapon 2: MGUN |
+| **BCTR** | Weapon 1: MISL | 25 |
+| **BCTR** | Weapon 2: MGUN | 20 |
 ||
-| **BSHP** | Weapon 1: BZCN |
-| **BSHP** | Weapon 2: NONE |
+| **BSHP** | Weapon 1: BZCN | 20 |
+| **BSHP** | Weapon 2: NONE | --- |
 ||
-| **ACAR** | Weapon 1: MISL |
-| **ACAR** | Weapon 2: NONE |
+| **ACAR** | Weapon 1: MISL | --- |
+| **ACAR** | Weapon 2: NONE | --- |
 ||
-| **DSYR** | Weapon 1: MISL |
-| **DSYR** | Weapon 2: NONE |
+| **DSYR** | Weapon 1: MISL | 10 |
+| **DSYR** | Weapon 2: NONE | --- |
 ||
-| **CRUS** | Weapon 1: MISL |
-| **CRUS** | Weapon 2: VLCN |
+| **CRUS** | Weapon 1: MISL | --- |
+| **CRUS** | Weapon 2: VLCN | --- |
 ||
-| **SUBM** | Weapon 1: TORP |
-| **SUBM** | Weapon 2: NONE |
+| **SUBM** | Weapon 1: TORP | --- |
+| **SUBM** | Weapon 2: NONE | --- |
 ||
-| **GNBT** | Weapon 1: MISL |
-| **GNBT** | Weapon 2: MGUN |
+| **GNBT** | Weapon 1: MISL | --- |
+| **GNBT** | Weapon 2: MGUN | 20 |
