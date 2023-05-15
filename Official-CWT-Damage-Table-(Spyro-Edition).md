@@ -349,7 +349,7 @@
 ||
 | **GNBT** | WPN1: MISL | 35 | 35 | 35 | 35 | 35 | 75 | 55 | 55 | 
 | **GBoat** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | --- | --- | 
-||| FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | 
+||| BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
 
 ## Custom/Campaign
 | ATK ↓ | DEF → | OOZM | 
@@ -437,7 +437,7 @@
 ||
 | **GNBT** | Weapon 1: MISL | --- |
 | **GBoat** | Weapon 2: MGUN | 20 |
-||| FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | 
+
 
 ## Special Status, Terrain & Inventions
 | ATK ↓ | DEF → | DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | NEST |
