@@ -1,6 +1,3 @@
-
-
-
 # Ground Direct
 | ATK ↓ | DEF → | INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -473,20 +470,20 @@
 | **TDYR** | Weapon 1: SHRP | --- | --- | 
 | **T-Dest** | Weapon 2: NONE | --- | --- | 
 ||
-| **ATNK** | Weapon 1: SHRP | --- | --- | 
-| **A-Tank** | Weapon 2: NONE | --- | --- | 
+| **ATNK** | Weapon 1: SHRP | --- | --- | 65 | 65 | --- | 65 | --- | 50 |
+| **A-Tank** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **ARTY** | Weapon 1: BZCN | --- | --- | 
-| **Arty** | Weapon 2: NONE | --- | --- | 
+| **ARTY** | Weapon 1: BZCN | --- | --- | 45 | 45 | --- | 45 | --- | 35 |
+| **Arty** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **RCKT** | Weapon 1: MISL | --- | --- | 
-| **Rckt** | Weapon 2: NONE | --- | --- | 
+| **RCKT** | Weapon 1: MISL | --- | --- | 55 | 55 |
+| **Rckt** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **MISS** | Weapon 1: MISL | --- | 100 |
-| **Misle** | Weapon 2: NONE | --- | --- | 
+| **MISS** | Weapon 1: MISL | --- | 100 | --- | --- | --- | --- | --- | --- |
+| **Misle** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **PRNR** | Weapon 1: BZCN | --- | --- | 
-| **PRun** | Weapon 2: NONE | --- | --- | 
+| **PRNR** | Weapon 1: BZCN | --- | --- | 55 | 55 | 
+| **PRun** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | BINV |
 | **FGTR** | Weapon 1: MISL | --- | 85 | --- | --- | --- | --- | 55 | --- |
 | **Fgtr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
