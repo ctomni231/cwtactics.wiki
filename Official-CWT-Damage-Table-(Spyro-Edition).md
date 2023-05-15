@@ -171,7 +171,12 @@
 ||
 | **GNBT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | 
 | **GBoat** | WPN2: MGUN | 25 | 45 | 55 | 55 | 10 | 45 |
-
+||
+| **ITNK** | WPN1: BZCN |
+| **ImpTK** | WPN2: MGUN |
+||
+| **ICTR** | WPN1: MISS |
+| **ImpCtr** | WPN2: MGUN |
 ## Air
  | ATK ↓ | DEF → | FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | 
  | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -348,7 +353,7 @@
 
 
 ## Custom/Campaign
-| ATK ↓ | DEF → | OOZM | 
+| ATK ↓ | DEF → | OOZM | ITNK | ICTR |
 | --- | --- | --- |
 | **INFT** | Weapon 1: NONE | --- | 
 | **Infty** | Weapon 2: MGUN | 20 |
@@ -484,7 +489,7 @@
 ||
 | **PRNR** | Weapon 1: BZCN | --- | --- | 55 | 55 | --- | 55 | --- | 45 | 
 | **PRun** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
-||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | BINV |
+||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | NEST |
 | **FGTR** | Weapon 1: MISL | --- | 85 | --- | --- | --- | --- | 55 | --- |
 | **Fgtr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
@@ -502,7 +507,7 @@
 ||
 | **BCTR** | Weapon 1: MISL | --- | --- | 25 | 25 | 10 | 25 | --- | 20 |
 | **B-Ctr** | Weapon 2: MGUN | --- | --- | 01 | 01 | 01 | 01 | --- | 01 |
-||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | BINV |
+||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | NEST |
 | **BSHP** | Weapon 1: BZCN | --- | --- | 55 | 55 | 25 | 55 | --- | 45 |
 | **B-Shp** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
