@@ -382,7 +382,7 @@ Ability (Description): | Sea Resupply | (Can resupply on Seaports/Temporary Seap
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1: [ID] | [MISL] Missiles | 1-1 | Direct | 3 
+Weapon 1: [ID] | [MISL] Naval Missiles | 1-1 | Direct | 3 
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 
