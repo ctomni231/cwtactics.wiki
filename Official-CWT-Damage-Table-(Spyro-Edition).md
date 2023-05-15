@@ -487,39 +487,39 @@
 ||
 | **PRNR** | Weapon 1: BZCN | --- | --- | 
 | **PRun** | Weapon 2: NONE | --- | --- | 
+||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | BINV |
+| **FGTR** | Weapon 1: MISL | --- | 85 | --- | --- | --- | --- | 55 | --- |
+| **Fgtr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **FGTR** | Weapon 1: MISL | --- | 85 |
-| **Fgtr** | Weapon 2: NONE | --- | --- | 
+| **BMBR** | Weapon 1: BMGD | --- | --- | 95 | 95 | 35 | 95 | 95 | 75 |
+| **Bombr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **BMBR** | Weapon 1: BMGD | --- | --- | 
-| **Bombr** | Weapon 2: NONE | --- | --- | 
+| **STLH** | Weapon 1: MISL | --- | 55 | 85 | 85 | 25 | 85 | 85 | 65 |
+| **Stlh** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **STLH** | Weapon 1: MISL | --- | 55 |
-| **Stlh** | Weapon 2: NONE | --- | --- | 
+| **DUST** | Weapon 1: MGUN | --- | --- | 01 | 01 | 01 | 01 | --- | 01 |
+| **Duster** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **DUST** | Weapon 1: MGUN | --- | --- | 
-| **Duster** | Weapon 2: NONE | --- | --- | 
+| **SEAP** | Weapon 1: MISL | --- | --- | 65 | 65 | 15 | 65 | --- | 50 |
+| **Seapl** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **SEAP** | Weapon 1: MISL | --- | --- | 
-| **Seapl** | Weapon 2: NONE | --- | --- | 
+| **BCTR** | Weapon 1: MISL | --- | --- | 25 | 25 | 10 | 25 | --- | 20 |
+| **B-Ctr** | Weapon 2: MGUN | --- | --- | 01 | 01 | 01 | 01 | --- | 01 |
+||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | BINV |
+| **BSHP** | Weapon 1: BZCN | --- | --- | 55 | 55 | 25 | 55 | --- | 45 |
+| **B-Shp** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **BCTR** | Weapon 1: MISL | --- | --- | 
-| **B-Ctr** | Weapon 2: MGUN | --- | --- | 
+| **ACAR** | Weapon 1: MISL | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Carr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **BSHP** | Weapon 1: BZCN | --- | --- | | | |
-| **B-Shp** | Weapon 2: NONE | --- | --- | --- | --- | --- |
+| **DSYR** | Weapon 1: MISL | --- | --- | 45 | 45 | 15 | 45 | --- | 35 |
+| **Dest** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **ACAR** | Weapon 1: MISL | --- | --- | --- | --- | --- |
-| **Carr** | Weapon 2: NONE | --- | --- | --- | --- | --- |
+| **CRUS** | Weapon 1: MISL | 90 | --- | 25 | --- | --- | --- | --- | --- |
+| **Crusr** | Weapon 2: VLCN | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **DSYR** | Weapon 1: MISL | --- | --- |  | | |
-| **Dest** | Weapon 2: NONE | --- | --- | --- | --- | --- |
+| **SUBM** | Weapon 1: TORP | 55 | --- | 25 | --- | --- | --- | --- | --- |
+| **Sub** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **CRUS** | Weapon 1: MISL | 90 | --- | 25 | 25 | --- |
-| **Crusr** | Weapon 2: VLCN | --- | --- | --- | --- | --- |
-||
-| **SUBM** | Weapon 1: TORP | 55 | --- | --- | --- | --- |
-| **Sub** | Weapon 2: NONE | --- | --- | --- | --- | --- |
-||
-| **GNBT** | Weapon 1: MISL | --- | --- | 35 | 35 | --- |
-| **GBoat** | Weapon 2: MGUN | --- | --- |  | |  --- |
+| **GNBT** | Weapon 1: MISL | --- | --- | 35 | --- | --- | --- | --- | --- |
+| **GBoat** | Weapon 2: MGUN | --- | --- | 05 | --- |  --- | --- | --- | --- |
