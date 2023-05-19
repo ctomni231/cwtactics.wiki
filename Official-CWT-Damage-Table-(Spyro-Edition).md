@@ -90,6 +90,9 @@
 ||
 | **RBCT** | WPN1: MISL | --- | --- | --- | 75 | 75 | 10 | 70 | 35 | 30 | 20 | 40 | 
 | **R B-Ctr** | WPN2: MGUN | 75 | 65 | 65 | 30 | 30 | 06 | 06 | 01 | 01 | 01 | 20 | 
+||
+| **MEKA** | WPN1: BEAM | 75 | 70 | 70 | 60 | 50 | 45 | 35 | 15 | 15 | 10 | 40 | 
+| **Meka** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||| INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
 
 ## Ground Indirect & Ground Transport
@@ -184,6 +187,9 @@
 ||
 | **RBCT** | WPN1: MISL | 20 | 65 | 75 | 75 | 70 | 70 | 
 | **R B-Ctr** | WPN2: MGUN | 01 | 25 | 35 | 35 | 06 | 20 | 
+||
+| **MEKA** | WPN1: BEAM | 30 | 50 | 60 | 60 | 35 | 50 | 
+| **MEKA** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
 ||| ATNK | ARTY | RCKT | MISS | PRNR | APCR |
 
 ## Air
@@ -278,6 +284,9 @@
 ||
 | **RBCT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **R B-Ctr** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | 65 | 85 | 
+||
+| **MEKA** | WPN1: BEAM | 30 | 40 | 40 | 50 | 50 | 95 | 95 | 95 | 
+| **Meka** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||| FGTR | BMBR | STLH | DUST | SEAP | BKBM | BCTR | TCTR | 
 
 ## Naval
@@ -372,6 +381,9 @@
 ||
 | **RBCT** | WPN1: MISL | 25 | 25 | 25 | 05 | 25 | 85 | 25 | 25 | 
 | **R B-Ctr** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | --- | --- | 
+||
+| **MEKA** | WPN1: BEAM | 15 | 25 | 35 | 45 | 45 | 55 | 35 | 35 | 
+| **Meka** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||| BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
 
 ## Custom/Campaign
