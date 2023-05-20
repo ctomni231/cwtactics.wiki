@@ -232,8 +232,9 @@ CO Zone: 4 Spaces
 
 ### Leader Unit - Jinx Artillery (from Artilery)
 
-*  [ARTY] Stats & Damage
-*  [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
+* [ARTY] Stats
+* [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
+* [ARTY] based Damage values (all viable units)
 * [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
 
 ### Synergy
@@ -328,7 +329,8 @@ CO Zone: 4 Spaces
 ### Leader Unit - Battle Tank (from MD Tank)
 
 * [NTNK] Stats
-* [WRTK] Defense
+* [NTNK] Offensive Damage values
+* [WTNK] Defense Damage values
 
 
 ### Synergy
