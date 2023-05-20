@@ -91,6 +91,9 @@
 | **RBCT** | WPN1: MISL | --- | --- | --- | 75 | 75 | 10 | 70 | 35 | 30 | 20 | 40 | 
 | **R B-Ctr** | WPN2: MGUN | 75 | 65 | 65 | 30 | 30 | 06 | 06 | 01 | 01 | 01 | 20 | 
 ||
+| **CULT** | WPN1: BMGD | --- | --- | --- | 55 | 55 | 45 | 35 | 10 | 10 | 01 | 45 | 
+| **Cult** | WPN2: MGUN | 55 | 45 | 45 | 12 | 10 | 05 | 05 | 01 | 01 | 01 | 40 | 
+||
 | **MEKA** | WPN1: BEAM | 75 | 70 | 70 | 60 | 50 | 45 | 35 | 15 | 15 | 10 | 40 | 
 | **Meka** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 ||| INFT | MECH | BIKE | RECN | FTNK | AAIR | TANK | MDTK | NTNK | WTNK | TYDY |
@@ -188,6 +191,9 @@
 | **RBCT** | WPN1: MISL | 20 | 65 | 75 | 75 | 70 | 70 | 
 | **R B-Ctr** | WPN2: MGUN | 01 | 25 | 35 | 35 | 06 | 20 | 
 ||
+| **CULT** | WPN1: BKGD | 35 | 45 | 55 | 55 | 35 | 45 | 
+| **Cultist** | WPN2: MGUN | 30 | 15 | 25 | 25 | 05 | 14 | 
+||
 | **MEKA** | WPN1: BEAM | 30 | 50 | 60 | 60 | 35 | 50 | 
 | **MEKA** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
 ||| ATNK | ARTY | RCKT | MISS | PRNR | APCR |
@@ -284,6 +290,9 @@
 ||
 | **RBCT** | WPN1: MISL | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **R B-Ctr** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | 65 | 85 | 
+||
+| **CULT** | WPN1: BKGN | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **Cultist** | WPN2: MGUN | --- | --- | --- | --- | --- | --- | 7 | 30 | 
 ||
 | **MEKA** | WPN1: BEAM | 30 | 40 | 40 | 50 | 50 | 95 | 95 | 95 | 
 | **Meka** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
@@ -387,7 +396,7 @@
 ||| BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
 
 ## Custom/Campaign
-| ATK ↓ | DEF → | OOZM | RMTK | RBCT |
+| ATK ↓ | DEF → | OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AMKA | AFRT |
 | --- | --- | --- | --- | --- |
 | **INFT** | Weapon 1: NONE | --- | --- | --- |
 | **Infty** | Weapon 2: MGUN | 20 | 05 | 07 |
