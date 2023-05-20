@@ -667,11 +667,13 @@ Movement (Type): | 3 | (Foot/Infantry)
 Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
 Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
-Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
+Ability 1 (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
+Ability 2 (Description): |
+
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1 [ID]: | [SNIP] Anti-Tank Rifle | 1-1 | Direct | 3 
+Weapon 1 [ID]: | [SNIP] Anti-Tank Rifle | 1-3 (Straight) | Indirect | 3 
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## MEKA - Meka
