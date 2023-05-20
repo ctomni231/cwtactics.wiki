@@ -206,9 +206,6 @@
 | **SCLT** | WPN1: SNIP | 40 | 40 | 60 | 60 | 35 | 55 | 
 | **S Cult** | WPN2: MGUN | 20 | 10 | 20 | 20 | 01 | 10 | 
 ||
-| **SOPS** | WPN1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **S Ops** | WPN2: MGUN | 65 | 55 | 55 | 18 | 15 | 06 | 06 | 01 | 01 | 01 | 45 | 
-||
 | **MEKA** | WPN1: BEAM | 30 | 50 | 60 | 60 | 35 | 50 | 
 | **MEKA** | WPN2: NONE | --- | --- | --- | --- | --- | --- | 
 ||
@@ -429,7 +426,7 @@
 ||| BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
 
 ## Custom/Campaign
-| ATK ↓ | DEF → | OOZM | RMTK | RBCT | CULT | SNCL | MEKA | FORT |
+| ATK ↓ | DEF → | OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **INFT** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- |
 | **Infty** | Weapon 2: MGUN | 20 | 05 | 07 | 55 | 65 | 05 | --- |
@@ -530,7 +527,7 @@
 | **MEKA** | WPN1: BEAM | 30 | 25 | 95 | 75 | 85 | 50 | 20 | 
 | **Meka** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **FORT** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **AFRT** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **Fort** | Weapon 2: VLCN | 10 | 15 | 55 | 65 | 75 | 25 | 30 |
 
 ## Special Status, Terrain & Inventions
@@ -635,7 +632,6 @@
 | **MEKA** | WPN1: BEAM | --- | --- | 15 | 15 | --- | 15 | --- | 10 |  
 | **Meka** | WPN2: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||
-| **FORT** | Weapon 1: NONE | --- | --- | 05 | 05 | 01 | 01 | 01 | 01 | 
+| **AFRT** | Weapon 1: NONE | --- | --- | 05 | 05 | 01 | 01 | 01 | 01 | 
 | **Fort** | Weapon 2: VLCN | --- | --- | --- | --- | --- | --- | --- | --- | 
-||
 ||| DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | NEST |
