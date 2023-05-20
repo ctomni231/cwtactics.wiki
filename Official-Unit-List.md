@@ -689,7 +689,7 @@ Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
 Weapon 1 [ID]: | [BZCN] Cannon | 1-1 | Direct | 5 
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite 
 
-## FORT - Fortress
+## AFRT - Air Fortress
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags): | Campaign Boss | (Direct [AI], Air, Jet)
