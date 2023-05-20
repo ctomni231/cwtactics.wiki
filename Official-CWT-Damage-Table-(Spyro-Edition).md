@@ -460,7 +460,7 @@
 ||
 | **TDYR** | Weapon 1: SHRP | 25 | 85 | --- | 55 | 65 | 75 | --- |
 | **T-Dest** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
-||
+||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
 | **ATNK** | Weapon 1: SHRP | 25 | 65 | 45 | 75 | 85 | 55 | --- |
 | **A-Tank** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
@@ -475,7 +475,7 @@
 ||
 | **PRNR** | Weapon 1: BZCN | 15 | 65 | 120 | 95 | 105 | 55 | 30 |
 | **PRun** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
-||
+||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
 | **FGTR** | Weapon 1: MISL | --- | --- | 120 | --- | --- | --- | 30 |
 | **Fgtr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
@@ -493,7 +493,7 @@
 ||
 | **BCTR** | Weapon 1: MISL | 25 | 35 | --- | --- | --- | 25 | --- |
 | **B-Ctr** | Weapon 2: MGUN | 20 | 06 | 65 | 75 | 85 | 06 | --- |
-||
+||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
 | **BSHP** | Weapon 1: BZCN | 20 | 65 | --- | 95 | 105 | 55 | --- |
 | **B-Shp** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
@@ -529,6 +529,7 @@
 ||
 | **AFRT** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **Fort** | Weapon 2: VLCN | 10 | 15 | 55 | 65 | 75 | 25 | 30 |
+||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
 
 ## Special Status, Terrain & Inventions
 | ATK ↓ | DEF → | DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | NEST |
