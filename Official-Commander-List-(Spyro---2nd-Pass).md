@@ -234,7 +234,7 @@ CO Zone: 4 Spaces
 #### Traits
 * [ARTY] Movement, Move Type, Vision, and Fuel
 * [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
-* [ARTY] Damage Values (all viable units)
+* [ARTY] Damage Values {all viable units}
 #### Abilities
 * [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
 
@@ -281,8 +281,8 @@ CO Zone: 4 Spaces
 
 ### Leader Unit - Repair Tank (from APC)
 #### Traits
-* [APCR] Stats
-#### Abli
+* [APCR] Movement, Move Type, Vision, and Fuel
+#### Ablates 
 * +1 HP Repair Heal {owned units adjacent to this unit}
 * Repair costs a flat rate of 1000 G. 
 
@@ -329,11 +329,12 @@ CO Zone: 4 Spaces
 * +2 movement {owned non-soldier direct & transport units}
 
 ### Leader Unit - Battle Tank (from MD Tank)
-
-* [NTNK] Stats
+#### Traits
+* [NTNK] Movement, Move Type, Vision, and Fuel
 * [NTNK] Offensive Damage values
 * [WTNK] Defense Damage values
-
+#### Abilities
+* None 
 
 ### Synergy
 
@@ -380,8 +381,10 @@ CO Zone: 4 Spaces
 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -421,10 +424,12 @@ CO Zone: 4 Spaces
 * Can build ground units at +30% Deployment Cost
 
 ### Leader Unit - Smuggler (from Recon)
-
-* [TANK] Stats &  +1 to Vision
+#### Traits
+* [TANK] Movement, Move Type, and Fuel
+* [TANK] +1 to Vision
 * [ARTY] Primary Weapon (TOW Missile) {only vehicle targets}
-* [TANK] Secondary (MG) {all viable targets}
+* [RECN] Secondary (MG) {all viable targets}
+#### Abilites
 * [APC] Resupply with a limit of 1 before needs to be resupplied
 * Free Repair & resupply any property 
 
@@ -473,9 +478,10 @@ CO Zone: 4 Spaces
 
 
 ### Leader Unit - Cheetah Tank (from Medium Tank)
-
-* [NTNK] Stats
-* [MDTK] Primary & Secondary
+#### Traits
+* [NTNK] Movement, Move Type, Vision, and Fuel
+* [MDTK] Damage Values {All Viable targets}
+#### Abilites
 * +1 Movement when starting on plains or wastelands
 * Perfect Movement
 
@@ -525,9 +531,10 @@ CO Zone: 4 Spaces
 * Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)
  
 ### Leader Unit - Guidance Missiles  (from Missiles)
-
+#### Traits
 * [MISS] Stats & Offensive Damage
 * [MECH] Defenses 
+#### Abilities
 * All Enemy Air & Indirect attacks disabled inside this units attack range
 
 ### Synergy
@@ -571,8 +578,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -611,8 +620,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -651,8 +662,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -691,8 +704,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -735,8 +750,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -776,8 +793,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -817,8 +836,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -858,8 +879,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -902,8 +925,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -943,8 +968,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -984,8 +1011,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1025,8 +1054,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1070,8 +1101,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1111,8 +1144,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1152,8 +1187,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1234,8 +1271,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1275,8 +1314,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1316,8 +1357,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1357,8 +1400,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1398,8 +1443,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1439,8 +1486,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1483,8 +1532,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1524,8 +1575,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1565,8 +1618,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1606,8 +1661,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1650,8 +1707,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1691,8 +1750,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1732,8 +1793,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1776,8 +1839,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1817,8 +1882,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1862,8 +1929,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1903,8 +1972,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
@@ -1944,8 +2015,10 @@ CO Zone: 4 Spaces
 * 
 
 ### Leader Unit - ??? (from ???)
-
+#### Traits
 * 
+#### Abilities
+*
 
 ### Synergy
 
