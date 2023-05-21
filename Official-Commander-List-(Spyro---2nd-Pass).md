@@ -231,10 +231,11 @@ CO Zone: 4 Spaces
 * +80% Luck {owned units}
 
 ### Leader Unit - Jinx Artillery (from Artilery)
-
-* [ARTY] Stats
+#### Traits
+* [ARTY] Movement, Move Type, Vision, and Fuel
 * [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
-* [ARTY] based Damage values (all viable units)
+* [ARTY] Damage Values (all viable units)
+#### Abilities
 * [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
 
 ### Synergy
@@ -279,8 +280,9 @@ CO Zone: 4 Spaces
 * +1 move {owned units}
 
 ### Leader Unit - Repair Tank (from APC)
-
+#### Traits
 * [APCR] Stats
+#### Abli
 * +1 HP Repair Heal {owned units adjacent to this unit}
 * Repair costs a flat rate of 1000 G. 
 
