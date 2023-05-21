@@ -160,7 +160,7 @@ Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 ## WTNK - Megatank
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags): | Leader: Niche or Honor | (Direct [AI], Land, Vehicle, Tank)
+Competitive Name (Tags): | Honor | (Direct [AI], Land, Vehicle, Tank)
 Cost (Build): | 28000 G. | (Base/Factory)
 Movement (Type): | 4 | (Tread/Tank)
 Vision (Extra): | 1 | 
@@ -598,7 +598,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 ## OOZM - Oozium or Oozium-238
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
-Competitive Name (Tags) | Campaign Boss | (Direct [AI], Land, Slime)
+Competitive Name (Tags) | Campaign | (Direct [AI], Land, Slime)
 Cost (Build): | --- | (11000 G. in Base/Factory, HQ, or Lab)
 Movement (Type): | 1 | (Slime/Oozium)
 Vision (Extra): | 1 | 
@@ -611,6 +611,23 @@ Ability 2 (Description): | Immunity | (Immune to Commander Damage Effects, Comma
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
 Weapon 2 [ID]: | [NONE] None |  |  | 
+
+# Honor
+
+## LTNK - Cultist Tank (Light Tank)
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags): | Honor | (Land, Direct, Vehicle, Tank)
+Cost (Build): | 6000 G. | (Base/Factory)
+Movement (Type): | 7 | (Tread/Tank)
+Vision (Extra): | 2 | 
+Fuel (Extra): | 70 | 
+Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [BZCN] Cannon | 1-1 | Direct | 6
+Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 ## RMTK - Imperial Tank (DoR Medium Tank)
 **Name** | **Info/Value** | **(Extra Info/Values)**
@@ -651,7 +668,9 @@ Movement (Type): | 3 | (Foot/Infantry)
 Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
 Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 20 Points | (0.4)
-Ability (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
+Ability 1 (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
+Ability 2 (Description): | Inefficient | (-2 Capture) |
+Ability 3 (Description): | Fanatic | (+1 HP per turn & +10% Luck)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
@@ -668,8 +687,8 @@ Vision (Extra): | 2 | (+3 on [MNTN] Mountains)
 Fuel (Extra): | 99 | 
 Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
 Ability 1 (Description): | Capture | (Captures Neutral or Enemy Properties 1 point by current HP)
-Ability 2 (Description): |
-
+Ability 2 (Description): | Inefficient | (-2 Capture) |
+Ability 3 (Description): | Fanatic | (+1 HP per turn & +10% Luck) |
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
