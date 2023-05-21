@@ -425,92 +425,92 @@
 | **Fort** | WPN2: VLCN | --- | --- | --- | --- | --- | --- | --- | --- | 
 ||| BSHP | ACAR | DSYR | CRUS | SUBM | GNBT | BKBT | LNDR | 
 
-## Custom/Campaign
-| ATK ↓ | DEF → | OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **INFT** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- |
-| **Infty** | Weapon 2: MGUN | 20 | 05 | 07 | 55 | 65 | 05 | --- |
+## Campaign & Honor
+| ATK ↓ | DEF → | OOZM | LTNK | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **INFT** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Infty** | Weapon 2: MGUN | 20 | 07 | 05 | 07 | 55 | 65 | 05 | --- |
 ||
-| **MECH** | Weapon 1: BZCN | 30 | 25 | --- | --- | --- | 35 | --- |
-| **Mech** | Weapon 2: MGUN | 20 | 05 | 09 | 65 | 75 | 05 | --- |
+| **MECH** | Weapon 1: BZCN | 30 | 75 | 25 | --- | --- | --- | 35 | --- |
+| **Mech** | Weapon 2: MGUN | 20 | 09 | 05 | 09 | 65 | 75 | 05 | --- |
 ||
-| **BIKE** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- |
-| **Bike** | Weapon 2: MGUN | 20 | 05 | 09 | 65 | 75 | 05 | --- |
+| **BIKE** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Bike** | Weapon 2: MGUN | 20 | 09 | 05 | 09 | 65 | 75 | 05 | --- |
 ||
-| **RECN** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Recon** | Weapon 2: MGUN | 20 | 05 | 10 | 70 | 80 | 05 | --- |
+| **RECN** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Recon** | Weapon 2: MGUN | 20 | 10 | 05 | 10 | 70 | 80 | 05 | --- |
 ||
-| **FTNK** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- |
-| **Flame** | Weapon 2: BMGD | 45 | 10 | --- | 120 | 135 | 05 | --- |
+| **FTNK** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Flame** | Weapon 2: BMGD | 45 | 25 | 10 | --- | 120 | 135 | 05 | --- |
 ||
-| **AAIR** | Weapon 1: VLCN | 30 | 15 | 120 | 105 | 115 | 10 | 30 |
-| **A-Air** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **AAIR** | Weapon 1: VLCN | 30 | 50 | 15 | 120 | 105 | 115 | 10 | 30 |
+| **A-Air** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **TANK** | Weapon 1: BZCN | 20 | 35 | --- | --- | --- | 25 | --- |
-| **Tank** | Weapon 2: MGUN | 20 | 05 | 10 | 75 | 85 | 05 | --- |
+| **TANK** | Weapon 1: BZCN | 20 | 75 | 35 | --- | --- | --- | 25 | --- |
+| **Tank** | Weapon 2: MGUN | 20 | 10 | 05 | 10 | 75 | 85 | 05 | --- |
 ||
-| **MDTK** | Weapon 1: BZCN | 30 | 75 | --- | --- | --- | 65 | --- |
-| **Med** | Weapon 2: MGUN | 20 | 05 | 12 | 105 | 115 | 05 | --- |
+| **MDTK** | Weapon 1: BZCN | 30 | 105 | 75 | --- | --- | --- | 65 | --- |
+| **Med** | Weapon 2: MGUN | 20 | 12 | 05 | 12 | 105 | 115 | 05 | --- |
 ||
-| **NTNK** | Weapon 1: BZCN | 35 | 90 | --- | --- | --- | 75 | --- |
-| **Neo** | Weapon 2: MGUN | 20 | 10 | 22 | 125 | 135 | 10 | --- |
+| **NTNK** | Weapon 1: BZCN | 35 | 125 | 90 | --- | --- | --- | 75 | --- |
+| **Neo** | Weapon 2: MGUN | 20 | 22 | 10 | 22 | 125 | 135 | 10 | --- |
 ||
-| **WTNK** | Weapon 1: BZCN | 45 | 155 | --- | --- | --- | 145 | --- |
-| **Mega** | Weapon 2: MGUN | 20 | 10 | 22 | 135 | 145 | 10 | --- |
+| **WTNK** | Weapon 1: BZCN | 45 | 195 | 155 | --- | --- | --- | 145 | --- |
+| **Mega** | Weapon 2: MGUN | 20 | 22 | 10 | 22 | 135 | 145 | 10 | --- |
 ||
-| **TDYR** | Weapon 1: SHRP | 25 | 85 | --- | 55 | 65 | 75 | --- |
-| **T-Dest** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
-||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
-| **ATNK** | Weapon 1: SHRP | 25 | 65 | 45 | 75 | 85 | 55 | --- |
-| **A-Tank** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **TDYR** | Weapon 1: SHRP | 25 | 95 | 85 | --- | 55 | 65 | 75 | --- |
+| **T-Dest** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
+||| OOZM | LTNK | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
+| **ATNK** | Weapon 1: SHRP | 25 | 75 | 65 | 45 | 75 | 85 | 55 | --- |
+| **A-Tank** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **ARTY** | Weapon 1: BZCN | 05 | 55 | --- | 90 | 100 | 45 | --- |
-| **Arty** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **ARTY** | Weapon 1: BZCN | 05 | 75 | 55 | --- | 90 | 100 | 45 | --- |
+| **Arty** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **RCKT** | Weapon 1: MISL | 15 | 65 | --- | 95 | 105 | 55 | --- |
+| **RCKT** | Weapon 1: MISL | 15 | 85 | 65 | --- | 95 | 105 | 55 | --- |
 | **Rckt** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **MISS** | Weapon 1: MISL | --- | --- | 120 | --- | --- | --- | 40 |
-| **Misle** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **MISS** | Weapon 1: MISL | --- | --- | --- | 120 | --- | --- | --- | 40 |
+| **Misle** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **PRNR** | Weapon 1: BZCN | 15 | 65 | 120 | 95 | 105 | 55 | 30 |
-| **PRun** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
-||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
-| **FGTR** | Weapon 1: MISL | --- | --- | 120 | --- | --- | --- | 30 |
-| **Fgtr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **PRNR** | Weapon 1: BZCN | 15 | 85 | 65 | 120 | 95 | 105 | 55 | 30 |
+| **PRun** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
+||| OOZM | LTNK | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
+| **FGTR** | Weapon 1: MISL | --- | --- | --- | 120 | --- | --- | --- | 30 |
+| **Fgtr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **BMBR** | Weapon 1: BMGD | 35 | 95 | --- | 110 | 120 | 85 | --- |
-| **Bombr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **BMBR** | Weapon 1: BMGD | 35 | 105 | 95 | --- | 110 | 120 | 85 | --- |
+| **Bombr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **STLH** | Weapon 1: MISL | 30 | 85 | 105 | 100 | 110 | 75 | 20 |
-| **Stlh** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **STLH** | Weapon 1: MISL | 30 | 95 | 85 | 105 | 100 | 110 | 75 | 20 |
+| **Stlh** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **DUST** | Weapon 1: MGUN | 20 | 05 | 90 | 70 | 80 | 05 | --- |
-| **Duster** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **DUST** | Weapon 1: MGUN | 20 | 10 | 05 | 90 | 70 | 80 | 05 | --- |
+| **Duster** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **SEAP** | Weapon 1: MISL | 25 | 65 | 85 | 90 | 100 | 55 | --- |
-| **Seapl** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **SEAP** | Weapon 1: MISL | 25 | 75 | 65 | 85 | 90 | 100 | 55 | --- |
+| **Seapl** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **BCTR** | Weapon 1: MISL | 25 | 35 | --- | --- | --- | 25 | --- |
-| **B-Ctr** | Weapon 2: MGUN | 20 | 06 | 65 | 75 | 85 | 06 | --- |
-||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
-| **BSHP** | Weapon 1: BZCN | 20 | 65 | --- | 95 | 105 | 55 | --- |
-| **B-Shp** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **BCTR** | Weapon 1: MISL | 25 | 60 | 35 | --- | --- | --- | 25 | --- |
+| **B-Ctr** | Weapon 2: MGUN | 20 | 10 | 06 | 65 | 75 | 85 | 06 | --- |
+||| OOZM | LTNK | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
+| **BSHP** | Weapon 1: BZCN | 20 | 85 | 65 | --- | 95 | 105 | 55 | --- |
+| **B-Shp** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **ACAR** | Weapon 1: MISL | --- | --- | 105 | --- | --- | --- | 40 |
-| **Carr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **ACAR** | Weapon 1: MISL | --- | --- | --- | 105 | --- | --- | --- | 40 |
+| **Carr** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **DSYR** | Weapon 1: MISL | 10 | 50 | 75 | 75 | 85 | 40 | 40 |
-| **Dest** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **DSYR** | Weapon 1: MISL | 10 | 65 | 50 | 75 | 75 | 85 | 40 | 40 |
+| **Dest** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **CRUS** | Weapon 1: MISL | --- | --- | --- | --- | --- | --- | --- |
-| **Crusr** | Weapon 2: VLCN | --- | --- | 105 | --- | --- | --- | 30 |
+| **CRUS** | Weapon 1: MISL | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Crusr** | Weapon 2: VLCN | --- | --- | --- | 105 | --- | --- | --- | 30 |
 ||
-| **SUBM** | Weapon 1: TORP | --- | --- | --- | --- | --- | --- | --- |
-| **Sub** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- |
+| **SUBM** | Weapon 1: TORP | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Sub** | Weapon 2: NONE | --- | --- | --- | --- | --- | --- | --- | --- |
 ||
-| **GNBT** | Weapon 1: MISL | --- | --- | --- |  --- | --- | --- | --- |
-| **GBoat** | Weapon 2: MGUN | 20 | 05 | 35 | 80 | 90 | 05 | --- |
+| **GNBT** | Weapon 1: MISL | --- | --- | --- | --- |  --- | --- | --- | --- |
+| **GBoat** | Weapon 2: MGUN | 20 | --- | 05 | 35 | 80 | 90 | 05 | --- |
 ||
 | **RMTK** | Weapon 1: BZCN | 25 | 55 | --- | --- | --- | 45 | --- |
 | **R Med** | Weapon 2: MGUN | 25 | 05 | --- | 90 | 100 | 05 | --- |
@@ -529,7 +529,7 @@
 ||
 | **AFRT** | Weapon 1: NONE | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **Fort** | Weapon 2: VLCN | 10 | 15 | 55 | 65 | 75 | 25 | 30 |
-||| OOZM | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
+||| OOZM | LTNK | RMTK | RBCT | CULT | SNCL | MEKA | AFRT |
 
 ## Special Status, Terrain & Inventions
 | ATK ↓ | DEF → | DIVE | HIDE | PIPS | METR | DBRG | LINV | AINV | NEST |
