@@ -620,7 +620,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
 Competitive Name (Tags): | Honor | (Land, Direct, Vehicle, Tank)
 Cost (Build): | 6000 G. | (Base/Factory)
 Movement (Type): | 7 | (Tread/Tank)
-Vision (Extra): | 2 | 
+Vision (Extra): | 4 | 
 Fuel (Extra): | 70 | 
 Star Value (Points/50 Points = 1 Star Value): | 40 Points | (0.8)
 ### Weapons
@@ -727,5 +727,5 @@ Ability 5 (Description): | Build | (Able to build [Air] units for 1/2 cost)
 ### Weapons
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
-Weapon 1 [ID]: | [BMGD] Bombs | 1-1 | Direct | 6
-Weapon 2 [ID]: | [NONE] None |  |  | 
+Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [VLCN] Gun Turret | 1-1 | Direct  | Infinite 
