@@ -158,6 +158,10 @@ Property Types
     PSTN = Pipestation
     WALL = Wall
 
+Zone List
+
+
+
 
 CO Zone: 0 Spaces
 * Hawke
