@@ -53,7 +53,6 @@
 * **Hidden:** Enemy must be adjacent to see or attack this unit
 * **Immunity:** Causes that weather type to have +10% more chance to happen in any setting but is 15% in random weather. 
 * **Penalty:** Stacks these weather effects onto the D2D
-* **Stats:** Unit's fuel, move & vision
 * **Damage:** Unit's damage from damage table. 
 
 ### Ranking (Normal)
@@ -202,7 +201,7 @@ Flak
 
 ***
 
-## Nell
+## Nell [Done]
 
 ### Statistics
 
@@ -236,7 +235,7 @@ Flak
 #### Traits
 * [ARTY] Movement, Move Type, Vision, and Fuel
 * [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
-* [ARTY] Damage Values {all viable units}
+* [RCKT] Primary Damage Values {all viable units}
 #### Abilities
 * [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
 
@@ -284,7 +283,7 @@ Flak
 ### Leader Unit - Repair Tank (from APC)
 #### Traits
 * [APCR] Movement, Move Type, Vision, and Fuel
-#### Ablates 
+#### Abilities 
 * +1 HP Repair Heal {owned units adjacent to this unit}
 * Repair costs a flat rate of 1000 G. 
 
@@ -333,8 +332,8 @@ Flak
 ### Leader Unit - Battle Tank (from MD Tank)
 #### Traits
 * [NTNK] Movement, Move Type, Vision, and Fuel
-* [NTNK] Offensive Damage values
-* [WTNK] Defense Damage values
+* [NTNK] Offensive All Damage values
+* [WTNK] Defense All Damage values
 #### Abilities
 * None 
 
@@ -411,9 +410,9 @@ Flak
 
 * [-0/-10] {owned units} [needs a weakness] 
 
-### Commander Zone (COZ) [0~1]
+### Commander Zone (COZ) [0~2]
 
-* Can build ground units & copters from owned cities at +10% deployment cost
+* Can build ground units & copters from owned cities at +20% deployment cost
 
 ###  Barter (COP) [3~*]
 
@@ -429,8 +428,11 @@ Flak
 #### Traits
 * [TANK] Movement, Move Type, and Fuel
 * [TANK] +1 to Vision
-* [ARTY] Primary Weapon (TOW Missile) {only vehicle targets}
-* [RECN] Secondary (MG) {all viable targets}
+* Primary Weapon (TOW Missile)
+* [ARTY] Primary Offensive Damage {only vehicle targets}
+* Secondary Weapon (Machine Gun)
+* [RECN] Secondary Offensive Damage {all viable targets}
+* [FTNK] Defensive Damage {all viable targets}
 #### Abilites
 * [APC] Resupply with a limit of 1 before needs to be resupplied
 * Free Repair & resupply any property 
@@ -534,7 +536,8 @@ Flak
  
 ### Leader Unit - Guidance Missiles  (from Missiles)
 #### Traits
-* [MISS] Stats & Offensive Damage
+* [MISS] Movement, Move Type, Vision, and Fuel
+* [MISS] Primary Offensive Damage
 * [MECH] Defenses 
 #### Abilities
 * All Enemy Air & Indirect attacks disabled inside this units attack range
