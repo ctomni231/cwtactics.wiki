@@ -69,22 +69,25 @@ Unit Types - Direct Land
     MECH = Mech
     BIKE = Bike
     RECN = Recon
+    FTNK = Flame Tank
     AAIR = Anti-Air
     APCR = APC Rig
     TANK = Tank
     MDTK = Medium Tank
     NTNK = Neotank
-    WRTK = Mega Wartank
+    WTNK = Mega Wartank
+    TYDR = Tank Destroyer
+    APCR = APC Rig
     OOZM = Oozium
-    FLRE = Flame Tank
+   
 
 Unit Types - Indirect Land
-
+    
+    ATNK = Anti-Tank
     ARTY = Artillery
     RCKT = Rockets
     MISS = Missiles
     PRNR = Piperunner
-    ATNK = Anti-Tank
   
 
 Unit Types - Air
@@ -159,48 +162,41 @@ Property Types
     WALL = Wall
 
 Zone List
+0~0
+Sturm
 
+0~1
+Sami
+Kanbei
+Sonja
+Jugger
 
+0~2
+Andy
+Hachi
+Olaf
+Grit
+Colin
+Sasha
+Eagle
+Drake
+Javier
+Hawke
+Von Bolt
 
-
-***
-
-CO Zone: 0 Spaces
-* Hawke
-
-CO Zone: 1 Spaces
-* Max
-* Hachi
-
-CO Zone: 2 Spaces
-* Rachel
-* Sami
-* Nell
-* Olaf
-* Grit
-* Colin
-* Sasha
-* Kanbei
-* Sensei
-* Grimm
-* Eagle
-* Jess
-* Javier
-* Lash
-* Von Bolt
-* Koal
-
-CO Zone: 3 Spaces
-* Andy
-* Jake
-* Sonja
-* Drake
-* Kindle
-
-CO Zone: 4 Spaces
-* Adder
-
-
+0~3
+Nell
+Max
+Rachel
+Jake
+Jess
+Sensei
+Grimm
+Kindle
+Koal
+Adder
+Lash
+Flak
 
 # Orange Star
 
