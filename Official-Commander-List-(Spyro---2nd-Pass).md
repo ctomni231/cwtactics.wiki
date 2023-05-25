@@ -357,29 +357,27 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* +30% Capture Rate {Owned Soldier Units (includes bikes)}
-* [+20/+10] {Owned Soldier Units (includes bikes)}
+* 
+*
 * 
 
 ### Daily Weaknesses (D2D)
 
 * [-10/-0] {owned non-soldier direct units}
-*
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* [+0/+10] {Owned Soldier Units}
+* 
 
 ### Double Time (COP) [3*]
 
-* Perfect Movement {Owned Soldier Units}
+* 
 
 
 ### Victory March (SCOP) [8*]
 
-* Capture Rate {Owned Soldier Units}
-* Perfect Movement {Owned Soldier Units}
-
+* 
+* 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
