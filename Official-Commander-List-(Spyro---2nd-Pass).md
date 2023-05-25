@@ -357,9 +357,7 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* 
 *
-* 
 
 ### Daily Weaknesses (D2D)
 
@@ -371,13 +369,12 @@ Flak
 
 ### Double Time (COP) [3*]
 
-* 
+*
 
 
 ### Victory March (SCOP) [8*]
 
-* 
-* 
+*
 
 ### Leader Unit - ??? (from ???)
 #### Traits
