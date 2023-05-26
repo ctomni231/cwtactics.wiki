@@ -160,6 +160,14 @@ Property Types
     PSTN = Pipestation
     WALL = Wall
 
+Unit HP | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+_Capture Pts._ (1.5) | 15 | 13 | 12 | 10 | 9 | 7 | (6) | 4 | 3 | 1
+_Capture Pts._ (1.4) | 14 | 12 | 11 | 9 | 8 | (7) | 5 | 4 | 2 | 1
+_Capture Pts._ (1.38) | 13 | 12 | 11 | 9 | (8) | 6 | 5 | 4 | 2 | 1
+_Capture Pts._ (1.3) | 13 | 11 | 10 | 9 | (7) | 6 | 5 | 3 | 2 | 1
+
+
 Zone List
 0~0
 Sturm
