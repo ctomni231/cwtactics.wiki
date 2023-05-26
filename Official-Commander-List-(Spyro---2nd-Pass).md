@@ -369,7 +369,10 @@ Flak
 
 ### Double Time (COP) [3*]
 
-*
+* 
+* [+20/+0] {Owned Soldier Units}
+* +1 Move {Owned Soldier Units}
+* Perfect Movement {Owned Soldier units}
 
 
 ### Victory March (SCOP) [8*]
