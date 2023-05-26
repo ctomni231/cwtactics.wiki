@@ -322,12 +322,12 @@ Flak
 ### Max Force (COP) [3*]
 
 * [+20/+0] {owned non-soldier direct units}
-* +1 movement {owned non-soldier direct units & transport units}
+* +1 moves {owned non-soldier direct units & transport units}
 
 ### Max Blast (SCOP) [6*]
 
 * [+50/+0] {owned non-soldier direct units}
-* +2 movement {owned non-soldier direct & transport units}
+* +2 moves {owned non-soldier direct & transport units}
 
 ### Leader Unit - Battle Tank (from MD Tank)
 #### Traits
@@ -375,6 +375,7 @@ Flak
 ### Victory March (SCOP) [8*]
 
 *
+
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -473,7 +474,7 @@ Flak
 
 * [+30/+0] On Plains & Wastelands {Owned Units}
 * +1 Range {Owned Vehicle Indirect Units}
-* +2 Move {Owned Vehicle units}
+* +2 Moves {Owned Vehicle units}
 
 
 ### Leader Unit - Cheetah Tank (from Medium Tank)
