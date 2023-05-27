@@ -378,8 +378,8 @@ Flak
 ### Commander Zone (COZ) [0~2 Range]
 
 * [+0/+10] Vs Direct Vehicles {Owned Units} (trying to mimic a little barrier)
-* [+0/+20] {Owned Transport Units}
-* +20% Capture Rate
+* 
+
 
 ### Double Time (COP) [3*]
 
