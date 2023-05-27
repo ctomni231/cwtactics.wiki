@@ -360,15 +360,13 @@ Flak
 * **[Miss]** Cowards
 * **[Specialty]** Soldiers & Transports
 
-* **[Veteran Rank]** 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** [Revival] 20% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
+* **[Veteran Rank]**  [+0/+10] {Owned Soldier Units}
 * +50% Capture Rate
-* [+30/+0] {Owned Soldier units}
-* +1 Move {Owned Transport Units}
-
+* [+30/+0] {Owned Soldier Units}
+* +1 Move {Transport Units} 
 
 ### Daily Weaknesses (D2D)
 
@@ -377,34 +375,41 @@ Flak
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* [+0/+10] Vs Direct Vehicles {Owned Units} (trying to mimic a little barrier)
-* 
+* [+0/+10] Vs. Enemy Direct Vehicle Units {owned units} (simulates a barrier) 
+* Counter attacks strike before the enemy attacks {owned soldier units}  (fast melee skills)
 
 
-### Double Time (COP) [3*]
+### Double Time (COP) [3*~]
 
-* Can move after unloading {owned soldier units}
+* Can move after unloading {Owned Soldier units}
 * [+20/+0] {Owned Soldier Units}
 * +1 Move {Owned Soldier Units}
-* Perfect Movement {Owned Soldier units}
+* Terrain Movement Costs (all weather): Reduced to 1 {Owned Soldier Units}
 
 
 ### Victory March (SCOP) [8*]
 
-* +2000% Capture Rate
-* [+50/+0] {owned soldier units}
-* +2 Move {owned soldier units}
+* Set 2000% Capture Rate
+* [+50/+0] {Owned Soldier Units}
+* +2 Move {Owned Soldier Units}
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Commando (from Infantry)
 #### Traits
-* 
+* [INFT] +1 to Movement, Vision, and Fuel
+* [MECH] Move Type
+* Primary Weapon (Satchel Charge), Direct, 3 Ammo
+* [ATNK] Primary Offensive Damage {Vehicles Only}
+* Secondary Weapon (Heavy Machine Gun)
+* [RECN] Secondary Offensive Damage 
 #### Abilities
-*
+* Primary Weapon cannot counter.
+* Automatically is Hidden in Mountains & Hiding Places (Forest & Ruins)
 
 ### Synergy
 
-* 
+* [Sonja] Girl Power [*1]
+* [Eagle] Earth and Sky [*3]
 
 ***
 
@@ -443,7 +448,7 @@ Flak
 #### Traits
 * [TANK] Movement, Move Type, and Fuel
 * [TANK] +1 to Vision
-* Primary Weapon (TOW Missile)
+* Primary Weapon (TOW Missile), 1 Ammo, Direct
 * [ARTY] Primary Offensive Damage {only vehicle targets}
 * Secondary Weapon (Machine Gun)
 * [RECN] Secondary Offensive Damage {all viable targets}
@@ -502,7 +507,7 @@ Flak
 * [MDTK] Damage Values {All Viable targets}
 #### Abilites
 * +1 Movement when starting on plains or wastelands
-* Perfect Movement
+* Terrain Movement Costs (all weather): Reduced to 1
 
 ### Synergy
 
