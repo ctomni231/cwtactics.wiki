@@ -358,12 +358,12 @@ Flak
 
 * **[Hit]** Chocolate
 * **[Miss]** Cowards
-* **[Specialty]** Soldiers & Transports
+* **[Specialty]** Soldiers
 
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [Revival] 20% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
-* **[Veteran Rank]**  [+20/+0] Vs. Vehicle Direct Units {Owned Soldier Units} (from Civ)
+* **[Veteran Rank]**  [+20/+0] Vs. [Tank] Units {Owned Soldier Units} (from Civ OS unit)
 * +50% Capture Rate
 * [+30/+0] {Owned Soldier Units}
 * +1 Move {Transport Units} 
