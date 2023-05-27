@@ -365,15 +365,14 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* +30% Capture Rate
-* [+20/+0] {Owned Soldier units}
+* +50% Capture Rate
+* [+30/+0] {Owned Soldier units}
 * +1 Move {Owned Transport Units}
 
 
 ### Daily Weaknesses (D2D)
 
 * [-10/-0] {owned non-soldier direct units}
-
 
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -384,9 +383,8 @@ Flak
 
 ### Double Time (COP) [3*]
 
-* (D2D Rate * 2) Capture Rate
 * Can move after unloading {owned soldier units}
-* [+30/+0] {Owned Soldier Units}
+* [+20/+0] {Owned Soldier Units}
 * +1 Move {Owned Soldier Units}
 * Perfect Movement {Owned Soldier units}
 
@@ -394,7 +392,7 @@ Flak
 ### Victory March (SCOP) [8*]
 
 * +2000% Capture Rate
-* [+60/+0] {owned soldier units}
+* [+50/+0] {owned soldier units}
 * +2 Move {owned soldier units}
 
 
