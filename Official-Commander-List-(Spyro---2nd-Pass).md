@@ -363,7 +363,7 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [Revival] 20% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
-* **[Veteran Rank]**  +20% Luck Vs. [Tank] Units {Owned Soldier Units} 
+* **[Veteran Rank]**  +(0-20)% Luck Range Vs. [Tank] Units {Owned Soldier Units} 
 * +50% Capture Rate
 * [+30/+0] {Owned Soldier Units}
 * +1 Move {Transport Units} 
@@ -472,11 +472,11 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +1 Range {owned Vehicle Indirect Units)
+* **[Veteran Rank]** +1 Max Range {owned Vehicle Indirect Units)
 * [+20/+0] On Plains & Wastelands {Owned Units}
 * [+10/+0] Vehicle Units {Owned units}
 * +1 Terrain Star to Plains & Wastelands {owned units}
-* +1 Range {Owned Vehicle Indirect Units}
+* +1 Max Range {Owned Vehicle Indirect Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -491,12 +491,12 @@ Flak
 ###  Beat Down (COP) [3*]
 
 * [+10/+0] On Plains & Wastelands {Owned Units}
-* +1 Range {Owned Vehicle Indirect Units}
+* +1 Max Range {Owned Vehicle Indirect Units}
 
 ### Block Rock (SCOP) [6*]
 
 * [+30/+0] On Plains & Wastelands {Owned Units}
-* +1 Range {Owned Vehicle Indirect Units}
+* +1 Max Range {Owned Vehicle Indirect Units}
 * +2 Moves {Owned Vehicle units}
 
 
@@ -625,29 +625,34 @@ Flak
 
 * **[Hit]** Cats
 * **[Miss]** Rats
-* **[Specialty]** In-directs 
-
-* **[Veteran Rank]** 
+* **[Specialty]** Indirect 
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** Indirect Units can use assist twice in a turn {Owned Indirect units}
+* +1 Max Range {Owned Indirect Units}
+* [+10/+0] VS enemy with higher HP {Owned Indirect Units}
+* [+10/+0] Vs enemy with higher terrain stars {Owned Indirect units}
+
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-20/-0] {owned non-soldier direct units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* 
+* -1 Min Range (minimum 1) {owned indirect units}
+* HP Reduction doesn't affect damage output {owned indirect units}
 
-###  (COP) [?*]
+### Snipe Attack (COP) [3*]
 
-* 
+* [+30/+0] {Owned Indirect Units}
+* +1 Max Range {Owned Indirect Units}
 
-### (SCOP) [?*]
+### Super Snipe (SCOP) [6*]
 
-* 
+* [+60/+0] {Owned Indirect Units}
+* +2 Max Range {Owned Indirect Units}
 
 ### Leader Unit - Siege Cannon (from Artillery)
 #### Traits
