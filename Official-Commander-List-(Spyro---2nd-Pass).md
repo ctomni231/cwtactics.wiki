@@ -677,31 +677,33 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Olaf and Grit
+* **[Miss]** Nations like Black Hole
+* **[Specialty]** Cheap Units
 
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** Increases deployment funds by 50% during powers
+* -20% Unit Price
+
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/-10] {Owned Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~1 Range]
 
-* 
+* [+10/+10] {Owned Units}
+* 50% Conversion of Damage to Funds {Owned Units}
 
-###  (COP) [?*]
+### Gold Rush (COP) [2*]
 
-* 
+* Gains 50% funds per owned property 
 
-### (SCOP) [?*]
+### (SCOP) [6*]
 
-* 
+* (+1/+0) per 300G deployment funds
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -719,8 +721,8 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Truffles
+* **[Miss]** Pork Rinds
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
@@ -733,15 +735,15 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~3 Range]
 
 * 
 
-###  (COP) [?*]
+### Market Crash (COP) [2*]
 
 * 
 
-### (SCOP) [?*]
+### (SCOP) [6*]
 
 * 
 
