@@ -548,7 +548,7 @@ Flak
 
 ### Covering Fire (SCOP) [6~*]
 
-* [+5/+0] luck per terrain star {owned units}
+* 5% luck per terrain star {owned units}
 * Missile 1: 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
 * Missile 2: 1 [0~2] range 3 HP damage missile (highest unit value)
 * Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)
@@ -568,48 +568,54 @@ Flak
 
 ***
 # Blue Moon
-
 ***
 
 ## Olaf 
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Hit]** Warm Boots
+* **[Miss]** Rain Clouds
+* **[Specialty]** Snow
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** Weather during powers last 1 extra day​​
+* Terrain Movement Costs (Snow): Equal to Terrain Movement Costs (Sunny) {Owned Units}
+* Causes Snow to have +10% more chance to happen per day in non random weather but 15% in random weather. {Owned Units}
+* +1 movement when in snow {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* Terrain Movement Costs (Rain): Equal to Terrain Movement Costs (Snow) {Owned Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* 
+*  [+10/+0] in snow {owned units} (from civ olaf)
+* +1 movement {owned units} (based from Civ olaf)
 
-###  (COP) [?*]
 
-* 
+###  Blizzard (COP) [3*]
 
-### (SCOP) [?*]
+* Current weather is set to Snow (1 Day)
+* [+0/+10] {owned units}
 
-* 
+### Winter Fury (SCOP) [7*~]
 
-### Leader Unit - ??? (from ???)
+* Current weather is set to Snow (1 Day)
+* -2 HP Damage {enemy units}
+* [+0/+10] {owned units}
+
+### Leader Unit - Tundra Tank (from MD Tank)
 #### Traits
-* 
+* [MDTK] Movement, Move Type, Vision, and Fuel
+* [MDTK] Damage Values {All Viable targets}
 #### Abilities
-*
+* Hidden in Snow 
 
 ### Synergy
 
-* 
+* [Grit] Snow Patrol [1*]
 
 ***
 
@@ -617,9 +623,9 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Cats
+* **[Miss]** Rats
+* **[Specialty]** In-directs 
 
 * **[Veteran Rank]** 
 
@@ -631,7 +637,7 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * 
 
@@ -643,11 +649,18 @@ Flak
 
 * 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Siege Cannon (from Artillery)
 #### Traits
-* 
+* [ARTY] Move Type and Vision
+* [ARTY]  -2 to Movement
+* [ARTY] -20 to Fuel
+* Primary Weapon (Heavy cannon), 3 Ammo
+* [ARTY] Range: {2-3} → {3-10}
+* [RCKT] Primary Offensive Damage
+* [ARTY] Defensive Value
 #### Abilities
-*
+* Does not gain Range from D2D, CoZ or Powers
+* (0-5%) Luck Range per additional Range from D2D, CoZ, and Powers
 
 ### Synergy
 
