@@ -209,7 +209,7 @@ Flak
 
 ***
 
-## Nell [Done]
+## Nell
 
 ### Statistics
 
@@ -220,7 +220,7 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Always attack with max luck {owned units}
-* +15% Luck {owned units}
+* (0-20)% Luck Range {owned units}
 
 ### Daily Weaknesses (D2D)
 
@@ -233,11 +233,11 @@ Flak
 
 ### Lucky Star (COP) [3*]
 
-* +40% Luck {owned units}
+* (0-60)% Luck Range {owned units}
 
 ### Lady Luck (SCOP) [6*]
 
-* +80% Luck {owned units}
+* (0-100)% Luck Range {owned units}
 
 ### Leader Unit - Jinx Artillery (from Artilery)
 #### Traits
@@ -363,25 +363,24 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [Revival] 20% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
-* **[Veteran Rank]**  [+20/+0] Vs. [Tank] Units {Owned Soldier Units} (from Civ OS unit)
+* **[Veteran Rank]**  +20% Luck Vs. [Tank] Units {Owned Soldier Units} 
 * +50% Capture Rate
 * [+30/+0] {Owned Soldier Units}
 * +1 Move {Transport Units} 
+* Can move after unloading {Owned Soldier units}
 
 ### Daily Weaknesses (D2D)
 
 * [-10/-0] {owned non-soldier direct units}
 
-
 ### Commander Zone (COZ) [0~2 Range]
 
-* [+0/+10] Vs. Enemy Direct Vehicle Units {owned units} (simulates a barrier) 
-* Counter attacks strike before the enemy attacks {owned soldier units}  (fast melee skills)
+* [+10/+10] Vs. Enemy Direct Vehicle Units {owned units} 
+* Counter attacks strike before the enemy attacks {owned soldier units} 
 
 
-### Double Time (COP) [3*~]
+### Double Time (COP) [3*]
 
-* Can move after unloading {Owned Soldier units}
 * [+20/+0] {Owned Soldier Units}
 * +1 Move {Owned Soldier Units}
 * Terrain Movement Costs (all weather): Reduced to 1 {Owned Soldier Units}
@@ -434,7 +433,7 @@ Flak
 
 * Can build ground units & copters from owned cities at +10% deployment cost
 
-###  Barter (COP) [3~*]
+###  Barter (COP) [3*]
 
 * -20% Deployment Price {Owned units}
 
@@ -453,7 +452,7 @@ Flak
 * Secondary Weapon (Machine Gun)
 * [RECN] Secondary Offensive Damage {all viable targets}
 * [FTNK] Defensive Damage {all viable targets}
-#### Abilites
+#### Abilities
 * [APC] Resupply with a limit of 1 before needs to be resupplied
 * Free Repair & resupply any property 
 
@@ -486,7 +485,7 @@ Flak
 ### Commander Zone (COZ) [0~3 Range]
 
 * **[Veteran Rank]** 20% chance to cripple on plains or wastelands {enemy units}
-* First-Strike Counter Attacks {Owned Vehicle units}
+* Counter attacks strike before the enemy attacks  {Owned Vehicle units}
 * When an owned indirect hits a unit, creates a 1 [0~1] 2 HP damage explosion {enemy units}
 
 ###  Beat Down (COP) [3*]
@@ -540,11 +539,11 @@ Flak
 
 * **[Veteran Rank]** Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
 * +1 repair rate {owned units}
-* -10% Bad Luck {enemy units}
+* (0-10)% Bad Luck Range{enemy units}
 
 ###  Lucky Strike (COP) [3~*]
 
-* +30% Luck {owned units}
+* (0-40)% Luck Range {owned units}
 * 1 [0~2] range 3 HP damage missile (highest unit value)
 
 ### Covering Fire (SCOP) [6~*]
