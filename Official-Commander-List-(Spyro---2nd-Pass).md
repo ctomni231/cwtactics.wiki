@@ -427,7 +427,7 @@ Flak
 
 ### Daily Weaknesses (D2D)
 
-* [-0/-10] {owned units} [needs a weakness] 
+* None
 
 ### Commander Zone (COZ) [0~1]
 
@@ -692,7 +692,7 @@ Flak
 
 * [-10/-10] {Owned Units}
 
-### Commander Zone (COZ) [0~1 Range]
+### Commander Zone (COZ) [0~3 Range]
 
 * [+10/+10] {Owned Units}
 * 50% Conversion of Damage to Funds {Owned Units}
@@ -735,9 +735,9 @@ Flak
 
 * None
 
-### Commander Zone (COZ) [0~3 Range]
+### Commander Zone (COZ) [0~1 Range]
 
-* 
+* Cannot charge morale bar. {Enemy Units}
 
 ### Market Crash (COP) [2*]
 
