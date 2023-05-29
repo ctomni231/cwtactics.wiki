@@ -684,8 +684,8 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Increases deployment funds by 50% during powers
-* -20% Unit Price
+* **[Veteran Rank]** Increases deployment funds by 50% during powers {owned units}
+* -20% Unit Price {owned units}
 
 
 ### Daily Weaknesses (D2D)
@@ -723,17 +723,17 @@ Flak
 
 * **[Hit]** Truffles
 * **[Miss]** Pork Rinds
-* **[Specialty]** 
+* **[Specialty]** Market Control
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* All Properties: +100G Income per day {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~3 Range]
 
@@ -741,11 +741,13 @@ Flak
 
 ### Market Crash (COP) [2*]
 
-* 
+* Enemy CO Power Bars drained by 0 to 100%: (Current Funds / 50,000) x 100
 
-### (SCOP) [6*]
+### War Bonds (SCOP) [6*]
 
-* 
+* No funding next turn {enemy player}
+* Receive 0.5 of enemy funds  on activation {player}
+* -20% Unit Price {owned units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
