@@ -20,6 +20,10 @@ Acid tile lasts until end of current turn
 
 # -B-
 
+## -- Bad Luck --
+
+* See [Negative Luck](https://github.com/ctomni231/cwtactics/wiki/Official-Keyword-Glossary/_edit#---x-negative-luck---)
+
 ## -- Ballistic Firepower --
 
 Describes when an indirect unit can move and fire like a direct unit
