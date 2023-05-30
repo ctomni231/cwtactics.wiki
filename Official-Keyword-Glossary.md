@@ -1,33 +1,33 @@
 ![Custom Wars Tactics](https://i.imgur.com/dfAqrqs.png)
 
-# Custom Wars Tactics -  Keyword Glossary
+# Custom Wars Tactics - Keyword Glossary
 
-## X% Positive Luck
+## -- X% Positive Luck --
+
+Luck Range +0% - +X%
 
 ### CWT Defaults
 
 * **X%:** 10%
 
-* Luck Range +0% - +X%
+## -- X% Negative Luck --
 
-## X% Negative Luck
-
-* Bad Luck Range +0 - X%
+Bad Luck Range +0 - X%
 
 ### CWT Defaults
 
 * **X%:** 0%
 
-## Luck Ranges
+## -- Luck Ranges --
 
-* Luck Ranges can also be described using [X%/Y%] where X% is negative luck and Y% is positive luck
+Luck Ranges can also be described using [X%/Y%] where X% is negative luck and Y% is positive luck
 
 ### CWT Defaults
 
 * **X%:** 0%
 * **Y%:** 10%
 
-## Weather Immunity [+X% random chance]
+## -- Weather Immunity [+X% random chance] --
 
 * Grants immunity to the chosen weather type(s), ignoring the negative effects
 * Grants +X% more chance of the chosen weather type(s) in random weather
@@ -42,124 +42,135 @@
 * **Weather:** All weather
 * **X%**: 15%
 
-## Weather Penalty
+## -- Weather Penalty --
 
-* Applies the negative of the chosen weather type(s) to the player
-
-### CWT Defaults
-
-* **Weather:** All weather
-
-## Weather Perfect Movement
-
-* Terrain movement costs for the chosen weather type(s) are reduced to 1
+Applies the negative of the chosen weather type(s) to the player
 
 ### CWT Defaults
 
 * **Weather:** All weather
 
-## Ballistic Firepower
+## -- Weather Perfect Movement --
 
-* Describes when an indirect unit can move and fire like a direct unit
+Terrain movement costs for the chosen weather type(s) are reduced to 1
 
-## Blind Spot Range Number
+### CWT Defaults
+
+* **Weather:** All weather
+
+## -- Ballistic Firepower --
+
+Describes when an indirect unit can move and fire like a direct unit
+
+## -- Blind Spot Range Number --
 
 * This describes the inner range of an indirect unit
 * The minimum for the blind spot range number is 1
 
-### Examples:
+### Examples
 
-* An Artillery Unit has (2~3) indirect range, the blind spot range number for an artillery unit is 2 [range 1~1].
-* A Rocket Unit has (3~5) indirect range, the blind spot range number for a rocket unit is 3 [range 1~2].
-* An Aircraft Carrier has (3~8) indirect range, the blind spot range number for an aircraft carrier unit is 3 [range 1~2].
+* An Artillery Unit has (2~3) indirect range, the blind spot range number for an artillery unit is 2 [range 1-1].
+* A Rocket Unit has (3~5) indirect range, the blind spot range number for a rocket unit is 3 [range 1-2].
+* An Aircraft Carrier has (3~8) indirect range, the blind spot range number for an aircraft carrier unit is 3 [range 1-2].
 * An Anti-tank unit has (1~3) indirect range, the blind spot range number for an anti-air unit is 1 [No blind spot].
 
-## Cripple Attribute [Stun]
+## -- Cripple Attribute [Stun] --
 
-* Afflicts the [Stun] ailment on a unit, preventing it from using the move action
+Afflicts the [Stun] ailment on a unit, preventing it from using the move action
 
-## Shadow Attribute
+## -- Shadow Attribute --
 
-* Units with shadow can move through any enemy or allied unit as though it is allied
+Units with shadow can move through any enemy or allied unit as though it is allied
 
-## Hidden Attribute
+## -- Hidden Attribute --
 
-* Hidden units are invisible to the enemy unless an enemy unit is adjacent to it
+Hidden units are invisible to the enemy unless an enemy unit is adjacent to it
 
-## Piercing Vision
+## -- Piercing Vision --
 
+* Applies Piercing vision to tiles within a certain range
 * Units in these tiles ignore hidden attributes
 
-## Repair Heal
+## -- Repair Heal --
 
-* Units are healed, but 10% the total cost of the unit per HP gained
+* Units are healed, but 10% the total cost of the unit per HP gained is depleted from remaining funds
+* Funds are drained per HP healed
+* Will not heal if there are not enough remaining funds
 
-## Resupply
+## -- Resupply --
 
-* This refills the ammo and fuel stores of a unit to maximum
+This refills the ammo and fuel stores of a unit to maximum
 
-## First-strike
+## -- Trapped --
+
+This status happens when a unit tries to perform an illegal move, causing the following actions:
+
+* Cancel all current actions
+* Moves the unit back to the last legal space crossed
+* Causes the affected unit to wait
+
+## -- First-strike --
 
 * Units with first strike will engage the enemy first during combat
 * If both parties have first-strike, combat proceeds as normal
 
-## Double-strike
+## -- Double-strike --
 
-* Units with double strike engage the enemy first during combat followed by a normal attack
+Units with double strike engage the enemy first during combat followed by a normal attack
 
-## Counterattack
+## -- Counterattack --
 
-* Combat that occurs during the enemies turn
+Combat that occurs during the enemies turn
 
-## Non-retaliating
+## -- Non-retaliating --
 
-* This describes defending units that did not perform a counterattack during combat
+This describes defending units that did not perform a counterattack during combat
 
-## Non-Combat Damage Immunity
+## -- Non-Combat Damage Immunity --
 
 Describes immunity, which ignores the negative effects, to the following types of damage:
 
 * Non-Lethal Projectiles (like Missile Silos, Black Bombs, and Area of Effect Damage Powers)
 * Global Mass Damage
 
-## <General Type> Reanimation
+## -- [General Type] Reanimation --
 
-* When triggered, this removes the [Wait] status of a unit
+When triggered, this removes the [Wait] status of a unit
 
 ### [General Type]
 
 * Unit Group Types (Like Non-Soldier, Copter, Vehicle)
 * Status Type (Like Join, Non-Moved, Damaged, Attacked)
 
-## Spawn [Unit Type]
+## -- Spawn [Unit Type] --
 
-* Creates a free [unit type] for the player
+Creates a free [unit type] for the player
 
-## Launch
+## -- Launch --
 
 ### Unit ability
 
-* Allows a unit its normal actions when being unloaded
+Allows a unit its normal actions when being unloaded
 
 ### Property ability
 
-* [SILO] When a silo has a missile equipped, allows the user to target a space on the current map with the missile
+When a [SILO] has a missile equipped, allows the user to target a space on the current map with the missile
 
-## Veteran Rank
+## -- Veteran Rank --
 
-* These abilities are applied when this Commander Unit's Rank is Veteran Rank (or higher)
+These abilities are applied when this Commander Unit's Rank is Veteran (or higher)
 
-## Defense equals Offense
+## -- Defense equals Offense --
 
-* Sets the Defense stat equal to the Attack stat during combat calculations
+Sets the Defense stat equal to the Attack stat during combat calculations
 
-## Offense equals Defense
+## -- Offense equals Defense --
 
-* Sets the Attack stat equal to the Defense stat during combat calculations
+Sets the Attack stat equal to the Defense stat during combat calculations
 
-## Targeted Non-Lethal (Area of Effect) Projectile
+## -- Targeted Non-Lethal (Area of Effect) Projectile --
 
-* Any power or map object that targets a focused area on the map
+Any power or map object that targets a focused area on the map
 
 ### Examples
 
@@ -173,22 +184,22 @@ Describes immunity, which ignores the negative effects, to the following types o
 * Global Mass Damage
 * Units that explode (Black Bomb)
 
-## Cheat Death [X% chance][#Y HP]
+## -- Cheat Death [X% chance][#Y HP] --
 
-* Units greater than #Y Hit Points has X% chance of remaining at #Y HP, ignoring destruction
+Units greater than #Y Hit Points has X% chance of remaining at #Y HP, ignoring destruction
 
 ### CWT Defaults
 
 * **X%**: 100%
 * **#Y**: .1
 
-## Jinx
+## -- Jinx --
 
-* Adds negative luck to enemy equal to this unit's positive luck when in combat
+Adds negative luck to enemy equal to this unit's positive luck when in combat
 
-## Fire (Flame/Incendiary) abilities [F]
+## -- Fire (Flame/Incendiary) abilities [F] --
 
-* Actions that target an enemy unit will ignite the tile, setting it on [Fire]
+Actions that target an enemy unit will ignite the tile, setting it on [Fire]
 
 ### Fire (Tile Attribute)
 
@@ -200,19 +211,19 @@ Fire tiles give the following effects:
 
 #### Rainy Weather
 
-* Fire tile lasts until end of current turn
+Fire tile lasts until end of current turn
 
 #### Heatwave Weather
 
-* Fire tile will not extinguish during this weather type
+Fire tile will not extinguish during this weather type
 
 #### General Weather
 
-* Fire tile lasts until beginning of player's turn when the [Fire] tile was created
+Fire tile lasts until beginning of player's turn when the [Fire] tile was created
 
-## Acid abilities [A]
+## -- Acid abilities [A] --
 
-* Actions that target an enemy unit will infect the tile with [Acid]
+Actions that target an enemy unit will infect the tile with [Acid]
 
 ### Acid (Tile Attribute)
 
@@ -222,11 +233,11 @@ Acid tiles give the following attributes:
 
 #### General Weather
 
-* Acid tile lasts until end of current turn
+Acid tile lasts until end of current turn
 
-## Lightning abilities [L]
+## -- Lightning abilities [L] --
 
-* Actions that target an enemy unit will strike the tile with [Lightning]
+Actions that target an enemy unit will strike the tile with [Lightning]
 
 ### Lightning (Tile Attribute)
 
@@ -239,9 +250,9 @@ Lightning tiles give the following attributes:
 
 * Lightning tile lasts until beginning of player's turn when the [Lightning] tile was created
 
-## Ice abilities [I] {Leader Units Only}
+## -- Ice abilities [I] {Leader Units Only} --
 
-* Actions that target an enemy unit will freeze the tile, turning it to [Ice]
+Actions that target an enemy unit will freeze the tile, turning it to [Ice]
 
 ### Ice (Tile Attribute)
 
@@ -253,17 +264,17 @@ Ice tiles give the following attributes:
 
 #### Heatwave Weather
 
-* Ice tile lasts until end of current turn
+Ice tile lasts until end of current turn
 
 #### Snowy Weather
 
-* Ice tile will not disappear during this weather type
+Ice tile will not disappear during this weather type
 
 #### General Weather
 
-* Ice tile lasts until beginning of player's turn when the [Ice] tile was created
+Ice tile lasts until beginning of player's turn when the [Ice] tile was created
 
-## Wind abilities [W] {Leader Units Only}
+## -- Wind abilities [W] {Leader Units Only} --
 
 * Actions that target an enemy unit will afflict [Wind] to the tile
 
@@ -276,11 +287,11 @@ Wind tiles give the following attributes:
 
 #### General Weather
 
-* Wind tile lasts until end of current turn
+Wind tile lasts until end of current turn
 
-## Vine abilities [V] {Leader Units Only}
+## -- Vine abilities [V] {Leader Units Only} --
 
-* Actions that target an enemy unit will set [Vines] on the tile
+Actions that target an enemy unit will set [Vines] on the tile
 
 ### Vines (Tile Attribute)
 
@@ -290,13 +301,13 @@ Vine tiles give the following attributes:
 
 #### General Weather
 
-* Vine tile lasts until beginning of player's turn when the [Vine] tile was created
+Vine tile lasts until beginning of player's turn when the [Vine] tile was created
 
 ## Mine abilities [M] {Leader Units Only}
 
-* Actions that target a tile will place a [Mine] on it
+Actions that target a tile will place a [Mine] on it
 
-### Mine (Tile Attribute)
+### -- Mine (Tile Attribute) --
 
 Mine tiles give the following attributes:
 
@@ -304,4 +315,4 @@ Mine tiles give the following attributes:
 
 #### General Weather
 
-* Mine tile will not disappear
+Mine tile will not disappear
