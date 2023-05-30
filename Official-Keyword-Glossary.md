@@ -22,7 +22,7 @@ Acid tile lasts until end of current turn
 
 ## -- Bad Luck --
 
-* See [Negative Luck](https://github.com/ctomni231/cwtactics/wiki/Official-Keyword-Glossary/_edit#---x-negative-luck---)
+* See [Negative Luck](https://github.com/ctomni231/cwtactics/wiki/Official-Keyword-Glossary/---x-negative-luck---)
 
 ## -- Ballistic Firepower --
 
