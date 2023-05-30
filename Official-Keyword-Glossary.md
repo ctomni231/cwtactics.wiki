@@ -105,7 +105,7 @@ Fire tile lasts until beginning of player's turn when the [Fire] tile was create
 
 ## -- First-strike counterattack --
 
-# A combination of [First-strike](https://github.com/ctomni231/cwtactics/wiki/Official-Keyword-Glossary#---first-strike---) and [Counterattack](https://github.com/ctomni231/cwtactics/wiki/Official-Keyword-Glossary#---counterattack---), which means a unit strikes first when defending during combat on an enemies turn. Advance Wars 2 Commanding Officer Sonja uses this during her Super Power: Counter Break. 
+A combination of [First-strike](https://github.com/ctomni231/cwtactics/wiki/Official-Keyword-Glossary#---first-strike---) and [Counterattack](https://github.com/ctomni231/cwtactics/wiki/Official-Keyword-Glossary#---counterattack---), which means a unit strikes first when defending during combat on an enemies turn. Advance Wars 2 Commanding Officer Sonja uses this during her Super Power: Counter Break. 
 
 # -G-
 
