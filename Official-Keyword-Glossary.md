@@ -126,14 +126,14 @@ Describes immunity, which ignores the negative effects, to the following types o
 
 * When triggered, this removes the [Wait] status of a unit
 
-### <General Type>
+### [General Type]
 
 * Unit Group Types (Like Non-Soldier, Copter, Vehicle)
 * Status Type (Like Join, Non-Moved, Damaged, Attacked)
 
-## Spawn <Unit Type>
+## Spawn [Unit Type]
 
-* Creates a free <unit type> for the player
+* Creates a free [unit type] for the player
 
 ## Launch
 
