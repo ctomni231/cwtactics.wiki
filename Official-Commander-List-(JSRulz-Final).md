@@ -89,7 +89,7 @@
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* **[Cheat Death]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
+* **[Cheat Death 25%]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
 
 ### Lucky Star (COP) [3*]
 
