@@ -125,8 +125,9 @@ Actions that target an enemy unit will freeze the tile, turning it to [Ice]
 
 Ice tiles give the following attributes:
 
-* Units on ice tiles have reduced counterattacks (-50% counters)
-* Units must use all movement to use wait action on ice tiles, other actions work normally
+* Units on ice tiles have dramatically reduced counterattacks (-75% counters)
+* Gives non-[RIVR] tiles +1 terrain movement for non-air movement type
+* Units can't wait on ice tiles with less than 2 terrain defense
 * Gives [RIVR] tiles [ROAD] attributes, allow land units to cross
 
 #### Heatwave Weather
