@@ -609,9 +609,7 @@ Flak
 #### Traits
 * [FTNK] Movement, Move Type, Vision, and Fuel
 * [FTNK] Damage Values {All Viable targets}
-* Secondary Weapon [Cryo Grenades], Infinite 
- 
-
+* Secondary Weapon [Cryo Grenades]
 #### Abilities
 * Hidden in Snow 
 * All fire abilities are replaced with ice. 
