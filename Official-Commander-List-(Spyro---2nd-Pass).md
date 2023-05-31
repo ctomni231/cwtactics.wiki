@@ -605,12 +605,16 @@ Flak
 * -2 HP Damage {enemy units}
 * [+0/+10] {owned units}
 
-### Leader Unit - Tundra Tank (from MD Tank)
+### Leader Unit - Frost Tank (from Flame Tank)
 #### Traits
-* [MDTK] Movement, Move Type, Vision, and Fuel
-* [MDTK] Damage Values {All Viable targets}
+* [FTNK] Movement, Move Type, Vision, and Fuel
+* [FTNK] Damage Values {All Viable targets}
+* Secondary Weapon [Cryo Grenades], Infinite 
+ 
+
 #### Abilities
 * Hidden in Snow 
+* All fire abilities are replaced with ice. 
 
 ### Synergy
 
