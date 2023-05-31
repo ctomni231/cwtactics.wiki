@@ -220,7 +220,7 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Always attack with max luck {owned units}
-* (0-20)% Luck Range {owned units}
+* [+0%/+10%] Luck Range {owned units}
 
 ### Daily Weaknesses (D2D)
 
@@ -228,16 +228,16 @@ Flak
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* [Cheat Death] Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction {owned units}
+* [Cheat Death] (25% chance) to remain at (0.1 HP) {owned units}
 * Enemy CO Zones also act as your Pocket Zone
 
 ### Lucky Star (COP) [3*]
 
-* (0-60)% Luck Range {owned units}
+* [+0%/+40%] Luck Range {owned units}
 
 ### Lady Luck (SCOP) [6*]
 
-* (0-100)% Luck Range {owned units}
+* [+0%/+80%] Luck Range {owned units}
 
 ### Leader Unit - Jinx Artillery (from Artilery)
 #### Traits
@@ -245,7 +245,7 @@ Flak
 * [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
 * [RCKT] Primary Damage Values {all viable units}
 #### Abilities
-* [Jinx] Adds negative luck to enemy equal to this units positive luck within it's attack range
+* [Jinx] Adds negative luck to enemy equal to this unit's positive luck when in combat
 
 ### Synergy
 
@@ -280,12 +280,12 @@ Flak
 ###  Hyper Repair (COP) [3~*]
 
 * +2 HP Heal {owned units}
-* Resupply fuel/ammo {owned units} 
+* Resupply {owned units} 
 
 ### Hyper Upgrade (SCOP) [6*]
 
 * +5 HP Heal {owned units}
-* (+20/+0) {owned units}
+* [+20/+0] {owned units}
 * +1 move {owned units}
 
 ### Leader Unit - Repair Tank (from APC)
@@ -313,9 +313,9 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** (+30/+0) {owned non-soldier direct units}
-* **[Veteran Rank]** (-0/-10) (indirect units)
-* (+20/+0) {owned non-soldier direct units}
+* **[Veteran Rank]** [+30/+0] {owned non-soldier direct units}
+* **[Veteran Rank]** [-0/-10] (indirect units)
+* [+20/+0] {owned non-soldier direct units}
 
 ### Daily Weaknesses (D2D)
 
@@ -325,7 +325,7 @@ Flak
 ### Commander Zone (COZ) [0~1 Range]
 
 * [+30/+0] {owned Direct-vehicle units}
-* (-0/-20) vs. enemy indirect units
+* [-0/-20] vs. enemy indirect units
 
 ### Max Force (COP) [3*]
 
@@ -363,7 +363,7 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [Revival] 20% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
-* **[Veteran Rank]**  +(0-20)% Luck Range Vs. [Tank] Units {Owned Soldier Units} 
+* **[Veteran Rank]**  [+0%/+20%] Luck Range Vs. [Tank] Units {Owned Soldier Units} 
 * +50% Capture Rate
 * [+30/+0] {Owned Soldier Units}
 * +1 Move {Transport Units} 
@@ -376,14 +376,14 @@ Flak
 ### Commander Zone (COZ) [0~2 Range]
 
 * [+10/+10] Vs. Enemy Direct Vehicle Units {owned units} 
-* Counter attacks strike before the enemy attacks {owned soldier units} 
+* First-strike counterattack {owned soldier units} 
 
 
 ### Double Time (COP) [3*]
 
 * [+20/+0] {Owned Soldier Units}
 * +1 Move {Owned Soldier Units}
-* Terrain Movement Costs (all weather): Reduced to 1 {Owned Soldier Units}
+* Perfect Movement (all weather) {Owned Soldier Units}
 
 
 ### Victory March (SCOP) [8*]
@@ -403,7 +403,7 @@ Flak
 * [RECN] Secondary Offensive Damage 
 #### Abilities
 * Primary Weapon cannot counter.
-* Automatically is Hidden in Mountains & Hiding Places (Forest & Ruins)
+* Hidden in [MNTN, FRST & RUIN] 
 
 ### Synergy
 
@@ -422,8 +422,8 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** -20% Deployment Cost during Powers {owned units}
-* -10% Deployment Cost {owned units}
+* **[Veteran Rank]** -20% Unit Price during Powers {owned units}
+* -10% Unit Price {owned units}
 
 ### Daily Weaknesses (D2D)
 
@@ -431,17 +431,17 @@ Flak
 
 ### Commander Zone (COZ) [0~1]
 
-* Can build ground units & copters from owned cities at +10% deployment cost
+* Can build ground units & copters from owned cities at +10% Unit Price
 
 ###  Barter (COP) [3*]
 
-* -20% Deployment Price {Owned units}
+* -20% Unit Price {Owned units}
 
 ### Merchant Union (SCOP) [6~*]
 
-* **[Veteran Rank]**  -30% Deployment cost for City Deployment {owned units}
-* +10% Deployment Price {enemy units}
-* Can build ground units at +30% Deployment Cost
+* **[Veteran Rank]**  -30% Unit Price for City Deployment {owned units}
+* +10% Unit Price {enemy units}
+* Can build ground units at +30% Unit Price
 
 ### Leader Unit - Smuggler (from Recon)
 #### Traits
@@ -472,11 +472,11 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +1 Max Range {owned Vehicle Indirect Units)
-* [+20/+0] On Plains & Wastelands {Owned Units}
+* **[Veteran Rank]** +1 Range {owned Vehicle Indirect Units)
+* [+20/+0] On [PLIN] & [WTLD] {Owned Units}
 * [+10/+0] Vehicle Units {Owned units}
-* +1 Terrain Star to Plains & Wastelands {owned units}
-* +1 Max Range {Owned Vehicle Indirect Units}
+* +1 Terrain Star to [PLIN] & [WTLD] {owned units}
+* +1 Range {Owned Vehicle Indirect Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -484,19 +484,19 @@ Flak
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* **[Veteran Rank]** 20% chance to cripple on plains or wastelands {enemy units}
-* Counter attacks strike before the enemy attacks  {Owned Vehicle units}
+* **[Veteran Rank]** 20% chance to cripple on [PLIN] & [WTLD] {enemy units}
+* First-Strike Counterattack  {Owned Vehicle units}
 * When an owned indirect hits a unit, creates a 1 [0~1] 2 HP damage explosion {enemy units}
 
 ###  Beat Down (COP) [3*]
 
-* [+10/+0] On Plains & Wastelands {Owned Units}
-* +1 Max Range {Owned Vehicle Indirect Units}
+* [+10/+0] On [PLIN] & [WTLD] {Owned Units}
+* +1 Range {Owned Vehicle Indirect Units}
 
 ### Block Rock (SCOP) [6*]
 
-* [+30/+0] On Plains & Wastelands {Owned Units}
-* +1 Max Range {Owned Vehicle Indirect Units}
+* [+30/+0] On [PLIN] & [WTLD] {Owned Units}
+* +1 Range {Owned Vehicle Indirect Units}
 * +2 Moves {Owned Vehicle units}
 
 
@@ -505,8 +505,8 @@ Flak
 * [NTNK] Movement, Move Type, Vision, and Fuel
 * [MDTK] Damage Values {All Viable targets}
 #### Abilites
-* +1 Movement when starting on plains or wastelands
-* Terrain Movement Costs (all weather): Reduced to 1
+* +1 Movement when starting on [PLIN] & [WTLD]
+* Perfect Movement (all weather)
 
 ### Synergy
 
@@ -539,16 +539,16 @@ Flak
 
 * **[Veteran Rank]** Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
 * +1 repair rate {owned units}
-* (0-10)% Bad Luck Range{enemy units}
+* [+10%/+0%] Luck Range {enemy units}
 
 ###  Lucky Strike (COP) [3~*]
 
-* (0-40)% Luck Range {owned units}
+* [+0%/+30%] Luck Range {owned units}
 * 1 [0~2] range 3 HP damage missile (highest unit value)
 
 ### Covering Fire (SCOP) [6~*]
 
-* 5% luck per terrain star {owned units}
+* [+0%/+5%] luck per terrain star {owned units}
 * Missile 1: 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
 * Missile 2: 1 [0~2] range 3 HP damage missile (highest unit value)
 * Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)
@@ -581,13 +581,12 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Weather during powers last 1 extra day​​
-* Terrain Movement Costs (Snow): Equal to Terrain Movement Costs (Sunny) {Owned Units}
-* Causes Snow to have +10% more chance to happen per day in non random weather but 15% in random weather. {Owned Units}
+* Snow Immunity {Owned Units}
 * +1 movement when in snow {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* Terrain Movement Costs (Rain): Equal to Terrain Movement Costs (Snow) {Owned Units}
+* Rain Penalty {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
@@ -630,7 +629,7 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Indirect Units can use assist twice in a turn {Owned Indirect units}
-* +1 Max Range {Owned Indirect Units}
+* +1 Range {Owned Indirect Units}
 * [+10/+0] VS enemy with higher HP {Owned Indirect Units}
 * [+10/+0] Vs enemy with higher terrain stars {Owned Indirect units}
 
@@ -641,18 +640,18 @@ Flak
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* -1 Min Range (minimum 1) {owned indirect units}
+* -1 Blind Spot (minimum 1) {owned indirect units}
 * HP Reduction doesn't affect damage output {owned indirect units}
 
 ### Snipe Attack (COP) [3*]
 
 * [+30/+0] {Owned Indirect Units}
-* +1 Max Range {Owned Indirect Units}
+* +1 Range {Owned Indirect Units}
 
 ### Super Snipe (SCOP) [6*]
 
 * [+60/+0] {Owned Indirect Units}
-* +2 Max Range {Owned Indirect Units}
+* +2 Range {Owned Indirect Units}
 
 ### Leader Unit - Siege Cannon (from Artillery)
 #### Traits
