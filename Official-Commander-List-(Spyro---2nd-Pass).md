@@ -739,8 +739,9 @@ Flak
 
 ### Commander Zone (COZ) [0~1 Range]
 
-* Cannot charge morale bar. {Enemy Units}
-* 
+* Morale Bar cannot charge {enemy player}
+* 2% per star {Owned player}
+
 
 ### Market Crash (COP) [2*]
 
@@ -748,7 +749,7 @@ Flak
 
 ### War Bonds (SCOP) [6*]
 
-* No income next turn {enemy player}
+* 
 * 
 
 ### Leader Unit - ??? (from ???)
