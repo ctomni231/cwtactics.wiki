@@ -626,7 +626,7 @@ Flak
 
 * **[Hit]** Cats
 * **[Miss]** Rats
-* **[Specialty]** Indirect 
+* **[Specialty]** Indirect Units
 
 ### Daily Strengths (D2D)
 
@@ -724,13 +724,14 @@ Flak
 
 * **[Hit]** Truffles
 * **[Miss]** Pork Rinds
-* **[Specialty]** Market Control
+* **[Specialty]** Extra War Funds
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
 * All Properties: +100G Income per day {owned units}
+
 
 ### Daily Weaknesses (D2D)
 
@@ -739,6 +740,7 @@ Flak
 ### Commander Zone (COZ) [0~1 Range]
 
 * Cannot charge morale bar. {Enemy Units}
+* 
 
 ### Market Crash (COP) [2*]
 
@@ -746,9 +748,8 @@ Flak
 
 ### War Bonds (SCOP) [6*]
 
-* No funding next turn {enemy player}
-* Receive 0.5 of enemy funds  on activation {player}
-* -20% Unit Price {owned units}
+* No income next turn {enemy player}
+* 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
