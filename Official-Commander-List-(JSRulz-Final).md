@@ -491,7 +491,7 @@
 * Morale Bar Drained [(Current Funds / 50000G) * 100] {enemy players}
 * Gains (+5/+0) for each remaining star in your morale bar after activation {owned units}
 
-## War Bonds (SCOP) [6*]
+### War Bonds (SCOP) [6*]
 
 * +50% Conversion of Damage to Funds
 * (+5/+0) for each star in enemy morale bar {owned units}
