@@ -476,36 +476,31 @@
 * **[Hit]** Truffles
 * **[Miss]** Pork Rinds
 
-## Sasha
-
-### Statistics
-
-* **[Hit]** Truffles
-* **[Miss]** Pork Rinds
-
 ### Daily Abilities (D2D)
 
-* **[Veteran Rank]** Enemy players can't use CO powers while powers are active
+* **[Veteran Rank]** Enemy players can't use CO powers while powers are active
 * +10% income {owned properties}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Damage drains the morale bar instead while powers are active {enemy players}
+* -50% morale bar charge rate {enemy units}
 * +50% Conversion of Damage to Funds
 
 ### Market Crash (COP) [2*]
 
 * Morale Bar Drained [(Current Funds / 50000G) * 100] {enemy players}
-* -50% income {enemy properties}
+* Gains (+5/+0) for each remaining star in your morale bar after activation {owned units}
 
-### War Bonds (SCOP) [6*]
+## War Bonds (SCOP) [6*]
 
 * +50% Conversion of Damage to Funds
-* Gains income from all properties
-* Sets enemy morale bar to 0 {enemy players}
+* (+5/+0) for each star in enemy morale bar {owned units}
+* +5% Conversion of Damage to Funds for each star in enemy morale bar
+* Sets enemy morale bar to 0 at end of turn {enemy players}
 
 ### Leader Unit - Snapper (from Anti-Tank)
 
+* Attacks from this unit negatively affects morale bar instead {enemy player}
 * (+10/+0) per filled star in her morale bar
 
 ### Synergy
