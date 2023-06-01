@@ -496,7 +496,7 @@
 * +50% Conversion of Damage to Funds
 * (+5/+0) for each star in enemy morale bar {owned units}
 * +5% Conversion of Damage to Funds for each star in enemy morale bar
-* Sets enemy morale bar to 0 at end of turn {enemy players}
+* Sets enemy morale bar to 0 at beginning of next turn {enemy players}
 
 ### Leader Unit - Snapper (from Anti-Tank)
 
