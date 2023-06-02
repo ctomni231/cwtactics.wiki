@@ -53,3 +53,7 @@ Hawke was chosen for balance because he has slightly superior statistics (110 fi
 
 * Sonja [Needs overall testing]
 * Flak {Luck based} [Needs overall testing]
+
+## References
+
+* [Advance Wars: Reboot Camp Tier Maker by Odd_matter2525](https://tiermaker.com/create/advance-wars-character-expressions-15812998)
