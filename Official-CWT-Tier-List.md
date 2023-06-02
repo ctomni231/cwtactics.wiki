@@ -4,7 +4,7 @@
 
 I know, I know. Why do this if there are tier lists already for the game. The answer is pretty simple, I wanted to see if the competitive tier lists actually hold up under scrutiny. So, in the background, we are running playtests against human opponents to get a feel for where these Commanding Officers are. The tier list will use all the monikers, just so no matter what, it should be recognizable.
 
-* **Tier ? [N] - Not Ranked**: For Commanders who haven't been ranked yet, just in case it is needed 
+* **Tier ? [N] - Not Ranked** : For Commanders who haven't been ranked yet, just in case it is needed 
 
 * **Tier $ [G] - Godlike** : For Commanders that are broken completely, can wipeout most boss Commanders with ease. The boss of bosses.
 * **Tier 0 [S] - Superior** : For Commanders that have a nearly broken/busted design. Most likely the boss or bonus Commanders.
