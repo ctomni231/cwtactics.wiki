@@ -14,6 +14,12 @@ I know, I know. Why do this if there are tier lists already for the game. The an
 * **Tier 4 [D] - Garbage**: For Commanders whose design is just plain awful. Balance stick will wipe the floor with these Commanders.
 * **Tier 5 [E] - No CO**: For Commanders which fights evenly or worse than a Commander with no Daily Abilities or Powers.
 
+If necessary, then each tier will also have extra modifiers to help better describe the power level. Let's look at Tier 0 [S] for an example.
+
+* **Tier 0 [S+] - Superior +**: For Commanders that are above average for this ranking. Gives balances rank a hard time, but not enough to raise a rank.
+* **Tier 0 [S] - Superior**: For Commanders that are normal for this ranking. Balanced in this tier.
+* **Tier 0 [S-] - Superior -**: For Commanders that are below average for this ranking. Balanced gives this rank a hard time, but not enough to lower a rank.
+
 Advance Wars power levels are really far apart, which means there is a drastic power level in-between the tiers. So, for example, let's go over the tiers for Tier 0 [S].
 
 * S Tiers should be able to evenly match other S Tiers
