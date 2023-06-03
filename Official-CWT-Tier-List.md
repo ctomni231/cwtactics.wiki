@@ -32,7 +32,7 @@ So, in short, only the tiers adjacent to each other have a chance of beating eac
 
 ## Advance Wars 2 (mixed with AWBW)
 
-![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/077c73ac-15fe-43e6-b459-f3bdef1ef126)
+![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/dbbde8eb-52a8-4e49-9755-c1e6f7800c40)
 
 ### Balance Stick [Hawke]
 
@@ -50,12 +50,13 @@ None
 ### Tier 2 [B] - Balanced
 
 * **Hawke** {Balance Stick}
+* Andy
 * Nell {Luck Based}
+* Sonja (Barely holds on in this tier: Gets dropped to C tier if any B tier beats her in 16 days on this map)
 
 ### Tier 3 [C] - Underpowered
 
-* Sonja [Needs overall testing]
-* Flak {Luck based} [Needs overall testing]
+* Flak {Luck based}
 
 ## References
 
@@ -64,3 +65,4 @@ None
 ## Last Old Tier List
 
 ![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/37a16782-2f5b-4ff7-8bde-29717077c2f5)
+![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/077c73ac-15fe-43e6-b459-f3bdef1ef126)
