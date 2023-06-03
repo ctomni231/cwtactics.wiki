@@ -10,4 +10,17 @@
 
 ### Kanbei vs. Nell [1-0-0]
 
-* **P1 (Red): Spyro (Kanbei) vs P2 (Blue): JSRulz (Nell)** -> Kanbei wins by forfeit [10+ days] {estimated - might need a redo}
+* **P1 (Red): Spyro (Kanbei) vs P2 (Blue): JSRulz (Nell)** -> Kanbei wins by forfeit [12 days]
+
+### Grit vs. Kanbei [1-0-1]
+
+* **P1 (Red): JSRulz (Grit) vs P2 (Blue): Spyro (Kanbei)** Grit wins by forfeit [15 days]
+* **P1 (Red): JSRulz (Grit) vs P2 (Blue): Spyro (Kanbei)** Time Limit Reached [35 days]
+
+### Hawke vs. Kanbei
+
+* **P1 (Red): Spyro (Hawke) vs P2 (Blue): JSRulz (Kanbei)** -> Kanbei wins by forfeit [12 days]
+
+### Hawke vs. Sonja
+
+* **P1 (Red): Spyro (Hawke) vs P2 (Blue): JSRulz (Sonja)** -> ?
