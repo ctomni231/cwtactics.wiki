@@ -32,7 +32,7 @@ So, in short, only the tiers adjacent to each other have a chance of beating eac
 
 ## Advance Wars 2 (mixed with AWBW)
 
-![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/37a16782-2f5b-4ff7-8bde-29717077c2f5)
+![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/077c73ac-15fe-43e6-b459-f3bdef1ef126)
 
 ### Balance Stick [Hawke]
 
@@ -40,10 +40,11 @@ Hawke was chosen for balance because he has slightly superior statistics (110 fi
 
 ### Tier 0 [S] - Superior Tier
 
-* Grit [Needs to be tested vs. Kanbei]
+None
 
 ### Tier 1 [A] - Overpowered Tier
 
+* Grit
 * Kanbei
 
 ### Tier 2 [B] - Balanced
@@ -59,3 +60,7 @@ Hawke was chosen for balance because he has slightly superior statistics (110 fi
 ## References
 
 * [Advance Wars: Reboot Camp Tier Maker by Odd_matter2525](https://tiermaker.com/create/advance-wars-character-expressions-15812998)
+
+## Last Old Tier List
+
+![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/37a16782-2f5b-4ff7-8bde-29717077c2f5)
