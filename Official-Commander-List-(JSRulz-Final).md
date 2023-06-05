@@ -402,7 +402,7 @@
 ### Daily Abilities (D2D)
 
 * **[Veteran Rank]** +1 range {owned indirect units}
-* +1 range {owned indirect units}
+* +1 range {owned indirect units that moved last turn}
 * (+20/+0) {owned indirect units}
 * (-20/+0) {owned non-soldier direct units}
 
