@@ -3,8 +3,49 @@
 # Custom Wars Tactics - Tier List Matches
 
 ## Switch Isle Lite (Ground and Air map - typical small competitive)
+If lose in 17 days, C goes down a tier
+If in B- tier, CO must beat a solid B tier to remain in that tier.
 
-### Hawke vs. Nell [0-1-0]
+
+
+
+
+# Backup Data
+
+Hawke, Andy 
+
+### Hawke vs. Jess [0-0-0]
+
+* **P1 (Red): Sypro (Hawke) vs P2 (Blue): JSRulz (Jess)** -> 
+* **P1 (Red): JSRulz (Jess) vs P2 (Blue): Spyro (Hawke)** -> Jess wins by forfeit [14 days]
+
+### Hawke vs. Adder [0-0-0]
+
+* **P1 (Red): Sypro (Hawke) vs P2 (Blue): JSRulz (Adder)** -> Adder wins by forfeit [12 days]
+* **P1 (Red): JSRulz (Adder) vs P2 (Blue): Spyro (Hawke)** -> Adder wins by forfeit [20 days]
+
+### Hawke vs. Eagle [1-0-0]
+
+* **P1 (Red): JSRulz (Eagle) vs P2 (Blue): Spyro (Hawke)** -> Eagle wins by forfeit [13 days]* (Doesn't count for Eagle)
+* **P1 (Red): Spyro (Hawke) vs P2 (Blue): JSRulz (Eagle)** -> Hawke wins by forfeit [17 days]
+ 
+
+### Grit vs. Hachi
+
+* **P1 (Red): JSRulz (Grit) vs P2 (Blue): Spyro (Hachi)** -> Grit wins by forfeit [13 days]
+
+### Hawke vs. Hachi
+
+* **P1 (Red): Spyro (Hawke) vs P2 (Blue): JSRulz (Hachi)** -> Hachi wins by forfeit [8 days]
+
+### Grit vs. Sturm [1-0-0]
+
+* **P1 (Red): JSRulz (Grit) vs P2 (Blue): Spyro (Sturm)** -> Sturm wins by forfeit [19 days]
+
+### Hawke vs. Nell [1-0-0]
+
+* **P1 (Red): JSRulz (Nell) vs P2 (Blue): Spyro (Hawke)** -> Nell wins by forfeit [9 days]
+* **P1 (Red): Spyro (Hawke) vs P2 (Blue): JSRulz (Nell)** -> Time limit reached
 
 * **P1 (Red): Spyro (Hawke) vs P2 (Blue): JSRulz (Nell)** -> Nell wins by forfeit [20+ days] {estimated - might need a redo}
 
@@ -30,6 +71,7 @@
 
 * **P1 (Red): Spyro (Hawke) vs P2 (Blue): JSRulz (Flak)** -> Hawke wins by forfeit [16 days]
 
-### Hawke vs. Andy [0-1-0]
+### Hawke vs. Andy [1-1-0]
 
 * **P1 (Red): JSRulz (Andy) vs P2 (Blue) Spyro (Hawke)** -> Andy wins by forfeit [23 days]*
+* **P1 (Red): Spyro (Hawke) vs P2 (Blue) JSRulz (Andy)** -> Hawke wins by forfeit [19 days]
