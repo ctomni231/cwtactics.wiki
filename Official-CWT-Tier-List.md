@@ -46,6 +46,8 @@ None
 
 * Grit
 * Kanbei
+* Sturm
+* Hachi
 
 ### Tier 2 [B] - Balanced
 
