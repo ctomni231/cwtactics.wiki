@@ -6,6 +6,16 @@
 If lose in 17 days, C goes down a tier
 If in B- tier, CO must beat a solid B tier to remain in that tier.
 
+### Hawke 
+
+* **P1 (Red): JSRulz (Clone Andy) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [22 days] [B-]
+* **P1 (Red): JSRulz (Nell) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached *** [B]
+* **P1 (Red): JSRulz (Andy) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached [B]
+* **P1 (Red): JSRulz (Max) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [17 days] ** [B-]
+* **P1 (Red): JSRulz (Sami) vs P2 (Blue): Spyro (Hawke)** -> Sami wins by forfeit [17 days] [B+]
+* **P1 (Red): JSRulz (Hachi) vs P2 (Blue): Spyro (Hawke)** -> Hachi wins by forfeit [10 days] [A]
+
+* **P1 (Red): JSRulz (Olaf) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [23 days] [B-]
 
 
 
