@@ -11,11 +11,29 @@ If in B- tier, CO must beat a solid B tier to remain in that tier.
 * **P1 (Red): JSRulz (Clone Andy) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [22 days] [B-]
 * **P1 (Red): JSRulz (Nell) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached *** [B]
 * **P1 (Red): JSRulz (Andy) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached [B]
-* **P1 (Red): JSRulz (Max) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [17 days] ** [B-]
-* **P1 (Red): JSRulz (Sami) vs P2 (Blue): Spyro (Hawke)** -> Sami wins by forfeit [17 days] [B+]
+* **P1 (Red): JSRulz (Max) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [17 days] ** [C]
+* **P1 (Red): JSRulz (Sami) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [16 days] * [C]
 * **P1 (Red): JSRulz (Hachi) vs P2 (Blue): Spyro (Hawke)** -> Hachi wins by forfeit [10 days] [A]
 
 * **P1 (Red): JSRulz (Olaf) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [23 days] [B-]
+* **P1 (Red): JSRulz (Grit) vs P2 (Blue): Spyro (Hawke)** -> Grit wins by forfeit [17 days] [B+]
+* **P1 (Red): JSRulz (Colin) vs P2 (Blue): Spyro (Hawke)** -> Colin wins by forfeit [12 days] [A]
+
+* **P1 (Red): JSRulz (Eagle) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [23 days] [B-]
+* **P1 (Red): JSRulz (Drake) vs P2 (Blue): Spyro (Hawke)** -> Time limit reached [B]
+* **P1 (Red): JSRulz (Jess) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [14 days] [C]
+
+* **P1 (Red): JSRulz (Kanbei) vs P2 (Blue): Spyro (Hawke)** -> Kanbei wins by forfeit [11 days] [A]
+* **P1 (Red): JSRulz (Sonja) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached [B]
+* **P1 (Red): JSRulz (Sensei) vs P2 (Blue): Spyro (Hawke)** -> Sensei wins by forfeit [9 days] [A]
+
+* **P1 (Red): JSRulz (Sturm) vs P2 (Blue): Spyro (Hawke)** -> Sturm wins by forfeit [11 days] [A]
+* **P1 (Red): JSRulz (Flak) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [17 days] [C]
+* **P1 (Red): JSRulz (Lash) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [23 days] [B-]
+* **P1 (Red): JSRulz (Adder) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [18 days] [B-]
+
+
+
 
 
 
