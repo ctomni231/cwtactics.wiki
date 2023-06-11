@@ -32,39 +32,41 @@ So, in short, only the tiers adjacent to each other have a chance of beating eac
 
 ## Advance Wars 2 (mixed with AWBW)
 
-![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/dbbde8eb-52a8-4e49-9755-c1e6f7800c40)
+![my-image](https://github.com/ctomni231/cwtactics/assets/1644926/bc4db2cb-2aba-4bc9-b26a-9a4f41c10fa0)
 
 ### Balance Stick [Hawke]
 
 Hawke was chosen for balance because he has slightly superior statistics (110 firepower/ 100 defense) to most of the cast, while also being a generalist with no strengths or weaknesses. His powers do take a while to build up, however, I feel that he promotes good play more than every other Commander on the list. His powers cause an economic drain through HP loss for his opponents while making his stats a tiny bit more superior through healing. Eventually, if playing for long enough, Hawke will come out victorious, as the toll for prolonged play against Hawke is a slow death. It is because of all of these reasons why I think he is the right Commander for fulfilling the balance role. If you play well as Hawke, you will eventually win.
 
-### Tier 0 [S] - Superior Tier
-
-None
-
 ### Tier 1 [A] - Overpowered Tier
 
-* Grit
-* Kanbei
-* Sturm
-* Hachi
+* Sturm [A]
+* Hachi [A]
+* Grit [A]
+* Colin [A]
+* Kanbei [A]
+* Sensei [A]
 
 ### Tier 2 [B] - Balanced
 
-* **Hawke** {Balance Stick}
-* Andy
-* Nell {Luck Based}
-* Sonja (Barely holds on in this tier: Gets dropped to C tier if any B tier beats her in 16 days on this map)
+* **Hawke** {Balance Stick} [B]
+* Nell {Luck Based} [B]
+* Andy [B]
+* Drake [B]
+* Sonja [B]
+* Clone Andy [B-]
+* Olaf [B-]
+* Eagle [B-]
+* Lash [B-]
+* Adder [B-]
 
 ### Tier 3 [C] - Underpowered
 
-* Flak {Luck based}
+* Max [C]
+* Sami [C]
+* Jess [C]
+* Flak {Luck based} [C]
 
 ## References
 
 * [Advance Wars: Reboot Camp Tier Maker by Odd_matter2525](https://tiermaker.com/create/advance-wars-character-expressions-15812998)
-
-## Last Old Tier List
-
-![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/37a16782-2f5b-4ff7-8bde-29717077c2f5)
-![TierListCurrent](https://github.com/ctomni231/cwtactics/assets/1644926/077c73ac-15fe-43e6-b459-f3bdef1ef126)
