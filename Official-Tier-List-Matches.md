@@ -32,6 +32,12 @@ If in B- tier, CO must beat a solid B tier to remain in that tier.
 * **P1 (Red): JSRulz (Lash) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [23 days] [B-]
 * **P1 (Red): JSRulz (Adder) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [18 days] [B-]
 
+* **P1 (Red): JSRulz (Sasha) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [22 days] [B-]
+* **P1 (Red): JSRulz (Jake) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [17 days] [C]
+* **P1 (Red): JSRulz (Rachel) vs P2 (Blue): Spyro (Hawke)** -> Rachel wins by forfeit [22 days] [B+]
+* **P1 (Red): JSRulz (Javier) vs P2 (Blue): Spyro (Hawke)** ->
+
+
 # Backup Old Data (Not considered for the tier lists)
 
 Hawke, Andy 
