@@ -38,6 +38,13 @@ If in B- tier, CO must beat a solid B tier to remain in that tier.
 * **P1 (Red): JSRulz (Javier) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [16 days] [C]
 * **P1 (Red): JSRulz (Javier1+) vs P2 (Blue): Spyro (Hawke)** -> Javier wins by forfeit [16 days] [A]
 * **P1 (Red): JSRulz (Grimm) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached [B]
+* **P1 (Red): JSRulz (Kindle) vs P2 (Blue): Spyro (Hawke)** -> Kindle wins by forfeit [18 days] [B+]
+* **P1 (Red): JSRulz (Jugger) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [17 days] [C]
+* **P1 (Red): JSRulz (Koal) vs P2 (Blue): Spyro (Hawke)** -> Hawke wins by forfeit [16 days] [C]
+* **P1 (Red): JSRulz (Von Bolt) vs P2 (Blue): Spyro (Hawke)** -> Von Bolt wins by forfeit [14 days] [A]
+
+* **P1 (Red): JSRulz (VSturm) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached [B]
+
 
 
 # Backup Old Data (Not considered for the tier lists)
