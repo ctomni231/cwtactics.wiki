@@ -45,6 +45,8 @@ If in B- tier, CO must beat a solid B tier to remain in that tier.
 
 * **P1 (Red): JSRulz (VSturm) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached [B]
 
+* **P1 (Red): JSRulz (Max[AWBW]) vs P2 (Blue): Spyro (Hawke)** -> Time Limit Reached [B]
+* **P1 (Red): JSRulz (Sami[AWBW]) vs P2 (Blue): Spyro (Hawke)** -> 
 
 
 # Backup Old Data (Not considered for the tier lists)
