@@ -30,9 +30,11 @@ So, in short, only the tiers adjacent to each other have a chance of beating eac
 
 **Right now, this is a work in progress, but we will update as more information becomes available.**
 
-## Advance Wars 2 (mixed with AWBW)
-
+## Advance Wars 2
 ![my-image](https://github.com/ctomni231/cwtactics/assets/1644926/bc4db2cb-2aba-4bc9-b26a-9a4f41c10fa0)
+
+## Advance Wars 2 (mixed with AWBW}
+![my-image](https://github.com/ctomni231/cwtactics/assets/1644926/eae90ca1-8492-4561-beea-bec3ce2a6ada)
 
 ### Balance Stick [Hawke]
 
@@ -46,19 +48,26 @@ Hawke was chosen for balance because he has slightly superior statistics (110 fi
 * Colin [A]
 * Kanbei [A]
 * Sensei [A]
+* Javier {AWBW - 1 Tower} [A]
+* Von Bolt {AWBW} [A]
 
 ### Tier 2 [B] - Balanced
 
+* Kindle {AWBW} [B+]
+* Rachel {AWBW} [B+]
 * **Hawke** {Balance Stick} [B]
 * Nell {Luck Based} [B]
 * Andy [B]
 * Drake [B]
 * Sonja [B]
+* Sturm {AWBW} [B]
+* Grimm {AWBW} [B]
 * Clone Andy [B-]
 * Olaf [B-]
 * Eagle [B-]
 * Lash [B-]
 * Adder [B-]
+* Sasha {AWBW} [B-]
 
 ### Tier 3 [C] - Underpowered
 
@@ -66,8 +75,13 @@ Hawke was chosen for balance because he has slightly superior statistics (110 fi
 * Sami [C]
 * Jess [C]
 * Flak {Luck based} [C]
+* Jake {AWBW} [C]
+* Javier {AWBW - No Towers} [C]
+* Jugger {AWBW} [C]
+* Koal {AWBW} [C]
 
 ## References
 
 * [Advance Wars: Reboot Camp Tier Maker by Odd_matter2525](https://tiermaker.com/create/advance-wars-character-expressions-15812998)
 * [Advance Wars Tier Maker](https://tiermaker.com/create/advance-wars-8989)
+
