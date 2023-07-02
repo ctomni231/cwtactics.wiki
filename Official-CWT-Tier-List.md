@@ -53,26 +53,26 @@ Hawke was chosen for balance because he has slightly superior statistics (110 fi
 
 ### Tier 2 [B] - Balanced
 
-* Kindle {AWBW} [B+]
+* Kindle {AWBW} [B+/A]
 * Rachel {AWBW} [B+]
 * **Hawke** {Balance Stick} [B]
 * Nell {Luck Based} [B]
 * Andy [B]
 * Drake [B]
 * Sonja [B]
+* Max [B]
 * Sturm {AWBW} [B]
 * Grimm {AWBW} [B]
 * Clone Andy [B-]
 * Olaf [B-]
 * Eagle [B-]
 * Lash [B-]
-* Adder [B-]
 * Sasha {AWBW} [B-]
+* Sami [B-/C]
+* Adder [B-/C]
 
 ### Tier 3 [C] - Underpowered
 
-* Max [C]
-* Sami [C]
 * Jess [C]
 * Flak {Luck based} [C]
 * Jake {AWBW} [C]
