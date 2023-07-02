@@ -31,10 +31,10 @@ So, in short, only the tiers adjacent to each other have a chance of beating eac
 **Right now, this is a work in progress, but we will update as more information becomes available.**
 
 ## Advance Wars 2
-![my-image](https://github.com/ctomni231/cwtactics/assets/1644926/bc4db2cb-2aba-4bc9-b26a-9a4f41c10fa0)
+![AWRC](https://github.com/ctomni231/cwtactics/assets/1644926/42f29ac8-c159-4456-af3f-ec3f12b34857)
 
 ## Advance Wars 2 (mixed with AWBW)
-![my-image](https://github.com/ctomni231/cwtactics/assets/1644926/eae90ca1-8492-4561-beea-bec3ce2a6ada)
+![AWBW](https://github.com/ctomni231/cwtactics/assets/1644926/ff27407a-a77f-4c8e-8294-77cc2385f70d)
 
 ### Balance Stick [Hawke]
 
