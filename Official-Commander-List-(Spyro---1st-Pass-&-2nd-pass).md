@@ -65,7 +65,7 @@
 
 ***
 
-## Nell
+## Nell (1st pass)
 
 ### Statistics
 
@@ -100,7 +100,50 @@
 
 ***
 
-## Andy
+## Nell (2nd pass)
+
+### Statistics
+
+* **[Hit]** Willful Students
+* **[Miss]** Downtime
+* **[Specialty]** High Luck
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Always attack with max luck {owned units}
+* [+0%/+10%] Luck Range {owned units}
+
+### Daily Weaknesses (D2D)
+
+* None
+
+### Commander Zone (COZ) [0~3 Range]
+
+* [Cheat Death] (25% chance) to remain at (0.1 HP) {owned units}
+* Enemy CO Zones also act as your Pocket Zone
+
+### Lucky Star (COP) [3*]
+
+* [+0%/+40%] Luck Range {owned units}
+
+### Lady Luck (SCOP) [6*]
+
+* [+0%/+80%] Luck Range {owned units}
+
+### Leader Unit - Jinx Artillery (from Artilery)
+#### Traits
+* [ARTY] Movement, Move Type, Vision, and Fuel
+* [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
+* [RCKT] Primary Damage Values {all viable units}
+#### Abilities
+* [Jinx] Adds negative luck to enemy equal to this unit's positive luck when in combat
+
+### Synergy
+
+* [Nell] Windfall [3*]
+
+***
+## Andy (1st pass)
 
 ### Statistics
 
@@ -141,7 +184,56 @@
 
 ***
 
-## Sami
+## Andy (2nd pass)
+
+### Statistics
+
+* **[Hit]** Mechanics
+* **[Miss]** Waking up Early
+* **[Specialty]** Fixing & Building
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
+* **[Veteran Rank]** Free HP Repairs Cost {owned units}
+* Can Repair for +1 HP on neutral and enemy properties {owned units} [civ Andy]
+* Temporary Buildings +2000% build rate {owned units} [civ Andy]
+* -50% HP Repairs Cost {owned units}
+
+### Daily Weaknesses (D2D)
+
+* None
+
+### Commander Zone (COZ) [0~2 Range]
+
+* +1 HP Heal {owned units}
+
+###  Hyper Repair (COP) [3~*]
+
+* +2 HP Heal {owned units}
+* Resupply {owned units} 
+
+### Hyper Upgrade (SCOP) [6*]
+
+* +5 HP Heal {owned units}
+* [+20/+0] {owned units}
+* +1 move {owned units}
+
+### Leader Unit - Repair Tank (from APC)
+#### Traits
+* [APCR] Movement, Move Type, Vision, and Fuel
+#### Abilities 
+* +1 HP Repair Heal {owned units adjacent to this unit}
+* Repair costs a flat rate of 1000 G. 
+
+### Synergy
+
+* [Max] Power Wrench [1*]
+* [Hawke] Shaky Alliance [1*] 
+* [Eagle] Air Lift [2*]
+
+***
+## Sami (1st pass)
 
 ### Statistics
 
@@ -190,7 +282,66 @@
 
 ***
 
-## Max
+## Sami (2nd pass)
+
+### Statistics
+
+* **[Hit]** Chocolate
+* **[Miss]** Cowards
+* **[Specialty]** Soldiers
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** [Revival] 20% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
+* **[Veteran Rank]**  [+0%/+20%] Luck Range Vs. [Tank] Units {Owned Soldier Units} 
+* +50% Capture Rate
+* [+30/+0] {Owned Soldier Units}
+* +1 Move {Transport Units} 
+* Can move after unloading {Owned Soldier units}
+
+### Daily Weaknesses (D2D)
+
+* [-10/-0] {owned non-soldier direct units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* [+10/+10] Vs. Enemy Direct Vehicle Units {owned units} 
+* First-strike counterattack {owned soldier units} 
+
+
+### Double Time (COP) [3*]
+
+* [+20/+0] {Owned Soldier Units}
+* +1 Move {Owned Soldier Units}
+* Perfect Movement (all weather) {Owned Soldier Units}
+
+
+### Victory March (SCOP) [8*]
+
+* Set 2000% Capture Rate
+* [+50/+0] {Owned Soldier Units}
+* +2 Move {Owned Soldier Units}
+
+
+### Leader Unit - Commando (from Infantry)
+#### Traits
+* [INFT] +1 to Movement, Vision, and Fuel
+* [MECH] Move Type
+* Primary Weapon (Satchel Charge), Direct, 3 Ammo
+* [ATNK] Primary Offensive Damage {Vehicles Only}
+* Secondary Weapon (Heavy Machine Gun)
+* [RECN] Secondary Offensive Damage 
+#### Abilities
+* Primary Weapon cannot counter.
+* Hidden in [MNTN, FRST & RUIN] 
+
+### Synergy
+
+* [Sonja] Girl Power [*1]
+* [Eagle] Earth and Sky [*3]
+
+***
+## Max (1st pass)
 
 ### Statistics
 
@@ -232,6 +383,54 @@
 
 ***
 
+## Max (2nd pass)
+
+### Statistics
+
+* **[Hit]** Weight Training
+* **[Miss]** Studying
+* **[Specialty]** Non-Soldier Direct Units
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** [+30/+0] {owned non-soldier direct units}
+* **[Veteran Rank]** [-0/-10] (indirect units)
+* [+20/+0] {owned non-soldier direct units}
+
+### Daily Weaknesses (D2D)
+
+* [-10/-0] {owned indirect units}
+* -1 Range {owned Indirect Units}
+
+### Commander Zone (COZ) [0~1 Range]
+
+* [+30/+0] {owned Direct-vehicle units}
+* [-0/-20] vs. enemy indirect units
+
+### Max Force (COP) [3*]
+
+* [+20/+0] {owned non-soldier direct units}
+* +1 moves {owned non-soldier direct units & transport units}
+
+### Max Blast (SCOP) [6*]
+
+* [+50/+0] {owned non-soldier direct units}
+* +2 moves {owned non-soldier direct & transport units}
+
+### Leader Unit - Battle Tank (from MD Tank)
+#### Traits
+* [NTNK] Movement, Move Type, Vision, and Fuel
+* [NTNK] Offensive All Damage values
+* [WTNK] Defense All Damage values
+#### Abilities
+* None 
+
+### Synergy
+
+* [Max] Power Wrench [1*]
+* [Grit] Big Country [2*]
+
+***
 ## Hachi
 
 ### Statistics
