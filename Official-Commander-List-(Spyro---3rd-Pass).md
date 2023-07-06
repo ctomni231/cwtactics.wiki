@@ -213,43 +213,43 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Willful Students
-* **[Miss]** Downtime
-* **[Specialty]** High Luck
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Always attack with max luck {owned units}
-* [+0%/+10%] Luck Range {owned units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* None
+* 
 
-### Commander Zone (COZ) [0~3 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* [Cheat Death] (25% chance) to remain at (0.1 HP) {owned units}
-* Enemy CO Zones also act as your Pocket Zone
+* 
 
-### Lucky Star (COP) [3*]
+###  (COP) [?*]
 
-* [+0%/+40%] Luck Range {owned units}
+* 
 
-### Lady Luck (SCOP) [6*]
+### (SCOP) [?*]
 
-* [+0%/+80%] Luck Range {owned units}
+* 
 
-### Leader Unit - Jinx Artillery (from Artilery)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [ARTY] Movement, Move Type, Vision, and Fuel
-* [ARTY] Range: {2-3} → {2-5} (gameboy wars 3 arty)
-* [RCKT] Primary Damage Values {all viable units}
+* 
 #### Abilities
-* [Jinx] Adds negative luck to enemy equal to this unit's positive luck when in combat
+*
 
 ### Synergy
 
-* [Nell] Windfall [3*]
+* 
+
+
 
 ***
 
@@ -257,49 +257,43 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Mechanics
-* **[Miss]** Waking up Early
-* **[Specialty]** Fixing & Building
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
-* **[Veteran Rank]** Free HP Repairs Cost {owned units}
-* Can Repair for +1 HP on neutral and enemy properties {owned units} [civ Andy]
-* Temporary Buildings +2000% build rate {owned units} [civ Andy]
-* -50% HP Repairs Cost {owned units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* None
+* 
 
-### Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* +1 HP Heal {owned units}
+* 
 
-###  Hyper Repair (COP) [3~*]
+###  (COP) [?*]
 
-* +2 HP Heal {owned units}
-* Resupply {owned units} 
+* 
 
-### Hyper Upgrade (SCOP) [6*]
+### (SCOP) [?*]
 
-* +5 HP Heal {owned units}
-* [+20/+0] {owned units}
-* +1 move {owned units}
+* 
 
-### Leader Unit - Repair Tank (from APC)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [APCR] Movement, Move Type, Vision, and Fuel
-#### Abilities 
-* +1 HP Repair Heal {owned units adjacent to this unit}
-* Repair costs a flat rate of 1000 G. 
+* 
+#### Abilities
+*
 
 ### Synergy
 
-* [Max] Power Wrench [1*]
-* [Hawke] Shaky Alliance [1*] 
-* [Eagle] Air Lift [2*]
+* 
+
+
 
 ***
 
@@ -307,48 +301,43 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Weight Training
-* **[Miss]** Studying
-* **[Specialty]** Non-Soldier Direct Units
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** [+30/+0] {owned non-soldier direct units}
-* **[Veteran Rank]** [-0/-10] (indirect units)
-* [+20/+0] {owned non-soldier direct units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* [-10/-0] {owned indirect units}
-* -1 Range {owned Indirect Units}
+* 
 
-### Commander Zone (COZ) [0~1 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* [+30/+0] {owned Direct-vehicle units}
-* [-0/-20] vs. enemy indirect units
+* 
 
-### Max Force (COP) [3*]
+###  (COP) [?*]
 
-* [+20/+0] {owned non-soldier direct units}
-* +1 moves {owned non-soldier direct units & transport units}
+* 
 
-### Max Blast (SCOP) [6*]
+### (SCOP) [?*]
 
-* [+50/+0] {owned non-soldier direct units}
-* +2 moves {owned non-soldier direct & transport units}
+* 
 
-### Leader Unit - Battle Tank (from MD Tank)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [NTNK] Movement, Move Type, Vision, and Fuel
-* [NTNK] Offensive All Damage values
-* [WTNK] Defense All Damage values
+* 
 #### Abilities
-* None 
+*
 
 ### Synergy
 
-* [Max] Power Wrench [1*]
-* [Grit] Big Country [2*]
+* 
+
+
 
 ***
 
@@ -356,59 +345,42 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Chocolate
-* **[Miss]** Cowards
-* **[Specialty]** Soldiers
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** [Revival] 20% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
-* **[Veteran Rank]**  [+0%/+20%] Luck Range Vs. [Tank] Units {Owned Soldier Units} 
-* +50% Capture Rate
-* [+30/+0] {Owned Soldier Units}
-* +1 Move {Transport Units} 
-* Can move after unloading {Owned Soldier units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* [-10/-0] {owned non-soldier direct units}
+* 
 
-### Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* [+10/+10] Vs. Enemy Direct Vehicle Units {owned units} 
-* First-strike counterattack {owned soldier units} 
+* 
 
+###  (COP) [?*]
 
-### Double Time (COP) [3*]
+* 
 
-* [+20/+0] {Owned Soldier Units}
-* +1 Move {Owned Soldier Units}
-* Perfect Movement (all weather) {Owned Soldier Units}
+### (SCOP) [?*]
 
+* 
 
-### Victory March (SCOP) [8*]
-
-* Set 2000% Capture Rate
-* [+50/+0] {Owned Soldier Units}
-* +2 Move {Owned Soldier Units}
-
-
-### Leader Unit - Commando (from Infantry)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [INFT] +1 to Movement, Vision, and Fuel
-* [MECH] Move Type
-* Primary Weapon (Satchel Charge), Direct, 3 Ammo
-* [ATNK] Primary Offensive Damage {Vehicles Only}
-* Secondary Weapon (Heavy Machine Gun)
-* [RECN] Secondary Offensive Damage 
+* 
 #### Abilities
-* Primary Weapon cannot counter.
-* Hidden in [MNTN, FRST & RUIN] 
+*
 
 ### Synergy
 
-* [Sonja] Girl Power [*1]
-* [Eagle] Earth and Sky [*3]
+* 
+
 
 ***
 
@@ -416,49 +388,43 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Tea
-* **[Miss]** Medicine
-* **[Specialty]** Price Control & City Deployment
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** -20% Unit Price during Powers {owned units}
-* -10% Unit Price {owned units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* None
+* 
 
-### Commander Zone (COZ) [0~1]
+### Commander Zone (COZ) [0~? Range]
 
-* Can build ground units & copters from owned cities at +10% Unit Price
+* 
 
-###  Barter (COP) [3*]
+###  (COP) [?*]
 
-* -20% Unit Price {Owned units}
+* 
 
-### Merchant Union (SCOP) [6~*]
+### (SCOP) [?*]
 
-* **[Veteran Rank]**  -30% Unit Price for City Deployment {owned units}
-* +10% Unit Price {enemy units}
-* Can build ground units at +30% Unit Price
+* 
 
-### Leader Unit - Smuggler (from Recon)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [TANK] Movement, Move Type, and Fuel
-* [TANK] +1 to Vision
-* Primary Weapon (TOW Missile), 1 Ammo, Direct
-* [ARTY] Primary Offensive Damage {only vehicle targets}
-* Secondary Weapon (Machine Gun)
-* [RECN] Secondary Offensive Damage {all viable targets}
-* [FTNK] Defensive Damage {all viable targets}
+* 
 #### Abilities
-* [APC] Resupply with a limit of 1 before needs to be resupplied
-* Free Repair & resupply any property 
+*
 
 ### Synergy
 
-* [Sensei] Grizzled Vets [1*]
+* 
+
+
 
 ***
 
@@ -466,52 +432,43 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Clubbin' 
-* **[Miss]** Easy Listening
-* **[Specialty]** Plains & Vehicles
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +1 Range {owned Vehicle Indirect Units)
-* [+20/+0] On [PLIN] & [WTLD] {Owned Units}
-* [+10/+0] Vehicle Units {Owned units}
-* +1 Terrain Star to [PLIN] & [WTLD] {owned units}
-* +1 Range {Owned Vehicle Indirect Units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* None
+* 
 
-### Commander Zone (COZ) [0~3 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* **[Veteran Rank]** 20% chance to cripple on [PLIN] & [WTLD] {enemy units}
-* First-Strike Counterattack  {Owned Vehicle units}
-* When an owned indirect hits a unit, creates a 1 [0~1] 2 HP damage explosion {enemy units}
+* 
 
-###  Beat Down (COP) [3*]
+###  (COP) [?*]
 
-* [+10/+0] On [PLIN] & [WTLD] {Owned Units}
-* +1 Range {Owned Vehicle Indirect Units}
+* 
 
-### Block Rock (SCOP) [6*]
+### (SCOP) [?*]
 
-* [+30/+0] On [PLIN] & [WTLD] {Owned Units}
-* +1 Range {Owned Vehicle Indirect Units}
-* +2 Moves {Owned Vehicle units}
+* 
 
-
-### Leader Unit - Cheetah Tank (from Medium Tank)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [NTNK] Movement, Move Type, Vision, and Fuel
-* [MDTK] Damage Values {All Viable targets}
-#### Abilites
-* +1 Movement when starting on [PLIN] & [WTLD]
-* Perfect Movement (all weather)
+* 
+#### Abilities
+*
 
 ### Synergy
 
-* [Jess] Heavy Metal [1*]
-* [Rachel] Orange Crush [2*]
+* 
+
+
 
 ***
 
@@ -519,52 +476,43 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Hard Work
-* **[Miss]** Excuses
-* **[Specialty]** Diligence (Reducing cost/more efficient) 
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Player used Non-Lethal Projectiles does +2 additional HP Damage. {enemy units}
-* +1 Repair Rate {owned units}
-* 1.5x Temp Building & Leader Unit Limit (Rounds Down) {owned units}
-* -50%  Cost to Leader and CO Unit {owned units}
-* Takes no luck damage from enemy units {owned units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* None
+* 
 
-### Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* **[Veteran Rank]** Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
-* +1 repair rate {owned units}
-* [+10%/+0%] Luck Range {enemy units}
+* 
 
-###  Lucky Strike (COP) [3~*]
+###  (COP) [?*]
 
-* [+0%/+30%] Luck Range {owned units}
-* 1 [0~2] range 3 HP damage missile (highest unit value)
+* 
 
-### Covering Fire (SCOP) [6~*]
+### (SCOP) [?*]
 
-* [+0%/+5%] luck per terrain star {owned units}
-* Missile 1: 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
-* Missile 2: 1 [0~2] range 3 HP damage missile (highest unit value)
-* Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)
- 
-### Leader Unit - Guidance Missiles  (from Missiles)
+* 
+
+### Leader Unit - ??? (from ???)
 #### Traits
-* [MISS] Movement, Move Type, Vision, and Fuel
-* [MISS] Primary Offensive Damage
-* [MECH] Defenses 
+* 
 #### Abilities
-* All Enemy Air & Indirect attacks disabled inside this units attack range
+*
 
 ### Synergy
 
-* [Jake] Orange Crush [2*]
-* [Nell] Windfall [3*]
+* 
+
+
 
 ***
 # Blue Moon
@@ -574,49 +522,42 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Warm Boots
-* **[Miss]** Rain Clouds
-* **[Specialty]** Snow
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Weather during powers last 1 extra day​​
-* Snow Immunity {Owned Units}
-* +1 movement when in snow {owned units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* Rain Penalty {Owned Units}
+* 
 
-### Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~? Range]
 
-*  [+10/+0] in snow {owned units} (from civ olaf)
-* +1 movement {owned units} (based from Civ olaf)
+* 
 
+###  (COP) [?*]
 
-###  Blizzard (COP) [3*]
+* 
 
-* Current weather is set to Snow (1 Day)
-* [+0/+10] {owned units}
+### (SCOP) [?*]
 
-### Winter Fury (SCOP) [7*~]
+* 
 
-* Current weather is set to Snow (1 Day)
-* -2 HP Damage {enemy units}
-* [+0/+10] {owned units}
-
-### Leader Unit - Frost Tank (from Flame Tank)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [FTNK] Movement, Move Type, Vision, and Fuel
-* [FTNK] Damage Values {All Viable targets}
-* Secondary Weapon [Cryo Grenades]
+* 
 #### Abilities
-* Hidden in Snow 
-* All fire abilities are replaced with ice. 
+*
 
 ### Synergy
 
-* [Grit] Snow Patrol [1*]
+* 
+
 
 ***
 
@@ -624,53 +565,42 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Cats
-* **[Miss]** Rats
-* **[Specialty]** Indirect Units
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
+
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Indirect Units can use assist twice in a turn {Owned Indirect units}
-* +1 Range {Owned Indirect Units}
-* [+10/+0] VS enemy with higher HP {Owned Indirect Units}
-* [+10/+0] Vs enemy with higher terrain stars {Owned Indirect units}
-
+* 
 
 ### Daily Weaknesses (D2D)
 
-* [-20/-0] {owned non-soldier direct units}
+* 
 
-### Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* -1 Blind Spot (minimum 1) {owned indirect units}
-* HP Reduction doesn't affect damage output {owned indirect units}
+* 
 
-### Snipe Attack (COP) [3*]
+###  (COP) [?*]
 
-* [+30/+0] {Owned Indirect Units}
-* +1 Range {Owned Indirect Units}
+* 
 
-### Super Snipe (SCOP) [6*]
+### (SCOP) [?*]
 
-* [+60/+0] {Owned Indirect Units}
-* +2 Range {Owned Indirect Units}
+* 
 
-### Leader Unit - Siege Cannon (from Artillery)
+### Leader Unit - ??? (from ???)
 #### Traits
-* [ARTY] Move Type and Vision
-* [ARTY]  -2 to Movement
-* [ARTY] -20 to Fuel
-* Primary Weapon (Heavy cannon), 3 Ammo
-* [ARTY] Range: {2-3} → {3-10}
-* [RCKT] Primary Offensive Damage
-* [ARTY] Defensive Value
+* 
 #### Abilities
-* Does not gain Range from D2D, CoZ or Powers
-* (0-5%) Luck Range per additional Range from D2D, CoZ, and Powers
+*
 
 ### Synergy
 
 * 
+
 
 ***
 
@@ -678,33 +608,31 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Olaf and Grit
-* **[Miss]** Nations like Black Hole
-* **[Specialty]** Cheap Units
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
 
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Increases deployment funds by 50% during powers {owned units}
-* -20% Unit Price {owned units}
-
+* 
 
 ### Daily Weaknesses (D2D)
 
-* [-10/-10] {Owned Units}
+* 
 
-### Commander Zone (COZ) [0~3 Range]
+### Commander Zone (COZ) [0~? Range]
 
-* [+10/+10] {Owned Units}
-* 50% Conversion of Damage to Funds {Owned Units}
+* 
 
-### Gold Rush (COP) [2*]
+###  (COP) [?*]
 
-* Gains 50% funds per owned property 
+* 
 
-### (SCOP) [6*]
+### (SCOP) [?*]
 
-* (+1/+0) per 300G deployment funds
+* 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -715,6 +643,7 @@ Flak
 ### Synergy
 
 * 
+
 
 ***
 
@@ -722,34 +651,30 @@ Flak
 
 ### Statistics
 
-* **[Hit]** Truffles
-* **[Miss]** Pork Rinds
-* **[Specialty]** Extra War Funds
+* **[Hit]** 
+* **[Miss]** 
+* **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* All Properties: +100G Income per day {owned units}
-
+* 
 
 ### Daily Weaknesses (D2D)
 
-* None
+* 
 
-### Commander Zone (COZ) [0~1 Range]
-
-* Morale Bar cannot charge {enemy player}
-* 2% per star {Owned player}
-
-
-### Market Crash (COP) [2*]
-
-* Enemy CO Power Bars drained by 0 to 100%: (Current Funds / 50,000) x 100
-
-### War Bonds (SCOP) [6*]
+### Commander Zone (COZ) [0~? Range]
 
 * 
+
+###  (COP) [?*]
+
+* 
+
+### (SCOP) [?*]
+
 * 
 
 ### Leader Unit - ??? (from ???)
@@ -761,6 +686,7 @@ Flak
 ### Synergy
 
 * 
+
 
 ***
 # Green Earth
