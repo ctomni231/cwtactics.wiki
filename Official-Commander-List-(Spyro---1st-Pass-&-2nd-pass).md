@@ -431,7 +431,7 @@
 * [Grit] Big Country [2*]
 
 ***
-## Hachi
+## Hachi (1st pass)
 
 ### Statistics
 
@@ -470,7 +470,56 @@
 
 ***
 
-## Rachel
+## Hachi (2nd pass)
+
+### Statistics
+
+* **[Hit]** Tea
+* **[Miss]** Medicine
+* **[Specialty]** Price Control & City Deployment
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** -20% Unit Price during Powers {owned units}
+* -10% Unit Price {owned units}
+
+### Daily Weaknesses (D2D)
+
+* None
+
+### Commander Zone (COZ) [0~1]
+
+* Can build ground units & copters from owned cities at +10% Unit Price
+
+###  Barter (COP) [3*]
+
+* -20% Unit Price {Owned units}
+
+### Merchant Union (SCOP) [6~*]
+
+* **[Veteran Rank]**  -30% Unit Price for City Deployment {owned units}
+* +10% Unit Price {enemy units}
+* Can build ground units at +30% Unit Price
+
+### Leader Unit - Smuggler (from Recon)
+#### Traits
+* [TANK] Movement, Move Type, and Fuel
+* [TANK] +1 to Vision
+* Primary Weapon (TOW Missile), 1 Ammo, Direct
+* [ARTY] Primary Offensive Damage {only vehicle targets}
+* Secondary Weapon (Machine Gun)
+* [RECN] Secondary Offensive Damage {all viable targets}
+* [FTNK] Defensive Damage {all viable targets}
+#### Abilities
+* [APC] Resupply with a limit of 1 before needs to be resupplied
+* Free Repair & resupply any property 
+
+### Synergy
+
+* [Sensei] Grizzled Vets [1*]
+
+***
+## Rachel (1st pass)
 
 ### Statistics
 
@@ -516,7 +565,59 @@
 
 ***
 
-## Jake
+## Rachel (2nd pass)
+
+### Statistics
+
+* **[Hit]** Hard Work
+* **[Miss]** Excuses
+* **[Specialty]** Diligence (Reducing cost/more efficient) 
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Player used Non-Lethal Projectiles does +2 additional HP Damage. {enemy units}
+* +1 Repair Rate {owned units}
+* 1.5x Temp Building & Leader Unit Limit (Rounds Down) {owned units}
+* -50%  Cost to Leader and CO Unit {owned units}
+* Takes no luck damage from enemy units {owned units}
+
+### Daily Weaknesses (D2D)
+
+* None
+
+### Commander Zone (COZ) [0~2 Range]
+
+* **[Veteran Rank]** Enemy Targeted Non-Lethal Projectiles can't strike inside her zone
+* +1 repair rate {owned units}
+* [+10%/+0%] Luck Range {enemy units}
+
+###  Lucky Strike (COP) [3~*]
+
+* [+0%/+30%] Luck Range {owned units}
+* 1 [0~2] range 3 HP damage missile (highest unit value)
+
+### Covering Fire (SCOP) [6~*]
+
+* [+0%/+5%] luck per terrain star {owned units}
+* Missile 1: 1 [0~2] range 3 HP damage missile (highest capturing soldier & soldier concentration)
+* Missile 2: 1 [0~2] range 3 HP damage missile (highest unit value)
+* Missile 3: 1 [0~2] range 3 HP damage missile (highest combined HP)
+ 
+### Leader Unit - Guidance Missiles  (from Missiles)
+#### Traits
+* [MISS] Movement, Move Type, Vision, and Fuel
+* [MISS] Primary Offensive Damage
+* [MECH] Defenses 
+#### Abilities
+* All Enemy Air & Indirect attacks disabled inside this units attack range
+
+### Synergy
+
+* [Jake] Orange Crush [2*]
+* [Nell] Windfall [3*]
+
+***
+## Jake (1st pass)
 
 ### Statistics
 
@@ -561,11 +662,64 @@
 
 ***
 
+## Jake (2nd pass)
+
+### Statistics
+
+* **[Hit]** Clubbin' 
+* **[Miss]** Easy Listening
+* **[Specialty]** Plains & Vehicles
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** +1 Range {owned Vehicle Indirect Units)
+* [+20/+0] On [PLIN] & [WTLD] {Owned Units}
+* [+10/+0] Vehicle Units {Owned units}
+* +1 Terrain Star to [PLIN] & [WTLD] {owned units}
+* +1 Range {Owned Vehicle Indirect Units}
+
+### Daily Weaknesses (D2D)
+
+* None
+
+### Commander Zone (COZ) [0~3 Range]
+
+* **[Veteran Rank]** 20% chance to cripple on [PLIN] & [WTLD] {enemy units}
+* First-Strike Counterattack  {Owned Vehicle units}
+* When an owned indirect hits a unit, creates a 1 [0~1] 2 HP damage explosion {enemy units}
+
+###  Beat Down (COP) [3*]
+
+* [+10/+0] On [PLIN] & [WTLD] {Owned Units}
+* +1 Range {Owned Vehicle Indirect Units}
+
+### Block Rock (SCOP) [6*]
+
+* [+30/+0] On [PLIN] & [WTLD] {Owned Units}
+* +1 Range {Owned Vehicle Indirect Units}
+* +2 Moves {Owned Vehicle units}
+
+
+### Leader Unit - Cheetah Tank (from Medium Tank)
+#### Traits
+* [NTNK] Movement, Move Type, Vision, and Fuel
+* [MDTK] Damage Values {All Viable targets}
+#### Abilites
+* +1 Movement when starting on [PLIN] & [WTLD]
+* Perfect Movement (all weather)
+
+### Synergy
+
+* [Jess] Heavy Metal [1*]
+* [Rachel] Orange Crush [2*]
+
+***
+
 # Blue Moon
 
 ***
 
-## Olaf
+## Olaf (1st pass)
 
 ### Statistics
 
@@ -603,8 +757,56 @@
 * **[Grit]** Snow Patrol [1*]
 
 ***
+## Olaf (2nd pass)
 
-## Grit
+### Statistics
+
+* **[Hit]** Warm Boots
+* **[Miss]** Rain Clouds
+* **[Specialty]** Snow
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Weather during powers last 1 extra day​​
+* Snow Immunity {Owned Units}
+* +1 movement when in snow {owned units}
+
+### Daily Weaknesses (D2D)
+
+* Rain Penalty {Owned Units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+*  [+10/+0] in snow {owned units} (from civ olaf)
+* +1 movement {owned units} (based from Civ olaf)
+
+
+###  Blizzard (COP) [3*]
+
+* Current weather is set to Snow (1 Day)
+* [+0/+10] {owned units}
+
+### Winter Fury (SCOP) [7*~]
+
+* Current weather is set to Snow (1 Day)
+* -2 HP Damage {enemy units}
+* [+0/+10] {owned units}
+
+### Leader Unit - Frost Tank (from Flame Tank)
+#### Traits
+* [FTNK] Movement, Move Type, Vision, and Fuel
+* [FTNK] Damage Values {All Viable targets}
+* Secondary Weapon [Cryo Grenades]
+#### Abilities
+* Hidden in Snow 
+* All fire abilities are replaced with ice. 
+
+### Synergy
+
+* [Grit] Snow Patrol [1*]
+
+***
+## Grit (1st pass)
 
 ### Statistics
 
@@ -647,7 +849,60 @@
 
 ***
 
-## Colin
+## Grit (2nd pass)
+
+### Statistics
+
+* **[Hit]** Cats
+* **[Miss]** Rats
+* **[Specialty]** Indirect Units
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Indirect Units can use assist twice in a turn {Owned Indirect units}
+* +1 Range {Owned Indirect Units}
+* [+10/+0] VS enemy with higher HP {Owned Indirect Units}
+* [+10/+0] Vs enemy with higher terrain stars {Owned Indirect units}
+
+
+### Daily Weaknesses (D2D)
+
+* [-20/-0] {owned non-soldier direct units}
+
+### Commander Zone (COZ) [0~2 Range]
+
+* -1 Blind Spot (minimum 1) {owned indirect units}
+* HP Reduction doesn't affect damage output {owned indirect units}
+
+### Snipe Attack (COP) [3*]
+
+* [+30/+0] {Owned Indirect Units}
+* +1 Range {Owned Indirect Units}
+
+### Super Snipe (SCOP) [6*]
+
+* [+60/+0] {Owned Indirect Units}
+* +2 Range {Owned Indirect Units}
+
+### Leader Unit - Siege Cannon (from Artillery)
+#### Traits
+* [ARTY] Move Type and Vision
+* [ARTY]  -2 to Movement
+* [ARTY] -20 to Fuel
+* Primary Weapon (Heavy cannon), 3 Ammo
+* [ARTY] Range: {2-3} → {3-10}
+* [RCKT] Primary Offensive Damage
+* [ARTY] Defensive Value
+#### Abilities
+* Does not gain Range from D2D, CoZ or Powers
+* (0-5%) Luck Range per additional Range from D2D, CoZ, and Powers
+
+### Synergy
+
+* 
+
+***
+## Colin (1st pass)
 
 ### Statistics
 
@@ -684,6 +939,49 @@
 
 ***
 
+## Colin (2nd pass)
+
+### Statistics
+
+* **[Hit]** Olaf and Grit
+* **[Miss]** Nations like Black Hole
+* **[Specialty]** Cheap Units
+
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Increases deployment funds by 50% during powers {owned units}
+* -20% Unit Price {owned units}
+
+
+### Daily Weaknesses (D2D)
+
+* [-10/-10] {Owned Units}
+
+### Commander Zone (COZ) [0~3 Range]
+
+* [+10/+10] {Owned Units}
+* 50% Conversion of Damage to Funds {Owned Units}
+
+### Gold Rush (COP) [2*]
+
+* Gains 50% funds per owned property 
+
+### (SCOP) [6*]
+
+* (+1/+0) per 300G deployment funds
+
+### Leader Unit - ??? (from ???)
+#### Traits
+* 
+#### Abilities
+*
+
+### Synergy
+
+* 
+
+***
 ## Sasha
 
 ### Statistics
