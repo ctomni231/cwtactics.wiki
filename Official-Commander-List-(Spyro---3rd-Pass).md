@@ -1947,7 +1947,7 @@ Flak
 
 ### Firestorm (SCOP) [?*]
 
-* [Original] 
+* [Original] Deploys a missile that hits units in a diamond pattern with radius of 2. Units hit suffer 8 HP damage. The missile targets the area that has the most total HP in damage, with Gunboats having an 0.5x multiplier for value.
 
 ### Leader Unit - ??? (from ???)
 #### Traits
