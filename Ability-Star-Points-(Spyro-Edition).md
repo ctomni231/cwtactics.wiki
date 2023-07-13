@@ -1224,7 +1224,7 @@ Transports | APC, Transport Copter, Lander
 
 #### Wingman (COP) [60 Points Damage]
 
-* [+0/+300] (Air Units)
+* [+0/+270] (Air Units)
 
 ***
 
