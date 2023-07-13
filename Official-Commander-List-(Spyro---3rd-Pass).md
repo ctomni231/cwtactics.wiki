@@ -1488,23 +1488,24 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* 
+*
 
 ### Daily Weaknesses (D2D)
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
+* [Original] [+20/0] (Direct-Ground units)
 * 
 
 ###  (COP) [?*]
 
 * 
 
-### (SCOP) [?*]
+### Rally Cry (SCOP) [?*] 
 
-* 
+* [Original] +2 Movement (Direct-Ground units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1537,13 +1538,13 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~3 Range]
 
-* 
+* [Original] [+0/+20] (All Units)
 
-###  (COP) [?*]
+###  Reinforce (COP) [?*]
 
-* 
+* [Original] +3 HP Heal (All Units)
 
 ### (SCOP) [?*]
 
@@ -1580,13 +1581,14 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~1 Range]
 
-* 
+* [Original] [+20/+20] (All Ground Units)
 
-###  (COP) [?*]
+### Night Vision (COP) [?*]
 
-* 
+* [Original] +2 Vision  (All Ground Units)
+* [Original] Piercing Vision (All Ground Units)
 
 ### (SCOP) [?*]
 
@@ -1623,17 +1625,18 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* 
+* [Original] [+10/+10] All Units
 
 ###  (COP) [?*]
 
 * 
 
-### (SCOP) [?*]
+### Deep Strike (SCOP) [?*]
 
-* 
+* [Original] +2 Movement (All units)
+* [Original] +2 Range (All Indirect units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1669,13 +1672,13 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~1 Range]
 
-* 
+* [Original] [+40/+20] (Air Units)
 
-###  (COP) [?*]
+###  Sonic Boom (COP) [?*]
 
-* 
+* [Original] +2 movement (Air Units)
 
 ### (SCOP) [?*]
 
@@ -1712,17 +1715,17 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* 
+* [Original] [+20/+10] (In-directs & Naval Units)
 
 ###  (COP) [?*]
 
 * 
 
-### (SCOP) [?*]
+### Longshot (SCOP) [?*]
 
-* 
+* [Original] +2 range (In-directs & Naval units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1755,9 +1758,9 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~5 Range]
 
-* 
+* [Original] [+10/+10] (All Units)
 
 ###  (COP) [?*]
 
@@ -1801,17 +1804,17 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* 
+* [Original] [+20/+30] (Air Units)
 
 ###  (COP) [?*]
 
 * 
 
-### (SCOP) [?*]
+###  Wingman (SCOP) [?*]
 
-* 
+* [Original] [+0/+270] (Air Units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1844,13 +1847,13 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~3 Range]
 
-* 
+* [Original] [+10/+40] (All Copters, Seaplanes, Naval Units)
 
-###  (COP) [?*]
+###  Supply Chain (COP) [?*]
 
-* 
+* Restores all fuel, ammmo, etc. (All Units)
 
 ### (SCOP) [?*]
 
@@ -1891,13 +1894,13 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~3 Range]
 
-* 
+* Unaffected by Weather (All Units)
 
-###  (COP) [?*]
+###  Stormfront (COP) [?*]
 
-* 
+* Random Weather for 3 days.
 
 ### (SCOP) [?*]
 
@@ -1934,17 +1937,17 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~0 Range]
 
-* 
+* [Original] [+50/+50] (All Units)
 
 ###  (COP) [?*]
 
 * 
 
-### (SCOP) [?*]
+### Firestorm (SCOP) [?*]
 
-* 
+* [Original] 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1977,9 +1980,10 @@ Flak
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~3 Range]
 
-* 
+* [Original] [+50/+50] (All Units)
+* [Original] +5 Repair Heal
 
 ###  (COP) [?*]
 
