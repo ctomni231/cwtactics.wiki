@@ -317,23 +317,27 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* 
+* [+20/=0] (Owned Non-soldier direct units)
 
 ### Daily Weaknesses (D2D)
 
-* 
+* -1 range (owned indirect units)
+* [-10/+0] (owned indirect units)
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* [+30/+0] (owned direct vehicle units)
+* [+0/-20] (vs. enemy indirect attacks)
 
-###  (COP) [?*]
+### Max Force (COP) [3*]
 
-* 
+* {+20/+0] {owned non-soldier direct units)
+* +1 movement (owned non-soldier direct & transport units)
 
-### (SCOP) [?*]
+### Nax Blast (SCOP) [6*]
 
-* 
+* [+40/+0] {owned non-soldier direct units)
+* +2 movement (owned non-soldier direct & transport units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
