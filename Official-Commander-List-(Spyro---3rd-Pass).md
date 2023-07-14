@@ -309,9 +309,9 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Weight training
+* **[Miss]** Studying
+* **[Specialty]** Direct-Combat
 
 * **[Veteran Rank]** 
 
@@ -334,7 +334,7 @@ Flak
 * {+20/+0] {owned non-soldier direct units)
 * +1 movement (owned non-soldier direct & transport units)
 
-### Nax Blast (SCOP) [6*]
+### Max Blast (SCOP) [6*]
 
 * [+40/+0] {owned non-soldier direct units)
 * +2 movement (owned non-soldier direct & transport units)
@@ -357,31 +357,38 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Chocolate
+* **[Miss]** Cowards
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* +50% Capture Rate (owned soldier units)
+* [+30/+0] {owned soldier units}
+* +1 Vision (owned soldier units)
+* +1 movement (owned transport units)
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/+0] (owned non-soldier direct units)
 
 ### Commander Zone (COZ) [0~? Range]
 
 * 
 
-###  (COP) [?*]
+### Double Time (COP) [3*]
 
-* 
+* [+20/+0] {owned soldier units}
+* Perfect Movement [all weather] (owned soldier units)
+* +1 movement (Owned soldier units)
 
-### (SCOP) [?*]
+### Victory March (SCOP) [8*]
 
-* 
+* [+50/+0] (owned soldier units)
+* +2000% Capture Rate (owned soldier units)
+* +2 movement (owned soldier units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
