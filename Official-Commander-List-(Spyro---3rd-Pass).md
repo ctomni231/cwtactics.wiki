@@ -213,15 +213,15 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Willful Students
+* **[Miss]** Downtime
+* **[Specialty]** High Luck & Cheating Death
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-*  [+0/+20] Luck (Owned Units)
+*  [+0/+10] Luck (Owned Units)
 *  **[Cheat Death]** Units has a 10% chance to of remaining at 0.1 HP, ignoring destruction. 
 
 ### Daily Weaknesses (D2D)
@@ -261,31 +261,35 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Mechanics
+* **[Miss]**  Waking up early
+* **[Specialty]** Heals & Repairs
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* Free Repairs (Owned units)
+* 50% Build Rate to Temp Buildings (Owned Units)
+* Can Repair for +1 HP on neutral and enemy properties but costs as normal as other COs {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* +1 HP Heal (owned units)
 
-###  (COP) [?*]
+###  Hyper Repair (COP) [3*]
 
-* 
+* +3 HP Heal (owned units)
 
-### (SCOP) [?*]
+### Hyper Upgrade (SCOP) [6*]
 
-* 
+* +5 HP Heal (owned units)
+* [+20/0] (owned units)
+* +1 movement (owned units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -392,31 +396,34 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Tea
+* **[Miss]** Medicine
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
+* +5% unit cost (enemy units)
 
 ### Daily Strengths (D2D)
 
-* 
+* -10% Unit Price (Owned Units)
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* City Deployment
 
-###  (COP) [?*]
+###  Barter (COP) [3*]
 
-* 
+* +5% Unit Cost (Enemy Units)
+*-20% Unit Price (Owned Units)
 
-### (SCOP) [?*]
+### Merchant Union (SCOP) [6*]
 
-* 
+* +5% Unit Cost (Enemy Units)
+* City Deployment at +30% Unit Price (Owned Units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
