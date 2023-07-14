@@ -221,23 +221,27 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* 
+*  [+0/+20] Luck (Owned Units)
+*  **[Cheat Death]** Units has a 10% chance to of remaining at 0.1 HP, ignoring destruction. 
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* [-10/+0] Luck (Enemy Units)
+* **[Cheat Death]** Units has a 100% chance to of remaining at 1 HP, ignoring destruction for only the first attack upon units.   
 
-###  (COP) [?*]
+###  Lucky Star (COP) [3*]
 
-* 
+* [+0/+40] Luck (Owned Units)
+* **[Cheat Death]** Units now has a 20% chance to of remaining at 0.1 HP, ignoring destruction. 
 
-### (SCOP) [?*]
+### Lady Luck (SCOP) [6*]
 
-* 
+ * [+0/+60] Luck (Owned Units)
+* **[Cheat Death]** Units now has a 60% chance to of remaining at 0.1 HP, ignoring destruction. 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
