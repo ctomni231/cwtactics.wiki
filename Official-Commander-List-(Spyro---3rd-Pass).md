@@ -235,7 +235,7 @@ Flak
 
 ###  Lucky Star (COP) [3*]
 
-* [+0/+40] Luck (Owned Units)
+* [+0/+30] Luck (Owned Units)
 * **[Cheat Death]** Units now has a 20% chance to of remaining at 0.1 HP, ignoring destruction. 
 
 ### Lady Luck (SCOP) [6*]
