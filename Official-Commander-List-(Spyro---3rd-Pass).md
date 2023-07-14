@@ -376,7 +376,9 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* Piecing Vision (Owned Soldier units)
+* First-strike counterattack {owned soldier units}
+* [+10/+10] Vs. Enemy Direct Vehicle Units {owned units}
 
 ### Double Time (COP) [3*]
 
