@@ -367,7 +367,6 @@ Flak
 
 * +50% Capture Rate (owned soldier units)
 * [+30/+0] {owned soldier units}
-* +1 Vision (owned soldier units)
 * +1 movement (owned transport units)
 
 ### Daily Weaknesses (D2D)
@@ -376,9 +375,9 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* Piecing Vision (Owned Soldier units)
-* First-strike counterattack {owned soldier units}
-* [+10/+10] Vs. Enemy Direct Vehicle Units {owned units}
+* [+0/+10] (non-direct units)
+* [+20/=0] (Vs Direct-Vehicle Units)
+*  First-Strike Counterattacks (owned soldier units)
 
 ### Double Time (COP) [3*]
 
@@ -389,7 +388,7 @@ Flak
 ### Victory March (SCOP) [8*]
 
 * [+50/+0] (owned soldier units)
-* +2000% Capture Rate (owned soldier units)
+* +1950% Capture Rate (owned soldier units)
 * +2 movement (owned soldier units)
 
 ### Leader Unit - ??? (from ???)
