@@ -317,7 +317,7 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* [+20/=0] (Owned Non-soldier direct units)
+* [+20/+0] (Owned Non-soldier direct units)
 
 ### Daily Weaknesses (D2D)
 
@@ -376,7 +376,7 @@ Flak
 ### Commander Zone (COZ) [0~? Range]
 
 * [+0/+10] (non-direct units)
-* [+20/=0] (Vs Direct-Vehicle Units)
+* [+20/+0] (Vs Direct-Vehicle Units)
 *  First-Strike Counterattacks (owned soldier units)
 
 ### Double Time (COP) [3*]
