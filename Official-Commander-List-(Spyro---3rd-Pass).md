@@ -271,7 +271,7 @@ Flak
 
 * Free Repairs (Owned units)
 * 50% Build Rate to Temp Buildings (Owned Units)
-* Can Repair for +1 HP on neutral and enemy properties but costs as normal as other COs {owned units}
+* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {owned units}
 
 ### Daily Weaknesses (D2D)
 
@@ -413,7 +413,6 @@ Flak
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
-* +5% unit cost (enemy units)
 
 ### Daily Strengths (D2D)
 
@@ -433,7 +432,6 @@ Flak
 
 ### Merchant Union (SCOP) [6*]
 
-* +5% Unit Cost (Enemy Units)
 * City Deployment at +30% Unit Price (Owned Units)
 
 ### Leader Unit - ??? (from ???)
