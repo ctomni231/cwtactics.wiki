@@ -429,7 +429,6 @@ Flak
 
 ###  Barter (COP) [3*]
 
-* +5% Unit Cost (Enemy Units)
 *-20% Unit Price (Owned Units)
 
 ### Merchant Union (SCOP) [6*]
@@ -507,6 +506,7 @@ Flak
 
 ### Daily Strengths (D2D)
 
+* -5% Unit Cost (Owned Units)
 * 
 
 ### Daily Weaknesses (D2D)
