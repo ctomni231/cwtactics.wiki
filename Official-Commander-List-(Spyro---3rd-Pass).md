@@ -420,11 +420,11 @@ Flak
 
 ### Daily Weaknesses (D2D)
 
-* None
+* [+0/-10] (Owned Units)
 
 ### Commander Zone (COZ) [0~? Range]
 
-* City Deployment
+*
 
 ###  Barter (COP) [3*]
 
@@ -432,7 +432,7 @@ Flak
 
 ### Merchant Union (SCOP) [6*]
 
-* City Deployment at +30% Unit Price (Owned Units)
+* City Deployment at +30% Unit Price (owned ground units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
