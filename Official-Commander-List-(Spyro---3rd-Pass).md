@@ -420,20 +420,20 @@ Flak
 
 ### Daily Weaknesses (D2D)
 
-* [+0/-10] (Owned Units)
+* [+0/-10] {Owned Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
-* Can resupply and repair from any property (owned units)
-*
+* Can resupply and repair from any property {owned units}
+* Takes no luck damage from enemy units {owned units}
 
 ###  Barter (COP) [3*]
 
-*-20% Unit Price (Owned Units)
+*-20% Unit Price {Owned Units}
 
 ### Merchant Union (SCOP) [6*]
 
-* City Deployment at +20% of normal Unit Price (owned ground units)
+* City Deployment at +20% of normal Unit Price {owned ground units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
