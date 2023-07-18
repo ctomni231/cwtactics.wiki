@@ -453,8 +453,8 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Clubbin'
+* **[Miss]** Easy Listening 
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
@@ -463,15 +463,17 @@ Flak
 
 * [+20/0] On [PLIN] & [WTLD] Tiles {Owned Units}
 * [+10/+0] {Owned Vehicle Units}
+* Perfect Movement [All Weather] on [PLIN] & [WTLD] Tiles {owned units}
 
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* +1 indirect range {owned vehicle units}
+* +1 Terrain Star to [PLIN] & [WTLD] {owned units}
 
 ### Beat Down (COP) [3*]
 
