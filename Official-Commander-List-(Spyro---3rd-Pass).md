@@ -499,30 +499,34 @@ Flak
 
 * **[Hit]** 
 * **[Miss]** 
-* **[Specialty]** 
+* **[Specialty]** Increased Productivity  (Needs work)
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
 * -5% Unit Cost (Owned Units)
-* 
+* +1 Repair Rate (Owned Units)
+* 1.5x Temp Building & Leader Unit Limit (Rounds Down) {owned units}
+* -50% Cost to Leader and CO Units {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* **[Cheat Death]** Units has a 25% chance to of remaining at 0.1 HP, ignoring destruction. 
 
-###  (COP) [?*]
+### Lucky Lass (COP) [3*]
+* [+0/+20] Luck {Owned Units}
+* 1 [0~2] range 2 HP damage missile [highest combined unit value or highest combined HP]
 
-* 
-
-### (SCOP) [?*]
-
-* 
+### Covering Fire (SCOP) [7*]
+* Missiles can damage friendly targets
+* 1 [0~2] range 2 HP damage missile [highest HP total, soldiers have a 2x multiplier, capturing soldiers have a 8x multiplier]
+* 1 [0~2] range 2 HP damage missile [highest combined unit value]
+* 1 [0~2] range 2 HP damage missile [highest combined HP]
 
 ### Leader Unit - ??? (from ???)
 #### Traits
