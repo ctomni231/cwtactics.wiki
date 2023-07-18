@@ -221,8 +221,8 @@ Flak
 
 ### Daily Strengths (D2D)
 
-*  [+0/+10] Luck (Owned Units)
-*  **[Cheat Death]** Units has a 10% chance to of remaining at 0.1 HP, ignoring destruction. 
+*  [+0/+10] Luck {Owned Units}
+*  **[Cheat Death]** Units has a 10% chance to of remaining at 0.1 HP, ignoring destruction. {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -230,18 +230,18 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [-10/+0] Luck (Enemy Units)
-* **[Cheat Death]** Units has a 100% chance to of remaining at 1 HP, ignoring destruction for only the first attack upon units.   
+* [-10/+0] Luck {Enemy Units}
+* **[Cheat Death]** Units has a 100% chance to of remaining at 1 HP, ignoring destruction for only the first attack upon units. {Owned Units}   
 
 ###  Lucky Star (COP) [3*]
 
-* [+0/+40] Luck (Owned Units)
-* **[Cheat Death]** Units now has a 20% chance to of remaining at 0.1 HP, ignoring destruction. 
+* [+0/+40] Luck {Owned Units}
+* **[Cheat Death]** Units now has a 20% chance to of remaining at 0.1 HP, ignoring destruction. {Owned Units}
 
 ### Lady Luck (SCOP) [6*]
 
-* [+0/+80] Luck (Owned Units). 
-* **[Cheat Death]** Units now has a 40% chance to of remaining at 0.1 HP, ignoring destruction. 
+* [+0/+80] Luck {Owned Units}
+* **[Cheat Death]** Units now has a 40% chance to of remaining at 0.1 HP, ignoring destruction. {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -269,9 +269,9 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* Free Repairs (Owned units)
-* 50% Build Rate to Temp Buildings (Owned Units)
-* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {owned units}
+* Free Repairs {Owned Units}
+* 50% Build Rate to Temp Buildings {Owned Units}
+* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -279,17 +279,17 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* +1 HP Heal (owned units)
+* +1 HP Heal {Owned Units}
 
 ###  Hyper Repair (COP) [3*]
 
-* +3 HP Heal (owned units)
+* +3 HP Heal {Owned Units}
 
 ### Hyper Upgrade (SCOP) [6*]
 
-* +5 HP Heal (owned units)
-* [+20/0] (owned units)
-* +1 movement (owned units)
+* +5 HP Heal {Owned Units}
+* [+20/0] {Owned Units}
+* +1 movement {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -317,27 +317,27 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* [+20/+0] (Owned Non-soldier direct units)
+* [+20/+0] {Owned Non-soldier direct units}
 
 ### Daily Weaknesses (D2D)
 
-* -1 range (owned indirect units)
-* [-10/+0] (owned indirect units)
+* -1 range {owned indirect units}
+* [-10/+0] {owned indirect units}
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [+30/+0] (owned direct vehicle units)
-* [+0/-20] (vs. enemy indirect attacks)
+* [+30/+0] {owned direct vehicle units}
+* [+0/-20] {vs. enemy indirect attacks}
 
 ### Max Force (COP) [3*]
 
-* {+20/+0] {owned non-soldier direct units)
-* +1 movement (owned non-soldier direct & transport units)
+* {+20/+0] {owned non-soldier direct units}
+* +1 movement {owned non-soldier direct & transport units}
 
 ### Max Blast (SCOP) [6*]
 
-* [+40/+0] {owned non-soldier direct units)
-* +2 movement (owned non-soldier direct & transport units)
+* [+40/+0] {owned non-soldier direct units}
+* +2 movement {owned non-soldier direct & transport units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -359,15 +359,15 @@ Flak
 
 * **[Hit]** Chocolate
 * **[Miss]** Cowards
-* **[Specialty]** 
+* **[Specialty]** Soldiers 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* +50% Capture Rate (owned soldier units)
+* +50% Capture Rate {owned soldier units}
 * [+30/+0] {owned soldier units}
-* +1 movement (owned transport units)
+* +1 movement {owned transport units}
 
 ### Daily Weaknesses (D2D)
 
@@ -375,21 +375,21 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [+0/+10] (non-direct units)
-* [+20/+0] (Vs Direct-Vehicle Units)
-*  First-Strike Counterattacks (owned soldier units)
+* [+0/+10] {non-direct units}
+* [+20/+0] {Vs Direct-Vehicle Units}
+*  First-Strike Counterattacks {owned soldier units}
 
 ### Double Time (COP) [3*]
 
 * [+20/+0] {owned soldier units}
-* Perfect Movement [all weather] (owned soldier units)
-* +1 movement (Owned soldier units)
+* Perfect Movement [all weather] {owned soldier units}
+* +1 movement {Owned soldier units}
 
 ### Victory March (SCOP) [8*]
 
-* [+50/+0] (owned soldier units)
-* +1950% Capture Rate (owned soldier units)
-* +2 movement (owned soldier units)
+* [+50/+0] {owned soldier units}
+* +1950% Capture Rate {owned soldier units}
+* +2 movement {owned soldier units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -410,13 +410,13 @@ Flak
 
 * **[Hit]** Tea
 * **[Miss]** Medicine
-* **[Specialty]** 
+* **[Specialty]** Unit Price
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* -10% Unit Price (Owned Units)
+* -10% Unit Price {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -433,7 +433,7 @@ Flak
 
 ### Merchant Union (SCOP) [6*]
 
-* City Deployment at +20% of normal Unit Price {owned ground units}
+* City Deployment at +20% of 100% Unit Price {owned ground units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -461,7 +461,9 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* 
+* [+20/0] On [PLIN] & [WTLD] Tiles {Owned Units}
+* [+10/+0] {Owned Vehicle Units}
+
 
 ### Daily Weaknesses (D2D)
 
@@ -471,13 +473,16 @@ Flak
 
 * 
 
-###  (COP) [?*]
+### Beat Down (COP) [3*]
 
-* 
+* [+20/0] On [PLIN] & [WTLD] Tiles {Owned Units}
+* +1 Range {Indirect Vehicle Units}
 
-### (SCOP) [?*]
+### Block Rock (SCOP) [6*]
 
-* 
+* [+40/0] On [PLIN] & [WTLD] Tiles {Owned Units}
+* +1 Range {Indirect Vehicle Units}
+* +2 Movement (Direct Vehicle Units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
