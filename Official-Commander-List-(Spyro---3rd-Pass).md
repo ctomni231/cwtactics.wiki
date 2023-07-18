@@ -235,13 +235,13 @@ Flak
 
 ###  Lucky Star (COP) [3*]
 
-* [+0/+30] Luck (Owned Units)
+* [+0/+40] Luck (Owned Units)
 * **[Cheat Death]** Units now has a 20% chance to of remaining at 0.1 HP, ignoring destruction. 
 
 ### Lady Luck (SCOP) [6*]
 
- * [+0/+60] Luck (Owned Units)
-* **[Cheat Death]** Units now has a 60% chance to of remaining at 0.1 HP, ignoring destruction. 
+* [+0/+80] Luck (Owned Units). 
+* **[Cheat Death]** Units now has a 40% chance to of remaining at 0.1 HP, ignoring destruction. 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -424,6 +424,7 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
+* Can resupply and repair from any property (owned units)
 *
 
 ###  Barter (COP) [3*]
@@ -432,7 +433,7 @@ Flak
 
 ### Merchant Union (SCOP) [6*]
 
-* City Deployment at +30% Unit Price (owned ground units)
+* City Deployment at +20% of normal Unit Price (owned ground units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
