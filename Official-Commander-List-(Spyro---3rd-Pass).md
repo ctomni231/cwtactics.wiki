@@ -243,26 +243,26 @@ Flak
 * [+0/+80] Luck {Owned Units}
 * **[Cheat Death]** Units now has a 40% chance to of remaining at 0.1 HP, ignoring destruction. {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Jinx Artillery (from Artillery)
 #### Traits
-* Move:
-* Move Type:
-* Fuel: 
-* Vision: 
-##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
+* Move: 4
+* Move Type: Treads
+* Vision: 2
+* Fuel: 50
+##### Weapon 1: 
+* Name: Cannon
+* Ammo: 5
+* Range: 2-5 (up from 2-3, gbaw3)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
+* Name: None
+* Ammo: N/A
+* Range: N/A
 #### Abilities
-*
+* [Jinx] Adds negative luck to enemy equal to this unit's positive luck when in combat
 
 ### Synergy
 
-* 
+* [Rachel] Windfall [3*]
 
 
 
@@ -302,20 +302,20 @@ Flak
 * [+20/0] {Owned Units}
 * +1 movement {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Repair Tank (from APC)
 #### Traits
-* Move:
-* Move Type:
-* Fuel: 
-* Vision: 
+* Move: 6
+* Move Type: Tread
+* Vision : 1 
+* Fuel: 70
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
+* Name: None
+* Ammo: N/A
+* Range: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
+* Name: None
+* Ammo: N/A
+* Range: N/A
 #### Abilities
 *
 
@@ -363,7 +363,18 @@ Flak
 
 ### Leader Unit - ??? (from ???)
 #### Traits
-* 
+* Move:
+* Move Type:
+* Vision: 
+* Fuel: 
+##### Weapon 1:
+* Name:
+* Ammo:
+* Range:
+##### Weapon 2:
+* Name:
+* Ammo:
+* Range:
 #### Abilities
 *
 
@@ -417,8 +428,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -472,8 +483,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -534,8 +545,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -594,8 +605,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -651,8 +662,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -701,8 +712,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -755,8 +766,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -809,8 +820,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -865,8 +876,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -919,8 +930,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -973,8 +984,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1027,8 +1038,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1084,8 +1095,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1138,8 +1149,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1192,8 +1203,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1245,8 +1256,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1301,8 +1312,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1355,8 +1366,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1408,8 +1419,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1462,8 +1473,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1516,8 +1527,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1528,7 +1539,6 @@ Flak
 * Range:
 #### Abilities
 *
-
 ### Synergy
 
 * 
@@ -1570,8 +1580,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1624,8 +1634,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1678,8 +1688,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1732,8 +1742,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1786,8 +1796,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1844,8 +1854,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1898,8 +1908,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -1953,8 +1963,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2008,8 +2018,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2065,8 +2075,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2119,8 +2129,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2173,8 +2183,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2230,8 +2240,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2284,8 +2294,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2342,8 +2352,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2396,8 +2406,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2451,8 +2461,8 @@ Flak
 #### Traits
 * Move:
 * Move Type:
-* Fuel: 
 * Vision: 
+* Fuel: 
 ##### Weapon 1:
 * Name:
 * Ammo:
@@ -2463,7 +2473,6 @@ Flak
 * Range:
 #### Abilities
 *
-
 ### Synergy
 
 * 
