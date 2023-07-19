@@ -249,6 +249,7 @@ Flak
 * Move Type: Treads
 * Vision: 2
 * Fuel: 50
+* Defense: Same as Artillery
 ##### Weapon 1: 
 * Name: Cannon
 * Ammo: 5
@@ -310,6 +311,7 @@ Flak
 * Move Type: Tread
 * Vision : 1 
 * Fuel: 70
+* Defense: Same as APC
 ##### Weapon 1:
 * Name: None
 * Ammo: N/A
@@ -368,30 +370,33 @@ Flak
 * [+40/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - Cruiser Tank (from MD Tank)
+### Leader Unit - Aqua Tank (from MD Tank)
 #### Traits
 * Move: 6
 * Move Type: River Treads
 * Vision: 2
 * Fuel: 70
+* Defense: Same as Medium Tank
 ##### Weapon 1:
 * Name: Cannon
 * Ammo: 6
 * Range: 1-1
-* Damage: Same as Neotank
+* Damage: Same as Medium tank
 ##### Weapon 2:
 * Name: Machine Gun
 * Ammo: Infinite
 * Range: 1-1
-* Damage: Same as Neotank
+* Damage: Same as Medium Tank
 #### Abilities
-* Can cross rivers, with 3 movement cost. 
+* Can cross rivers but it costs 3 movement points when entering river tiles.
+* Has 2 movement cost on river tiles. 
 * Perfect Movement (all weather) for non-river tiles. 
 * Cannot benefit from Terrain Defense. 
 
 ### Synergy
 
-* 
+* [Grit] Big Country [2*]
+* [Andy] Power Wrench [1*]
 
 
 
@@ -441,14 +446,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -496,14 +504,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -558,14 +569,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -618,14 +632,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -675,14 +692,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -725,14 +745,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -779,14 +802,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -833,14 +859,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -889,14 +918,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -943,14 +975,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -997,14 +1032,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1051,14 +1089,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1108,14 +1149,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1162,14 +1206,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1216,14 +1263,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 ### Synergy
@@ -1269,14 +1319,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1325,14 +1378,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1379,14 +1435,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 ### Synergy
@@ -1432,14 +1491,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1486,14 +1548,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1540,14 +1605,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 ### Synergy
@@ -1593,14 +1661,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1647,14 +1718,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1701,14 +1775,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1755,14 +1832,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1809,14 +1889,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1867,14 +1950,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1921,14 +2007,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -1976,14 +2065,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -2031,14 +2123,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -2088,17 +2183,19 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
-
 ### Synergy
 
 * 
@@ -2142,14 +2239,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -2196,17 +2296,19 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
-
 ### Synergy
 
 * 
@@ -2253,14 +2355,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -2307,14 +2412,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -2365,14 +2473,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -2419,14 +2530,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 
@@ -2474,14 +2588,17 @@ Flak
 * Move Type:
 * Vision: 
 * Fuel: 
+* Defense
 ##### Weapon 1:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage:
 #### Abilities
 *
 ### Synergy
