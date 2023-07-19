@@ -370,7 +370,7 @@ Flak
 * [+40/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - Aqua Tank (from MD Tank)
+### Leader Unit - Skirmish (needs a cool name) Tank (from MD Tank)
 #### Traits
 * Move: 6
 * Move Type: River Treads
