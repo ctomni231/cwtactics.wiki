@@ -498,29 +498,29 @@ Flak
 
 * City Deployment at +20% of 100% Unit Price {owned ground units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Smuggler (from Recon)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Mud Tires
+* Vision: 4
+* Fuel: 70
+* Defense: APC Defense (Weapon 1) & Recon Defense (Weapon 2)
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: TOW Missile
+* Ammo: 1
+* Range: 1-1
+* Damage: Same Damage as Artillery 
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Recon.
 #### Abilities
-*
+* [APC] Resupply with a limit of 1 before needs to be resupplied
 
 ### Synergy
 
-* 
+* [Sensei] Grizzled Vets [*2]
 
 
 
