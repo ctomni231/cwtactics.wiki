@@ -317,11 +317,14 @@ Flak
 * Ammo: N/A
 * Range: N/A
 #### Abilities
-*
+* +1 HP Repair Heal {owned units adjacent to this unit}
+* Repair costs a flat rate of 1000 G. no matter the unit. 
 
 ### Synergy
 
-* 
+* [Eagle] Air Lift [2*]
+* [Max] Power Wrench [1*]
+* [Hawke] Shaky Alliance [1*] 
 
 
 
