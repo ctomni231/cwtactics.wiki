@@ -368,22 +368,22 @@ Flak
 * [+40/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - ??? (from MD Tank)
+### Leader Unit - Cruiser Tank (from MD Tank)
 #### Traits
 * Move: 6
 * Move Type: River Treads
 * Vision: 2
 * Fuel: 70
 ##### Weapon 1:
-* Name: 
-* Ammo:
-* Range:
-* Damage: 
+* Name: Cannon
+* Ammo: 6
+* Range: 1-1
+* Damage: Same as Neotank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage: 
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Neotank
 #### Abilities
 * Can cross rivers, with 3 movement cost. 
 * Perfect Movement (all weather) for non-river tiles. 
