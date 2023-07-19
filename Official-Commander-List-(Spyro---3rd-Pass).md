@@ -253,10 +253,12 @@ Flak
 * Name: Cannon
 * Ammo: 5
 * Range: 2-5 (up from 2-3, gbaw3)
+* Damage: Same as Artillery
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
+* Damage: N/A
 #### Abilities
 * [Jinx] Adds negative luck to enemy equal to this unit's positive luck when in combat
 
@@ -312,10 +314,12 @@ Flak
 * Name: None
 * Ammo: N/A
 * Range: N/A
+* Damage: N/A
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
+* Damage: N/A
 #### Abilities
 * +1 HP Repair Heal {owned units adjacent to this unit}
 * Repair costs a flat rate of 1000 G. no matter the unit. 
@@ -364,22 +368,26 @@ Flak
 * [+40/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - ??? (from MD Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
+* Move: 6
+* Move Type: River Treads
+* Vision: 2
+* Fuel: 70
 ##### Weapon 1:
-* Name:
+* Name: 
 * Ammo:
 * Range:
+* Damage: 
 ##### Weapon 2:
 * Name:
 * Ammo:
 * Range:
+* Damage: 
 #### Abilities
-*
+* Can cross rivers, with 3 movement cost. 
+* Perfect Movement (all weather) for non-river tiles. 
+* Cannot benefit from Terrain Defense. 
 
 ### Synergy
 
