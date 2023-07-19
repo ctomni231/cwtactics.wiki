@@ -425,7 +425,7 @@ Flak
 ### Commander Zone (COZ) [0~? Range]
 
 * [+0/+10] {non-direct units}
-* [+20/+0] {Vs Direct-Vehicle Units}
+* [+10/+0] {Vs Direct-Vehicle Units}
 *  First-Strike Counterattacks {owned soldier units}
 
 ### Double Time (COP) [3*]
@@ -440,29 +440,31 @@ Flak
 * +1950% Capture Rate {owned soldier units}
 * +2 movement {owned soldier units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Commando (from Mech)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 4
+* Move Type: Mech
+* Vision: 3
+* Fuel: 99
+* Defense Same Defense as Mech
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Satchel Charge
+* Ammo:3 
+* Range: 1-1
+* Damage: Same as Artillery (Vehicles Only)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Heavy Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same damage as Recon 
 #### Abilities
-*
+* Is automatically hidden only on [FRST] & [MNTN] Tiles. 
+* Can be attacked when Revealed
 
 ### Synergy
 
-* 
+* [Eagle] Earth and Sky [3*]
+* [Sonja] Girl Power [1*]
 
 
 ***
@@ -509,7 +511,7 @@ Flak
 * Name: TOW Missile
 * Ammo: 1
 * Range: 1-1
-* Damage: Same Damage as Artillery 
+* Damage: Same Damage as Artillery (Vehicles Only)
 ##### Weapon 2:
 * Name: Machine Gun
 * Ammo: Infinite
