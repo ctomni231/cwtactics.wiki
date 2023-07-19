@@ -245,7 +245,18 @@ Flak
 
 ### Leader Unit - ??? (from ???)
 #### Traits
-* 
+* Move:
+* Move Type:
+* Fuel: 
+* Vision: 
+##### Weapon 1:
+* Name:
+* Ammo:
+* Range:
+##### Weapon 2:
+* Name:
+* Ammo:
+* Range:
 #### Abilities
 *
 
