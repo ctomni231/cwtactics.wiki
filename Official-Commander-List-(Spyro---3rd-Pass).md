@@ -646,7 +646,9 @@ Flak
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Reduces enemy air & naval attacks by 50% within it's attack radius. 
+* Disables the fire command of enemy air units within it's attack range.
+* [-20/+0] (enemy indirect units]
+
 
 ### Synergy
 
@@ -663,51 +665,57 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Warm Boots
+* **[Miss]**  Rain Clouds
+* **[Specialty]** Snow
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* Snow Immunity {Owned Units}
+* +1 Movement when in snow {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* Rain Penalty {Owned Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* +1 Movement {owned units}
+* [+10/+0] in snow {owned units}
 
-###  (COP) [?*]
+###  Blizzard (COP) [3*]
 
-* 
+* Current weather is set to Snow (1 Day)
+* [+0/+10] {owned units}
 
-### (SCOP) [?*]
+### Winter Fury (SCOP) [7*]
 
-* 
+* Current weather is set to Snow (1 Day)
+* -2 HP Damage {enemy units}
+* [+0/+10] {owned units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Frost Tank (from Flame Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
-##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Move: 5
+* Move Type: Treads
+* Vision: 2
+* Fuel: 60
+* Defense: Same as a Tank
+##### Weapon 1: 
+* Name: (Cryro Command)
+* Ammo: 3
+* Range: 1-5
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Cryro Grenades
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Incendiary Grenades
 #### Abilities
-*
+* Hidden in Snow
+* All fire abilities are replaced with ice.
 
 
 ***
