@@ -370,26 +370,25 @@ Flak
 * [+40/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - Skirmish (needs a cool name) Tank (from MD Tank)
+### Leader Unit - Viper (needs better name) Tank (from Tank)
 #### Traits
-* Move: 6
+* Move: 5
 * Move Type: River Treads
 * Vision: 2
-* Fuel: 70
-* Defense: Same as Medium Tank
+* Fuel: 50
+* Defense: Same as Ruin Medium Tank
 ##### Weapon 1:
 * Name: Cannon
-* Ammo: 6
+* Ammo: 5
 * Range: 1-1
-* Damage: Same as Medium tank
+* Damage: Same as Ruin Medium tank
 ##### Weapon 2:
 * Name: Machine Gun
 * Ammo: Infinite
 * Range: 1-1
-* Damage: Same as Medium Tank
+* Damage: Same as Ruin Medium Tank
 #### Abilities
-* Can cross rivers but it costs 3 movement points when entering river tiles.
-* Has 2 movement cost on river tiles. 
+* Can cross rivers but it costs 2 movement points when moving on, entering or leaving river tiles.
 * Perfect Movement (all weather) for non-river tiles. 
 * Cannot benefit from Terrain Defense. 
 
@@ -552,7 +551,7 @@ Flak
 ### Commander Zone (COZ) [0~? Range]
 
 * +1 indirect range {owned vehicle units}
-* +1 Terrain Star to [PLIN] & [WTLD] {owned units}
+* Double Terrain Stars to [PLIN] & [WTLD] {owned units}
 
 ### Beat Down (COP) [3*]
 
@@ -565,29 +564,30 @@ Flak
 * +1 Range {Indirect Vehicle Units}
 * +2 Movement (Direct Vehicle Units)
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Cavalry Tank (from MD Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Treads
+* Vision: 2
+* Fuel: 70
+* Defense: Same as MD Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Cannon
+* Ammo: 6
+* Range: 1-1
+* Damage: Same as Neotank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Neotank
 #### Abilities
-*
+* +1 Movement if starting on [PLIN] & [WTLD] Tiles. 
 
 ### Synergy
 
-* 
+* [Rachel] Orange Crush [2*]
+* [Jess] Heavy Metal [1*]
 
 
 
@@ -628,29 +628,30 @@ Flak
 * 1 [0~2] range 2 HP damage missile [highest combined unit value]
 * 1 [0~2] range 2 HP damage missile [highest combined HP]
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Guidance Missiles (from Missiles)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Mud Tires
+* Vision: 5
+* Fuel: 50
+* Defense: Same as a Mech
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Scud Missiles
+* Ammo: 3
+* Range: 3-6
+* Damage: Missile (Air), Tank (Land & Naval)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Reduces enemy air & naval attacks by 50% within it's attack radius. 
 
 ### Synergy
 
-* 
+* [Nell] Windfall [3*]
+* [Jake] Orange Crush [2*]
 
 
 
