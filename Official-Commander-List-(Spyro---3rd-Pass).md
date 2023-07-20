@@ -717,6 +717,9 @@ Flak
 * Hidden in Snow
 * All fire abilities are replaced with ice.
 
+### Synergy
+
+* [Grit] Snow Patrol [1*]
 
 ***
 
