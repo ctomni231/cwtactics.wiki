@@ -926,13 +926,22 @@ Flak
 
 * 
 
-### Lightning Drive (COP) [3*]
+### Lightning Drive V1 (COP) [4*]
 
-* 
+* All Units except Foot Soldiers can move again.
+* [-50/-70] {Owned Air Units}
+* [-50/-60] {Owned Non-Air Units}
+* +1 Movement {Owned Non-Foot Soldiers Units}
 
-### (SCOP) [?*]
+### Lightning Drive V2 (COP) [4*]
 
-* 
+* * [+15/+10] {Owned Air Units}
+* 2 Movement {Owned Non-Foot Soldiers Units}
+
+### Lightning Drive (SCOP) [9*]
+
+* All Units except Foot Soldiers can move again.
+* [+15/+10] {Owned Air Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
