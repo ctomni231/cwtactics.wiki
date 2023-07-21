@@ -866,7 +866,8 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* -50% morale bar charge rate {enemy units}
+*
 
 ###  Market Crash (COP) [2*]
 
@@ -875,7 +876,7 @@ Flak
 ### War Bonds (SCOP) [6*]
 
 * +100% Conversion of Damage to Funds  
-(+5/+0) for each star in enemy morale bar/ number of enemy players {owned units} (we need to work this out)
+* [+1/0] per 300G of funds. 
 
 ### Leader Unit - Howitzer (from Rockets)
 #### Traits
