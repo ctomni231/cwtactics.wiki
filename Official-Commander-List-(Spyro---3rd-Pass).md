@@ -727,55 +727,61 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Cats
+* **[Miss]** Rats
+* **[Specialty]** Indirect-Combat 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* +1 Range (All indirect units)
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-20/+0] [non-soldier direct units]
+
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* -1 blind spot range (minimum 1) {owned indirect units}
+* HP Reduction doesn't affect damage output {owned indirect units}
 
-###  (COP) [?*]
+### Snipe Attack (COP) [3*]
 
-* 
+* [+20/+0] {Owned Indirect Units}
+* +1 Range {Owned Indirect Units}
 
-### (SCOP) [?*]
+### Super Snipe (SCOP) [6*]
 
-* 
+* [+50/+0] {All Indirect Units}
+* +2 Range {All Indirect Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Siege Cannon (from Anti-Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 3
+* Move Type: Tread
+* Vision: 1
+* Fuel: 30
+* Defense: Same as Anti-Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Heavy Cannon
+* Ammo: 3
+* Range: 3-10
+* Damage: Same as Rockets
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+*Does not gain Range from D2D, COZ or Powers
+* (0-5%) Luck Range per additional Range from D2D, CoZ, and Powers
 
 ### Synergy
 
-* 
+* [Max] Big Country [2*]
+* [Olaf] Snow Patrol [1*]
 
 
 ***
