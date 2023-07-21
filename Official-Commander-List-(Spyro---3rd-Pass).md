@@ -976,31 +976,37 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]**  The sea
+* **[Miss]** Heights
+* **[Specialty]** Naval Units
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+0/+10] {Owned Naval Units}
+* =1 Movement {Naval Units}
+* Rain Immunity
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-20/+0] {Owned Air Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
 * 
 
-###  (COP) [?*]
+###  Tempest (COP) [4*]
 
-* 
+* +1 HP Damage {Enemy Units}
+* Enemy units lose 50% Fuel {Enemy Units}
 
-### (SCOP) [?*]
 
-* 
+### Typhoon (SCOP) [7*]
+
+* Deals 2 HP Damage {Enemy Units}
+* Enemy units lose 50% Fuel {Enemy Units}
+* Causes Rain for 1 day 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
