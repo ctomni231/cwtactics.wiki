@@ -799,46 +799,49 @@ Flak
 ### Daily Strengths (D2D)
 
 * -20% Unit Price {Owned Units}
+*(Free Upgrade Cost)
 
 ### Daily Weaknesses (D2D)
 
 * [-10/-10] {Owned Units}
+* 50% of the damage by the unit's worth in funds will be added to the player's funds
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* [+10/+10] {Owned Units}
 
-###  (COP) [?*]
+###  Gold Rush (COP) [3*]
 
-* 
+* The quantity of funds available is multiplied by 1.5x
 
-### (SCOP) [?*]
+### (SCOP) Power of Money [6*]
 
-* 
+* [+1/0] per 300G of funds. 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Partisan (from Infantry)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 3
+* Move Type: Mech
+* Vision: 2
+* Fuel: 99
+* Defense: Same as a Mech
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Firebomb
+* Ammo: 1
+* Range: 1-1
+* Damage: Same as Artillery (Soldiers) Same as Mech (Vehicles)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Rifle
+* Ammo: Infinite
+* Range: 1-1
+* Damage: 10% less than Infantry
 #### Abilities
-*
+* 2x Morale Bar gain {this unit}
+* +50% Capture Rate
 
 ### Synergy
 
-* 
+*
 
 
 ***
