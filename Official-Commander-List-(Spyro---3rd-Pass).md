@@ -804,15 +804,15 @@ Flak
 ### Daily Weaknesses (D2D)
 
 * [-10/-10] {Owned Units}
-* 50% of the damage by the unit's worth in funds will be added to the player's funds
 
 ### Commander Zone (COZ) [0~? Range]
 
 * [+10/+10] {Owned Units}
+* 50% of the damage by the unit's worth in funds will be added to the player's funds
 
-###  Gold Rush (COP) [3*]
+###  Gold Rush (COP) [2*]
 
-* The quantity of funds available is multiplied by 1.5x
+* The quantity of funds available is multiplied by 1.25x
 
 ### (SCOP) Power of Money [6*]
 
@@ -841,7 +841,7 @@ Flak
 
 ### Synergy
 
-*
+*[Sasha] Trust Fund [3*]
 
 
 ***
@@ -850,51 +850,52 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Truffles
+* **[Miss]** Pork Grinds
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* +10% income {owned properties}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
 * 
 
-###  (COP) [?*]
+###  Market Crash (COP) [2*]
 
-* 
+* Moral Bar Drain [(Current Funds / 50,000) x 100] {Enemy Players}
 
-### (SCOP) [?*]
+### War Bonds (SCOP) [6*]
 
-* 
+* +100% Conversion of Damage to Funds  
+(+5/+0) for each star in enemy morale bar/ number of enemy players {owned units} (we need to work this out)
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Howitzer (from Rockets)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Treads
+* Vision: 3
+* Fuel: 50
+* Defense: Same as Artillery 
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Rocket Cannon
+* Ammo: 6
+* Range: 3-6
+* Damage: Same as Rockets. 
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* [+20/+0] Vs Enemy units not on [MNTN], Hiding Places or Properties.  (This will need work)
 
 ### Synergy
 
