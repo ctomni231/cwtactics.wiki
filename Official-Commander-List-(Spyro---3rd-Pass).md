@@ -775,7 +775,7 @@ Flak
 * Range: N/A
 * Damage: N/A
 #### Abilities
-*Does not gain Range from D2D, COZ or Powers
+* Does not gain Range from D2D, COZ or Powers
 * (0-5%) Luck Range per additional Range from D2D, CoZ, and Powers
 
 ### Synergy
@@ -790,19 +790,19 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Olaf and Grit
+* **[Miss]** Black Hole
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* -20% Unit Price {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/-10] {Owned Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
