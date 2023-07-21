@@ -943,7 +943,7 @@ Flak
 * All Units except Foot Soldiers can move again.
 * [+15/+10] {Owned Air Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Storm Fighter (from Fighter)
 #### Traits
 * Move:
 * Move Type:
@@ -951,8 +951,8 @@ Flak
 * Fuel: 
 * Defense
 ##### Weapon 1:
-* Name:
-* Ammo:
+* Name: Supersonic Missiles
+* Ammo: 
 * Range:
 * Damage:
 ##### Weapon 2:
@@ -961,7 +961,9 @@ Flak
 * Range:
 * Damage:
 #### Abilities
-*
+* +100% Moral Charge with kills {This Units}
+* [+20/+0] {Vs. Enemy Air Units}
+* Can use Assist Command against any unit. 
 
 ### Synergy
 
@@ -1091,6 +1093,10 @@ Flak
 * **[Hit]** 
 * **[Miss]** 
 * **[Specialty]** 
+
+Tower Shield
+* [+15/+0] 
+* [+15/+0] against indirect attacks
 
 * **[Veteran Rank]** 
 
