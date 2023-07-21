@@ -852,7 +852,7 @@ Flak
 
 * **[Hit]** Truffles
 * **[Miss]** Pork Grinds
-* **[Specialty]** 
+* **[Specialty]** Morale & War Funds
 
 * **[Veteran Rank]** 
 
@@ -866,8 +866,7 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* -50% morale bar charge rate {enemy units}
-*
+* -25% morale bar charge rate {enemy units}
 
 ###  Market Crash (COP) [2*]
 
@@ -876,7 +875,8 @@ Flak
 ### War Bonds (SCOP) [6*]
 
 * +100% Conversion of Damage to Funds  
-* [+1/0] per 300G of funds. 
+* [+((Current Funds / 50,000) x 50)/+0] {Owned Units}
+
 
 ### Leader Unit - Howitzer (from Rockets)
 #### Traits
@@ -900,7 +900,7 @@ Flak
 
 ### Synergy
 
-* 
+* [Colin] Trust Fund [3*]
 
 
 ***
