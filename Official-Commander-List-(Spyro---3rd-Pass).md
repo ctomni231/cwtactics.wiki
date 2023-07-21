@@ -907,25 +907,26 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Lucky googles
+* **[Miss]** Swimming 
+* **[Specialty]** Air Superiority 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+15/+10] {Owned Air Units}
+* -2 fuel cost per day {Owned Air Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-20/+0] {Owned Naval Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
 * 
 
-###  (COP) [?*]
+### Lightning Drive (COP) [3*]
 
 * 
 
