@@ -217,10 +217,11 @@ Flak
 * **[Miss]** Downtime
 * **[Specialty]** High Luck & Cheating Death
 
-* **[Veteran Rank]** 
+
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Always attack with max luck {owned units}
 *  [+0/+10] Luck {Owned Units}
 *  **[Cheat Death]** Units has a 10% chance to of remaining at 0.1 HP, ignoring destruction. {Owned Units}
 
@@ -279,10 +280,9 @@ Flak
 * **[Miss]**  Waking up early
 * **[Specialty]** Heals & Repairs
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
 * Free Repairs {Owned Units}
 * 50% Build Rate to Temp Buildings {Owned Units}
 * Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}
@@ -344,14 +344,15 @@ Flak
 * **[Miss]** Studying
 * **[Specialty]** Direct-Combat
 
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
+* [Veteran Rank] [+30/+0] {owned non-soldier direct units}
 * [+20/+0] {Owned Non-soldier direct units}
 
 ### Daily Weaknesses (D2D)
 
+* [Veteran Rank] [-0/-10] (indirect units)
 * -1 range {owned indirect units}
 * [-10/+0] {owned indirect units}
 
@@ -409,10 +410,9 @@ Flak
 * **[Miss]** Cowards
 * **[Specialty]** Soldiers 
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* [Veteran Rank] [Revival] 25% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
 * +50% Capture Rate {owned soldier units}
 * [+30/+0] {owned soldier units}
 * +1 movement {owned transport units}
@@ -476,8 +476,6 @@ Flak
 * **[Miss]** Medicine
 * **[Specialty]** Unit Price
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
 * -10% Unit Price {Owned Units}
@@ -493,10 +491,12 @@ Flak
 
 ###  Barter (COP) [3*]
 
+*[Veteran Rank] -20% Unit Price during Powers {owned units}
 *-20% Unit Price {Owned Units}
 
 ### Merchant Union (SCOP) [6*]
 
+* [Veteran Rank] -20% Unit Price during Powers {owned units}
 * City Deployment at +20% of 100% Unit Price {owned ground units}
 
 ### Leader Unit - Smuggler (from Recon)
@@ -533,12 +533,13 @@ Flak
 
 * **[Hit]** Clubbin'
 * **[Miss]** Easy Listening 
-* **[Specialty]** 
+* **[Specialty]** Plains & Wastelands
 
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
+* [Veteran Rank] First-strike counterattacks on [PLIN] & [WTLD] Tiles {owned units}
+* [Veteran Rank] +1 Range on [PLIN] & [WTLD] Tiles {owned indirect vehicle units}
 * [+20/0] On [PLIN] & [WTLD] Tiles {Owned Units}
 * [+10/+0] {Owned Vehicle Units}
 * Perfect Movement [All Weather] on [PLIN] & [WTLD] Tiles {owned units}
@@ -550,7 +551,7 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* +1 indirect range {owned vehicle units}
+* +1 range {owned indirect vehicle units}
 * Double Terrain Stars to [PLIN] & [WTLD] {owned units}
 
 ### Beat Down (COP) [3*]
@@ -589,22 +590,19 @@ Flak
 * [Rachel] Orange Crush [2*]
 * [Jess] Heavy Metal [1*]
 
-
-
 ***
 
 ## Rachel
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Hard Work
+* **[Miss]** Excuses
 * **[Specialty]** Increased Productivity  (Needs work)
-
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]**  Free Repairs {owned units}
 * -5% Unit Cost (Owned Units)
 * +1 Repair Rate (Owned Units)
 * 1.5x Temp Building & Leader Unit Limit (Rounds Down) {owned units}
@@ -616,7 +614,8 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* **[Cheat Death]** Units has a 25% chance to of remaining at 0.1 HP, ignoring destruction. 
+* **[Veteran Rank]**  Enemy Targeted Powers and Abilities can't strike inside her zone
+*  **[Cheat Death]** Units has a 25% chance to of remaining at 0.1 HP, ignoring destruction. 
 
 ### Lucky Lass (COP) [3*]
 * [+0/+20] Luck {Owned Units}
@@ -669,10 +668,9 @@ Flak
 * **[Miss]**  Rain Clouds
 * **[Specialty]** Snow
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Weather during powers last 1 extra day​​
 * Snow Immunity {Owned Units}
 * +1 Movement when in snow {owned units}
 
@@ -731,10 +729,10 @@ Flak
 * **[Miss]** Rats
 * **[Specialty]** Indirect-Combat 
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Indirect Units can use assist twice in a turn {Owned Indirect units}
+* **[Veteran Rank]** HP Reduction doesn't affect damage output {owned indirect units}
 * +1 Range (All indirect units)
 
 ### Daily Weaknesses (D2D)
@@ -792,14 +790,13 @@ Flak
 
 * **[Hit]** Olaf and Grit
 * **[Miss]** Black Hole
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Specialty]** Cheap Units
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Increases deployment funds by 25% during powers
 * -20% Unit Price {Owned Units}
-*(Free Upgrade Cost)
+* (Free Upgrade Cost)
 
 ### Daily Weaknesses (D2D)
 
@@ -854,10 +851,9 @@ Flak
 * **[Miss]** Pork Grinds
 * **[Specialty]** Morale & War Funds
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Cannot charge Morale during activation of powers {enemy players}
 * +10% income {owned properties}
 
 ### Daily Weaknesses (D2D)
