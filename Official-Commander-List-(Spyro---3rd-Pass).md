@@ -911,10 +911,9 @@ Flak
 * **[Miss]** Swimming 
 * **[Specialty]** Air Superiority 
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Enemy can't counterattack {owned air units}
 * [+15/+10] {Owned Air Units}
 * -2 fuel cost per day {Owned Air Units}
 
@@ -924,6 +923,7 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
+* [+0/+20] (Vs. Air-Def units)
 * 
 
 ### Lightning Drive V1 (COP) [4*]
@@ -935,31 +935,31 @@ Flak
 
 ### Lightning Drive V2 (COP) [4*]
 
-* * [+15/+10] {Owned Air Units}
+* * [+5/+10] {Owned Air Units}
 * 2 Movement {Owned Non-Foot Soldiers Units}
 
 ### Lightning Drive (SCOP) [9*]
 
 * All Units except Foot Soldiers can move again.
-* [+15/+10] {Owned Air Units}
+* [+5/+10] {Owned Air Units}
 
-### Leader Unit - Storm Fighter (from Fighter)
+### Leader Unit - Lightning Fighter (from Fighter)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 9
+* Move Type: Air
+* Vision: 5
+* Fuel: 99
+* Defense: 10% more than a fighter. 
 ##### Weapon 1:
 * Name: Supersonic Missiles
-* Ammo: 
-* Range:
-* Damage:
+* Ammo: 6
+* Range: 1-1
+* Damage: Fighter (vs Air), Stealth (vs ground), & seaplane (vs naval)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
 * +100% Moral Charge with kills {This Units}
 * [+20/+0] {Vs. Enemy Air Units}
