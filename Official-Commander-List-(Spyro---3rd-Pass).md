@@ -914,7 +914,7 @@ Flak
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Enemy can't counterattack {owned air units}
-* [+15/+10] {Owned Air Units}
+* [+20/+10] {Owned Air Units}
 * -2 fuel cost per day {Owned Air Units}
 
 ### Daily Weaknesses (D2D)
@@ -935,7 +935,7 @@ Flak
 
 ### Lightning Drive V2 (COP) [4*]
 
-* * [+5/+10] {Owned Air Units}
+* * [+0/+10] {Owned Air Units}
 * 2 Movement {Owned Non-Foot Soldiers Units}
 
 ### Lightning Drive (SCOP) [9*]
