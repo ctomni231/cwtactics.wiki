@@ -924,7 +924,7 @@ Flak
 ### Commander Zone (COZ) [0~? Range]
 
 * [+0/+20] (Vs. Air-Def units)
-* 
+* -50% counterattacks {enemy units}
 
 ### Lightning Drive V1 (COP) [4*]
 
