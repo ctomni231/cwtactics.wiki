@@ -390,7 +390,7 @@ Flak
 * Damage: Same as Ruin Medium Tank
 #### Abilities
 * Can cross rivers but it costs 2 movement points when moving on, entering or leaving river tiles.
-* Perfect Movement (all weather) for non-river tiles. 
+* Perfect Movement [Clear] for non-river tiles. 
 * Cannot benefit from Terrain Defense. 
 
 ### Synergy
@@ -924,8 +924,7 @@ Flak
 ### Commander Zone (COZ) [0~? Range]
 
 * [+0/+20] (Vs. Air-Def units)
-*  (owned units}
-* 
+*  Perfect Movement [Clear] {Non-foot soldier units}
 
 ### Lightning Drive V1 (COP) [4*]
 
@@ -952,7 +951,7 @@ Flak
 * Fuel: 99
 * Defense: 10% more than a fighter. 
 ##### Weapon 1:
-* Name: Supersonic Missiles
+* Name: Omni-Missiles
 * Ammo: 6
 * Range: 1-1
 * Damage: Fighter (vs Air), Stealth (vs ground), & seaplane (vs naval)
@@ -968,7 +967,9 @@ Flak
 
 ### Synergy
 
-* 
+* [Sami] Earth and Sky [3*]
+* [Andy] Air Lift [2*]
+* [Drake] Stormwatch [2*]
 
 
 ***
