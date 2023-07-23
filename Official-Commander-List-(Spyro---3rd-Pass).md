@@ -935,7 +935,7 @@ Flak
 
 ### Lightning Drive V2 (COP) [4*]
 
-* * [+0/+10] {Owned Air Units}
+* [+0/+10] {Owned Air Units}
 * 2 Movement {Owned Non-Foot Soldiers Units}
 
 ### Lightning Drive (SCOP) [9*]
@@ -980,14 +980,15 @@ Flak
 
 * **[Hit]**  The sea
 * **[Miss]** Heights
-* **[Specialty]** Naval Defense 
+* **[Specialty]** Naval & Rain 
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** Rainy Weather replaces Clear Weather
 
 ### Daily Strengths (D2D)
 
 * [+0/+10] {Owned Naval Units}
-* =1 Movement {Naval Units}
+* +1 Movement {Naval Units}
+* [+10/+0] in Rain {Owned Units}
 * Rain Immunity
 
 ### Daily Weaknesses (D2D)
@@ -996,39 +997,43 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* +2 Terrain Stars {Owned Ground & Naval}
+* Steals income {enemy properties}
+*
 
-###  Tempest (COP) [4*]
+###  Tempest (synonym to squall but cooler sounding) (COP) [4*]
 
 * +1 HP Damage {Enemy Units}
 * Enemy units lose 50% Fuel {Enemy Units}
-
+* **[Veteran Rank]** +1 Vision {Owned Units}
 
 ### Typhoon (SCOP) [7*]
 
 * Deals 2 HP Damage {Enemy Units}
 * Enemy units lose 50% Fuel {Enemy Units}
 * Causes Rain for 1 day 
+* **[Veteran Rank]**  +1 Vision  & Piercing Vison {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Missile Sub (from Sub)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Ship
+* Vision: 5
+* Fuel: 60
+* Defense 20% Stronger than a sub.
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Missile
+* Ammo: 5
+* Range: 3-8
+* Damage: Same as a Battleship 
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Can see hidden subs within it's vision Range
+* Cannot attack when Dived. 
 
 ### Synergy
 
