@@ -980,7 +980,7 @@ Flak
 
 * **[Hit]**  The sea
 * **[Miss]** Heights
-* **[Specialty]** Naval Units
+* **[Specialty]** Naval Defense 
 
 * **[Veteran Rank]** 
 
