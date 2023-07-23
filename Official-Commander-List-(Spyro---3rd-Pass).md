@@ -999,7 +999,7 @@ Flak
 
 * +2 Terrain Stars {Owned Ground & Naval}
 * Steals income {enemy properties}
-*
+* Deals double direct HP damage {enemy units} (need ajdusting)
 
 ###  Tempest (synonym to squall but cooler sounding) (COP) [4*]
 
@@ -1037,7 +1037,7 @@ Flak
 
 ### Synergy
 
-* 
+* [Eagle] Stormwatch [2*] 
 
 
 ***
