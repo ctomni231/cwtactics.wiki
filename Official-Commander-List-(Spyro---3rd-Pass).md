@@ -1072,7 +1072,7 @@ Flak
 
 ### Overdrive (SCOP) [6*]
 
-* [+20/+0] {Owned Vehicle Units}
+* [+40/+0] {Owned Vehicle Units}
 * +1 Movement {Owned Vehicle Units}
 * Supplies Restored {Owned Units}
 
