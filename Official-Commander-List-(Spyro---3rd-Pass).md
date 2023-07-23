@@ -1046,51 +1046,55 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Dandelions
+* **[Miss]** Unfit COs
+* **[Specialty]** Vehicle-Combat
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+20/+0] {Owned Vehicle Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/+0] {Owned Naval & Air Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
 * 
 
-###  (COP) [?*]
+### Turbo Charge (COP) [3*]
 
-* 
+* [+20/+0] {Owned Vehicle Units}
+* +1 Movement {Owned Vehicle Units}
+* Supplies Restored {Owned Units}
 
-### (SCOP) [?*]
+### Overdrive (SCOP) [6*]
 
-* 
+* [+20/+0] {Owned Vehicle Units}
+* +1 Movement {Owned Vehicle Units}
+* Supplies Restored {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Tank Hunter (from Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Treads
+* Vision: 1
+* Fuel: 50
+* Defense: Same as MD Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: AP Cannon
+* Ammo: 5
+* Range: 1-1
+* Damage: Same as Anti-Tank (against armor), Same as MD Tank (all but armor)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as MD Tank
 #### Abilities
-*
+* Destroys any remaining fuel {Enemy Vehicle Units}
 
 ### Synergy
 
