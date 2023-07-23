@@ -1062,7 +1062,9 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+*  [+10/+0]  {Owned Units} or [+20/+0] when attacking (owned vehicle units}
+* +1 Movement {Owned vehicles Units}
+* Ignores Enemy CO Zone Abilities {Owned Units}
 
 ### Turbo Charge (COP) [3*]
 
