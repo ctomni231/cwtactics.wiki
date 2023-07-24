@@ -285,7 +285,7 @@ Flak
 * **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
 * Free Repairs {Owned Units}
 * 50% Build Rate to Temp Buildings {Owned Units}
-* $`\textcolor{red}{\text{ Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units} }}`$
+* `#ffd700 Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}`
 
 ### Daily Weaknesses (D2D)
 
