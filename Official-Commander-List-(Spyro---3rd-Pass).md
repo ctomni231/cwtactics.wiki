@@ -1100,7 +1100,8 @@ Flak
 
 ### Synergy
 
-* 
+* [Javier] Green Flash [1*]
+* [Jake] Heavy Metal [1*]
 
 
 ***
@@ -1114,7 +1115,7 @@ Flak
 * **[Specialty]** 
 
 Tower Shield
-* [+15/+0] 
+* [+15/+0] against all attacks
 * [+15/+0] against indirect attacks
 
 * **[Veteran Rank]** 
