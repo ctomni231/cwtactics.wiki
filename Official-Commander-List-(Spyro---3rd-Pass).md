@@ -285,7 +285,7 @@ Flak
 * **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
 * Free Repairs {Owned Units}
 * 50% Build Rate to Temp Buildings {Owned Units}
-* `Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}`
+* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1110,9 +1110,9 @@ Flak
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Honor
+* **[Miss]** Retreating
+* **[Specialty]** Indirect Defense
 
 Tower Shield
 * [+15/+0] against all attacks
@@ -1122,47 +1122,59 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-* 
+*  [+0/+20] VS. Indirect Attacks {Owned Units}
+*  [+???/+0] to COM Towers. 
+
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* [+0/+10]% VS. All Combat Attacks {Owned Units}
+* Assist can't target in zone {owned units}
 
-###  (COP) [?*]
+###  Tower Shield (COP) [3*]
 
-* 
+* [+0/+20] Vs. Indirect Attacks {Owned Units}
+* COM Tower Bonus is Doubled {Owned Units}
 
-### (SCOP) [?*]
+### Tower of Power V1 [6*]
+* [+0/+40 Vs. Indirect Attacks {Owned Units}
+* COM Tower Bonus is Tripled {Owned Units}
 
-* 
+### Royal Charge V2 (SCOP) [6*]
 
-### Leader Unit - ??? (from ???)
+* [+5%/+0%] per movement used {owned units}
+* [+0/+40 VS. Indirect attacks {owned Units}
+* COM Tower Bonus is Doubled {Owned Units}
+
+### Leader Unit - Chaperon (from Anti-Air)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Tread
+* Vision: 2
+* Fuel: 60
+* Defense: Same as Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Gatling
+* Ammo: 6
+* Range: 1-3
+* Damage: Same as Anti-Air {non-air}, same as missiles {Vs air}
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Can reduce an enemy's attack power by their own unit strength once per enemy turn.
+* Can negate any indirect attack within its range.
 
 ### Synergy
 
-* 
+* [Kanbei] Code of Honor [1*]
+* [Jess] Green Flash [1*]
 
 ***
 
