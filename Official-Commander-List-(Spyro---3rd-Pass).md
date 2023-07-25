@@ -1189,11 +1189,10 @@ Tower Shield
 * **[Miss]** Computers
 * **[Specialty]** 
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
-* [+20/+10] {Owned Units}
+* **[Veteran Rank]** (+10/+10) {owned units}
+* [+20/+20] {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1201,39 +1200,43 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* CO Unit Starts at Rank 1 instead of Rank 0 {Owned Units}
+* Experience to each rank is doubled {Owned Units}
+* [+10/+0] units not at full HP {Owned Units}
 
-### Morale Boost (COP) [4*]
+### Morale Boost (COP) [4 or 5*]
 
 * [+20/+0] {Owned Units}
 
-### Samurai Spirit (SCOP) [7*]
+### Samurai Spirit (SCOP) [7 or 8*]
 
-* 
+* [+20/+20] {Owned Units}
+* Counter-attacks will be multiplied by 2
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Royal Guard (from Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Tread
+* Vision: 2
+* Fuel: 60
+* Defense: Same ad MD Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Cannon
+* Ammo: 6
+* Range: 1-1
+* Damage: Same as MD Tank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as MD Tank
 #### Abilities
-*
+* Counterattacks are increased by 1.5. 
 
 ### Synergy
 
-* 
+* [Sonja] Battle Standard [3*]
+* [Javier] Code of Honor [1*]
 
 
 ***
@@ -1242,8 +1245,8 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Computers
+* **[Miss]** Bugs
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
@@ -1254,7 +1257,7 @@ Tower Shield
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-5/+0] Luck {Owned Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
