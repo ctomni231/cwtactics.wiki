@@ -1118,10 +1118,9 @@ Tower Shield
 * [+15/+0] against all attacks
 * [+15/+0] against indirect attacks
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** 25% chance of indirect fire immunity during combat
 *  [+0/+20] VS. Indirect Attacks {Owned Units}
 *  [+???/+0] to COM Towers. 
 
@@ -1186,29 +1185,29 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Sonja
+* **[Miss]** Computers
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+20/+10] {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* +20% Unit Price
 
 ### Commander Zone (COZ) [0~? Range]
 
 * 
 
-###  (COP) [?*]
+### Morale Boost (COP) [4*]
 
-* 
+* [+20/+0] {Owned Units}
 
-### (SCOP) [?*]
+### Samurai Spirit (SCOP) [7*]
 
 * 
 
