@@ -1181,6 +1181,22 @@ Tower Shield
 
 ***
 
+Tag Power & Dual Strike
+* [+10/+0] when next to friendly unit
+* +50% counterattack
+
+Knuckleduster & Haymaker
+* [+15/+0] when attacking
+* [+0/-50] when defending
+* +1 extra attack per turn
+
+Enhanced Vision & Counter Break
+* +1 slight range
+* [+0/+20] when defending from direct attacks
+
+
+
+
 ## Kanbei
 
 ### Statistics
