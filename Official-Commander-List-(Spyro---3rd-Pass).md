@@ -1253,7 +1253,10 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-* 
+* Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
+* Hidden HP {Owned Units}
+* +1 Vision {Owned Units}
+* +50% counterattack {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1263,32 +1266,41 @@ Tower Shield
 
 * 
 
-###  (COP) [?*]
+###  (COP) Enhanced Vision [3*]
 
-* 
+* Terrain Stars is reduced by 2 with min of 0 {Enemy Units}
+* +1 Vision {Owned Units}
+* Piecing Vision {Owned Units}
 
-### (SCOP) [?*]
 
-* 
+### (SCOP) Counter Break [5*]
 
-### Leader Unit - ??? (from ???)
+* Terrain Stars is reduced by 3 with min of 0 {Enemy Units}
+*  First-strike counterattacks (no counterattack bonus). {owned units}
+* +1 Vision {Owned Units}
+* Piecing Vision {Owned Units}
+
+### Leader Unit - Intel Truck (from Recon) [This one will need work]
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Mud Tires
+* Vision: 1
+* Fuel: 50
+* Defense: 
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: (CommJammer)
+* Ammo: N/A
+* Range: 1-3
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
+* Deploy Command triggers AFoW
+* AFoW Tiles act like Forests in Fog
+* Does not show till revealed in Fog
 *
 
 ### Synergy
