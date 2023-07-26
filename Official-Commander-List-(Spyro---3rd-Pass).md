@@ -1182,19 +1182,6 @@ Tower Shield
 
 ***
 
-
-Knuckleduster & Haymaker
-* [+15/+0] when attacking
-* [+0/-50] when defending
-* +1 extra attack per turn
-
-Enhanced Vision & Counter Break
-* +1 slight range
-* [+0/+20] when defending from direct attacks
-
-
-
-
 ## Kanbei
 
 ### Statistics
@@ -1483,13 +1470,10 @@ Enhanced Vision & Counter Break
 
 * 
 
-###  (COP) [?*]
 
-* 
+### Meteor Strike (SCOP) [10*]
 
-### (SCOP) [?*]
-
-* 
+* [+20/+0] {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
