@@ -1466,10 +1466,12 @@ Tower Shield
 
 * 
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~0 Range]
 
 * 
 
+### Passive Ability [5*]
+*
 
 ### Meteor Strike (SCOP) [10*]
 
