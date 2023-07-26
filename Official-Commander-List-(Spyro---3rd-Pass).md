@@ -347,12 +347,12 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* [Veteran Rank] [+30/+0] {owned non-soldier direct units}
+* **[Veteran Rank]** [+30/+0] {owned non-soldier direct units}
 * [+20/+0] {Owned Non-soldier direct units}
 
 ### Daily Weaknesses (D2D)
 
-* [Veteran Rank] [-0/-10] (indirect units)
+* **[Veteran Rank]** [-0/-10] (owned indirect units)
 * -1 range {owned indirect units}
 * [-10/+0] {owned indirect units}
 
@@ -412,7 +412,7 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* [Veteran Rank] [Revival] 25% chance a Killed unit can revive at nearest allied property {Owned Soldier units}
+* **[Veteran Rank]** **[Revival]** 25% chance a Killed unit can revive at full HP at nearest allied property {Owned Soldier units}
 * +50% Capture Rate {owned soldier units}
 * [+30/+0] {owned soldier units}
 * +1 movement {owned transport units}
@@ -488,15 +488,16 @@ Flak
 
 * Can resupply and repair from any property {owned units}
 * Takes no luck damage from enemy units {owned units}
+* Unit Price drop is converted to firepower bonus {owned units} [This will need work]
 
 ###  Barter (COP) [3*]
 
-*[Veteran Rank] -20% Unit Price during Powers {owned units}
+* **[Veteran Rank]** -20% Unit Price during Powers {owned units}
 *-20% Unit Price {Owned Units}
 
 ### Merchant Union (SCOP) [6*]
 
-* [Veteran Rank] -20% Unit Price during Powers {owned units}
+* **[Veteran Rank]** -20% Unit Price during Powers {owned units}
 * City Deployment at +20% of 100% Unit Price {owned ground units}
 
 ### Leader Unit - Smuggler (from Recon)
@@ -538,8 +539,8 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* [Veteran Rank] First-strike counterattacks on [PLIN] & [WTLD] Tiles {owned units}
-* [Veteran Rank] +1 Range on [PLIN] & [WTLD] Tiles {owned indirect vehicle units}
+* **[Veteran Rank]** First-strike counterattacks on [PLIN] & [WTLD] Tiles {owned units}
+* **[Veteran Rank]** +1 Range on [PLIN] & [WTLD] Tiles {owned indirect vehicle units}
 * [+20/0] On [PLIN] & [WTLD] Tiles {Owned Units}
 * [+10/+0] {Owned Vehicle Units}
 * Perfect Movement [All Weather] on [PLIN] & [WTLD] Tiles {owned units}
