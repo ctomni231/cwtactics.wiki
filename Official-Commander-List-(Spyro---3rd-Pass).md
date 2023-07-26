@@ -1340,10 +1340,10 @@ Enhanced Vision & Counter Break
 * **[Miss]** Busy Malls
 * **[Specialty]** Foot Soldiers & Copters
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** (+20/+0) {owned copter units}
+* **[Veteran Rank]** +2 Movement {owned copter units}
 * [+30/+0] {Owned Foot Soldiers}
 * [+50/+0] {Owned B-Copters}
 * +1 Movement {Owned Transport Units}
@@ -1371,7 +1371,7 @@ Enhanced Vision & Counter Break
 * {+20/+0} {Owned B-Copters}
 * +1 Movement {Owned Copters}
 
-### Leader Unit Mobile Helipad -  (from APC)
+### Leader Unit - Mobile Helipad  (from APC)
 #### Traits
 * Move: 4
 * Move Type: Tread
@@ -1396,7 +1396,8 @@ Enhanced Vision & Counter Break
 
 ### Synergy
 
-* 
+* [Hachi] Grizzled Vets [2*]
+* [Grimm] Rolling Thunder [1*]
 
 
 ***
