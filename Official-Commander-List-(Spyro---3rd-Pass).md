@@ -1460,11 +1460,13 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-* 
+* [+20/+0] {Owned Units}
+* Perfect Movement [Clear & Rain]
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [+0/-10] {Owned Units}
+* CO Zone cannot Grow
 
 ### Commander Zone (COZ) [0~0 Range]
 
