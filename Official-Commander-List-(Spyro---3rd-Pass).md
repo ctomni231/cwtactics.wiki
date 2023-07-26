@@ -377,17 +377,17 @@ Flak
 * Move Type: River Treads
 * Vision: 2
 * Fuel: 50
-* Defense: Same as Ruin Medium Tank
+* Defense: Same as Ruin MD Tank
 ##### Weapon 1:
 * Name: Cannon
 * Ammo: 5
 * Range: 1-1
-* Damage: Same as Ruin Medium tank
+* Damage: Same as Ruin MD tank
 ##### Weapon 2:
 * Name: Machine Gun
 * Ammo: Infinite
 * Range: 1-1
-* Damage: Same as Ruin Medium Tank
+* Damage: Same as Ruin MD Tank
 #### Abilities
 * Can cross rivers but it costs 2 movement points when moving on, entering or leaving river tiles.
 * Perfect Movement [Clear] for non-river tiles. 
@@ -1181,9 +1181,6 @@ Tower Shield
 
 ***
 
-Tag Power & Dual Strike
-* [+10/+0] when next to friendly unit
-* +50% counterattack
 
 Knuckleduster & Haymaker
 * [+15/+0] when attacking
@@ -1406,55 +1403,57 @@ Enhanced Vision & Counter Break
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Doughnuts
+* **[Miss]** Planning
 * **[Specialty]** 
-
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** First-Strike Counterattacks {Owned Units}
+* [+30/+0] {Owned Units}
+* +1 Movement {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [+0/-20] {All Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* [+0/+20] Vs. Direct Attacks {Owned Units}
+* Enemy can't counterattack {Enemy Units}
 
-###  (COP) [?*]
 
-* 
+### Knuckleduster (COP) [3*]
 
-### (SCOP) [?*]
+* [+30/+0] {All Units}
 
-* 
+### (SCOP) [6*]
 
-### Leader Unit - ??? (from ???)
+* [+60/+0] {All Units}
+
+### Leader Unit - AT Cycle (from Bike)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 8
+* Move Type: Mud Tires
+* Vision: 3
+* Fuel: 50
+* Defense: Same as a Bike
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Cannon
+* Ammo: 5
+* Range: 1-1
+* Damage: Same as Ruin MD Tank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+*  None
 
 ### Synergy
 
-* 
+* [Sensei] Rolling Thunder [1*]
 
 ***
 
