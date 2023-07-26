@@ -1054,7 +1054,7 @@ Flak
 
 ### Daily Strengths (D2D)
 
-* [+20/+0] {Owned Vehicle Units}
+* [+20/+0] {Owned non-bike Vehicle Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1062,20 +1062,20 @@ Flak
 
 ### Commander Zone (COZ) [0~? Range]
 
-*  [+10/+0]  {Owned Units} or [+20/+0] when attacking (owned vehicle units}
-* +1 Movement {Owned vehicles Units}
+*  [+10/+0]  {Owned Units} or [+20/+0] when attacking (owned non-bike vehicle units}
+* +1 Movement {Owned non-bike vehicles Units}
 * Ignores Enemy CO Zone Abilities {Owned Units}
 
 ### Turbo Charge (COP) [3*]
 
-* [+20/+0] {Owned Vehicle Units}
-* +1 Movement {Owned Vehicle Units}
+* [+20/+0] {Owned non-bike Vehicle Units}
+* +1 Movement {Owned non-bike Vehicle Units}
 * Supplies Restored {Owned Units}
 
 ### Overdrive (SCOP) [6*]
 
-* [+40/+0] {Owned Vehicle Units}
-* +1 Movement {Owned Vehicle Units}
+* [+40/+0] {Owned non-bike Vehicle Units}
+* +1 Movement {Owned non-bike Vehicle Units}
 * Supplies Restored {Owned Units}
 
 ### Leader Unit - Tank Hunter (from Tank)
@@ -1336,51 +1336,64 @@ Enhanced Vision & Counter Break
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Lazy, rainy days
+* **[Miss]** Busy Malls
+* **[Specialty]** Foot Soldiers & Copters
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+30/+0] {Owned Foot Soldiers}
+* [+50/+0] {Owned B-Copters}
+* +1 Movement {Owned Transport Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* {-10/+0} {Owned Vehicle & Naval Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* +30% Capture Rate {Owned Units}
+* Non-Commander enemy units lose all ranks
+* (+0/+20) {owned transport units}
 
-###  (COP) [?*]
+###  Copter Command (COP) [3*]
 
-* 
+* Can build 9HP Infantry on all owned cities for full price
+* {+20/+0} {Owned B-Copters}
+* +1 Movement {Owned Copters}
 
-### (SCOP) [?*]
 
-* 
+### Airborne Assault (SCOP) [7*]
 
-### Leader Unit - ??? (from ???)
+* Can build 9HP Mechs on all owned cities for full price
+* {+20/+0} {Owned B-Copters}
+* +1 Movement {Owned Copters}
+
+### Leader Unit Mobile Helipad -  (from APC)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 4
+* Move Type: Tread
+* Vision: 1
+* Fuel: 50
+* Defense Same as APC
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Can transport 1 copter unit.
+* Resupplied and repairs transported unit
+* Can Build Copter Units at (Normal Cost + 2000) funds
+
+
 ### Synergy
 
 * 
