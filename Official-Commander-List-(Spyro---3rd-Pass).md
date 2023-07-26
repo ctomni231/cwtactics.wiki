@@ -1272,26 +1272,31 @@ Enhanced Vision & Counter Break
 * Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
 * Hidden HP {Owned Units}
 * +1 Vision {Owned Units}
-* +50% counterattack {Owned Units}
+* Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
+
 
 ### Daily Weaknesses (D2D)
 
 * [-5/+0] Luck {Owned Units}
 
+
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* [+0/+10] Luck {Owned Units}
+* Hidden in Hiding Place Tiles {Owned Units}
+* Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
 
-###  (COP) Enhanced Vision [3*]
 
-* Terrain Stars is reduced by 2 with min of 0 {Enemy Units}
+### Enhanced Vision (COP) [3*]
+
+* Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
 * +1 Vision {Owned Units}
 * Piecing Vision {Owned Units}
 
 
-### (SCOP) Counter Break [5*]
+### Counter Break (SCOP) [5*]
 
-* Terrain Stars is reduced by 3 with min of 0 {Enemy Units}
+* Terrain Stars is reduced by 2 with min of 0 {Enemy Units}
 *  First-strike counterattacks (no counterattack bonus). {owned units}
 * +1 Vision {Owned Units}
 * Piecing Vision {Owned Units}
@@ -1300,9 +1305,9 @@ Enhanced Vision & Counter Break
 #### Traits
 * Move: 6
 * Move Type: Mud Tires
-* Vision: 1
+* Vision: 3
 * Fuel: 50
-* Defense: 
+* Defense: Same as a Recon
 ##### Weapon 1:
 * Name: (CommJammer)
 * Ammo: N/A
@@ -1314,14 +1319,15 @@ Enhanced Vision & Counter Break
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Deploy Command triggers AFoW
-* AFoW Tiles act like Forests in Fog
-* Does not show till revealed in Fog
-*
+* Deploy Command triggers AFoW (Artificial Fog of War) field
+* AFoW (Artificial Fog of War) Tiles act like Forests Tiles in FoW
+* AFoW Tiles can still be effected by the Flame Tank. 
 
 ### Synergy
 
-* 
+* [Kanbei] Battle Standard [3*]
+* [Sami] Girl Power [1*]
+* [Lash] Brainstorm [1*]
 
 
 ***
