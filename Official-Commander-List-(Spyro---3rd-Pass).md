@@ -1265,14 +1265,12 @@ Enhanced Vision & Counter Break
 * **[Miss]** Bugs
 * **[Specialty]** 
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Units outside enemy vision range are hidden {owned units}
 * Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
 * Hidden HP {Owned Units}
 * +1 Vision {Owned Units}
-* Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
 
 
 ### Daily Weaknesses (D2D)
@@ -1283,20 +1281,22 @@ Enhanced Vision & Counter Break
 ### Commander Zone (COZ) [0~? Range]
 
 * [+0/+10] Luck {Owned Units}
-* Hidden in Hiding Place Tiles {Owned Units}
-* Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
+* +50% Counterattacks {Owned Units}
+* [+50/+0] when first-strike counterattacks is active. {Owned Units}
+
 
 
 ### Enhanced Vision (COP) [3*]
 
-* Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
+* Terrain Stars is reduced by 2 with min of 0 {Enemy Units}
+* +50% Counterattacks {Owned Units}
 * +1 Vision {Owned Units}
 * Piecing Vision {Owned Units}
 
 
 ### Counter Break (SCOP) [5*]
 
-* Terrain Stars is reduced by 2 with min of 0 {Enemy Units}
+* Terrain Stars is reduced by 3 with min of 0 {Enemy Units}
 *  First-strike counterattacks (no counterattack bonus). {owned units}
 * +1 Vision {Owned Units}
 * Piecing Vision {Owned Units}
