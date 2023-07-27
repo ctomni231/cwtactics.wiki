@@ -1688,23 +1688,24 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-* 
+* Morale Cost after use is reduced to 10%
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
 * 
 
-###  (COP) [?*]
+###  Sideslip (COP) [2*]
 
-* 
+* +1 Movement {All Units}
 
-### (SCOP) [?*]
+### (SCOP) [5*]
 
-* 
+* [+10/+0] {All Units}
+* +2 Movement {All Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
