@@ -160,51 +160,6 @@ Property Types
     PSTN = Pipestation
     WALL = Wall
 
-Unit HP | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-_Capture Pts._ (1.5) | 15 | 13 | 12 | 10 | 9 | 7 | (6) | 4 | 3 | 1
-_Capture Pts._ (1.4) | 14 | 12 | 11 | 9 | 8 | (7) | 5 | 4 | 2 | 1
-_Capture Pts._ (1.38) | 13 | 12 | 11 | 9 | (8) | 6 | 5 | 4 | 2 | 1
-_Capture Pts._ (1.3) | 13 | 11 | 10 | 9 | (7) | 6 | 5 | 3 | 2 | 1
-
-
-Zone List
-0~0
-Sturm
-
-0~1
-Sami
-Kanbei
-Sonja
-Jugger
-
-0~2
-Andy
-Hachi
-Olaf
-Grit
-Colin
-Sasha
-Eagle
-Drake
-Javier
-Hawke
-Von Bolt
-
-0~3
-Nell
-Max
-Rachel
-Jake
-Jess
-Sensei
-Grimm
-Kindle
-Koal
-Adder
-Lash
-Flak
-
 # Orange Star
 
 ***
@@ -1452,14 +1407,13 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Hit]** Invasion
+* **[Miss]** Peace
+* **[Specialty]** Domination 
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** [+0/+30] {Owned Units}
 * [+20/+0] {Owned Units}
 * Perfect Movement [Clear & Rain]
 
@@ -1471,13 +1425,16 @@ Tower Shield
 ### Commander Zone (COZ) [0~0 Range]
 
 * 
+* 
 
 ### Passive Ability [5*]
-*
+* Gains CO Power Bonus D2D too. 
 
 ### Meteor Strike (SCOP) [10*]
 
 * [+20/+0] {Owned Units}
+* Meteor can damage friendly units. 
+* 1 [0~2] range 6 HP damage meteor [Picks highest HP total or highest combined unit value, or highest combined unit value with indirect units have a 2x multiplier depending on which will give the most damage]
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1511,7 +1468,7 @@ Tower Shield
 ### Statistics
 
 * **[Hit]** 
-* **[Miss]** Ladybugs They are Scary
+* **[Miss]** Ladybugs (They are Scary)
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
