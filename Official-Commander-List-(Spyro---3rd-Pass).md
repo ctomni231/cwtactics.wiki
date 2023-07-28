@@ -1424,7 +1424,7 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~0 Range]
 
-* 
+* [Shadow]  Can move threw any enemy or allied unit as though it is allied {owned units}
 * 
 
 ### Passive Ability [5*]
