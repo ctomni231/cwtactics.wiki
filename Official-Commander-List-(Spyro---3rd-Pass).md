@@ -1413,9 +1413,10 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** [+0/+30] {Owned Units}
+* **[Veteran Rank]** [Shadow] Units can move through any enemy or allied unit as though it is allied {Owned Units}
+* **[Veteran Rank]**  [+20/+0] when attacking enemy units with less than 5 HP. {Owned Units}
 * [+20/+0] {Owned Units}
-* Perfect Movement [Clear & Rain]
+* Perfect Movement [Clear & Rain] {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1424,8 +1425,8 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~0 Range]
 
-* [Shadow]  Can move threw any enemy or allied unit as though it is allied {owned units}
-* 
+* [+0/+30] {Owned Units}
+
 
 ### Passive Ability [5*]
 * Gains CO Power Bonus D2D too. 
