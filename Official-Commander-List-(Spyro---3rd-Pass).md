@@ -1437,29 +1437,31 @@ Tower Shield
 * Meteor can damage friendly units. 
 * 1 [0~2] range 6 HP damage meteor [Picks highest HP total or highest combined unit value, or highest combined unit value with indirect units have a 2x multiplier depending on which will give the most damage]
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Auto-Infantry (from Bike)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Mud Tires
+* Vision: 3
+* Fuel: 60
+* Defense: Same as Flame Tank.
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Tank (Vehicles), Same as Anti-Tank against (Copters)
 #### Abilities
-*
+* Has [+0/+20] against enemy Copters {Owned Units}
+* Give [+10/+0] to Vehicles in Vision Range {Owned Units}
+* Can capture at +30% Rate. 
 
 ### Synergy
 
-* 
+* None
 
 
 ***
