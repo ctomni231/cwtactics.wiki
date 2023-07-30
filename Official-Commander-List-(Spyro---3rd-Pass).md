@@ -1437,6 +1437,68 @@ Tower Shield
 * Meteor can damage friendly units. 
 * 1 [0~2] range 6 HP damage meteor [Picks highest HP total or highest combined unit value, or highest combined unit value with indirect units have a 2x multiplier depending on which will give the most damage]
 
+### Leader Unit - Cyclone Tank or Panzer Tank (from Tank)
+#### Traits
+* Move: 7
+* Move Type: Treads
+* Vision: 1
+* Fuel: 50
+* Defense: Same as MD Tank.
+##### Weapon 1:
+* Name: Cannon
+* Ammo: 6
+* Range: 1-1
+* Damage: Same as MD Tank
+##### Weapon 2:
+* Name: Vulcan
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Anti-Air (Ground), Same as Neotank (Copter)
+#### Abilities
+* Can move after attack for 1/2 Movement.
+* First-Strike Counterattack
+
+### Synergy
+
+* None
+
+
+***
+
+## Faust
+
+### Statistics
+
+* **[Hit]** Completing his masters goals. 
+* **[Miss]** Ladybugs (They are Scary)
+* **[Specialty]** 
+
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units} 
+*Free Repairs {Owned Units}
+* 50% Build Rate to Temp Buildings {Owned Units}
+* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}
+
+### Daily Weaknesses (D2D)
+
+* None
+
+### Commander Zone (COZ) [0~? Range]
+
+* +1 HP Heal {Owned Units}
+
+###  Hyper Repair (COP) [3*]
+
+* +3 HP Heal {Owned Units}
+
+### Hyper Upgrade (SCOP) [6*]
+
+* +5 HP Heal {Owned Units}
+* [+20/0] {Owned Units}
+* +1 movement {Owned Units}
+
 ### Leader Unit - Auto-Infantry (from Bike)
 #### Traits
 * Move: 6
@@ -1458,63 +1520,6 @@ Tower Shield
 * Has [+0/+20] against enemy Copters {Owned Units}
 * Give [+10/+0] to Vehicles in Vision Range {Owned Units}
 * Can capture at +30% Rate. 
-
-### Synergy
-
-* None
-
-
-***
-
-## Faust
-
-### Statistics
-
-* **[Hit]** 
-* **[Miss]** Ladybugs (They are Scary)
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
-
-### Daily Strengths (D2D)
-
-* 
-
-### Daily Weaknesses (D2D)
-
-* 
-
-### Commander Zone (COZ) [0~? Range]
-
-* 
-
-###  (COP) [?*]
-
-* 
-
-### (SCOP) [?*]
-
-* 
-
-### Leader Unit - ??? (from ???)
-#### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
-##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
-##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
-#### Abilities
-*
 ### Synergy
 
 * 
