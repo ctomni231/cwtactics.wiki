@@ -1531,31 +1531,33 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Meat
+* **[Miss]** Veggies
+* **[Specialty]** Luck Based Attack
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** Negative Luck is turned into firepower bonuses {Owned Units}
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** Negative Luck is turned into firepower bonuses {Owned Units}
+* [+0/+15] Luck
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/+0] Luck
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* D2D Bonus are doubled. {Owned Units}
 
-###  (COP) [?*]
+###  Brute Force (COP) [3*]
 
-* 
+* [+20/+0] {Owned Units}
 
-### (SCOP) [?*]
+### Barbaric Blow (SCOP) [6*]
 
-* 
+* [+40/+0] {Owned Units}
+* [-10/+25] Luck {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1759,15 +1761,16 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Energy
+* **[Miss]** Static Electricity 
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+
+*
 
 ### Daily Weaknesses (D2D)
 
