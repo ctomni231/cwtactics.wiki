@@ -1414,7 +1414,7 @@ Tower Shield
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [Shadow] Units can move through any enemy or allied unit as though it is allied {Owned Units}
-* **[Veteran Rank]**  [+20/+0] when attacking enemy units with less than 5 HP. {Owned Units}
+* **[Veteran Rank]**  [+20/+0] when attacking enemy units with less HP. {Owned Units}
 * [+20/+0] {Owned Units}
 * Perfect Movement [Clear & Rain] {Owned Units}
 
@@ -1437,26 +1437,26 @@ Tower Shield
 * Meteor can damage friendly units. 
 * 1 [0~2] range 6 HP damage meteor [Picks highest HP total or highest combined unit value, or highest combined unit value with indirect units have a 2x multiplier depending on which will give the most damage]
 
-### Leader Unit - Cyclone Tank or Panzer Tank (from Tank)
+### Leader Unit - ??? (from ???)
 #### Traits
-* Move: 7
-* Move Type: Treads
-* Vision: 1
-* Fuel: 50
-* Defense: Same as MD Tank.
+* Move:
+* Move Type:
+* Vision: 
+* Fuel: 
+* Defense
 ##### Weapon 1:
-* Name: Cannon
-* Ammo: 6
-* Range: 1-1
-* Damage: Same as MD Tank
+* Name:
+* Ammo:
+* Range:
+* Damage:
 ##### Weapon 2:
-* Name: Vulcan
-* Ammo: Infinite
-* Range: 1-1
-* Damage: Same as Anti-Air (Ground), Same as Neotank (Copter)
+* Name:
+* Ammo:
+* Range:
+* Damage:
 #### Abilities
-* Can move after attack for 1/2 Movement.
-* First-Strike Counterattack
+*
+
 
 ### Synergy
 
@@ -1499,27 +1499,26 @@ Tower Shield
 * [+20/0] {Owned Units}
 * +1 movement {Owned Units}
 
-### Leader Unit - Auto-Infantry (from Bike)
+### Leader Unit - ??? (from ???)
 #### Traits
-* Move: 6
-* Move Type: Mud Tires
-* Vision: 3
-* Fuel: 60
-* Defense: Same as Flame Tank.
+* Move:
+* Move Type:
+* Vision: 
+* Fuel: 
+* Defense
 ##### Weapon 1:
-* Name: None
-* Ammo: N/A
-* Range: N/A
-* Damage: N/A
+* Name:
+* Ammo:
+* Range:
+* Damage:
 ##### Weapon 2:
-* Name: Machine Gun
-* Ammo: Infinite
-* Range: 1-1
-* Damage: Same as Tank (Vehicles), Same as Anti-Tank against (Copters)
+* Name:
+* Ammo:
+* Range:
+* Damage:
 #### Abilities
-* Has [+0/+20] against enemy Copters {Owned Units}
-* Give [+10/+0] to Vehicles in Vision Range {Owned Units}
-* Can capture at +30% Rate. 
+*
+
 ### Synergy
 
 * 
@@ -1534,8 +1533,6 @@ Tower Shield
 * **[Hit]** Meat
 * **[Miss]** Veggies
 * **[Specialty]** Luck Based Attack
-
-* **[Veteran Rank]** Negative Luck is turned into firepower bonuses {Owned Units}
 
 ### Daily Strengths (D2D)
 
@@ -1581,7 +1578,7 @@ Tower Shield
 
 ### Synergy
 
-* 
+* [Lash] Bruise Cruise [1*]
 
 
 ***
@@ -1590,31 +1587,35 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Hit]** Getting her way
+* **[Miss]** Not getting it
+* **[Specialty]** Terrain Offense
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** Firepower doubles per terrain star {owned units}
+* [+10/+0] per terrain star {Owned Ground & Naval Units}
+* [+5/+0] per Terrain Star {Owned Air Units}
+
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* HP Reduction doesn't affect terrain defense {owned units}
+* Terrain Stars cannot be reduced {owned units}
 
-###  (COP) [?*]
+###  Terrain Tactics (COP) [3*]
 
-* 
+* Perfect Movement {All Weather}
 
-### (SCOP) [?*]
+### Prime Tactics (SCOP) [7*]
 
-* 
+* Terrain Stars are Doubled {Owned Units}
+* Perfect Movement {All Weather}
+
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1638,7 +1639,9 @@ Tower Shield
 
 ### Synergy
 
-* 
+* [Hawke] Rebel Yell [1*]
+* [Flak] Bruise Cruise [1*]
+* [Sonja] Brainstorm [1*]
 
 
 ***
@@ -1647,15 +1650,14 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Hit]** His own face
+* **[Miss]** Dirty Things
+* **[Specialty]** Fast Morale Recharge & Extra Movement
 
 ### Daily Strengths (D2D)
 
-* Morale Cost after use is reduced to 10%
+* **[Veteran Rank]** +50% Morale Bar charge {Owned Units}
+* Morale Cost after use is reduced by 10% {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1663,7 +1665,7 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* **[Acid]** Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​
 
 ###  Sideslip (COP) [2*]
 
@@ -1704,31 +1706,34 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Black Coffee
+* **[Miss]** Incompetence 
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+10/+0] {Owned Units}
+* Takes no luck damage from enemy units {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* HP Reduction doesn't affect damage output {owned units}
 
-###  (COP) [?*]
+### Black Wave (COP) [5*]
 
-* 
+* * +1 HP Damage {Enemy Units}
+* * +1 HP Heal {Owned Units}
 
-### (SCOP) [?*]
+### Black Storm (SCOP) [9*]
 
-* 
+*  +2 HP Damage {Enemy Units}
+*  +2 HP Heal {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1835,7 +1840,7 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* [+0/+20] Units on ROAD & BRDG Tiles {Owned Units{
 
 ###  (COP) [?*]
 
@@ -1949,7 +1954,7 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* +2 Repair HP {Owned Units}
 
 ###  (COP) [?*]
 
