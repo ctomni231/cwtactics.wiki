@@ -1710,12 +1710,11 @@ Tower Shield
 * **[Miss]** Incompetence 
 * **[Specialty]** 
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** +20% Morale Charge Speed  {owned units}
 * [+10/+0] {Owned Units}
-* 
+* +50% Counterattack {Owned Units} (from AW Returns to help compete but not push over the brink)
 
 ### Daily Weaknesses (D2D)
 
@@ -1723,7 +1722,7 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* HP Reduction doesn't affect damage output {owned units}
 
 ### Black Wave (COP) [5*]
 
@@ -1735,7 +1734,7 @@ Tower Shield
 *  +2 HP Damage {Enemy Units}
 *  +2 HP Heal {Owned Units}
 
-### Leader Unit - Drone (from T-Copter)
+### Leader Unit - Drone (from APC)
 #### Traits
 * Move: 8
 * Move Type: Air
@@ -1753,8 +1752,9 @@ Tower Shield
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Adds +1 Range to Indirect Units {owned units}
-* [+10/+0] to Indirect units {owned Units}
+* Adds +1 Range in vision range {owned indirect units}
+* Adds +1 Movement in vision range {owned direct Units}
+* [+10/+0] in vision range {owned Units}
 * Can still transport 1 Foot Soldier. 
 
 
