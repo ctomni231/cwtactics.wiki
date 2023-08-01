@@ -1715,7 +1715,7 @@ Tower Shield
 ### Daily Strengths (D2D)
 
 * [+10/+0] {Owned Units}
-* Takes no luck damage from enemy units {owned units}
+* 
 
 ### Daily Weaknesses (D2D)
 
@@ -1723,7 +1723,7 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
-* HP Reduction doesn't affect damage output {owned units}
+* 
 
 ### Black Wave (COP) [5*]
 
@@ -1735,25 +1735,28 @@ Tower Shield
 *  +2 HP Damage {Enemy Units}
 *  +2 HP Heal {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Drone (from T-Copter)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 8
+* Move Type: Air
+* Vision: 5
+* Fuel: 99
+* Defense: Same as a Duster.  
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Adds +1 Range to Indirect Units {owned units}
+* [+10/+0] to Indirect units {owned Units}
+* Can still transport 1 Foot Soldier. 
+
 
 ### Synergy
 
