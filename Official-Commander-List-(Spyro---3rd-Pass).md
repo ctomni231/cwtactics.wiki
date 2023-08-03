@@ -1788,13 +1788,17 @@ Tower Shield
 
 * 
 
-###  (COP) [?*]
+### Overclock (COP) [3*]
 
-* 
+* [+10/10] {owned units}
+* Hidden HP {owned Units}
 
-### (SCOP) [?*]
+### System Crash (SCOP) [7*]
 
-* 
+* [+20/+20] {owned Units}
+* +1 Movement {direct units}
+* +1 range {indirect units}
+* Hidden HP {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
