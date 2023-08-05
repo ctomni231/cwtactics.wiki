@@ -1792,7 +1792,7 @@ Tower Shield
 
 ### Overclock (COP) [3*]
 
-* [+30/+0] {Owned Units}
+* [+40/+0] {Owned Units}
 * -50% Counterattacks {Owned Units}
 * [-5/+0] Base Luck {Enemy Units}
 
