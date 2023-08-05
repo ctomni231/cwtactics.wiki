@@ -1778,12 +1778,13 @@ Tower Shield
 ### Daily Strengths (D2D)
 
 
-* [+0/+20] Base Luck {Owned Units}
+* [+0/+5] Base Luck {Owned Units}
 * [-5/+0] Base Luck {Enemy Units}
 
 ### Daily Weaknesses (D2D)
 
-* [-15/+0] Base Luck {Owned Units}
+* [-5/+0] Base Luck {Owned Units}
+*  -50% Counterattack {owned units}
 
 ### Commander Zone (COZ) [0~? Range]
 
