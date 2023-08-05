@@ -1777,14 +1777,14 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-
 * [+0/+5] Base Luck {Owned Units}
+* [+10/+0] {Owned Units}
 * [-5/+0] Base Luck {Enemy Units}
+
 
 ### Daily Weaknesses (D2D)
 
-* [-5/+0] Base Luck {Owned Units}
-*  -50% Counterattack {owned units}
+* [-15/+0] Base Luck {Owned Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
@@ -1792,17 +1792,17 @@ Tower Shield
 
 ### Overclock (COP) [3*]
 
-*
-* [-10/+0] Luck {Enemy Units}
-* [+10/+10] {owned units}
+* [+30/+0] {Owned Units}
+* -50% Counterattacks {Owned Units}
+* [-5/+0] Base Luck {Enemy Units}
+
 
 ### System Crash (SCOP) [7*]
 
-* [-20/+0] Luck {Enemy Units}
-* Negative Luck Drops to Zero {Owned Units}
-* [+20/+20] {owned Units}
-* +1 Movement {direct units}
-* +1 range {indirect units}
+* [+80/+0] {Owned Units}
+* -100% Counterattacks {Owned Units}
+* [-15/+0] Base Luck {Enemy Units}
+
 
 
 ### Leader Unit - ??? (from ???)
