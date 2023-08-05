@@ -1541,7 +1541,7 @@ Tower Shield
 
 ### Daily Weaknesses (D2D)
 
-* [-5/+0] Luck
+* [-10/+0] Luck
 
 ### Commander Zone (COZ) [0~? Range]
 
@@ -1554,7 +1554,7 @@ Tower Shield
 ### Barbaric Blow (SCOP) [6*]
 
 * [+40/+0] {Owned Units}
-* [-5/+15] Luck {Owned Units}
+* [-10/+25] Luck {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1778,12 +1778,12 @@ Tower Shield
 ### Daily Strengths (D2D)
 
 
-* [+0/+20] Luck {Owned Units}
-* [-5/+0] Luck {Enemy Units}
+* [+0/+20] Base Luck {Owned Units}
+* [-5/+0] Base Luck {Enemy Units}
 
 ### Daily Weaknesses (D2D)
 
-* [-10/+0] Luck {Owned Units}
+* [-15/+0] Base Luck {Owned Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
@@ -1791,6 +1791,7 @@ Tower Shield
 
 ### Overclock (COP) [3*]
 
+*
 * [-10/+0] Luck {Enemy Units}
 * [+10/+10] {owned units}
 
