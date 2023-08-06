@@ -1777,24 +1777,31 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-*
+* [+0/+5] Base Luck {Owned Units}
+* [+20/+0] Units refueled or resupplied this turn {Owned units}
+* 
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-15/+0] Base Luck {Owned Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
-* 
+* Base Luck is set to 0 {Owned Units}
+
 
 ### Overclock (COP) [3*]
 
-* 
-
+* Base Luck is set to 0 {Owned Units}
+* [+20/+0] {Owned Units}
+* [+30/+0] Units refueled or resupplied this turn {Owned units}
 
 ### System Crash (SCOP) [7*]
 
-* 
+* Base Luck is set to 0 {Owned Units}
+* [+40/+0] {Owned Units}
+* [+50/+0] Units refueled or resupplied this turn {Owned units}
+* Fuel and ammo costs doubled {owned units}
 
 
 ### Leader Unit - Auto Tank (from Tank)
