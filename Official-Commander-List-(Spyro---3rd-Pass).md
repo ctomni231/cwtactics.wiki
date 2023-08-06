@@ -1777,14 +1777,11 @@ Tower Shield
 
 ### Daily Strengths (D2D)
 
-* [+0/+5] Base Luck {Owned Units}
-* [+10/+0] {Owned Units}
-* [-5/+0] Base Luck {Enemy Units}
-
+*
 
 ### Daily Weaknesses (D2D)
 
-* [-15/+0] Base Luck {Owned Units}
+* 
 
 ### Commander Zone (COZ) [0~? Range]
 
@@ -1792,38 +1789,33 @@ Tower Shield
 
 ### Overclock (COP) [3*]
 
-* [+40/+0] {Owned Units}
-* -50% Counterattacks {Owned Units}
-* [-5/+0] Base Luck {Enemy Units}
+* 
 
 
 ### System Crash (SCOP) [7*]
 
-* [+80/+0] {Owned Units}
-* -100% Counterattacks {Owned Units}
-* [-15/+0] Base Luck {Enemy Units}
+* 
 
 
-
-### Leader Unit - ??? (from ???)
+### Leader Unit - Auto Tank (from Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move:6
+* Move Type: Treadd
+* Vision: 3
+* Fuel: 80
+* Defense: Same as Ruin MD Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Auto Cannon
+* Ammo: 5
+* Range: 1-1
+* Damage: Same as Ruin MD Tank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as a Tank
 #### Abilities
-*
+*  Once per turn counterattack is automatically actived when enmy unit moves into or through an adjacent space. 
 
 ### Synergy
 
