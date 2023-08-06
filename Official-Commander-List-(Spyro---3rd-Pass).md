@@ -1771,15 +1771,14 @@ Tower Shield
 
 * **[Hit]** Energy
 * **[Miss]** Static Electricity 
-* **[Specialty]** 
+* **[Specialty]** Mechanical Warware 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
 * [+0/+5] Base Luck {Owned Units}
-* [+20/+0] Units refueled or resupplied this turn {Owned units}
-* 
+*  [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1788,20 +1787,21 @@ Tower Shield
 ### Commander Zone (COZ) [0~? Range]
 
 * Base Luck is set to 0 {Owned Units}
+*
 
 
 ### Overclock (COP) [3*]
 
 * Base Luck is set to 0 {Owned Units}
-* [+20/+0] {Owned Units}
-* [+30/+0] Units refueled or resupplied this turn {Owned units}
+* [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
+* Units can move after being built for 1/2 movement {non-foot soldiers units}
 
 ### System Crash (SCOP) [7*]
 
 * Base Luck is set to 0 {Owned Units}
-* [+40/+0] {Owned Units}
-* [+50/+0] Units refueled or resupplied this turn {Owned units}
-* Fuel and ammo costs doubled {owned units}
+* [+40/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
+* Units can move after being built {non-foot soldiers units}
+
 
 
 ### Leader Unit - Auto Tank (from Tank)
