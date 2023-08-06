@@ -1787,7 +1787,7 @@ Tower Shield
 ### Commander Zone (COZ) [0~? Range]
 
 * Base Luck is set to 0 {Owned Units}
-*
+* 
 
 
 ### Overclock (COP) [3*]
