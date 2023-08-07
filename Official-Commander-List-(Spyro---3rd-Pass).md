@@ -1521,7 +1521,7 @@ Tower Shield
 
 ### Synergy
 
-* 
+* ???
 
 
 ***
@@ -1697,7 +1697,7 @@ Tower Shield
 *
 ### Synergy
 
-* 
+* [Koal] Creepy Crawly [1*]
 
 
 ***
@@ -1760,7 +1760,8 @@ Tower Shield
 
 ### Synergy
 
-* 
+* [Lash] Rebel Yell [1*]
+* [Andy] Shaky Alliance [1*]
 
 
 ***
@@ -1830,7 +1831,8 @@ Tower Shield
 
 ### Synergy
 
-* 
+* [Kindle] Fireworks [1*]
+* [Koal] Power Surge [2*]
 
 
 ***
@@ -1839,9 +1841,9 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Proverbs, Ramen
+* **[Miss]** Fondue
+* **[Specialty]** Pavement Attack & Sandstorms
 
 * **[Veteran Rank]** 
 
