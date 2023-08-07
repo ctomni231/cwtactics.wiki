@@ -1773,12 +1773,13 @@ Tower Shield
 * **[Miss]** Static Electricity 
 * **[Specialty]** Mechanical Warware 
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** [+0/+20] to Terrain Defense {Owned Units}
 
 ### Daily Strengths (D2D)
 
 * [+0/+5] Base Luck {Owned Units}
 *  [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
+* [-5/+0] Base Luck {Enemy Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1787,7 +1788,8 @@ Tower Shield
 ### Commander Zone (COZ) [0~? Range]
 
 * Base Luck is set to 0 {Owned Units}
-* 
+* [+10/+10] {Owned Units}
+* Hidden HP {owned Units}
 
 
 ### Overclock (COP) [3*]
@@ -1795,12 +1797,14 @@ Tower Shield
 * Base Luck is set to 0 {Owned Units}
 * [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
 * Units can move after being built for 1/2 movement {non-foot soldiers units}
+* [-5/+0] Base Luck {Enemy Units}
 
 ### System Crash (SCOP) [7*]
 
 * Base Luck is set to 0 {Owned Units}
 * [+40/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
 * Units can move after being built {non-foot soldiers units}
+* [-15/+0] Base Luck {Enemy Units}
 
 
 
