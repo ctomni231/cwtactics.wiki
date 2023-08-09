@@ -1843,29 +1843,33 @@ Tower Shield
 
 * **[Hit]** Proverbs, Ramen
 * **[Miss]** Fondue
-* **[Specialty]** Pavement Attack & Sandstorms
-
-* **[Veteran Rank]** 
+* **[Specialty]** Pavement & Movement
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** (+10/+10) {vs. enemy units with higher defense stars}
+* [+0/+20] Units on ROAD & BRDG Tiles {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [+0/+20] Units on ROAD & BRDG Tiles {Owned Units{
+* [+20/+0] Units on ROAD & BRDG Tiles {Owned Units}
+* First-strike counterattacks {owned units on roads}
 
-###  (COP) [?*]
+### Forced March (COP) [3*]
 
-* 
+* [+3/+0] per movement in single direction, takes longest streak {owned units}
+* [+10/+0] Units on ROAD & BRDG Tiles {Owned Units}
+* +1 Movement {Owned Units}
 
-### (SCOP) [?*]
+### Trial of Woe (SCOP) [5*]
 
-* 
+* [+5/+0] per movement in single direction, takes longest streak {owned units}
+* [+20/+0] Units on ROAD & BRDG Tiles {Owned Units}
+* +2 Movement {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -1889,7 +1893,9 @@ Tower Shield
 
 ### Synergy
 
-* 
+* [Jugger] Power Surge [2*]
+* [Kindle] Fireworks [1*]
+* [Adder] Creepy Crawly [1*]
 
 
 ***
@@ -1898,9 +1904,9 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]**  Anything Chic
+* **[Miss]** Anything passé
+* **[Specialty]** Urban warefare
 
 * **[Veteran Rank]** 
 
