@@ -1911,9 +1911,12 @@ Tower Shield
 
 * **[Veteran Rank]** 
 
+
 ### Daily Strengths (D2D)
 
+* [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 * 
+
 
 ### Daily Weaknesses (D2D)
 
@@ -1921,15 +1924,20 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
+* Captures Disabled {enemy units}
 * 
 
-###  (COP) [?*]
+###  Urban Blight (COP) [3*]
 
-* 
 
-### (SCOP) [?*]
+* [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
+* -3 HP damage on HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {enemy units}
 
-* 
+### High Society (SCOP) [6*]
+
+
+* [+3/+0] x total amount of  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {owned units} 
+* [+80%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 
 ### Leader Unit - ??? (from ???)
 #### Traits
