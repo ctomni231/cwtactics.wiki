@@ -1849,6 +1849,7 @@ Tower Shield
 
 * **[Veteran Rank]** (+10/+10) {vs. enemy units with higher defense stars}
 * [+0/+20] Units on ROAD & BRDG Tiles {Owned Units}
+* Weather Immunity {owned units}
 
 ### Daily Weaknesses (D2D)
 
