@@ -1424,12 +1424,10 @@ Tower Shield
 * CO Zone cannot Grow
 
 ### Commander Zone (COZ) [0~0 Range]
-
 * [+0/+30] {Owned Units}
 
-
-### Passive Ability [5*]
-* Gains CO Power Bonus D2D too. 
+### Passive Ability [Starts at 2*]
+* Gains CO Power Bonus D2D too. Rests after use of Super or morale charge falls under 2*. 
 
 ### Meteor Strike (SCOP) [10*]
 
@@ -1969,55 +1967,53 @@ Tower Shield
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Hit]** Long Life
+* **[Miss]** Young 'uns!
+* **[Specialty]** Overpower
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** +2 HP Heal {owned units adjacent to owned properties}
+* [+10/+10] {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
 * +2 Repair HP {Owned Units}
 
-###  (COP) [?*]
+### Passive Ability [Starts at 2*]
+* Gains CO Power Bonus D2D too. Rests after use of Super or morale charge falls under 2*. 
 
-* 
+### Ex Machina (SCOP) [10*]
 
-### (SCOP) [?*]
-
-* 
+* 1 [0~2] range 5 HP damage crippling bolt (highest combined HP or highest funds value)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
+* Move: 4
+* Move Type: Treads
+* Vision: 1
+* Fuel: 50
 * Defense: Same as MD Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Crystal Cannon
+* Ammo: Infinite
+* Range: 1-1
+* Damage:  Same as MD Tank (Infantry & Vehicle)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Attacks Heal same amount as damage delt to enemies. 
 
 ### Synergy
 
-* 
+* None
 
 ***
 # 12th Battalion
