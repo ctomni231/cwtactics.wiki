@@ -191,12 +191,12 @@ Property Types
 
 ###  Lucky Star (COP) [3*]
 
-* [+0/+40] Luck {Owned Units}
+* [+0/+20] Luck {Owned Units}
 * **[Cheat Death]** Units now has a 20% chance to of remaining at 0.1 HP, ignoring destruction. {Owned Units}
 
 ### Lady Luck (SCOP) [6*]
 
-* [+0/+80] Luck {Owned Units}
+* [+0/+60] Luck {Owned Units}
 * **[Cheat Death]** Units now has a 40% chance to of remaining at 0.1 HP, ignoring destruction. {Owned Units}
 
 ### Leader Unit - Jinx Artillery (from Artillery)
@@ -220,10 +220,13 @@ Property Types
 * [Jinx] Adds negative luck to enemy equal to this unit's positive luck when in combat
 
 ### Synergy
-
 * [Rachel] Windfall [3*]
 
-
+### Comments
+* D2D now gains a chance of units not dying in true fash of Nell being born lucky.
+* Powers offer inceased value of this but in response her luck is reduced a bit
+* CO Zone gives 100% of not dying for first hit and hurts enemy luck.
+* Her special unit gives longer range and messes with enemy luck. 
 
 ***
 
@@ -604,6 +607,8 @@ Property Types
 * Disables the fire command of enemy air units within it's attack range.
 * [-20/+0] (enemy indirect units]
 
+### Coments
+*
 
 ### Synergy
 
