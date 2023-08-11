@@ -2001,7 +2001,7 @@ Tower Shield
 * Move Type:
 * Vision: 
 * Fuel: 
-* Defense
+* Defense: Same as MD Tank
 ##### Weapon 1:
 * Name:
 * Ammo:
