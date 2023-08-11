@@ -186,7 +186,6 @@ Property Types
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [-10/+0] Luck {Enemy Units}
 * **[Cheat Death]** Units has a 100% chance to of remaining at 1 HP, ignoring destruction for only the first attack upon units. {Owned Units}   
 
 ###  Lucky Star (COP) [3*]
@@ -223,11 +222,7 @@ Property Types
 * [Rachel] Windfall [3*]
 
 ### Comments
-* D2D now gains a chance of units not dying in true fash of Nell being born lucky.
-* Powers offer inceased value of this but in response her luck is reduced a bit
-* CO Zone gives 100% of not dying for first hit and hurts enemy luck.
-* Her special unit gives longer range and messes with enemy luck. 
-
+Nell gains new gimmic of giving a chance of cheating death or avoiding unit being destroyed, which is maxed in her CO zone abliity for a single hit. Nell's luck strength in her powers is reduced to take in account. While her vet rank ability maxes out her luck to get rid of randomness.  Her leader unit is an artillery that has greater range and messes with enemy's luck by giving it same bad luck this unit has in good luck. 
 ***
 
 ## Andy
@@ -290,7 +285,8 @@ Property Types
 * [Max] Power Wrench [1*]
 * [Hawke] Shaky Alliance [1*] 
 
-
+### Comments
+All COs should have D2D ability. Andy gets free repairs for his propteries but on neutral and enemy he can only heal 1 HP at normal price. He can get sami like capture rate for temp buildings a DOR feature. This all display he can fix anything and his mechanic theme and personality. He gets a free mini heal in his CO Zone. His leader unit is a support unit that also can heal. What is scary is his vet rank ability which increases all repairs and heals by 1 HP this includes powers and CO Zone. 
 
 ***
 
@@ -356,7 +352,8 @@ Property Types
 * [Grit] Big Country [2*]
 * [Andy] Power Wrench [1*]
 
-
+### Comments
+Max is unchanged D2D & Power wise except and can boost tranport movements like in AW1 in power to seperate from other COs, like Jess & Will. His CO zone give you a taste of his AW1 Max for vehicles only with an additional weakness but his vet rank ability gives you the full AW1 Max with weaknesses. His leader unit is powerful tank that CAN cross rivers at the cost of terrain defense and pays movement points when you enter or leave river tiles. 
 
 ***
 
@@ -422,6 +419,9 @@ Property Types
 
 * [Eagle] Earth and Sky [3*]
 * [Sonja] Girl Power [1*]
+
+### Comments
+D2D and Super Power wise Sami is her AW2 self. There is no need to reduce capture rate as her mid game is horrible. It's only strong in a tag with Eagle. Her CO zone  gives defense for her units but allows minor firepwoer boost against direct-vehicles and allows her soldiers to strike first simular to sonja's does in her super, which helps with her special ops like feel. He power returns to her AW1 with perfect movment in all weather to get a boost to not rely on her super all the time. Her vet rank ability allows her fallen soldiers a chance to revive near the front lines. Her leader unit is a powerful foot soldier that can hurt vehicles and hide in forests and mountains fitting with her special ops like feel.
 
 
 ***
