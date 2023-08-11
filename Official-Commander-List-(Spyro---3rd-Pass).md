@@ -1870,25 +1870,25 @@ Tower Shield
 * [+20/+0] Units on ROAD & BRDG Tiles {Owned Units}
 * +2 Movement {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Hot Tank (from Recon)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 12 [On ROAD Tiles] & 7 [Other legal tiles]
+* Move Type: Tread
+* Vision: 2
+* Fuel: 80
+* Defense: Same as Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Laser Cannon
+* Ammo: 9
+* Range: 1-1
+* Damage: 10% more than Tank (Infantry & Vehicles)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Can move 1/2 movement after attacking
 
 ### Synergy
 
@@ -1991,7 +1991,7 @@ Tower Shield
 
 * 1 [0~2] range 5 HP damage crippling bolt (highest combined HP or highest funds value)
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Prism Tank (from MD Tank)
 #### Traits
 * Move: 4
 * Move Type: Treads
