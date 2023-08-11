@@ -1909,23 +1909,22 @@ Tower Shield
 * **[Miss]** Anything passé
 * **[Specialty]** Urban warefare
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** +2 Terrain Stars to Propteries {owned units}
 
 
 ### Daily Strengths (D2D)
 
 * [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
-* 
 
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~? Range]
 
-* Captures Disabled {enemy units}
-* 
+* [+1/+0] x total amount of CITY Tiles {owned units} 
+* [+10/+0] {owned units that cost more than 10000G}
 
 ###  Urban Blight (COP) [3*]
 
