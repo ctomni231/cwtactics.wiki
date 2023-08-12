@@ -1946,6 +1946,7 @@ Property Types
 * Damage:
 #### Abilities
 * Bonues are tripled on urban properties
+* enemy units lose ability to attack within vision range.
 
 ### Synergy
 
