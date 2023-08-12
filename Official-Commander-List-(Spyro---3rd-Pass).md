@@ -521,25 +521,26 @@ Property Types
 * +1 Range {Indirect Vehicle Units}
 * +2 Movement (Direct Vehicle Units)
 
-### Leader Unit -  (from )
+### Leader Unit - AT Battery (from Anti-Tank)
 #### Traits
-* Move: 
-* Move Type: 
-* Vision: 
-* Fuel: 
-* Defense: 
+* Move: 2
+* Move Type: Mud Tires
+* Vision: 5 
+* Fuel: 30
+* Defense: Same as Anti-Tank
 ##### Weapon 1:
-* Name: Cannon
-* Ammo: 
-* Range: 
-* Damage: 
+* Name: Heavy Cannon
+* Ammo: 5
+* Range: 1-6
+* Damage: Artillery (non-armor ground), Anti-Tank (armor & copters), Rockets (naval)
 ##### Weapon 2:
-* Name: 
-* Ammo: 
-* Range: 
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
 * +1 Range if starting on [PLIN] & [WTLD] Tiles. 
+
 
 ### Synergy
 
@@ -1926,25 +1927,25 @@ Property Types
 * [+3/+0] x total amount of  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {owned units} 
 * [+80%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Urban Rockets the Return (from Rocket)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Tires
+* Vision: 5
+* Fuel: 99
+* Defense: Same as Megatank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Super Rockets
+* Ammo: Infinite
+* Range: 1-12
+* Damage: Same as Megatank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
+* Name: None
+* Ammo: N/A
+* Range: N/A
 * Damage:
 #### Abilities
-*
+* Bonues are tripled on urban properties
 
 ### Synergy
 
