@@ -221,8 +221,6 @@ Property Types
 ### Synergy
 * [Rachel] Windfall [3*]
 
-### Comments
-Nell gains new gimmic of giving a chance of cheating death or avoiding unit being destroyed, which is maxed in her CO zone abliity for a single hit. Nell's luck strength in her powers is reduced to take in account. While her vet rank ability maxes out her luck to get rid of randomness.  Her leader unit is an artillery that has greater range and messes with enemy's luck by giving it same bad luck this unit has in good luck. 
 ***
 
 ## Andy
@@ -284,9 +282,6 @@ Nell gains new gimmic of giving a chance of cheating death or avoiding unit bein
 * [Eagle] Air Lift [2*]
 * [Max] Power Wrench [1*]
 * [Hawke] Shaky Alliance [1*] 
-
-### Comments
-All COs should have D2D ability. Andy gets free repairs for his propteries but on neutral and enemy he can only heal 1 HP at normal price. He can get sami like capture rate for temp buildings a DOR feature. This all display he can fix anything and his mechanic theme and personality. He gets a free mini heal in his CO Zone. His leader unit is a support unit that also can heal. What is scary is his vet rank ability which increases all repairs and heals by 1 HP this includes powers and CO Zone. 
 
 ***
 
@@ -352,8 +347,6 @@ All COs should have D2D ability. Andy gets free repairs for his propteries but o
 * [Grit] Big Country [2*]
 * [Andy] Power Wrench [1*]
 
-### Comments
-Max is unchanged D2D & Power wise except and can boost tranport movements like in AW1 in power to seperate from other COs, like Jess & Will. His CO zone give you a taste of his AW1 Max for vehicles only with an additional weakness but his vet rank ability gives you the full AW1 Max with weaknesses. His leader unit is powerful tank that CAN cross rivers at the cost of terrain defense and pays movement points when you enter or leave river tiles. 
 
 ***
 
@@ -420,8 +413,6 @@ Max is unchanged D2D & Power wise except and can boost tranport movements like i
 * [Eagle] Earth and Sky [3*]
 * [Sonja] Girl Power [1*]
 
-### Comments
-D2D and Super Power wise Sami is her AW2 self. There is no need to reduce capture rate as her mid game is horrible. It's only strong in a tag with Eagle. Her CO zone  gives defense for her units but allows minor firepwoer boost against direct-vehicles and allows her soldiers to strike first simular to sonja's does in her super, which helps with her special ops like feel. He power returns to her AW1 with perfect movment in all weather to get a boost to not rely on her super all the time. Her vet rank ability allows her fallen soldiers a chance to revive near the front lines. Her leader unit is a powerful foot soldier that can hurt vehicles and hide in forests and mountains fitting with her special ops like feel.
 
 
 ***
@@ -441,6 +432,7 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 ### Daily Weaknesses (D2D)
 
 * [+0/-10] {Owned Units}
+* +30% Capture Rate {Enemy Units}
 
 ### Commander Zone (COZ) [0~? Range]
 
@@ -481,7 +473,6 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 ### Synergy
 
 * [Sensei] Grizzled Vets [*2]
-
 
 
 ***
@@ -606,9 +597,6 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 #### Abilities
 * Disables the fire command of enemy air units within it's attack range.
 * [-20/+0] (enemy indirect units]
-
-### Coments
-*
 
 ### Synergy
 
@@ -853,7 +841,7 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* [+20/+0] Vs Enemy units not on [MNTN], Hiding Places or Properties.  (This will need work)
+* [+20/+0] Vs Enemy units on 1 Star terrain or less. 
 
 ### Synergy
 
@@ -910,7 +898,7 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 * Move Type: Air
 * Vision: 5
 * Fuel: 99
-* Defense: 10% more than a fighter. 
+* Defense: 20% more than a fighter. 
 ##### Weapon 1:
 * Name: Omni-Missiles
 * Ammo: 6
@@ -943,10 +931,9 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 * **[Miss]** Heights
 * **[Specialty]** Naval & Rain 
 
-* **[Veteran Rank]** Rainy Weather replaces Clear Weather
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Rainy Weather replaces Clear Weather
 * [+0/+10] {Owned Naval Units}
 * +1 Movement {Naval Units}
 * [+10/+0] in Rain {Owned Units}
@@ -1011,10 +998,9 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 * **[Miss]** Unfit COs
 * **[Specialty]** Vehicle-Combat
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** +1 movement {owned vehicle units}
 * [+20/+0] {Owned non-bike Vehicle Units}
 
 ### Daily Weaknesses (D2D)
@@ -1075,10 +1061,6 @@ D2D and Super Power wise Sami is her AW2 self. There is no need to reduce captur
 * **[Miss]** Retreating
 * **[Specialty]** Indirect Defense
 
-Tower Shield
-* [+15/+0] against all attacks
-* [+15/+0] against indirect attacks
-
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** 25% chance of indirect fire immunity during combat
@@ -1101,7 +1083,7 @@ Tower Shield
 * COM Tower Bonus is Doubled {Owned Units}
 
 ### Tower of Power V1 [6*]
-* [+0/+40 Vs. Indirect Attacks {Owned Units}
+* [+0/+40] Vs. Indirect Attacks {Owned Units}
 * COM Tower Bonus is Tripled {Owned Units}
 
 ### Royal Charge V2 (SCOP) [6*]
@@ -1148,7 +1130,7 @@ Tower Shield
 
 * **[Hit]** Sonja
 * **[Miss]** Computers
-* **[Specialty]** 
+* **[Specialty]** High quality units
 
 ### Daily Strengths (D2D)
 
@@ -1208,7 +1190,7 @@ Tower Shield
 
 * **[Hit]** Computers
 * **[Miss]** Bugs
-* **[Specialty]** 
+* **[Specialty]** Intel
 
 ### Daily Strengths (D2D)
 
@@ -1353,7 +1335,7 @@ Tower Shield
 
 * **[Hit]** Doughnuts
 * **[Miss]** Planning
-* **[Specialty]** 
+* **[Specialty]** Firepower with extra movement
 
 ### Daily Strengths (D2D)
 
@@ -1432,7 +1414,7 @@ Tower Shield
 * [+0/+30] {Owned Units}
 
 ### Passive Ability [Starts at 2*]
-* Gains CO Power Bonus D2D too. Rests after use of Super or morale charge falls under 2*. 
+* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
 
 ### Meteor Strike (SCOP) [10*]
 
@@ -1548,7 +1530,7 @@ Tower Shield
 
 ### Commander Zone (COZ) [0~? Range]
 
-* D2D Bonus are doubled. {Owned Units}
+* D2D Values are doubled. {Owned Units}
 
 ###  Brute Force (COP) [3*]
 
@@ -1711,7 +1693,7 @@ Tower Shield
 
 * **[Hit]** Black Coffee
 * **[Miss]** Incompetence 
-* **[Specialty]** 
+* **[Specialty]** Everything
 
 ### Daily Strengths (D2D)
 
@@ -1775,12 +1757,12 @@ Tower Shield
 
 * **[Hit]** Energy
 * **[Miss]** Static Electricity 
-* **[Specialty]** Mechanical Warware 
+* **[Specialty]** Mechanical Warfare 
 
-* **[Veteran Rank]** [+0/+20] to Terrain Defense {Owned Units}
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** [+0/+20] to Terrain Defense {Owned Units}
 * [+0/+5] Base Luck {Owned Units}
 *  [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
 * [-5/+0] Base Luck {Enemy Units}
@@ -1898,7 +1880,7 @@ Tower Shield
 ### Synergy
 
 * [Jugger] Power Surge [2*]
-* [Kindle] Fireworks [1*]
+* [Kindle] Flash Point [1*]
 * [Adder] Creepy Crawly [1*]
 
 
@@ -1910,13 +1892,11 @@ Tower Shield
 
 * **[Hit]**  Anything Chic
 * **[Miss]** Anything passé
-* **[Specialty]** Urban warefare
-
-* **[Veteran Rank]** +2 Terrain Stars to Propteries {owned units}
-
+* **[Specialty]** Urban warfare
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** +2 Terrain Stars to Propteries {owned units}
 * [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 
 
@@ -1930,7 +1910,6 @@ Tower Shield
 * [+10/+0] {owned units that cost more than 10000G}
 
 ###  Urban Blight (COP) [3*]
-
 
 * [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 * -3 HP damage on HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {enemy units}
@@ -1963,7 +1942,8 @@ Tower Shield
 
 ### Synergy
 
-* 
+* [Jugger] Fireworks [1*]
+* [Koal] Flash Point [1*]
 
 
 ***
@@ -1990,7 +1970,7 @@ Tower Shield
 * +2 Repair HP {Owned Units}
 
 ### Passive Ability [Starts at 2*]
-* Gains CO Power Bonus D2D too. Rests after use of Super or morale charge falls under 2*. 
+* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
 
 ### Ex Machina (SCOP) [10*]
 
