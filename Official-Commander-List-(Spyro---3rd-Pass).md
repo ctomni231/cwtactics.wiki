@@ -320,27 +320,33 @@ Property Types
 * [+40/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct & transport units}
 
-### Leader Unit - Viper (needs better name) Tank (from Tank)
+### Leader Unit - Cavalary Tank (from Tank)
 #### Traits
-* Move: 5
+* Move: 6
 * Move Type: River Treads
 * Vision: 2
-* Fuel: 50
-* Defense: Same as Ruin MD Tank
+* Fuel: 70
+* Defense: Same as MD Tank
 ##### Weapon 1:
 * Name: Cannon
-* Ammo: 5
+* Ammo: 6
 * Range: 1-1
-* Damage: Same as Ruin MD tank
+* Damage: Same as Neotank
 ##### Weapon 2:
 * Name: Machine Gun
 * Ammo: Infinite
 * Range: 1-1
-* Damage: Same as Ruin MD Tank
+* Damage: Same as Neotank
 #### Abilities
 * Can cross rivers but it costs 2 movement points when moving on, entering or leaving river tiles.
 * Perfect Movement [Clear] for non-river tiles. 
 * Cannot benefit from Terrain Defense. 
+
+
+### Synergy
+
+* [Rachel] Orange Crush [2*]
+* [Jess] Heavy Metal [1*]
 
 ### Synergy
 
@@ -515,25 +521,25 @@ Property Types
 * +1 Range {Indirect Vehicle Units}
 * +2 Movement (Direct Vehicle Units)
 
-### Leader Unit - Cavalry Tank (from MD Tank)
+### Leader Unit -  (from )
 #### Traits
-* Move: 6
-* Move Type: Treads
-* Vision: 2
-* Fuel: 70
-* Defense: Same as MD Tank
+* Move: 
+* Move Type: 
+* Vision: 
+* Fuel: 
+* Defense: 
 ##### Weapon 1:
 * Name: Cannon
-* Ammo: 6
-* Range: 1-1
-* Damage: Same as Neotank
+* Ammo: 
+* Range: 
+* Damage: 
 ##### Weapon 2:
-* Name: Machine Gun
-* Ammo: Infinite
-* Range: 1-1
-* Damage: Same as Neotank
+* Name: 
+* Ammo: 
+* Range: 
+* Damage:
 #### Abilities
-* +1 Movement if starting on [PLIN] & [WTLD] Tiles. 
+* +1 Range if starting on [PLIN] & [WTLD] Tiles. 
 
 ### Synergy
 
