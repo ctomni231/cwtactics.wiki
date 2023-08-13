@@ -354,7 +354,7 @@ Andy is no longer bland but gives free repair cost for his properties. He also g
 * [Andy] Power Wrench [1*]
 
 ### Comments
-
+Max D2D is like his AW2 Self but in CO zone becomes his AW1 Max but to vehicles only but takes more damage from indirect units. His CO zone idea is infleunced from AW2 strategy guide book description of being the master of tire and treads. His powers are like AW2 but can affect transports like in AW1 this is seperate from Jess and Will but play to being master of tire and treads. His vet ability makes him the scary AW1 Max self and rising to new highs in CO zone but he gains his AW1 weakness with this. His personal unit is a scary Tank that can cross rivers but it costs him movement points when entering and leaving and it cannot gain terrain defense.
 
 ***
 
@@ -379,7 +379,6 @@ Andy is no longer bland but gives free repair cost for his properties. He also g
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [+0/+10] {non-direct units}
 * [+10/+0] {Vs Direct-Vehicle Units}
 *  First-Strike Counterattacks {owned soldier units}
 
@@ -421,7 +420,8 @@ Andy is no longer bland but gives free repair cost for his properties. He also g
 * [Eagle] Earth and Sky [3*]
 * [Sonja] Girl Power [1*]
 
-
+### Comments
+Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. Her CO zone allows soldiers to hit always and allows a firepower bonus against direct units which helps her poor mid game. Her capture rate is not reduced as she does need it as she can struggle mid-game. Her vet allows 1/4 chance her killed soldier units getting revived near the frontlines at full HP. Her leader unit is tough soldier unit that can one-shot vehicles but can hide in forests and mountains but they can be attacked when revealed.
 
 ***
 
