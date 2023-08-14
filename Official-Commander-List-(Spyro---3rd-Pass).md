@@ -456,7 +456,7 @@ Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. He
 ### Merchant Union (SCOP) [6*]
 
 * **[Veteran Rank]** -20% Unit Price during Powers {owned units}
-* City Deployment at +20% of 100% Unit Price {owned ground units}
+* City Deployment at 100% Unit Price {owned ground units}
 
 ### Leader Unit - Smuggler (from Recon)
 #### Traits
