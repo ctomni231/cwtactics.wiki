@@ -613,7 +613,6 @@ Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. He
 * [Jake] Orange Crush [2*]
 
 
-
 ***
 # Blue Moon
 ***
