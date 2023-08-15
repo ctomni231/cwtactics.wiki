@@ -1928,26 +1928,28 @@ Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. He
 * [+3/+0] x total amount of  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {owned units} 
 * [+80%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 
-### Leader Unit - Urban Rockets the Return (from Rocket)
+### Leader Unit - Hover Artillery (from Anti-Tank)
 #### Traits
 * Move: 5
-* Move Type: Tires
+* Move Type: Hover
 * Vision: 5
-* Fuel: 99
-* Defense: Same as Megatank
+* Fuel: 50
+* Defense: Same as Anti-Tank
 ##### Weapon 1:
-* Name: Super Rockets
-* Ammo: Infinite
-* Range: 1-12
-* Damage: Same as Megatank
+* Name: Pipe Cannon
+* Ammo: 6
+* Range: 2-5
+* Damage: Same as Piperunner
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
 * Damage:
 #### Abilities
-* Bonues are tripled on urban properties
-* enemy units lose ability to attack within vision range.
+* All Terrain costs is 1. 
+* Cannot cross sea or mountains. 
+#### Descprition
+Hover Artillery is based from the piperunner but with heavier armor. They use hover movement which alows all terrain costs to be 1. They cannot csubstain movement over mountains or the sea but they otherwise have perfect movement. They do have the strength and range of a piperunner and can even attack air unlike normal artillery, and they also have the armor of an anti-tank.  
 
 ### Synergy
 
