@@ -224,7 +224,7 @@ Nell is born with luck and the Jinx Artillery fits her. It has better range than
 * [Rachel] Windfall [3*]
 
 ### Comments
-Nell was originally all about luck. The idea is to improve her tool kit so new concept cheat death, which allows unit a chance to survive destruction. Her CO zone allows for 1 chance of 100% cheating death. 
+Nell was originally all about luck. The idea is to improve her tool kit so new concept cheat death, which allows unit a chance to survive destruction. Her CO zone allows for 1 chance of 100% cheating death. Her luck in powers are reduced in response. When she reaches Vet rank her luck becomes maxed out all the time. 
 
 
 ***
@@ -285,13 +285,14 @@ Nell was originally all about luck. The idea is to improve her tool kit so new c
 #### Summary
 Andy is the repair sepcialist of Orange Star and it makes sense for his unit to be the Repair Tank. Repair Tank can provide support to units in the field by bother resupply and healing friendly troops.
 
-
-
 ### Synergy
 
 * [Eagle] Air Lift [2*]
 * [Max] Power Wrench [1*]
 * [Hawke] Shaky Alliance [1*] 
+
+### Comments
+Andy is the mechanic and repair wise, he original doesn't have d2d but now gains one, He gets free repair costs on his properties, but has to pay 50% extra for 1 HP heal on neutral and enemy properties. DoR Concpet of Temp buildings brings a new ablity 50% build rate for temp buildings for Andy to desplay his mechanical skills. He also gets a small Heal in his CO Zone. His power gets increased by 1 HP but super stays the same, but when he reaches his vet rank all abilities are increased by +1 HP, so for example this will make +2 HP on neutral and enemy, it make it +3 on his own properties, and 1 HP increase for his CO zone, Powers, and units that can Heal HP. 
 
 ***
 
@@ -323,12 +324,12 @@ Andy is the repair sepcialist of Orange Star and it makes sense for his unit to 
 ### Max Force (COP) [3*]
 
 * {+20/+0] {owned non-soldier direct units}
-* +1 movement {owned non-soldier direct & transport units}
+* +1 movement {owned non-soldier direct units}
 
 ### Max Blast (SCOP) [6*]
 
 * [+40/+0] {owned non-soldier direct units}
-* +2 movement {owned non-soldier direct & transport units}
+* +2 movement {owned non-soldier direct units}
 
 ### Leader Unit - Cavalary Tank (from Tank)
 #### Traits
@@ -351,6 +352,8 @@ Andy is the repair sepcialist of Orange Star and it makes sense for his unit to 
 * Can cross rivers but it costs 2 movement points when moving on, entering or leaving river tiles.
 * Perfect Movement [Clear] for non-river tiles. 
 * Cannot benefit from Terrain Defense. 
+#### Summary
+Max's personal unit is the Calvery tank that is fast reinforcemnt that can break the map by crossing and moving on rivers but it's at a cost it cannot get any terrain defense.
 
 ### Synergy
 
@@ -358,7 +361,7 @@ Andy is the repair sepcialist of Orange Star and it makes sense for his unit to 
 * [Andy] Power Wrench [1*]
 
 ### Comments
-Max D2D is like his AW2 Self but in CO zone becomes his AW1 Max but to vehicles only but takes more damage from indirect units. His CO zone idea is infleunced from AW2 strategy guide book description of being the master of tire and treads. His powers are like AW2 but can affect transports like in AW1 this is seperate from Jess and Will but play to being master of tire and treads. His vet ability makes him the scary AW1 Max self and rising to new highs in CO zone but he gains his AW1 weakness with this. His personal unit is a scary Tank that can cross rivers but it costs him movement points when entering and leaving and it cannot gain terrain defense.
+Max is power house that stinks at indirects that is considered the master of treads and tires. He is like his AW2 self in his D2D and powers. He becomes like his AW1 self in his co zone but for vehicles only but they can take more damage from indirects. WHen he reaches his vet rank d2d wise he will become his AW1 self with same weakeness.
 
 ***
 
