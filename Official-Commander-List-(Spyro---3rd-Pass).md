@@ -217,12 +217,15 @@ Property Types
 * Damage: N/A
 #### Abilities
 * [Jinx] Adds negative luck to enemy equal to this unit's positive luck when in combat
+#### Summary
+Nell is born with luck and the Jinx Artillery fits her. It has better range than normal artillery and causes havok to her enemies by causing a Jinx or bad luck to them. 
 
 ### Synergy
 * [Rachel] Windfall [3*]
 
 ### Comments
-Nell gets a new gimmic a chance of cheating death which is 100% in her CO zone for the first attack as having it more than one would be broke. Cheat Death was came up with because nell is lucky so she can avoid situations that can result in death. Her Luck powers are reduced in her powers but her d2d is kind of boosted. Her veteran ability when she reaches that rank max out luck all the time. Her special unit is an artillery with longer range that can cause bad luck to enemy equal to the unit's postive luck. 
+
+
 
 ***
 
@@ -279,15 +282,16 @@ Nell gets a new gimmic a chance of cheating death which is 100% in her CO zone f
 #### Abilities
 * +1 HP Repair Heal {owned units adjacent to this unit}
 * Repair costs a flat rate of 1000 G. no matter the unit. 
+#### Summary
+Andy is the repair sepcialist of Orange Star and it makes sense for his unit to be the Repair Tank. Repair Tank can provide support to units in the field by bother resupply and healing friendly troops.
+
+
 
 ### Synergy
 
 * [Eagle] Air Lift [2*]
 * [Max] Power Wrench [1*]
 * [Hawke] Shaky Alliance [1*] 
-
-### Comments
-Andy is no longer bland but gives free repair cost for his properties. He also gains 50% build rate for temp buildings to play to his mechanical skills. In addition he can heal on neutral and enemy properties for +1 HP but at 1.5 times the cost. His CO zone give 1 HP heal. His CO zone is boosted by 1 HP I feel that 2 HP is not enough. His super remains unchanged. His vet ability increases all healing by 1 HP this does include black boats, properties, his powers and his co zone. His leader unit is a APC like that can heal other units at a flat rate and yes this is also affected by his vet.
 
 ***
 
