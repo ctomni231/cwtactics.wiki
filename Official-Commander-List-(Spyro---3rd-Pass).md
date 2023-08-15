@@ -224,7 +224,7 @@ Nell is born with luck and the Jinx Artillery fits her. It has better range than
 * [Rachel] Windfall [3*]
 
 ### Comments
-
+Nell was originally all about luck. The idea is to improve her tool kit so new concept cheat death, which allows unit a chance to survive destruction. Her CO zone allows for 1 chance of 100% cheating death. 
 
 
 ***
