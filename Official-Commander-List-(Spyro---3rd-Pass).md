@@ -536,18 +536,18 @@ Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his def
 * +1 Range {Indirect Vehicle Units}
 * +2 Movement (Direct Vehicle Units)
 
-### Leader Unit - AT Battery (from Anti-Tank)
+### Leader Unit - Rocket Battery (from Rockets)
 #### Traits
-* Move: 2
+* Move: 5
 * Move Type: Mud Tires
 * Vision: 5 
-* Fuel: 30
-* Defense: Same as Anti-Tank
+* Fuel: 50
+* Defense: Same as Artillery
 ##### Weapon 1:
-* Name: Heavy Cannon
+* Name: Heavy Rockets
 * Ammo: 5
-* Range: 1-6
-* Damage: Artillery (non-armor ground), Anti-Tank (armor & copters), Rockets (naval)
+* Range: 2-6
+* Damage: Same as Bomber (ground non anti-air), Rockets (anti-air and naval)
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
@@ -555,12 +555,15 @@ Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his def
 * Damage: N/A
 #### Abilities
 * +1 Range if starting on [PLIN] & [WTLD] Tiles. 
-
+#### Summary
+Jake unlike Max or Jess gets indirect unit as he's not just solid direct person. He gets the Rocket Battery a unit that can rival a bomber in damage with range of a battleship. Even worse it gets additional range on Plains and Wastelands. It also has better tires so it has better movement placement than normal Rockets. 
 
 ### Synergy
-
 * [Rachel] Orange Crush [2*]
 * [Jess] Heavy Metal [1*]
+
+### Comments
+Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boost to vehicles, in addition perfect movment on plains and wastelands.  His co zone get double terrain stars for plains and wastelands and +1 additional range for indirect vehicles. His Powers don't change exeact firepower rises to 40% for his power & 60% for his super on plains and wastelands. When he reaches he vet rank he gets first-strike counterattacks and +1 Range only on plains and wastelands.  
 
 ***
 
