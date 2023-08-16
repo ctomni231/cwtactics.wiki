@@ -573,15 +573,14 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 
 * **[Hit]** Hard Work
 * **[Miss]** Excuses
-* **[Specialty]** Increased Productivity
+* **[Specialty]** Base Repairs
 
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]**  Free Repairs {owned units}
 
-* -5% Unit Cost (Owned Units)
-* +1 Repair Rate (Owned Units)
-* +10% Capture Rate {Owned Units}
+* +2 Repair Rate (Owned properties)
+* +2 Repair Rate  (Neutral Propterties)
 
 ### Daily Weaknesses (D2D)
 
