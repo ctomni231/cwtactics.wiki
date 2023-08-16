@@ -452,7 +452,9 @@ Sami is an infantry or soldier specialist, she can now boost bikes on top of inf
 * +20% Capture Rate {Enemy Units}
 
 ### Commander Zone (COZ) [0~? Range]
-*
+* Unit Price is set at 100%. {owned units}
+* [+(Unit Price)/+0] {Owned Units}
+* D2D Weakness are doubled.
 
 
 ###  Barter (COP) [3*]
@@ -492,7 +494,7 @@ Hachi's special unit is the Smuggler a specialized Recon than is resourceful due
 * [Sensei] Grizzled Vets [*2]
 
 ### Comments
-Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his defense but also it's easier for the enemy to capture his own propteries they 20% Bonus which helps against him.
+Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his defense but also it's easier for the enemy to capture his own propteries they 20% Bonus which helps against him. His CO zone he loses his Unit Price benefits to convert it to firepower, but it doubles his d2d weaknesses. His power is not as strong as original only up to 30% less. His super is now worth an extra star but buying units from cities is set to 100% unit price. When he gains his vet rank he gains back his 50% discount only in his power and only gets 30% discout for super, but building units on cities still at 100%. 
 
 ***
 
