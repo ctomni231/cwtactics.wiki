@@ -375,7 +375,7 @@ Max is power house that stinks at indirects that is considered the master of tre
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** **[Revival]** 25% chance a Killed unit can revive at full HP at nearest allied property {Owned Soldier units}
+* **[Veteran Rank]** **[Revival]** 25% chance a Killed unit can revive at half HP at nearest allied property {Owned Soldier units}
 * +50% Capture Rate {owned soldier units}
 * [+30/+0] {owned soldier units}
 * +1 movement {owned transport units}
@@ -386,7 +386,7 @@ Max is power house that stinks at indirects that is considered the master of tre
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [+10/+0] {Vs Direct-Vehicle Units}
+* [+10/+0] Vs Direct-Vehicle Units {owned non-direct units}
 *  First-Strike Counterattacks {owned soldier units}
 
 ### Double Time (COP) [3*]
@@ -421,6 +421,8 @@ Max is power house that stinks at indirects that is considered the master of tre
 #### Abilities
 * Is automatically hidden only on [FRST] & [MNTN] Tiles. 
 * Can be attacked when Revealed
+#### Summary
+ Orange Star’s Infantry specialist, Sami has access to her personal elite Commando units. These highly trained solders can make quick, decisive strikes against enemy infantry and armor and can hide in forests and mountains but are easily revealed. 
 
 ### Synergy
 
@@ -428,7 +430,7 @@ Max is power house that stinks at indirects that is considered the master of tre
 * [Sonja] Girl Power [1*]
 
 ### Comments
-Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. Her CO zone allows soldiers to hit always and allows a firepower bonus against direct units which helps her poor mid game. Her capture rate is not reduced as she does need it as she can struggle mid-game. Her vet allows 1/4 chance her killed soldier units getting revived near the frontlines at full HP. Her leader unit is tough soldier unit that can one-shot vehicles but can hide in forests and mountains but they can be attacked when revealed.
+Sami is an infantry or soldier specialist, she can now boost bikes on top of infantry and mechs, which I feel this seperates her from Sensei a bit. She is her AW2 iteration for D2D and her Super, but her power brings back her AW1 perfect movement as an extra push. Her capture rate is still +50% because I feel it being busted only applies to a tag with Eagle. Reducing it will take away from what makes Sami, Sami. Her CO zone helps a little for her weakenesses by allowing non-direct units to to get a bonus against direct units, but also her infantry, mechs and bikes are able to strike first in couhterattack like her rival Sonja can in her super. When she reaches her vet rank she has a 1/4 chance of reviving her own soldier units when killed  close to the battlefield for half their HP.
 
 ***
 
@@ -447,13 +449,11 @@ Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. He
 ### Daily Weaknesses (D2D)
 
 * [+0/-10] {Owned Units}
-* +30% Capture Rate {Enemy Units}
+* +20% Capture Rate {Enemy Units}
 
 ### Commander Zone (COZ) [0~? Range]
+*
 
-* Can resupply and repair from any property {owned units}
-* Takes no luck damage from enemy units {owned units}
-* Unit Price drop is converted to firepower bonus {owned units} [This will need work]
 
 ###  Barter (COP) [3*]
 
@@ -463,7 +463,7 @@ Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. He
 ### Merchant Union (SCOP) [6*]
 
 * **[Veteran Rank]** -20% Unit Price during Powers {owned units}
-* City Deployment at 100% Unit Price {owned ground units}
+* City Deployment is set at 100% Unit Price {owned ground units}
 
 ### Leader Unit - Smuggler (from Recon)
 #### Traits
@@ -484,11 +484,15 @@ Sami is her AW2 self d2d and super wise, but like her AW1 self for her power. He
 * Damage: Same as Recon.
 #### Abilities
 * [APC] Resupply with a limit of 1 before needs to be resupplied
+* Can resupply and repair from any property
+#### Summary
+Hachi's special unit is the Smuggler a specialized Recon than is resourceful due to that it can resupply and repair from any property. They do have limited way to fight enemy armor but it only has one shot. They can resupply other units but it is also limited to 1 supply before it needs to be resupplied.
 
 ### Synergy
-
 * [Sensei] Grizzled Vets [*2]
 
+### Comments
+Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his defense but also it's easier for the enemy to capture his own propteries they 20% Bonus which helps against him.
 
 ***
 
