@@ -573,27 +573,28 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 
 * **[Hit]** Hard Work
 * **[Miss]** Excuses
-* **[Specialty]** Base Repairs
+* **[Specialty]** Base Repairs & Luck
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]**  Free Repairs {owned units}
-
-* +2 Repair Rate (Owned properties)
-* +2 Repair Rate  (Neutral Propterties)
+* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 `[Ex: 0~2 -> 0~3]`
+* **[Veteran Rank]** 50% Repairs {owned units}
+* +1 Repair Rate (Owned properties)
+* Takes no luck damage from enemy units {owned units}
 
 ### Daily Weaknesses (D2D)
 
 * None
 
 ### Commander Zone (COZ) [0~? Range]
-
-* **[Veteran Rank]**  Enemy Targeted Powers and Abilities can't strike inside her zone
 *  **[Cheat Death]** Units has a 25% chance to of remaining at 0.1 HP, ignoring destruction. 
+* Enemy Targeted Non-Lethal Projectiles does 50% damage inside her zone {Owned units}
 
 ### Lucky Lass (COP) [3*]
-* [+0/+20] Luck {Owned Units}
-* 1 [0~2] range 2 HP damage missile [highest combined unit value or highest combined HP]
+* [+0/+30] Luck {Owned Units}
+* [+10/+10] {Owned Units}
+* +1 Movement {Owned Units}
 
 ### Covering Fire (SCOP) [7*]
 * Missiles can damage friendly targets
@@ -601,32 +602,34 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 * 1 [0~2] range 2 HP damage missile [highest combined unit value]
 * 1 [0~2] range 2 HP damage missile [highest combined HP]
 
-### Leader Unit - Guidance Missiles (from Missiles)
+### Leader Unit - Radar Missiles (from Missiles)
 #### Traits
-* Move: 5
-* Move Type: Mud Tires
+* Move: 6
+* Move Type: Mud Tires 
 * Vision: 5
 * Fuel: 50
-* Defense: Same as a Mech
-##### Weapon 1:
+* Defense: Same as Missiles 
+##### Weapon 1: 
 * Name: Scud Missiles
-* Ammo: 3
-* Range: 3-6
-* Damage: Missile (Air), Tank (Land & Naval)
+* Ammo: 6
+* Range: 3-8
+* Damage: Same as Missiles
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Disables the fire command of enemy air units within it's attack range.
-* [-20/+0] (enemy indirect units]
-
+* Reduces air damage by 50% within it's vision range.
+#### Summary
+Rachel's personal unit is the Radar Missiles they have same range as a carrier and have better movement than normal missiles but what helps it reduces air attacks by 50% with it's vision range.
 ### Synergy
 
 * [Nell] Windfall [3*]
 * [Jake] Orange Crush [2*]
 
+### Comments
+Rachel doesn't not take luck damage to her on top of +1 base repairs in her d2d. Her CO zone she can take reduced damage from silo attacks and inventions but also like her big sis Nell she can cheat death but a lower rate than her sis. Her power is improved she keeps her luck but also gets a minor firepower and defense bonus along with +1 movement as she motives her soldies. She keeps her same super but it costs 1 Star and it can hurt her own troops. When she reaches her Vet she get a 50% discount on repairs & extend her range of damage when using silos by 1.  
 
 ***
 # Blue Moon
@@ -686,10 +689,16 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 #### Abilities
 * Hidden in Snow
 * All fire abilities are replaced with ice.
+#### Summary
+Olaf's own unit takes from the flame tank former flare and gives it ice abilities and will freeze tiles. Frozen tiles cause -75% countattack but also allows movment on rivers giving them road abilities. This makes for unique play for Olaf a useful support unit. 
 
 ### Synergy
 
 * [Grit] Snow Patrol [1*]
+
+### Commnets
+Olaf is pretty bland, but now in d2d he gets +1 Movement. In his CO zone units start with +1 movement and get 10% firepower bonus during snow. Olaf's power & super does not change but gains 10% defense to help with the stall. When he reaches his vet rank he increases in snow rate to 2 days like in DS.
+
 
 ***
 
@@ -704,7 +713,7 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Indirect Units can use assist twice in a turn {Owned Indirect units}
-* **[Veteran Rank]** HP Reduction doesn't affect damage output {owned indirect units}
+* **[Veteran Rank]** [+20/+0] {owned indirect units}
 * +1 Range (All indirect units)
 
 ### Daily Weaknesses (D2D)
@@ -746,13 +755,17 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 * Damage: N/A
 #### Abilities
 * Does not gain Range from D2D, COZ or Powers
-* (0-5%) Luck Range per additional Range from D2D, CoZ, and Powers
+* [+5/+0] Base Luck per additional Range from D2D, CoZ, and Powers
+#### Summary
+Grit's special unit is a siege cannon with highest range of any unit goes to 10. This unit does not add range to it instead the range bonus is turned into a luck bonus as marksman tend to get lucky sometimes.
 
 ### Synergy
 
 * [Max] Big Country [2*]
 * [Olaf] Snow Patrol [1*]
 
+### Comments
+Grit is very broke so he returns to AW1 D2D of only +1 Range, he keeps his AW2 weakness of non-soldier directs getting less firepower. His CO zone he now increase the range of his blind spot, his lower range instead of the upper range like in d2d. Worse unit damaging his indirect does not reduce his firepower in his CO zone only.  HIs power and super are the same just that he has lower firepower bonus for his power. When Grit reaches his vet rank he uses CWT's unique action called assist twice. Which means using something like apc moving it next to an enemy and  using the assit command twice. He also regains his aw2 d2d boost of 20% firepower. 
 
 ***
 
@@ -768,7 +781,7 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 
 * **[Veteran Rank]** Increases deployment funds by 25% during powers
 * -20% Unit Price {Owned Units}
-* (Free Upgrade Cost)
+* Free Upgrade Cost {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -807,11 +820,15 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 #### Abilities
 * 2x Morale Bar gain {this unit}
 * +50% Capture Rate
+#### Summary
+Colin's special unit is a specialized infantry that can capture like Sami's infantry does. It also can gain double morale bar gain valuue but it has limited attack against vehicles and poor damage against most units. 
 
 ### Synergy
 
 *[Sasha] Trust Fund [3*]
 
+### Comments
+Colin is another broke co. So he now gets weakened defense on top of firepower d2d, but he can freely upgrade units into his leader unit. His CO Zone negates his d2d weakness and can earn money from combat at 50% rate. His power is reudced it's 1.25 times now as 1.5 times is worth 4 stars not 2. His super remains the same. WHen he reaches his vet he can gain +25 funds during powers both normal and super. 
 
 ***
 
@@ -825,7 +842,7 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Cannot charge Morale during activation of powers {enemy players}
+* **[Veteran Rank]** Cannot charge Morale during activation of her powers {enemy players}
 * +10% income {owned properties}
 
 ### Daily Weaknesses (D2D)
@@ -865,10 +882,15 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 * Damage: N/A
 #### Abilities
 * [+20/+0] Vs Enemy units on 1 Star terrain or less. 
+#### Comments
+Sasha's special unit is a daring artillery with same range and damage as rockets. It also will get a firepower bonus against units on terrain less than 2 terrain stars.
 
 ### Synergy
 
 * [Colin] Trust Fund [3*]
+
+### Comments
+Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1/4 less charge value their. Her super is now reworked using the formula for CO power but now turned to firepower but is multipled by 50 instead of 100 to tamp down on it going out of control. This gives Sasha a nice pusher choose instead of spaming her power. Also can earn cash threw combat at full 100% Rate. When she reaches her vet rank she makes enemies miserable by not allowing enemies to charge when she has actived her power or super. 
 
 
 ***
