@@ -2118,16 +2118,15 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 ***
 # 12th Battalion
 
-
 ***
 
 ## Will
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Hope
+* **[Miss]** Dispair
+* **[Specialty]** Direct-Attack Ground, 
 
 * **[Veteran Rank]** 
 
@@ -2183,9 +2182,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Helping Others
+* **[Miss]** Dishonor
+* **[Specialty]** Defense
 
 * **[Veteran Rank]** 
 
@@ -2240,9 +2239,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Teasing
+* **[Miss]** Flying
+* **[Specialty]** Ground Units
 
 * **[Veteran Rank]** 
 
@@ -2298,9 +2297,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Flowers
+* **[Miss]** Ammesia
+* **[Specialty]** Everything
 
 * **[Veteran Rank]** 
 
@@ -2359,9 +2358,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Revenge
+* **[Miss]** Not getting it
+* **[Specialty]** Air Attack
 
 * **[Veteran Rank]** 
 
@@ -2415,9 +2414,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Getting Things Done
+* **[Miss]** Talking
+* **[Specialty]** Naval and Indirect Combat
 
 * **[Veteran Rank]** 
 
@@ -2472,9 +2471,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Honor
+* **[Miss]** Killers
+* **[Specialty]** Large CO zone & Sand
 
 * **[Veteran Rank]** 
 
@@ -2531,9 +2530,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Living the Good Life
+* **[Miss]** Responsiblity  
+* **[Specialty]** Air Defense
 
 * **[Veteran Rank]** 
 
@@ -2588,8 +2587,8 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Power
+* **[Miss]** Insubordinates
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
@@ -2649,9 +2648,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Mr. Bear
+* **[Miss]** Broken Toys
+* **[Specialty]** Weather
 
 * **[Veteran Rank]** 
 
@@ -2706,9 +2705,9 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
+* **[Hit]** Breakfeast in Bed
+* **[Miss]** Weakness
+* **[Specialty]** Very High Firepower
 
 * **[Veteran Rank]** 
 
@@ -2763,8 +2762,8 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
+* **[Hit]** Experiments
+* **[Miss]** Ethics
 * **[Specialty]** 
 
 * **[Veteran Rank]** 
