@@ -1195,15 +1195,13 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 
 ### Commander Zone (COZ) [0~? Range]
 
-* CO Unit Starts at Rank 1 instead of Rank 0 {Owned Units}
-* Experience to each rank is doubled {Owned Units}
-* [+10/+0] units not at full HP {Owned Units}
+* Steals enemy Terrain Defense Stars during combat {Owned Units}
 
-### Morale Boost (COP) [4 or 5*]
+### Morale Boost (COP) [4*]
 
 * [+20/+0] {Owned Units}
 
-### Samurai Spirit (SCOP) [7 or 8*]
+### Samurai Spirit (SCOP) [7*]
 
 * [+20/+20] {Owned Units}
 * Counter-attacks will be multiplied by 2
@@ -1227,11 +1225,16 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 * Damage: Same as MD Tank
 #### Abilities
 * Counterattacks are increased by 1.5. 
+#### Summary
+Kanbei's personal unit is his Royal guard. They do increased counterattacks.
 
 ### Synergy
 
 * [Sonja] Battle Standard [3*]
 * [Javier] Code of Honor [1*]
+
+### Summary
+Kanbei AW2 is broke so he is lowered D2D to his AW1/DS level d2d. His CO zone he can steal his enemies' terrain stars  dropping them to zero and adding them to his own. His power and super are not changed, but his super has x2 counterattacks. When her reaches his vet rank he becomes AW2 Kanbei d2d. 
 
 
 ***
@@ -1301,12 +1304,17 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 * Deploy Command triggers AFoW (Artificial Fog of War) field
 * AFoW (Artificial Fog of War) Tiles act like Forests Tiles in FoW
 * AFoW Tiles can still be effected by the Flame Tank. 
+#### Summary
+Sonja's Intel Truck brings a artifical mobile fog of war to normal play and make it even harder in fog of war but it can be countered by Flame Tank's mortar so beware. 
 
 ### Synergy
 
 * [Kanbei] Battle Standard [3*]
 * [Sami] Girl Power [1*]
 * [Lash] Brainstorm [1*]
+
+### Summary
+Sonja's d2d reduces enemies terrain star by 1. It also hides her own HP and grants her 1 HP. She stil has bad luck but it's at DS level. Her CO zone brings back her AW2 50% counterattack but when her super it becomes firepower instead of being loss giving a 50% firepower boost. Her power, lowers enemy terrain stars by 2. In addtion it gives 50% counterattacks, additional vision and able to see hiding places. Her Super is the same making first-strike counterattack which make counterattacks useless and reduces enemy terrains stars by 3. When she reaches her vet Rank makes her units hidden to the enemy outside of the enemies vison range changing the battlefield.
 
 
 ***
@@ -1334,7 +1342,6 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 ### Commander Zone (COZ) [0~? Range]
 
 * +30% Capture Rate {Owned Units}
-* Non-Commander enemy units lose all ranks
 * (+0/+20) {owned transport units}
 
 ###  Copter Command (COP) [3*]
@@ -1371,13 +1378,16 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 * Can transport 1 copter unit.
 * Resupplied and repairs transported unit
 * Can Build Copter Units at (Normal Cost + 2000) funds
-
+#### Summary
+Sensei unit the mobile helipad not affected by his power is a useful support unit as it allows him acces to to his copters even when their is no airports on a map or deployment  properties. They can also limited transport a copter and act like a mini-carrier by resupplying and repairing it. They do cost more than a normal battle copter to build but it's worth it for easier access to copters.
 
 ### Synergy
 
 * [Hachi] Grizzled Vets [2*]
 * [Grimm] Rolling Thunder [1*]
 
+### Comments
+Sensei is broke in his powers due to spawning infantry so some changes are needed. His d2d his foot soldiers are same strength as sami but his copter remain their 50% firewpower strength. His CO zone allows for 30% capture rate & gives defense to his transport copters. His power, boosts copters firepower and movement but allows you to BUILD your own 9HP infantry at full price on cities. His super does the same but he can build mechs. He is the teacher of Kanbei and Hachi so him building from cites makes sense it also lesses the brokeness of spawning but it now costs you. When sense reaches his vet rank his copters gain 2 movement and more firepower. 
 
 ***
 
@@ -1432,10 +1442,16 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 * Damage: N/A
 #### Abilities
 *  None
+#### Summary
+Grimm's special unit is AT Cycle is a cheap full force Anti-Armor unit that can capture but they cannot defend themselves if they lose their ammo.
 
 ### Synergy
 
 * [Sensei] Rolling Thunder [1*]
+
+### Comments
+Grimm's nickname is Lightning Grimm and most people play him wrong, which results in lower tier placement. To improve him a little D2D he gets extra movement this separates him being a Campaign Sturm without terrain and it also allows him to better attack first. His CO zone gives defense against direct attacks and disables enemy counterattacks. His power and super are not changed. When Grimm reaches his vet rank he becomes faster and now first-strike counterattacks all the time.
+
 
 ***
 
