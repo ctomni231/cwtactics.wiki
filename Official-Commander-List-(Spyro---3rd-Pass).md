@@ -1044,8 +1044,10 @@ Drake improves his naval units defensively and it's movement. In rain he gains a
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +1 movement {owned vehicle units}
+* **[Veteran Rank]** +1 movement {owned vehicle direct units}
+* **[Veteran Rank]** +1 range {owned vehicle indirect units}
 * [+20/+0] {Owned non-bike Vehicle Units}
+* Ignores Enemy CO Zone Abilities {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
@@ -1055,7 +1057,6 @@ Drake improves his naval units defensively and it's movement. In rain he gains a
 
 * [+20/+0] when attacking (owned non-bike vehicle units}
 * +1 Movement {Owned non-bike vehicles Units}
-* Ignores Enemy CO Zone Abilities {Owned Units}
 
 ### Turbo Charge (COP) [3*]
 
@@ -1088,12 +1089,16 @@ Drake improves his naval units defensively and it's movement. In rain he gains a
 * Damage: Same as MD Tank
 #### Abilities
 * Destroys any remaining fuel {Enemy Vehicle Units}
+#### Summary
+Jess's special unit the Tank Hunter can armor pierce tank units. Their attacks destroy their fuel leaving them helpless.
 
 ### Synergy
 
 * [Javier] Green Flash [1*]
 * [Jake] Heavy Metal [1*]
 
+### Summary
+Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability to ignore enemy CO zone abilties. Jess's CO zone is like a mini blitz in combined with her d2d that gives a vehicle firepower bonus & movmement bonus. When she reaches her vet rank she gains +1 movment for her direct vehicles & +1 range for her vehicle indirects.
 
 ***
 
