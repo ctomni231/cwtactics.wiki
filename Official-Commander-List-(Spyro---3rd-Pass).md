@@ -920,16 +920,9 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 * [+0/+20] (Vs. Air-Def units)
 *  Perfect Movement [Clear] {Non-foot soldier units}
 
-### Lightning Drive V1 (COP) [4*]
+### Lightning Drive (COP) [4*]
 
-* All Units except Foot Soldiers can move again.
-* [-50/-70] {Owned Air Units}
-* [-50/-60] {Owned Non-Air Units}
-* +1 Movement {Owned Non-Foot Soldiers Units}
-
-### Lightning Drive V2 (COP) [4*]
-
-* [+0/+10] {Owned Air Units}
+* [+5/+10] {Owned Air Units}
 * 2 Movement {Owned Non-Foot Soldiers Units}
 
 ### Lightning Drive (SCOP) [9*]
@@ -955,9 +948,11 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* +100% Moral Charge with kills {This Units}
+* +100% Moral Charge with kills {This Unit}
 * [+20/+0] {Vs. Enemy Air Units}
 * Can use Assist Command against any unit. 
+#### Summary
+This is Eagle's special fighter. Which has superior damage against all unit types. It gains 100% charge with each kill it makes. It gets a firepower bonus against other units. It can also call upon allied indirects with assist against any unit. 
 
 ### Synergy
 
@@ -965,6 +960,8 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 * [Andy] Air Lift [2*]
 * [Drake] Stormwatch [2*]
 
+### Comments
+Eagle D2D is like his AW2 Self. Eagle's CO ZOne his air units gain reistant to units like the anti-air, missiles, etc. IN addition he gets perfect movment for non-foot soldiers in his CO ZOne, but only in clear weather. Between debating between his CO Powers threw the series, I original going to make like AW1 power but decided that it be like his AW2 CO Power but with a twist. He gets +2 movement boost but for non-foot soldiers as making like AW1 and two-turn attack will still go out control and be broken. Thou, +2 movment to most units not just air is so the CO power be somewhat useful for non-air to make it useful but for 4 stars. His super is unchanged. When Eagle reaches vet his air units cannot be counterattacked.
 
 ***
 
@@ -1027,6 +1024,8 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 #### Abilities
 * Can see hidden subs within it's vision Range
 * Cannot attack when Dived. 
+#### Summary
+
 
 ### Synergy
 
@@ -1054,7 +1053,7 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 
 ### Commander Zone (COZ) [0~? Range]
 
-*  [+10/+0]  {Owned Units} or [+20/+0] when attacking (owned non-bike vehicle units}
+* [+20/+0] when attacking (owned non-bike vehicle units}
 * +1 Movement {Owned non-bike vehicles Units}
 * Ignores Enemy CO Zone Abilities {Owned Units}
 
