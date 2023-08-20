@@ -173,22 +173,6 @@ Weapon 1 [ID]: | [BZCN] Megacannon | 1-1 | Direct | 3
 Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 
 
-## TDYR - Tank Destroyer
-**Name** | **Info/Value** | **(Extra Info/Values)**
- ---| --- | ---
-Competitive Name (Tags): | Niche | (Direct [AI], Land, Vehicle)
-Cost (Build): | 12000 G. | (Base/Factory)
-Movement (Type): | 6 | (Mud Tires [Tire B])
-Vision (Extra): | 3 | 
-Fuel (Extra): | 50 | 
-Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
-### Weapons
-| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
----| --- | --- | --- | --- |
-Weapon 1 [ID]: | [SHRP] AT Cannon | 1-1 | Direct | 6
-Weapon 2 [ID]: | [NONE] None |  |  | 
-
-
 ## ATNK - Anti-Tank
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
@@ -610,6 +594,21 @@ Ability 2 (Description): | Immunity | (Immune to Commander Damage Effects, Comma
 | **Slot** | **Name** | **Range** | **Type** | **Ammo** |
 ---| --- | --- | --- | --- |
 Weapon 1 [ID]: | [NONE] None |  |  | 
+Weapon 2 [ID]: | [NONE] None |  |  | 
+
+## TDYR - Tank Destroyer
+**Name** | **Info/Value** | **(Extra Info/Values)**
+ ---| --- | ---
+Competitive Name (Tags): | Niche | (Direct [AI], Land, Vehicle)
+Cost (Build): | 12000 G. | (Base/Factory)
+Movement (Type): | 6 | (Mud Tires [Tire B])
+Vision (Extra): | 3 | 
+Fuel (Extra): | 50 | 
+Star Value (Points/50 Points = 1 Star Value): | 60 Points | (1.2)
+### Weapons
+| **Slot** | **Name** | **Range** | **Type** | **Ammo** |
+---| --- | --- | --- | --- |
+Weapon 1 [ID]: | [SHRP] AT Cannon | 1-1 | Direct | 6
 Weapon 2 [ID]: | [NONE] None |  |  | 
 
 # Honor
