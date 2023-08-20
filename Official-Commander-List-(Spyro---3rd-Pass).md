@@ -2473,21 +2473,25 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 * **[Hit]** Honor
 * **[Miss]** Killers
-* **[Specialty]** Large CO zone & Sand
+* **[Specialty]** Large CO zone
 
-* **[Veteran Rank]** 
+* **[Ace Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+10/+10] (All Units)
+* 50% CO & Leader Unit Cost {Owned units}
+* Leader unit limit increased by 50% {Owned units}
+* He gets access unique Ace Rank. 
 
 ### Daily Weaknesses (D2D)
 
-* 
+* Zone does not Grow
 
 ### Commander Zone (COZ) [0~5 Range]
 
-* [Original] [+10/+10] (All Units)
+* CO Unit stats at Rank 2
+* Exp to reach next rank is tripled. 
 
 ###  (COP) [?*]
 
