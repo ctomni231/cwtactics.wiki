@@ -574,7 +574,6 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 * **[Hit]** Hard Work
 * **[Miss]** Excuses
 * **[Specialty]** Base Repairs & Luck
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
@@ -988,8 +987,7 @@ Eagle D2D is like his AW2 Self. Eagle's CO ZOne his air units gain reistant to u
 ### Commander Zone (COZ) [0~? Range]
 
 * +2 Terrain Stars {Owned Ground & Naval}
-* Steals income {enemy properties}
-* Deals double direct HP damage {enemy units} (need ajdusting)
+* Income transfers to you {enemy properties}
 
 ###  Tempest (synonym to squall but cooler sounding) (COP) [4*]
 
@@ -1025,11 +1023,13 @@ Eagle D2D is like his AW2 Self. Eagle's CO ZOne his air units gain reistant to u
 * Can see hidden subs within it's vision Range
 * Cannot attack when Dived. 
 #### Summary
-
+Drake's special unit is the missile sub, it's attack strength and range of a battleship. It can also see hidden subs with it's vision range. It cannot attack when divded. 
 
 ### Synergy
 
 * [Eagle] Stormwatch [2*] 
+
+### Comments
 
 
 ***
