@@ -1108,13 +1108,14 @@ Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability
 
 * **[Hit]** Honor
 * **[Miss]** Retreating
-* **[Specialty]** Indirect Defense
+* **[Specialty]** Indirect Defense & Movement based Attack
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** 25% chance of indirect fire immunity during combat
+* **[Veteran Rank]** [+0/+20] {owned units}
+*  [+0/+10] {owned units}
 *  [+0/+20] VS. Indirect Attacks {Owned Units}
-*  [+???/+0] to COM Towers. 
+*  [+10/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
 
 
 ### Daily Weaknesses (D2D)
@@ -1123,23 +1124,20 @@ Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability
 
 ### Commander Zone (COZ) [0~? Range]
 
-* [+0/+10]% VS. All Combat Attacks {Owned Units}
 * Assist can't target in zone {owned units}
+* [+0%/+20%] {owned non-moved units}
 
-###  Tower Shield (COP) [3*]
+###  Iron Shield (COP) [3*]
 
+* [+20/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
 * [+0/+20] Vs. Indirect Attacks {Owned Units}
-* COM Tower Bonus is Doubled {Owned Units}
 
-### Tower of Power V1 [6*]
-* [+0/+40] Vs. Indirect Attacks {Owned Units}
-* COM Tower Bonus is Tripled {Owned Units}
+### Royal Charge (SCOP) [6*]
 
-### Royal Charge V2 (SCOP) [6*]
+* [+40/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
+* [+5%/+0%] per movement used {owned non-direct vehicle units}
+* [+0/+60] VS. Indirect attacks {owned Units}
 
-* [+5%/+0%] per movement used {owned units}
-* [+0/+40 VS. Indirect attacks {owned Units}
-* COM Tower Bonus is Doubled {Owned Units}
 
 ### Leader Unit - Chaperon (from Anti-Air)
 #### Traits
@@ -1161,11 +1159,16 @@ Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability
 #### Abilities
 * Can reduce an enemy's attack power by their own unit strength once per enemy turn.
 * Can negate any indirect attack within its range.
+#### Summary
+The Chaperon is Javier's special Unit that helps shot down air attacks, by reducing attack power by their own strenght. It can also negate any indirect attack within its range.
 
 ### Synergy
 
 * [Kanbei] Code of Honor [1*]
 * [Jess] Green Flash [1*]
+
+### Comments
+Javier on paper with COM Towers just won't work. It affects the balance of the COs and even the balance of COM Towers. So now he is redone based on being a knight. D2D he gets a small defense boost. He keeps is boost vs indirect units. Now he newly gains direct attack bonus if he moves fully before attacking a charge mechanic like Calvary in Wargroove for direct vehicles. In his CO zone the Assist command is disable for enemies and he gains a defense bonus for non-moving units. His power now called Iron Shield, adds on to this charge mechanic and his indirect attack defense. His super is called Royal Charge, it now grant full charge for his direct vehicles of 150%. In addition for non direct vehicles get attack bonus based on movement. Furthermore he still boosts his defense against indirect attacks.  Javier when he reaches his vet rank becomes AW2 Kanbei level defense. 
 
 ***
 
