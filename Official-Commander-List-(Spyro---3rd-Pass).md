@@ -1030,7 +1030,7 @@ Drake's special unit is the missile sub, it's attack strength and range of a bat
 * [Eagle] Stormwatch [2*] 
 
 ### Comments
-
+Drake improves his naval units defensively and it's movement. In rain he gains a minor firepower bonus. In his CO Zone, he gets +2 terrain star for naval & ground units. He also steals incomes of enemy cities to dip into his pirate ties. His powers are the same. When Drake reaches his vet Rank he turns all weather to rain but he gains vision in his powers and pirecing vision in his super this is give him superiority in the rain during his vet rank.
 
 ***
 
