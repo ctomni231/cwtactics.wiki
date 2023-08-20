@@ -1490,31 +1490,38 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * Meteor can damage friendly units. 
 * 1 [0~2] range 6 HP damage meteor [Picks highest HP total or highest combined unit value, or highest combined unit value with indirect units have a 2x multiplier depending on which will give the most damage]
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Juggernaught (from Neotank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Robot
+* Vision: 1
+* Fuel: 99
+* Defense: Same as Megatank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Mini-Deathray
+* Ammo: 3
+* Range: 1
+* Damage: Ground (Same as Neotank), Air Units (Same as Missles), Naval (Same as Battleship)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Can move on mountains, water tiles for 2 movement cost. 
+* No Terrain Defense
+* Can move after attacking if it kills a unit. 
+* Only 3 can be on the battlefield at a time. 
+#### Summary
+* Sturm's personal unit is the Juggernaut a walking death machine robot. It's defnse is strong as a megatank, and does the best damage other than megatank on all types. More scary, they can move on mountains and water tiles for 2 movement cost that means they can cross oceans! Lucky for you they get no terrain defense bonuses, but unlucky if they kill a unit it can move again! You lucky Sturm can only have 3 of these on a battlefield at a time.
 
 
 ### Synergy
 
 * None
 
+### Comments
+Sturm is the most broke CO. Lot of people like so called Defensive Sturm but the problem is yes it's balanced but it's not fun and it doesn't fit his personality it is bad to sacrafice the character of CO for balance sake. D2D he gets 20% firepower and perfect movement in clear or rainy weather. He has -10% defense and his CO ZOne cannot grow and it's set to zone 0. His co zone he becomes his AW2 self. He doesn't have a Power but gains power daily bonus of [+10/+10] when his is above 2 star but it will end when he goes below 2 star morale charge or uses his super.  His super is the same bonus as games but his Meteor is dropped to 6 HP a nice mid point between camapaign and aw1 sturm meteor damage. WHen sturm reaches his vet rank watch out his units can move threw enemy units like they are his own units or allied becoming like a shadow. In addition when he is vetted up he gains a firepower bonus when attacking enemy units with less HP than his unit to fullfill his bloodythirsty nature. 
 
 ***
 
@@ -1552,25 +1559,29 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * [+20/0] {Owned Units}
 * +1 movement {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Robotic Infantry (from Infantry)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
-##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Move: 6
+* Move Type: Mud Tires
+* Vision: 2
+* Fuel:  70
+* Defense: Same as a Tank
+##### Weapon 1: 
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Autocannon
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Tank Secondary (Vs infantry, mechs, bikes & copters), Tank primary vs (other ground, and naval)
 #### Abilities
-*
+* Has 20% chance of negating air attacks.
+* Has +20% Capture Rate. 
+#### Summary
+Faust's personal unit is the Robotic Infantry these are fully machines. They have 1/5 chance of negating air attacks. They have 20% increase capture rate due to being machine based without an organic controling them. They are equal to a Tank.  
+
 
 ### Synergy
 
@@ -1609,30 +1620,34 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * [+40/+0] {Owned Units}
 * [-10/+25] Luck {Owned Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Onyx Copter (from Copter)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Mid Air
+* Vision: 3
+* Fuel: 99
+* Defense: Same as a Copter
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Mini-Onyx Laser
+* Ammo: 3
+* Range: 1-1
+* Damage: Piperunner Damage (all but high air)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Copter
 #### Abilities
-*
+* Damage can ignore terrain defense.
+#### Summary
+Flak is brute and like to use cool toys his speciality unit is the Onyx Copter it has a mini verson of the laser based on the Black Onyx. This copter can target mid air units like seaplanes & dusters but still cannot reach higher air units like the bombers and fighters. His damage can pierce right threw terrain defense as if it was 0 stars. 
 
 ### Synergy
 
 * [Lash] Bruise Cruise [1*]
 
+### Comments
+Flak is low rank character due to bad luck. D2D he gets 5% more luck than Nell to compete his bad luck stays the same at -10%. His CO zone ability doubles his D2D values. His CO zone is a flat boost which took the avage of his old bad and good luck rolls which he now gets 20%. His super, he gets 40% firepower boost but gets additional luck and bad luck. When flak reaches his vet rank all his bad luck is gone converted to add to his firepower. His supposed to be violtile CO.
 
 ***
 
@@ -1669,32 +1684,36 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * Terrain Stars are Doubled {Owned Units}
 * Perfect Movement {All Weather}
 
-
-### Leader Unit - ??? (from ???)
+### Leader Unit - Spider Tank (from Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Infantry 
+* Vision: 2 (3+ on mountains) 
+* Fuel: 70
+* Defense: Same a Ruin MD Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Cannon
+* Ammo: 6
+* Range: 1-1
+* Damage: Same as Ruin MD Tank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Ruin MD Tank
 #### Abilities
-*
+* Limited to 5. 
+#### Summary
+Lash's specical unit is the Spider Tank that has same movement as infantry and is able to go onto mountains. It's bit stronger than a normal Tank. She is limited to 5 on the battlefield. 
 
 ### Synergy
 
 * [Hawke] Rebel Yell [1*]
 * [Flak] Bruise Cruise [1*]
 * [Sonja] Brainstorm [1*]
+
+### Comments
+Lash appears good but has weakness due to units losing defnese as they lose HP. Lash is improved she can now affect air units but at her DS level of 5% instead of 10. Her CO zone gets rid of the weakness but treating all units as full HP on terrain defense no matter their actual HP. In addition in her zone flame tanks cannot reduce her terrain stars. Her powers are unchanged but her CO power is just reduced in cost. Her vet doubles her terrain firepower. 
 
 
 ***
@@ -1729,29 +1748,34 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * [+10/+0] {All Units}
 * +2 Movement {All Units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Spirit (from Bomber)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Air
+* Vision: 5
+* Fuel: 60
+* Defense: same as a stealth
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Bombs
+* Ammo: 6
+* Range: 1-1
+* Damage: Same as a bomber 
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Anti-Air type attacks  (anti-air, missiles etc) is 25% less effective
+#### Summary
+Adder's unit is the Spirit is basically same as a Stealth but bomber based instead of fight. In additiion anti-air is 25% less effective. 
+
 ### Synergy
 
 * [Koal] Creepy Crawly [1*]
 
+### Comments
+Adder is bland but not as low it plagues with not playing right. D2D ability makes power recharge penalty at 10% instead of 20% normally. His CO Zone, is posion like that damage rounds down to the nereast 0.1 HP after combat. His powers are unchange but get firepower bonus now in his super. When Adder gets his Vet rank he gets 50% morale boost charge. 
 
 ***
 
@@ -1809,13 +1833,17 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * Adds +1 Movement in vision range {owned direct Units}
 * [+10/+0] in vision range {owned Units}
 * Can still transport 1 Foot Soldier. 
-
+* loses all temp building properties.
+#### Summary
+Hawke's special unit the Drone, helps his units by giving them a firepower bonus, a movement bonus for direct-combat  and a range bonus for indirects-combat, but the catch it is in it's vision range. Further more than can still transport foot soldiers too. 
 
 ### Synergy
 
 * [Lash] Rebel Yell [1*]
 * [Andy] Shaky Alliance [1*]
 
+### Comments
+Hawke is very balanced he has minor changes. D2D to help out a bit he gains +50% counterattack. His CO zone shows his rutherless that HP reduction does not effect damage. His powers are unchanged. When hawke reaches vet he gets minor 20% speed charge bonus.
 
 ***
 
@@ -1881,12 +1909,16 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * Damage: Same as a Tank
 #### Abilities
 *  Once per turn counterattack is automatically actived when enmy unit moves into or through an adjacent space. 
+#### Summary
+Jugger's special unit is a robot tank based on his robot brain. They can automatically counterattack any enemy that moves into or threw an adjacent space.
 
 ### Synergy
 
 * [Kindle] Fireworks [1*]
 * [Koal] Power Surge [2*]
 
+### Summary
+Jugger is too much like flak so he another co that I cannot keep the same and redisgned. Jugger has same luck as AW2 Flak but his own same bad luck. This is to reprisent him being less smart. He also weakness the enemy luck by 5%. In addition, any unit that has been resupplied or refueled that turn gets 20% firepowr bonus for non-foot soldiers. His commander zone he is like his prototype Epoch in CW. His luck is set to 0. He gains 10% firepower and defense and hides his HP only in the zone the rest of the battlefield does not have hidden hp. His power is now adjusted, luck is set to 0 and he gains another 20% firepoweer for units that has been resupplied or refuled that turn for non-foot soldiers. He also reduced enemy luck by another 5%. After building units during his power they can only move 1/2 as much. His super, sets luck to 0 and he gains another 40% firepoweer for units that has been resupplied or refuled that turn for non-foot soldiers. He reduces enemy luck by another 15% now. In addition any non-foot soldier he builds can move again fully. When jugger reaches his Vet Rank, adds 20% defense to terrain defense. 
 
 ***
 
@@ -1944,6 +1976,8 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * Damage: N/A
 #### Abilities
 * Can move 1/2 movement after attacking
+#### Summary
+Koal's special unit is the Hot Tank. It tears up the pavement (roads/bridges) on pavement with 12 movement and 7 movement on other legal tiies. It can move again after attack sacraficing half it's movement. 
 
 ### Synergy
 
@@ -1951,6 +1985,9 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * [Kindle] Flash Point [1*]
 * [Adder] Creepy Crawly [1*]
 
+### Comments
+Koal is a master of many things. D2D he gets 20% def bonus on pavement and being such skilled warrior he is immune to weather effects.  
+His CO Zone, he gets 20% firepower bonus and can first-strike counterattack but only on the pavement. His power he now gets a 3% firepower bonus per movement but has to be the longest streak in a single direction. He gets 10% firepower bonus on pavement and his +1 movement bonus. His super bumps it up to a 5% firepower bonus per movement but has to be the longest streak in a single direction. He gets 20% firepower bonus on pavement and 2 movement. When Koal reaches his vet rank he gets a 10% firepower and defense bonus against enemies those with higher terrain stars.
 
 ***
 
@@ -2016,6 +2053,8 @@ Hover Artillery is based from the piperunner but with heavier armor. They use ho
 * [Jugger] Fireworks [1*]
 * [Koal] Flash Point [1*]
 
+### Comments
+Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city and she gets 10% bonus for higher tech units. Her power and super are unchanged. Her vet rank adds +2 terrain stars to cities. 
 
 ***
 
@@ -2066,10 +2105,15 @@ Hover Artillery is based from the piperunner but with heavier armor. They use ho
 * Damage: N/A
 #### Abilities
 * Attacks Heal same amount as damage delt to enemies. 
+#### Comments
+Von Bolt's special unit is a tank that can sap enemy HP. It can heal the same ammount as it damaged delt to enemies. 
 
 ### Synergy
 
 * None
+
+### Comments
+Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pay for it.  Like sturm he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super is improved only by that damage is now 5 HP instead of 3 HP. When Von bolt reaches his vet rank his cities become like mini black crystals healing units for 2 HP.
 
 ***
 # 12th Battalion
