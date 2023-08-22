@@ -2255,25 +2255,35 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 
 ### Daily Strengths (D2D)
 
-* 
+* [+10/+0] {Owned Ground units}
+* [+20/+0] in FRST {owned Units}
 
 ### Daily Weaknesses (D2D)
 
 *  [-10/+0] {Owned Air Units}
-* 
+*  [+0/-10] in [PLIN] & [WTLD] Tiles {owned units}
 
 ### Commander Zone (COZ) [0~1 Range]
 
-* [Original] [+20/+20] (All Ground Units)
+* [+0/+10] {Owned Ground Units}
 
-### Night Vision (COP) [?*]
+### Night Vision (COP) [4*]
 
-* [Original] +2 Vision  (All Ground Units)
-* [Original] Piercing Vision (All Ground Units)
+* [+20/+0] Vs enemy unit that couldn't see unit before moving/attacking {owned units}
+* +1 Vision  (All Ground Units)
+* Piercing Vision (All Ground Units)
+* Causes Fog a War for a Day if there is none 
 
-### (SCOP) [?*]
 
-* 
+### Hardened Gaze (SCOP) [7*]
+
+*
+* +2 Vision  (All Ground Units)
+* Piercing Vision (All Ground Units)
+* Causes Fog a War for a Day if there is none 
+* terrain stars is set to 2 unless terrain stars is above 2 {owned ground units}
+*
+
 
 ### Leader Unit - Intel Truck (from Recon) [This one will need work]
 #### Traits
@@ -2297,7 +2307,7 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 * AFoW (Artificial Fog of War) Tiles act like Forests Tiles in FoW
 * AFoW Tiles can still be effected by the Flame Tank. 
 #### Summary
-Lin's  
+Lin is like Sonja an intel specialist but she is very much in deception. Lin's intel truck can deploy a field of artifical fog of war and they act as field of hiding places which completement her powers. Yet it can be still effected by the Flame Tank's abilities. 
 
 ### Synergy
 
