@@ -2142,8 +2142,8 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 ### Commander Zone (COZ) [0~2 Range]
 
 * If ally unit waits inside zone, they can move again, but waiting a second time makes them go into wait move. {Owned non-CO & Leader Units}
-* [+0/-20] Reanimated units when not in wait {owned non-CO & Leader units}
-* (+5/+0) per morale star charged {owned CO &^ Leader units}
+* [+0/-20] Reanimated units when not in wait {owned non-CO units}
+* (+5/+0) per morale star charged {owned CO units}
 
 
 ###  Inspire (COP) [3*]
@@ -2157,32 +2157,36 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 * [+40/+0] Vs enemy unit cost > player unit cost {Owned Units}
 * +2 Movement (Direct-Ground units)
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Victory Tank (from Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Tread
+* Vision: 2
+* Fuel: 50
+* Defense Same as Ruin MD Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Cannon
+* Ammo: 5
+* Range: 1-1
+* Damage: Same as Ruin MD Tank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as Ruin MD Tank
 #### Abilities
-*
+* Starts at Vet Rank Automatically
+* Ability to gain Vet Rank Ability
+* Cannot get benefits from CO zone abilities.
+#### Summary
+Will's unit is the Victory Tank. This unique that it is already at Vet level and can use the Vet Rank ability due to be so full of morale Will brings. Unlike other leader units it cannot gain benfits from his CO Zone scarficing that to be automatic vet rank ahead of other units.
 
 ### Synergy
 
 * None
 
 #### Commments
-Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly boosts Direct-Ground combat. He does well enemy units that are higher-priced than him. He is weak with non-direct ground combat. His CO zone is based from Ceaser from Wargroove. Non-CO & leader Units that do their first wait in the zone get reanimated at cost of 20% defense and if they wait a 2nd time in the zone they will go into wait mode and the defense loss resets. Will's CO & leader units also gains +5% firepower per charged moral star.  Will's power Inspire he boosts his direct-ground movement and gets more firepower against higher-priced enemies and a 1 movement bonus. Will's Super Rally cry he rallys his troops give 2 movement bonus. He gets even more firepower against higher-priced enemies and now gets bonus for his direct-ground. When he reaches his vet rank he gains 10% luck bonus on higher priced enemy units.
+Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly boosts Direct-Ground combat. He does well enemy units that are higher-priced than him. He is weak with non-direct ground combat. His CO zone is based from Ceaser from Wargroove. Non-CO Units that do their first wait in the zone get reanimated at cost of 20% defense and if they wait a 2nd time in the zone they will go into wait mode and the defense loss resets. Will's CO & leader units also gains +5% firepower per charged moral star.  Will's power Inspire he boosts his direct-ground movement and gets more firepower against higher-priced enemies and a 1 movement bonus. Will's Super Rally cry he rallys his troops give 2 movement bonus. He gets even more firepower against higher-priced enemies and now gets bonus for his direct-ground. When he reaches his vet rank he gains 10% luck bonus on higher priced enemy units.
 
 ***
 
@@ -2249,19 +2253,18 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 
 * **[Hit]** Teasing
 * **[Miss]** Flying
-* **[Specialty]** Ground Units
+* **[Specialty]** Ground Units, Fog of War
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
 * [+10/+0] {Owned Ground units}
-* [+20/+0] in FRST {owned Units}
+* [+20/+0] in [FRST], [RUIN], [MIST], & [REEF] {owned Units}
 
 ### Daily Weaknesses (D2D)
 
-*  [-10/+0] {Owned Air Units}
-*  [+0/-10] in [PLIN] & [WTLD] Tiles {owned units}
+*  [-20/+0] {Owned Air Units}
 
 ### Commander Zone (COZ) [0~1 Range]
 
