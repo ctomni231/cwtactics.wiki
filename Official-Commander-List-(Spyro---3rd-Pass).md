@@ -2126,30 +2126,35 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 * **[Hit]** Hope
 * **[Miss]** Dispair
-* **[Specialty]** Direct-Attack Ground, 
-
-* **[Veteran Rank]** 
+* **[Specialty]** Direct-Attack Ground & firepower against higher-priced units. 
 
 ### Daily Strengths (D2D)
 
-*
+* **[Veteran Rank]** [+10/+0] Base Luck Vs enemy unit cost > player unit cost {Owned Units}
+* [+10/+0] {Owned Direct-Ground Units}
+* [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-20/+0] {Non-Direct Ground Units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* [Original] [+20/0] (Direct-Ground units)
-* 
+* If ally unit waits inside zone, they can move again, but waiting a second time makes them go into wait move. {Owned non-CO & Leader Units}
+* [+0/-20] Reanimated units when not in wait {owned non-CO & Leader units}
+* (+5/+0) per morale star charged {owned CO &^ Leader units}
 
-###  (COP) [?*]
 
-* 
+###  Inspire (COP) [3*]
 
-### Rally Cry (SCOP) [?*] 
+* [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
+* + 1 Movement {Direct-Ground Units}
 
-* [Original] +2 Movement (Direct-Ground units)
+### Rally Cry (SCOP) [7*] 
+
+* [+20/+0] {Direct-Ground Units}
+* [+40/+0] Vs enemy unit cost > player unit cost {Owned Units}
+* +2 Movement (Direct-Ground units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -2173,8 +2178,10 @@ Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pa
 
 ### Synergy
 
-* 
+* None
 
+#### Commments
+Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly boosts Direct-Ground combat. He does well enemy units that are higher-priced than him. He is weak with non-direct ground combat. His CO zone is based from Ceaser from Wargroove. Non-CO & leader Units that do their first wait in the zone get reanimated at cost of 20% defense and if they wait a 2nd time in the zone they will go into wait mode and the defense loss resets. Will's CO & leader units also gains +5% firepower per charged moral star.  Will's power Inspire he boosts his direct-ground movement and gets more firepower against higher-priced enemies and a 1 movement bonus. Will's Super Rally cry he rallys his troops give 2 movement bonus. He gets even more firepower against higher-priced enemies and now gets bonus for his direct-ground. When he reaches his vet rank he gains 10% luck bonus on higher priced enemy units.
 
 ***
 
