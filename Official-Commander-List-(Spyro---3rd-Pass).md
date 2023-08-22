@@ -1283,29 +1283,30 @@ Kanbei AW2 is broke so he is lowered D2D to his AW1/DS level d2d. His CO zone he
 * +1 Vision {Owned Units}
 * Piecing Vision {Owned Units}
 
-### Leader Unit - Intel Truck (from Recon) [This one will need work]
+### Leader Unit - Spyplane (from Duster)
 #### Traits
-* Move: 6
-* Move Type: Mud Tires
-* Vision: 3
-* Fuel: 50
-* Defense: Same as a Recon
+* Move: 8
+* Move Type: Air 
+* Vision: 5
+* Fuel: 70
+* Defense: Same as a bomber. 
 ##### Weapon 1:
-* Name: (CommJammer)
-* Ammo: N/A
-* Range: 1-3
-* Damage: N/A
+* Name: Machine Guns
+* Ammo: 9
+* Range: 1-1
+* Damage: Same as Duster
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Deploy Command triggers AFoW (Artificial Fog of War) field
-* AFoW (Artificial Fog of War) Tiles act like Forests Tiles in FoW
-* AFoW Tiles can still be effected by the Flame Tank. 
+* Can detect where units are hiding. In woods or reefs during Fog of War that you can't see into, if an enemy unit is present a little arrow marker appears on the square to show this. 
+* Can be built from Temp Airports at upgrade price. 
+* Spotted Enemies lose all terrain stars and [-10/-10]
+
 #### Summary
-Sonja's Intel Truck brings a artifical mobile fog of war to normal play and make it even harder in fog of war but it can be countered by Flame Tank's mortar so beware. 
+Sonja's unique leader unit is the Spyplane a modified duster that can show were units are hiding. In addition unlike other leader units they can be built from Temp Airports but at the  cost of the upgrade price. So even if their is no airports you can use an APC to build a temp airport to produce a spylane. Futhermore any spotted enemies will lose their terrain stars and lose 10% firepower and defense. 
 
 ### Synergy
 
@@ -2258,6 +2259,7 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 
 ### Daily Weaknesses (D2D)
 
+*  [-10/+0] {Owned Air Units}
 * 
 
 ### Commander Zone (COZ) [0~1 Range]
@@ -2273,25 +2275,29 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 
 * 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Intel Truck (from Recon) [This one will need work]
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Mud Tires
+* Vision: 3
+* Fuel: 50
+* Defense: Same as a Recon
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: (CommJammer)
+* Ammo: N/A
+* Range: 1-3
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Deploy Command triggers AFoW (Artificial Fog of War) field
+* AFoW (Artificial Fog of War) Tiles act like Forests Tiles in FoW
+* AFoW Tiles can still be effected by the Flame Tank. 
+#### Summary
+Lin's  
 
 ### Synergy
 
