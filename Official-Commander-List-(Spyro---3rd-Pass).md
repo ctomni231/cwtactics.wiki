@@ -2255,40 +2255,37 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 * **[Miss]** Flying
 * **[Specialty]** Ground Units & Fog of War
 
-
 ### Daily Strengths (D2D)
 
-**[Veteran Rank]** Fog of War is activate all the time. 
-* [+10/+0] {Owned Ground units}
-* [+20/+0] in [FRST], [RUIN], [MIST], & [REEF] {owned Units}
+* [+20/+0] in [FRST], [RUIN], [MIST] & [REEF] {Owned Units}
+* [+10/+0] {Owned Ground Units}
+* +2 Vision {Owned ground Units}
 
 ### Daily Weaknesses (D2D)
 
 *  [-20/+0] {Owned Air Units}
 
+
 ### Commander Zone (COZ) [0~1 Range]
 
 * [+0/+10] {Owned Ground Units}
 
-### Night Vision (COP) [4*]
+### Night Vision (COP) [3*]
 
-* [+20/+0] Vs enemy unit that couldn't see unit before moving/attacking {owned units}
-* +1 Vision  (All Ground Units)
-* Piercing Vision (All Ground Units)
-* Causes Fog a War for a Day if there is none 
+**[Veteran Rank]** Hides units like they are in hiding places {owned units}
+* Causes 1 Day of Fog of War
+* Piercing Vision {owned ground units}
+* [+20/+0]% if the opponent couldn’t see the unit before it moved/attacked {owned ground units}
 
+###  Espionage (SCOP) [7*]
 
-### Hardened Gaze (SCOP) [7*]
+**[Veteran Rank]** Hides units like they are in hiding places {owned units}
+* Causes 1 Day of Fog of War
+* Piercing Vision {owned ground units}
+* [+20/+0]% if the opponent couldn’t see the unit before it moved/attacked {owned ground units}
+* [+20/+0] {owned ground units}
 
-*
-* +2 Vision  (All Ground Units)
-* Piercing Vision (All Ground Units)
-* Causes Fog a War for a Day if there is none 
-* terrain stars is set to 2 unless terrain stars is above 2 {owned ground units}
-*
-
-
-### Leader Unit - Intel Truck (from Recon) [This one will need work]
+### Leader Unit - Intel Truck (from Recon)
 #### Traits
 * Move: 6
 * Move Type: Mud Tires
@@ -2313,9 +2310,10 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 Lin is like Sonja an intel specialist but she is very much in deception. Lin's intel truck can deploy a field of artifical fog of war and they act as field of hiding places which completement her powers. Yet it can be still effected by the Flame Tank's abilities. 
 
 ### Synergy
+* None
 
-* 
-
+### Summary
+Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 20% firepower when attacking from hiding places. Lin is ground specialist and gets 10% firepower bonus along with +2 to her ground vision. Lin is not-skilled with air so gets 20% firepower reduction. Lin's CO zone gives 10% defense to her ground units.  her power night vision gives pirecing vision and triggers fog of war to the field. She gets 20% firepower bonus if her ground units were not in enemy sight after she triggers her fog of war.  Her super, brings all from her power but adds a base 20% firepower bonus for her ground units on top of it. Lin when she reaches her vet rank will now hide her units during powers. 
 
 ***
 
