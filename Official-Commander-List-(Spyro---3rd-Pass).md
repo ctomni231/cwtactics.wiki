@@ -1249,7 +1249,7 @@ Kanbei AW2 is broke so he is lowered D2D to his AW1/DS level d2d. His CO zone he
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Units outside enemy vision range are hidden {owned units}
+* **[Veteran Rank]** Units outside enemy vision range are hidden {owned units} {owned units}
 * Terrain Stars is reduced by 1 with min of 0 {Enemy Units}
 * Hidden HP {Owned Units}
 * +1 Vision {Owned Units}
@@ -2253,12 +2253,12 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 
 * **[Hit]** Teasing
 * **[Miss]** Flying
-* **[Specialty]** Ground Units, Fog of War
+* **[Specialty]** Ground Units & Fog of War
 
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
+**[Veteran Rank]** Fog of War is activate all the time. 
 * [+10/+0] {Owned Ground units}
 * [+20/+0] in [FRST], [RUIN], [MIST], & [REEF] {owned Units}
 
