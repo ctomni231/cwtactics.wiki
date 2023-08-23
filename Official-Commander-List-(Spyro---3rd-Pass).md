@@ -678,7 +678,7 @@ Rachel doesn't not take luck damage to her on top of +1 base repairs in her d2d.
 ##### Weapon 1: 
 * Name: (Cryro Command)
 * Ammo: 3
-* Range: 1-5
+* Range: 0-5
 * Damage: N/A
 ##### Weapon 2:
 * Name: Cryro Grenades
@@ -2198,52 +2198,60 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 * **[Miss]** Dishonor
 * **[Specialty]** Defense
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** During powers, immune to non-combat damage {owned units}
+* [+0/+10] {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* None
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* [Original] [+0/+20] (All Units)
+* +1 HP Heal {Owned Units}
+* +1 HP Repair Rate {Owned Units}
+* Free Repairs {Owned Units}
 
-###  Reinforce (COP) [?*]
+###  Reinforce (COP) [3*]
 
-* [Original] +3 HP Heal (All Units)
+* +1 HP Heal (All Units)
+* [+0/+30] {Owned Units}
 
-### (SCOP) [?*]
+### Lifeline (SCOP) [6*]
 
-* 
+* +3 HP Heal {Owned Units}
+* [+10/+50] {Owned Units}
+* +1 movement {Owned units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Medic Tank (from Flame Tank)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Tread
+* Vision: 2
+* Fuel: 60
+* Defense: Same as Flame Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: [Medic Strike Command]
+* Ammo: 3
+* Range: 0-5
+* Damage: None
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as a Tank.
 #### Abilities
-*
+* Medic Strike does [0~2] +2 HP Heal {owned units}
+* All Flame Abilities are removed. 
+#### Summary
+Brenner's leader unit is the Medic Tank, he converts the Flame Tank to a ranged healing support. It loses all flame abilities and weapons but it's secondary has tank strength machine gun at least.
 
 ### Synergy
+* None
 
-* 
-
+### Comments
+Brenner is alike Andy but he is more rugged and more focused. Brennner in his d2d only boosts all units with 10% defense. Brenner's CO zone is his main focus. He like Andy can give +1 Heal to his units, but unlike Andy he adds on to his repair rate and it costs all free but only in his zone. Brenner power's Reinforce can only heal for +1 and increases his defense by 30%. Brenner's super Lifeline heals for +3 HP and raises Defense by 50% but small increase of 10% firepower and +1 movement also. When Brenner reaches his vet rank he can be immune to non-combat damage during powers. 
 
 ***
 
@@ -2313,7 +2321,7 @@ Lin is like Sonja an intel specialist but she is very much in deception. Lin's i
 * None
 
 ### Summary
-Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 20% firepower when attacking from hiding places. Lin is ground specialist and gets 10% firepower bonus along with +2 to her ground vision. Lin is not-skilled with air so gets 20% firepower reduction. Lin's CO zone gives 10% defense to her ground units.  her power night vision gives pirecing vision and triggers fog of war to the field. She gets 20% firepower bonus if her ground units were not in enemy sight after she triggers her fog of war.  Her super, brings all from her power but adds a base 20% firepower bonus for her ground units on top of it. Lin when she reaches her vet rank will now hide her units during powers. 
+Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 20% firepower when attacking from hiding places. Lin is ground specialist and gets 10% firepower bonus along with +2 to her ground vision. Lin is not-skilled with air so gets 20% firepower reduction. Lin's CO zone gives 10% defense to her ground units.  her power night vision gives pirecing vision and triggers fog of war to the field. She gets 20% firepower bonus if her ground units were not in enemy sight after she triggers her fog of war.  Her super Esponiage, brings all from her power but adds a base 20% firepower bonus for her ground units on top of it. Lin when she reaches her vet rank will now hide her units during powers. 
 
 ***
 
