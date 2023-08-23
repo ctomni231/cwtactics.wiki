@@ -2454,15 +2454,15 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 
 ### Daily Strengths (D2D)
 
-* 
+* [+20/+0] {owned Indirect-combat units & Naval units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/+0] [owned direct attack vehicles & air units]
 
 ### Commander Zone (COZ) [0~2 Range]
+* 
 
-* [Original] [+20/+10] (In-directs & Naval Units)
 
 ###  (COP) [?*]
 
