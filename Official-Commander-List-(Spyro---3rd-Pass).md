@@ -2449,32 +2449,25 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 * **[Hit]** Getting Things Done
 * **[Miss]** Talking
 * **[Specialty]** Naval and Indirect Combat
-
-* **[Veteran Rank]** 
+* **[Veteran Rank]**
 
 ### Daily Strengths (D2D)
 
-* [+20/+0] {owned Indirect-combat units & Naval}
-
-
+*
 ### Daily Weaknesses (D2D)
 
 * [-10/+0] [owned direct attack vehicles & air units]
 
 ### Commander Zone (COZ) [0~2 Range]
-* 
+
+*
 
 
 ###  Longshot (COP) [3*]
 
-* All Range is set to a max of 8. {Indirect units & Naval units}
-* [+3/+0] for every tile that separates an indirect from it's target {owned indirect units}
 
-### Sharpshoter (SCOP) [?*]
+### Rain of Fire (SCOP) [7*]
 
-* +2 Range {In-directs & Naval units}
-* 
-*  Direct-combat units may fire indirectly with 2-3 range if they don’t move
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -2498,7 +2491,10 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 
 ### Synergy
 
-* 
+* None
+
+### Summary
+
 
 
 ***
