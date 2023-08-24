@@ -2449,7 +2449,7 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 * **[Hit]** Getting Things Done
 * **[Miss]** Talking
 * **[Specialty]** Naval and Indirect Combat
-* **[Veteran Rank]** +1 Range {Owned Indirects units}
+* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
