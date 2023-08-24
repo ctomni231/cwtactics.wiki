@@ -2449,24 +2449,32 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 * **[Hit]** Getting Things Done
 * **[Miss]** Talking
 * **[Specialty]** Naval and Indirect Combat
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
+* **[Veteran Rank]** +2 Range before movement if unit moves loses range {owned direct units}
+*  [+3/+0] per tile unit is seperated from it's target {owned indirect units}
+* [+0/+20] Hiding Places Tiles {owned units}
+*  +1 Movement {Owned indirects & Naval}
 
-*
+
 ### Daily Weaknesses (D2D)
 
-* [-10/+0] [owned direct attack vehicles & air units]
+* [-20/+0] {owned direct vehicles & air units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-*
+* [+20/+0] {owned indirects & Naval}
+*  Pefect Vision (Piercing Vision + Vision cannot be reduced) {owned units}
 
 
-###  Longshot (COP) [3*]
+###   Quick Shot (COP) [2*]
+* +1 Range {Owned Indirects}
+* First Indirect gets +5 Range {owned indirects}
 
-
-### Rain of Fire (SCOP) [7*]
+###  Long Shot (SCOP) [7*]
+* Indirect Range is set to 8. {owned non-carrier indirect units}
+* +2 Range {Owned carrier units}
+* [+20/+0] {owned indirects & Naval}
 
 
 ### Leader Unit - ??? (from ???)
@@ -2494,7 +2502,7 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 * None
 
 ### Summary
-
+Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each tile away from it's target. Gage gets 20% defense bonus if he puts units into hiding places. In addition his indirects & naval units get +1 movement for easier setups. Gage is not good with direct-attack vehicles & air so it gets reduced 20% firepwoer. Gage's CO zone he gets 20% firepower bonus to his indirects & naval units and they get Perfect Vision, which means they can see into hiding places and cannot have their vision reduced. Gage's power Quick shot increases his indirects by 1 range and the first indirect can fire by crazy 5 range. Gage's super long shot set's all indirects to 8 range like a carrier and the carrier get +2 range. In addition his indirects & Naval get 20% firepower bonus. When Gage reaches his vet rank, he allows his directs +2 range but only at start of turn before moving.  
 
 
 ***
