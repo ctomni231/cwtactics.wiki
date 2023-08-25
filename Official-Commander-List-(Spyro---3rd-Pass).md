@@ -2069,16 +2069,16 @@ Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city a
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +2 HP Heal {owned units adjacent to owned properties}
+* **[Veteran Rank]** +1 HP Heal {owned units adjacent to owned properties}
 * [+10/+10] {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* None
+* -1 movement {owned units}
 
 ### Commander Zone (COZ) [0~? Range]
 
-* +2 Repair HP {Owned Units}
+* +1 Repair HP {Owned Units}
 
 ### Passive Ability [Starts at 2*]
 * Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
@@ -2114,7 +2114,7 @@ Von Bolt's special unit is a tank that can sap enemy HP. It can heal the same am
 * None
 
 ### Comments
-Von Bolt keeps his D2D the same. His CO zone is 2 HP repair heal so he has to pay for it.  Like sturm he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super is improved only by that damage is now 5 HP instead of 3 HP. When Von bolt reaches his vet rank his cities become like mini black crystals healing units for 2 HP.
+Von Bolt keeps his D2D the same but now gets -1 movement for his units. His CO zone is 1 HP repair heal so he has to pay for it.  Like sturm he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super is improved only by that damage is now 5 HP instead of 3 HP. When Von bolt reaches his vet rank his cities become like mini black crystals healing units for 1 HP.
 
 ***
 # 12th Battalion
