@@ -2477,31 +2477,36 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 * [+20/+0] {owned indirects & Naval}
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Aegis Warship (from Gunboat)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Transport
+* Vision: 3
+* Fuel: 99
+* Defense: same as Destroyer
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Anti-Ship Missiles
+* Ammo: 6
+* Range: 3-6
+* Damage: Same as Destroyer (Ground), Same as Battleship (Naval)
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Upgrade is 2x cost instead of 1.5x
+* Can transport 2 land units. 
+
+#### Summary
+Gage's special unit is the Aegis Warship. It unlike other fighting ships can transport 2 land units. It mean the upgrade cost is double not 1.5 times like other COs. Aegis Warship is very vulerable to Subs and Air which it cannot fire upon. 
+
 
 ### Synergy
 
 * None
 
-### Summary
+### Comments
 Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each tile away from it's target. Gage gets 20% defense bonus if he puts units into hiding places. In addition his indirects & naval units get +1 movement for easier setups. Gage is not good with direct-attack vehicles & air so it gets reduced 20% firepwoer. Gage's CO zone he gets 20% firepower bonus to his indirects & naval units and they get Perfect Vision, which means they can see into hiding places and cannot have their vision reduced. Gage's power Quick shot increases his indirects by 1 range and the first indirect can fire by crazy 5 range. Gage's super long shot set's all indirects to 8 range like a carrier and the carrier get +2 range. In addition his indirects & Naval get 20% firepower bonus. When Gage reaches his vet rank, he allows his directs +2 range but only at start of turn before moving.  
 
 
