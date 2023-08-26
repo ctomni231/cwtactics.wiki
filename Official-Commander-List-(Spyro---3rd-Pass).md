@@ -2602,53 +2602,61 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 
 * **[Hit]** Living the Good Life
 * **[Miss]** Responsiblity  
-* **[Specialty]** Air Defense
-
-* **[Veteran Rank]** 
+* **[Specialty]** Air Defense & Cheating
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]**  Owned Air Units benefit from terrain bonuses {owned units}
+* [+0/+30] {owned air units}
+* [+10/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* -10% morale charge speed {owned units}
+
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* [Original] [+20/+30] (Air Units)
+* (+20/+0) vs. enemy units of different type {owned units}
+* Morale Bar doesn't reset on CO Unit Death
 
-###  (COP) [?*]
+###  Wingman (COP) [4*]
 
-* 
+* [+0/+30] {Owned Air Units}
+* [+20/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
-###  Wingman (SCOP) [?*]
+###  Fallen Angel (SCOP) [7*]
 
-* [Original] [+0/+270] (Air Units)
+* [+0/+60] {Owned Air Units}
+* [+40/+0] Vs enemy unit cost < player unit cost {Owned Units} 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Zeppelin (from Battle Copter)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
+* Move: 5
+* Move Type: Air
+* Vision: 2
+* Fuel: 70
 * Defense
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Seeker Missiles
+* Ammo: 6
+* Range: 2-4
+* Damage: Same as Stealth but 30% less
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+*It can see and target hidden units.
+#### Summary
+* Waylon's unit is a cheating unit, the Zeppelin. It is a unique indirect air that can attack hidden units too. It has 30% less damange than a stealth.
 
 ### Synergy
+* None
 
-* 
+### Comments
+Waylon is a cheat and mean. D2D he gets 30% defense to air units and against units with lower unit price than his he gets 10% firepower. Dude his own troops not liking him he gets -10% moral charge speed.  His CO zone he gets more cruel, he now gets 20% firepower bonus against units of a different type. Inaddition, when his CO unit dies he keeps his morale charge. When His power Wingman increase air defense by 30% and 20% firepower against enemy units that cost less. His super fallen angel his air defense increases by 60% and he gains 40% firepower against enemy units that cost less. When he reaches he vet rank it enables his air units to gain terrain defense.
 
 
 ***
