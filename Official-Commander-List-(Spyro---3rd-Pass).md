@@ -2075,7 +2075,7 @@ Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city a
 ### Daily Weaknesses (D2D)
 
 * Cannnot Counterattack {owned units}
-* -1 Move {owned units with 11000+ price}
+* -1 Move {owned units that cost more than 10000G}
 
 ### Commander Zone (COZ) [0~? Range]
 
@@ -2547,7 +2547,7 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 * All units start at Guard Rank. {owned units}
 * Gets Access to Ace Rank. {Player}
 * 50% CO & Leader Unit Cost {Owned units}
-* He gets acces to two leader units unlike other COs. {Player}
+* Leader unit limit is doubled.
 
 ### Daily Weaknesses (D2D)
 
@@ -2567,29 +2567,32 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 * [+10/+10] {Owned Units}
 * First-strike counterattacks (no counterattack bonus). {owned units}
 
-### Leader Unit 1 - ??? (from ???)
+### Leader Unit 1 - Sniper (from Infantry)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move:3
+* Move Type: Infantry
+* Vision: 2 (5 on mountains)
+* Fuel: 9
+* Defense: Same as Mech
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Anti-Tank Rifle
+* Ammo: 3
+* Range: 1-2
+* Damage: Ruin MD Tank {Vs Soldiers & Copters} A-Air {Vs non-armor vehicle), 1/2 Anti-tank {Vs armor}, 
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* First-strike counterattacks vs. soldiers
+#### Summary
+Forsythe's cares about his soldiers so he deploys a specialized indirect unit called the Sniper. The Sniper is effective but has limited ammo and no secondary. 
+
 ### Synergy
 * None
 ### Comments 
-Forsythe is a legendary general he is not like other COs. All his units start at the Guard Rank or Rank 1. It takes 50% less cost to build a CO unit or a leader unit. He gets access to the Ace Rank. He gets accces to 2 leader units he can choose from. His CO zone does not grow. IN his CO zone his CO zone unit starts at the Elite Rank or Rank 2. It takes triple the amount of kills to reach next rank. His power is called braveheart that gives 10% firepower bonus. His super gives 10% firepwoer & defense and allows for first-strike counterattacks like sonja. He does not have vet rank ability it is repalced by Ace Rank.
+Forsythe is a legendary general he is not like other COs. All his units start at the Guard Rank or Rank 1. It takes 50% less cost to build a CO unit or a leader unit. He gets access to the Ace Rank. Leader unit limit is doubled. His CO zone does not grow. IN his CO zone his CO zone unit starts at the Elite Rank or Rank 2. It takes triple the amount of kills to reach next rank. His power is called braveheart that gives 10% firepower bonus. His super gives 10% firepwoer & defense and allows for first-strike counterattacks like sonja. He does not have vet rank ability it is repalced by Ace Rank.
 
 
 ***
@@ -2613,7 +2616,6 @@ Forsythe is a legendary general he is not like other COs. All his units start at
 * [+10/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
 ### Daily Weaknesses (D2D)
-
 * -10% morale charge speed {owned units}
 
 
@@ -2669,21 +2671,23 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 
 * **[Hit]** Power
 * **[Miss]** Insubordinates
-* **[Specialty]** 
+* **[Specialty]** Tech Units
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* [+20/+0] {owned units that cost more than 10000G}
+* [+0/+20] {naval & copter units}
 
 ### Daily Weaknesses (D2D)
+* No Terrain Defense {owned soldier units}
 
-* 
+
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* [Original] [+10/+40] (All Copters, Seaplanes, Naval Units)
+* 
 
 ###  Supply Chain (COP) [?*]
 
@@ -2733,28 +2737,31 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 * **[Specialty]** Weather
 
 * **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
-* 
+* Perfect Movement [All Weather] {Owned Units}
+* Weather Immunity
+* Non Weather chance is doubled. 
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/-10] {Owned Units}
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* Unaffected by Weather (All Units)
+* +1 HP Repair Heal {Owned Units}
 
-###  Stormfront (COP) [?*]
+###  Stormfront (COP) [2*]
+
+* Random Weather for 1 days.
+
+### Enigma (SCOP) [6*]
 
 * Random Weather for 3 days.
+* [+10/+10] {Owned Units}
 
-### (SCOP) [?*]
 
-* 
-
-### Leader Unit - ??? (from ???)
+### Leader Unit -  (from Recon)
 #### Traits
 * Move:
 * Move Type:
@@ -2775,8 +2782,9 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 *
 
 ### Synergy
+* None
 
-* 
+### Commments
 
 
 ***
@@ -2793,7 +2801,7 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 
 ### Daily Strengths (D2D)
 
-* 
+* [+30/+30] {owned units that cost more than 10000G}
 
 ### Daily Weaknesses (D2D)
 
@@ -2807,9 +2815,10 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 
 * 
 
-### Firestorm (SCOP) [?*]
+### Firestorm (SCOP) [9*]
 
-* [Original] Deploys a missile that hits units in a diamond pattern with radius of 2. Units hit suffer 8 HP damage. The missile targets the area that has the most total HP in damage, with Gunboats having an 0.5x multiplier for value.
+* 1 [0~2] range 4 HP damage bomb (highest combined HP, gunboat mult 0.5x).
+* 
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -2844,50 +2853,59 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 
 * **[Hit]** Experiments
 * **[Miss]** Ethics
-* **[Specialty]** 
+* **[Specialty]** Repair Heal
 
-* **[Veteran Rank]** 
+
 
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** +1 HP Repair Heal on non-properties {owned units} 
+* [+20/+20] {Owned Units} 
 
 ### Daily Weaknesses (D2D)
+* CO Zone does not Grow
 
-* 
 
-### Commander Zone (COZ) [0~3 Range]
+### Commander Zone (COZ) [0~1 Range]
 
-* [Original] [+50/+50] (All Units)
-* [Original] +5 Repair Heal
+* **[Veteran Rank]** +2 Repair Heal {owned units}
+* +2 Repair Heal {Owned Units}
 
-###  (COP) [?*]
+### Passive Ability [Starts at 2*]
+* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
 
-* 
+###  Miasma (SCOP) [10*]
+* The whole battle field turns green like a toxic cloud. {animation}
+* Fog of War {Enemy Units}
+* -4 HP Damage {Enemy Units}
+* +1 Terrain Movement cost {enemy units}
 
-### (SCOP) [?*]
 
-* 
-
-### Leader Unit - ??? (from ???)
+### Leader Unit - Pulsatrix (from Bomber)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 4
+* Move Type: Air
+* Vision: 5
+* Fuel: 99
+* Defense: Same as a Bomber
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Mega Bomb
+* Ammo: 3
+* Range: 1-1
+* Damage: Same as a Megatank {vs ground}, same as bomber {Naval}
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
-### Synergy
+* Only 1 can be Built
+* +1 HP Heal to itself and adjacent units.
+#### Summary
+Caulder's unit is the Pulsatrix a mini-great owl. It can heal 1 HP every turn to itself and adjacent units on top of any heals he gets on the battlefield. It does the same damage as a Megatank against ground & same as a bomber against Naval. You can only build 1. 
 
-* 
+### Synergy
+* None
+
+### Comments
+Caulder is pure evil, He gets superior +20% Firepower and Defense but his CO zone does not grow but he has a hidden weakness of you draining his funds of repairs. His CO zone has a repair heal of +2. Like sturm and von bolt he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super called Miasma releases a poison cloud!. It triggers fog of war for his enemy but not him. On top it does 4 HP worth of damage and increases his enemies terrain costs by 1. When Caulder reaches his vet he now gets +1 HP Repair heal on non-propteries! 
