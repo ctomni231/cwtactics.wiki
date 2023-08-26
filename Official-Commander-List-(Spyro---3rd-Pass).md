@@ -2074,7 +2074,8 @@ Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city a
 
 ### Daily Weaknesses (D2D)
 
-* -1 movement {owned units}
+* Cannnot Counterattack {owned units}
+* -1 Move {owned units with 11000+ price}
 
 ### Commander Zone (COZ) [0~? Range]
 
@@ -2114,7 +2115,7 @@ Von Bolt's special unit is a tank that can sap enemy HP. It can heal the same am
 * None
 
 ### Comments
-Von Bolt keeps his D2D the same but now gets -1 movement for his units. His CO zone is 1 HP repair heal so he has to pay for it.  Like sturm he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super is improved only by that damage is now 5 HP instead of 3 HP. When Von bolt reaches his vet rank his cities become like mini black crystals healing units for 1 HP.
+Von Bolt keeps his D2D the same but cannot counterattack and units that are 11000 unit price or greater lose 1 movement. His CO zone is 1 HP repair heal so he has to pay for it.  Like sturm he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super is improved only by that damage is now 5 HP instead of 3 HP. When Von bolt reaches his vet rank his cities become like mini black crystals healing units for 1 HP.
 
 ***
 # 12th Battalion
@@ -2377,9 +2378,10 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 #### Abilities
 * Can heal adjacent units by 1 HP but it costs funds. 
 * Can transport two infantry or mech units. 
-* Can increase capture rate of adjacent soldiers by 40%. 
+* Can instantly build temp buildings.
+*  Can reduce adjacent ememy properties by 5 capture points.
 #### Summary
-Isabela's leader unit is the Moblie Workshop that helps other units by healing adjacent units by 1 HP but it costs funds. Inaddtion it can now carry up to two units. Furthermore it increaes the capture rate of adjacent soldiers by 40%.
+Isabella's special units is the Mobile Workshop. This unit can heal adjacent units by 1 HP but it cost funds. It is able to carry 1 extra foot soldier and can instantly build temp buildings. Futhermore, it can reduce adjacent enemy properties by 5 capture points to help the capturing phase.
 
 ### Synergy
 * None
@@ -2401,51 +2403,63 @@ Isabella's D2D give 10% firepower and defense like Von Bolt at cost of 10% captu
 * **[Miss]** Not getting it
 * **[Specialty]** Air Attack
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
-* 
+* **[Veteran Rank]** (+30/+0) vs. non-retaliating enemy units {owned units}
+* [+30/+0] {owned air units}
+* [+3/+0] per filled star in enemies morale bar {owned units}
+* [+10/+0] vs. non-retaliating enemy units {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* (+0/-3) per filled star in own morale bar {owned units}
+
 
 ### Commander Zone (COZ) [0~1 Range]
+* Can't repair {attacked enemy units}
+* Can't Counterattack {attacked enemy units}
 
-* [Original] [+40/+20] (Air Units)
 
-###  Sonic Boom (COP) [?*]
+###  Sonic Boom (COP) [3*]
 
-* [Original] +2 movement (Air Units)
+* +1 movement {owned Units}
+* Counter-attacks are performed as if with full HP at all times {owned units}
 
-### (SCOP) [?*]
+### Shock Wave (SCOP) [7*]
 
-* 
+* +2 movement {owned Units}
+* Counter-attacks are performed as if with full HP at all times {owned units}
+* HP Reduction doesn't affect damage output {owned units}
 
-### Leader Unit - ??? (from ???)
+
+### Leader Unit - Fortress (from Duster)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Air 
+* Vision: 2
+* Fuel: 99
+* Defense: Same as Bomber
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Bombs
+* Ammo: 5
+* Range: 1-1
+* Damage: 5% more firepower than a Bomber
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Does 20% more damage to units on property tiles. 
+* [+0/+10] (Vs. Air-Def units)
+* 2x counterattack against Air-Def
+### Summary
+Tasha's unit is the Fortress it unique upgrades from duster to compete with bombers. Fortress does 20% more damage to units on property tiles. It has 10% defense and does 2x counterattack against Air-Defenses. They have slower movement than bombers.
+
 ### Synergy
-
-* 
-
+* None
+### Comments
+Tasha is master of revenge. Her d2d she gets 30% firepower for her air units. She gets 10% firepower bonus on non-retaliating enemy units. As her enemies charge up their morale bar she gains +3% firepower per star on them. She gets reckless as she charges her own morale bar and gers -3% defense per star. Her CO Zone disables repairs & counteratacks for enemy units. Her power Sonic Boom, gives +1 Movement and makes it so counterattacks do same strength as full HP no matter the HP of the unit. Her super Shock Wave builds up on that add another 1 movement to all units and she her attacks now do same strnegth as full HP no matter the HP of the units.  Her vet rank she now gains addoitonal +30% firepower bonus on units that cannot retaliate on her. 
 
 ***
 
