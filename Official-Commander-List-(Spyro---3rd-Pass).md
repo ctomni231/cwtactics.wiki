@@ -2331,12 +2331,11 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 
 * **[Hit]** Flowers
 * **[Miss]** Ammesia
-* **[Specialty]** 
-
-* **[Veteran Rank]** 
+* **[Specialty]** First-strikes 
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** [+10/+10] {Owned Units}
 * First-strike counterattacks (no counterattack bonus). {owned units}
 
 ### Daily Weaknesses (D2D)
@@ -2345,7 +2344,7 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* Units only lose 50% as much firepower from damage to her units {owned units}
+* Loss of HP doesn't affect her capture rate {owned units}
 
 ###  Deep Strike (COP) [4*]
 
@@ -2381,7 +2380,8 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 ### Synergy
 * None
 ### Comments
-Isabella has vast military knoweldge and knows when you will make a move before you make one. To reprsent this her D2D she gains first-strike counterattacks but takes away counterattack possiblity on her own and has -10% Capture Rate to compensate. Her Co Zone, as her HP drops or takes damamge she only takes 50% firepower loss rather than 100% losses 
+Isabella has vast military knoweldge and knows when you will make a move before you make one. To reprsent this her D2D she gains first-strike counterattacks but takes away counterattack possiblity on her own and has -10% Capture Rate to compensate. Her Co Zone, as her HP drops her capture rate is not affected which helps recover from her ineffective capturing rate. She needs to rely on her powers 
+
 ***
 # Lazurian Army
 
