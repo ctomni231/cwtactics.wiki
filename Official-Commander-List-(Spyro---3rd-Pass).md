@@ -2539,16 +2539,15 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 
 * **[Hit]** Honor
 * **[Miss]** Killers
-* **[Specialty]** Large CO zone
-
-* **[Ace Rank]** 
+* **[Specialty]** Large CO zone & starts at higher rank.
 
 ### Daily Strengths (D2D)
 
-* [+10/+10] (All Units)
+* **[Verteran Rank]** None replaced by Ace Rank.
+* All units start at Guard Rank. {owned units}
+* Gets Access to Ace Rank. {Player}
 * 50% CO & Leader Unit Cost {Owned units}
-* Leader unit limit increased by 50% {Owned units}
-* He gets access unique Ace Rank. 
+* He gets acces to two leader units unlike other COs. {Player}
 
 ### Daily Weaknesses (D2D)
 
@@ -2556,18 +2555,19 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 
 ### Commander Zone (COZ) [0~5 Range]
 
-* CO Unit stats at Rank 2
-* Exp to reach next rank is tripled. 
+* CO Unit is at Elite Rank {owned units}
+* Takes triple amount of kills to reach next rank {owned units}
 
-###  (COP) [?*]
+### Braveheart (COP) [3*]
 
-* 
+* [+10/+0] {Owned Units}
 
-### (SCOP) [?*]
+### Time for Heroics (SCOP) [6*]
 
-* 
+* [+10/+10] {Owned Units}
+* First-strike counterattacks (no counterattack bonus). {owned units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit 1 - ??? (from ???)
 #### Traits
 * Move:
 * Move Type:
@@ -2587,8 +2587,10 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 #### Abilities
 *
 ### Synergy
+* None
+### Comments 
+Forsythe is a legendary general he is not like other COs. All his units start at the Guard Rank or Rank 1. It takes 50% less cost to build a CO unit or a leader unit. He gets access to the Ace Rank. He gets accces to 2 leader units he can choose from. His CO zone does not grow. IN his CO zone his CO zone unit starts at the Elite Rank or Rank 2. It takes triple the amount of kills to reach next rank. His power is called braveheart that gives 10% firepower bonus. His super gives 10% firepwoer & defense and allows for first-strike counterattacks like sonja. He does not have vet rank ability it is repalced by Ace Rank.
 
-* 
 
 ***
 
