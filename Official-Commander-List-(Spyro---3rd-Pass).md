@@ -1944,7 +1944,7 @@ Jugger is too much like flak so he another co that I cannot keep the same and re
 ### Commander Zone (COZ) [0~? Range]
 
 * [+20/+0] Units on ROAD & BRDG Tiles {Owned Units}
-* First-strike counterattacks {owned units on roads}
+* First-strike counterattacks on ROAD & BRDGE Tiles {owned units}
 
 ### Forced March (COP) [3*]
 
@@ -2331,30 +2331,32 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 
 * **[Hit]** Flowers
 * **[Miss]** Ammesia
-* **[Specialty]** Everything
+* **[Specialty]** 
 
 * **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
-* 
+* First-strike counterattacks (no counterattack bonus). {owned units}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* -10% Capture Rate
 
 ### Commander Zone (COZ) [0~2 Range]
 
-* [Original] [+10/+10] All Units
+* Units only lose 50% as much firepower from damage to her units {owned units}
 
-###  (COP) [?*]
+###  Deep Strike (COP) [4*]
 
-* 
+* +1 Movement (Owned non-indirect units)
+* +1 Range (Owned Indirect units)
 
-### Deep Strike (SCOP) [?*]
+### Hyper Strike (SCOP) [7*]
 
-* [Original] +2 Movement (All units)
-* [Original] +2 Range (All Indirect units)
+* [+10/+10] {Owned Units}
+* +1 Movement (Owned non-indirect units)
+* +2 Range (Owned Indirect units)
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -2377,9 +2379,9 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 *
 
 ### Synergy
-
-* 
-
+* None
+### Comments
+Isabella has vast military knoweldge and knows when you will make a move before you make one. To reprsent this her D2D she gains first-strike counterattacks but takes away counterattack possiblity on her own and has -10% Capture Rate to compensate. Her Co Zone, as her HP drops or takes damamge she only takes 50% firepower loss rather than 100% losses 
 ***
 # Lazurian Army
 
