@@ -2331,20 +2331,20 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 
 * **[Hit]** Flowers
 * **[Miss]** Ammesia
-* **[Specialty]** First-strikes 
+* **[Specialty]** Everything
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** [+10/+10] {Owned Units}
-* First-strike counterattacks (no counterattack bonus). {owned units}
+* **[Veteran Rank]** Terrains Stars are set to 2 execpt for terrain with higher stars. {owned Units}
+* [+10/+10] {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
-* -10% Capture Rate
+* -10% Capture Rate {owned units}
+* Base Luck is set to 0 {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-
-* Loss of HP doesn't affect her capture rate {owned units}
+* [+10/+0] Vs enemy unit cost > player unit cost {Owned Units}
 
 ###  Deep Strike (COP) [4*]
 
@@ -2354,33 +2354,38 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 ### Hyper Strike (SCOP) [7*]
 
 * [+10/+10] {Owned Units}
-* +1 Movement (Owned non-indirect units)
+* +2 Movement (Owned non-indirect units)
 * +2 Range (Owned Indirect units)
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Mobile Workshop (from APC)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 6
+* Move Type: Tread
+* Vision: 1 
+* Fuel: 99
+* Defense: Same as APC
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Can heal adjacent units by 1 HP but it costs funds. 
+* Can transport two infantry or mech units. 
+* Can increase capture rate of adjacent soldiers by 40%. 
+#### Summary
+Isabela's leader unit is the Moblie Workshop that helps other units by healing adjacent units by 1 HP but it costs funds. Inaddtion it can now carry up to two units. Furthermore it increaes the capture rate of adjacent soldiers by 40%.
 
 ### Synergy
 * None
+
 ### Comments
-Isabella has vast military knoweldge and knows when you will make a move before you make one. To reprsent this her D2D she gains first-strike counterattacks but takes away counterattack possiblity on her own and has -10% Capture Rate to compensate. Her Co Zone, as her HP drops her capture rate is not affected which helps recover from her ineffective capturing rate. She needs to rely on her powers 
+Isabella's D2D give 10% firepower and defense like Von Bolt at cost of 10% capture rate and base luck is set to 0. Her CO Zone she gets 10% firepower against units that are higher price than hers like Will does. Her power Deep strike increases movement and indirect range by 1. Her super Hyper strike increaese 10% firepower and defense and boosts movement and range of units by 2. When isabella reaches her vet rank she sets all her terrain to 2 stars unless the terrain has higher terrain stars. 
 
 ***
 # Lazurian Army
