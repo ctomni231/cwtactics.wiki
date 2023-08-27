@@ -231,25 +231,25 @@ Nell was originally all about luck. The idea is to improve her tool kit so new c
 ### Statistics
 
 * **[Hit]** Mechanics
-* **[Miss]**  Waking up early
+* **[Miss]**  Waking up early
 * **[Specialty]** Heals & Repairs
 
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units}
-* Free Repair Cost {Owned properties}
-* 50% Build Rate to Temp Buildings {Owned Units}
-* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as 150%  cost. {Owned Units}
+* Free Repair Cost {Owned units}
+* +50% Build Rate to Temp Buildings {Owned Units}
+* Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * +1 HP Heal {Owned Units}
 
-###  Hyper Repair (COP) [3*]
+###  Hyper Repair (COP) [3*]
 
 * +3 HP Heal {Owned Units}
 
@@ -263,7 +263,7 @@ Nell was originally all about luck. The idea is to improve her tool kit so new c
 #### Traits
 * Move: 6
 * Move Type: Tread
-* Vision : 1 
+* Vision : 1 
 * Fuel: 70
 * Defense: Same as APC
 ##### Weapon 1:
@@ -278,7 +278,6 @@ Nell was originally all about luck. The idea is to improve her tool kit so new c
 * Damage: N/A
 #### Abilities
 * +1 HP Repair Heal {owned units adjacent to this unit}
-* Repair costs a flat rate of 1000 G. no matter the unit. 
 #### Summary
 Andy is the repair sepcialist of Orange Star and it makes sense for his unit to be the Repair Tank. Repair Tank can provide support to units in the field by bother resupply and healing friendly troops.
 
@@ -286,10 +285,10 @@ Andy is the repair sepcialist of Orange Star and it makes sense for his unit to 
 
 * [Eagle] Air Lift [2*]
 * [Max] Power Wrench [1*]
-* [Hawke] Shaky Alliance [1*] 
+* [Hawke] Shaky Alliance [1*] 
 
 ### Comments
-Andy is the mechanic and repair wise, he original doesn't have d2d but now gains one, He gets free repair costs on his properties, but has to pay 50% extra for 1 HP heal on neutral and enemy properties. DoR Concpet of Temp buildings brings a new ablity 50% build rate for temp buildings for Andy to desplay his mechanical skills. He also gets a small Heal in his CO Zone. His power gets increased by 1 HP but super stays the same, but when he reaches his vet rank all abilities are increased by +1 HP, so for example this will make +2 HP on neutral and enemy, it make it +3 on his own properties, and 1 HP increase for his CO zone, Powers, and units that can Heal HP. 
+Andy is the mechanic and repair wise, he original doesn't have d2d but now gains one, He gets free repair costs on his properties, but has to pay 50% extra for 1 HP heal on neutral and enemy properties. DoR Concpet of Temp buildings brings a new ablity 50% build rate for temp buildings for Andy to desplay his mechanical skills. He also gets a small Heal in his CO Zone. His power gets increased by 1 HP but super stays the same, but when he reaches his vet rank all abilities are increased by +1 HP, so for example this will make +2 HP on neutral and enemy, it make it +3 on his own properties, and 1 HP increase for his CO zone, Powers, and units that can Heal HP.  
 
 ***
 
@@ -301,7 +300,6 @@ Andy is the mechanic and repair wise, he original doesn't have d2d but now gains
 * **[Miss]** Studying
 * **[Specialty]** Direct-Combat
 
-
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [+30/+0] {owned non-soldier direct units}
@@ -309,18 +307,18 @@ Andy is the mechanic and repair wise, he original doesn't have d2d but now gains
 
 ### Daily Weaknesses (D2D)
 
-* **[Veteran Rank]** [-0/-10] (owned indirect units)
+* **[Veteran Rank]** [+0/-20] {vs. enemy indirect attacks}
 * -1 range {owned indirect units}
 * [-10/+0] {owned indirect units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * [+30/+0] {owned direct vehicle units}
-* [+0/-20] {vs. enemy indirect attacks}
+* [-10/+0] (owned indirect units)
 
 ### Max Force (COP) [3*]
 
-* {+20/+0] {owned non-soldier direct units}
+* [+20/+0] {owned non-soldier direct units}
 * +1 movement {owned non-soldier direct units}
 
 ### Max Blast (SCOP) [6*]
@@ -328,7 +326,7 @@ Andy is the mechanic and repair wise, he original doesn't have d2d but now gains
 * [+40/+0] {owned non-soldier direct units}
 * +2 movement {owned non-soldier direct units}
 
-### Leader Unit - Cavalary Tank (from Tank)
+### Leader Unit - Cavalary Tank (from Tank) {Extremely Overpowered}
 #### Traits
 * Move: 6
 * Move Type: River Treads
@@ -347,8 +345,8 @@ Andy is the mechanic and repair wise, he original doesn't have d2d but now gains
 * Damage: Same as Neotank
 #### Abilities
 * Can cross rivers but it costs 2 movement points when moving on, entering or leaving river tiles.
-* Perfect Movement [Clear] for non-river tiles. 
-* Cannot benefit from Terrain Defense. 
+* Perfect Movement [Clear] for non-river tiles. 
+* Cannot benefit from Terrain Defense. 
 #### Summary
 Max's personal unit is the Calvery tank that is fast reinforcemnt that can break the map by crossing and moving on rivers but it's at a cost it cannot get any terrain defense.
 
@@ -358,8 +356,7 @@ Max's personal unit is the Calvery tank that is fast reinforcemnt that can break
 * [Andy] Power Wrench [1*]
 
 ### Comments
-Max is power house that stinks at indirects that is considered the master of treads and tires. He is like his AW2 self in his D2D and powers. He becomes like his AW1 self in his co zone but for vehicles only but they can take more damage from indirects. WHen he reaches his vet rank d2d wise he will become his AW1 self with same weakeness.
-
+Max is power house that stinks at indirects that is considered the master of treads and tires. He is like his AW2 self in his D2D and powers. He becomes like his AW1 self in his co zone but for vehicles only but they can take more damage from indirects. WHen he reaches his vet rank d2d wise he will become his AW1 self with same weakness.
 ***
 
 ## Sami
@@ -368,7 +365,7 @@ Max is power house that stinks at indirects that is considered the master of tre
 
 * **[Hit]** Chocolate
 * **[Miss]** Cowards
-* **[Specialty]** Soldiers 
+* **[Specialty]** Soldiers 
 
 ### Daily Strengths (D2D)
 
@@ -381,10 +378,10 @@ Max is power house that stinks at indirects that is considered the master of tre
 
 * [-10/+0] (owned non-soldier direct units)
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * [+10/+0] Vs Direct-Vehicle Units {owned non-direct units}
-*  First-Strike Counterattacks {owned soldier units}
+*  First-Strike Counterattacks {owned soldier units}
 
 ### Double Time (COP) [3*]
 
@@ -407,19 +404,18 @@ Max is power house that stinks at indirects that is considered the master of tre
 * Defense Same Defense as Mech
 ##### Weapon 1:
 * Name: Satchel Charge
-* Ammo:3 
+* Ammo:3 
 * Range: 1-1
 * Damage: Same as Artillery (Vehicles Only)
 ##### Weapon 2:
 * Name: Heavy Machine Gun
 * Ammo: Infinite
 * Range: 1-1
-* Damage: Same damage as Recon 
+* Damage: Same damage as Recon 
 #### Abilities
-* Is automatically hidden only on [FRST] & [MNTN] Tiles. 
-* Can be attacked when Revealed
+* Is automatically hidden only on [FRST] & [MNTN] Tiles. 
 #### Summary
- Orange Star’s Infantry specialist, Sami has access to her personal elite Commando units. These highly trained solders can make quick, decisive strikes against enemy infantry and armor and can hide in forests and mountains but are easily revealed. 
+ Orange Star’s Infantry specialist, Sami has access to her personal elite Commando units. These highly trained solders can make quick, decisive strikes against enemy infantry and armor and can hide in forests and mountains but are easily revealed. 
 
 ### Synergy
 
@@ -427,7 +423,7 @@ Max is power house that stinks at indirects that is considered the master of tre
 * [Sonja] Girl Power [1*]
 
 ### Comments
-Sami is an infantry or soldier specialist, she can now boost bikes on top of infantry and mechs, which I feel this seperates her from Sensei a bit. She is her AW2 iteration for D2D and her Super, but her power brings back her AW1 perfect movement as an extra push. Her capture rate is still +50% because I feel it being busted only applies to a tag with Eagle. Reducing it will take away from what makes Sami, Sami. Her CO zone helps a little for her weakenesses by allowing non-direct units to to get a bonus against direct units, but also her infantry, mechs and bikes are able to strike first in couhterattack like her rival Sonja can in her super. When she reaches her vet rank she has a 1/4 chance of reviving her own soldier units when killed  close to the battlefield for half their HP.
+Sami is an infantry or soldier specialist, she can now boost bikes on top of infantry and mechs, which I feel this seperates her from Sensei a bit. She is her AW2 iteration for D2D and her Super, but her power brings back her AW1 perfect movement as an extra push. Her capture rate is still +50% because I feel it being busted only applies to a tag with Eagle. Reducing it will take away from what makes Sami, Sami. Her CO zone helps a little for her weakenesses by allowing non-direct units to to get a bonus against direct units, but also her infantry, mechs and bikes are able to strike first in couhterattack like her rival Sonja can in her super. When she reaches her vet rank she has a 1/4 chance of reviving her own soldier units when killed  close to the battlefield for half their HP.
 
 ***
 
@@ -448,21 +444,21 @@ Sami is an infantry or soldier specialist, she can now boost bikes on top of inf
 * [+0/-10] {Owned Units}
 * +20% Capture Rate {Enemy Units}
 
-### Commander Zone (COZ) [0~? Range]
-* Unit Price is set at 100%. {owned units}
-* [+(Unit Price)/+0] {Owned Units}
-* D2D Weakness are doubled.
+### Commander Zone (COZ) [0~2 Range]
 
+* Unit Price Discount becomes positive firepower bonus instead {Owned units}
+* Unit Price is treated as 100% {owned units}
+* D2D Weakness is doubled
 
-###  Barter (COP) [3*]
+###  Barter (COP) [3*]
 
-* **[Veteran Rank]** -20% Unit Price during Powers {owned units}
+* **[Veteran Rank]** -20% Unit Price {Owned units}
 *-20% Unit Price {Owned Units}
 
 ### Merchant Union (SCOP) [6*]
 
-* **[Veteran Rank]** -20% Unit Price during Powers {owned units}
-* City Deployment is set at 100% Unit Price {owned ground units}
+* **[Veteran Rank]** -20% Unit Price {Owned units}
+* City deployment at 100% Unit Price {Owned Ground Units}
 
 ### Leader Unit - Smuggler (from Recon)
 #### Traits
@@ -482,7 +478,8 @@ Sami is an infantry or soldier specialist, she can now boost bikes on top of inf
 * Range: 1-1
 * Damage: Same as Recon.
 #### Abilities
-* [APC] Resupply with a limit of 1 before needs to be resupplied
+* Doesn't automatically repair units around it
+* [APC] Resupply button
 * Can resupply and repair from any property
 #### Summary
 Hachi's special unit is the Smuggler a specialized Recon than is resourceful due to that it can resupply and repair from any property. They do have limited way to fight enemy armor but it only has one shot. They can resupply other units but it is also limited to 1 supply before it needs to be resupplied.
@@ -495,14 +492,13 @@ Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his def
 
 ***
 
-## Jake
+## Jake {Please buff thanks}
 
 ### Statistics
 
 * **[Hit]** Clubbin'
-* **[Miss]** Easy Listening 
+* **[Miss]** Easy Listening 
 * **[Specialty]** Plains & Wastelands
-
 
 ### Daily Strengths (D2D)
 
@@ -512,12 +508,11 @@ Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his def
 * [+10/+0] {Owned Vehicle Units}
 * Perfect Movement [All Weather] on [PLIN] & [WTLD] Tiles {owned units}
 
-
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * +1 range {owned indirect vehicle units}
 * Double Terrain Stars to [PLIN] & [WTLD] {owned units}
@@ -525,19 +520,19 @@ Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his def
 ### Beat Down (COP) [3*]
 
 * [+20/0] On [PLIN] & [WTLD] Tiles {Owned Units}
-* +1 Range {Indirect Vehicle Units}
+* +1 range {owned indirect vehicle units}
 
 ### Block Rock (SCOP) [6*]
 
 * [+40/0] On [PLIN] & [WTLD] Tiles {Owned Units}
-* +1 Range {Indirect Vehicle Units}
-* +2 Movement (Direct Vehicle Units)
+* +1 range {owned indirect vehicle units}
+* +2 movement (owned direct vehicle units)
 
 ### Leader Unit - Rocket Battery (from Rockets)
 #### Traits
 * Move: 5
 * Move Type: Mud Tires
-* Vision: 5 
+* Vision: 5 
 * Fuel: 50
 * Defense: Same as Artillery
 ##### Weapon 1:
@@ -551,16 +546,16 @@ Hachi is the most broke CO. He keeps his d2d but gains two weaknesses to his def
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* +1 Range if starting on [PLIN] & [WTLD] Tiles. 
+* +1 Range if starting on [PLIN] & [WTLD] Tiles. 
 #### Summary
-Jake unlike Max or Jess gets indirect unit as he's not just solid direct person. He gets the Rocket Battery a unit that can rival a bomber in damage with range of a battleship. Even worse it gets additional range on Plains and Wastelands. It also has better tires so it has better movement placement than normal Rockets. 
+Jake unlike Max or Jess gets indirect unit as he's not just solid direct person. He gets the Rocket Battery a unit that can rival a bomber in damage with range of a battleship. Even worse it gets additional range on Plains and Wastelands. It also has better tires so it has better movement placement than normal Rockets. 
 
 ### Synergy
 * [Rachel] Orange Crush [2*]
 * [Jess] Heavy Metal [1*]
 
 ### Comments
-Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boost to vehicles, in addition perfect movment on plains and wastelands.  His co zone get double terrain stars for plains and wastelands and +1 additional range for indirect vehicles. His Powers don't change exeact firepower rises to 40% for his power & 60% for his super on plains and wastelands. When he reaches he vet rank he gets first-strike counterattacks and +1 Range only on plains and wastelands.  
+Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boost to vehicles, in addition perfect movment on plains and wastelands.  His co zone get double terrain stars for plains and wastelands and +1 additional range for indirect vehicles. His Powers don't change exeact firepower rises to 40% for his power & 60% for his super on plains and wastelands. When he reaches he vet rank he gets first-strike counterattacks and +1 Range only on plains and wastelands.  
 
 ***
 
@@ -574,26 +569,29 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 `[Ex: 0~2 -> 0~3]`
-* **[Veteran Rank]** 50% Repairs {owned units}
-* +1 Repair Rate (Owned properties)
-* Takes no luck damage from enemy units {owned units}
+* **[Veteran Rank]** Targeted Non-Lethal Projectile +1 Range `[Ex: 0~2 -> 0~3]`
+* **[Veteran Rank]** Targeted Non-Lethal Projectile +1 Damage
+*  -50% Repair cost {owned units}
+* +1 Repair HP Rate (Owned properties)
 
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
-*  **[Cheat Death]** Units has a 25% chance to of remaining at 0.1 HP, ignoring destruction. 
-* Enemy Targeted Non-Lethal Projectiles does 50% damage inside her zone {Owned units}
+### Commander Zone (COZ) [0~2 Range]
+
+* **[Veteran Rank]** Enemy Targeted Non-Lethal Projectiles can't target inside her zone
+*  **[Cheat Death]** Units has a 25% chance of remaining at 0.1 HP, ignoring destruction. 
+* Enemy Targeted Non-Lethal Projectiles does +50% damage inside her zone {Owned units}
 
 ### Lucky Lass (COP) [3*]
-* [+0/+30] Luck {Owned Units}
+
+* +30 positive base luck {Owned Units}
 * [+10/+10] {Owned Units}
 * +1 Movement {Owned Units}
 
 ### Covering Fire (SCOP) [7*]
-* Missiles can damage friendly targets
+
 * 1 [0~2] range 2 HP damage missile [highest HP total, soldiers have a 2x multiplier, capturing soldiers have a 8x multiplier]
 * 1 [0~2] range 2 HP damage missile [highest combined unit value]
 * 1 [0~2] range 2 HP damage missile [highest combined HP]
@@ -601,11 +599,11 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 ### Leader Unit - Radar Missiles (from Missiles)
 #### Traits
 * Move: 6
-* Move Type: Mud Tires 
+* Move Type: Mud Tires 
 * Vision: 5
 * Fuel: 50
-* Defense: Same as Missiles 
-##### Weapon 1: 
+* Defense: Same as Missiles 
+##### Weapon 1: 
 * Name: Scud Missiles
 * Ammo: 6
 * Range: 3-8
@@ -616,7 +614,7 @@ Jake is a very weak CO, D2D now he gets a stronger boost on plain and minor boos
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Reduces air damage by 50% within it's vision range.
+* Reduces air damage by 50% within it's vision range {enemy units}
 #### Summary
 Rachel's personal unit is the Radar Missiles they have same range as a carrier and have better movement than normal missiles but what helps it reduces air attacks by 50% with it's vision range.
 ### Synergy
@@ -625,18 +623,18 @@ Rachel's personal unit is the Radar Missiles they have same range as a carrier a
 * [Jake] Orange Crush [2*]
 
 ### Comments
-Rachel doesn't not take luck damage to her on top of +1 base repairs in her d2d. Her CO zone she can take reduced damage from silo attacks and inventions but also like her big sis Nell she can cheat death but a lower rate than her sis. Her power is improved she keeps her luck but also gets a minor firepower and defense bonus along with +1 movement as she motives her soldies. She keeps her same super but it costs 1 Star and it can hurt her own troops. When she reaches her Vet she get a 50% discount on repairs & extend her range of damage when using silos by 1.  
+Rachel doesn't not take luck damage to her on top of +1 base repairs in her d2d. Her CO zone she can take reduced damage from silo attacks and inventions but also like her big sis Nell she can cheat death but a lower rate than her sis. Her power is improved she keeps her luck but also gets a minor firepower and defense bonus along with +1 movement as she motives her soldies. She keeps her same super but it costs 1 Star and it can hurt her own troops. When she reaches her Vet she get a 50% discount on repairs & extend her range of damage when using silos by 1.  
 
 ***
 # Blue Moon
 ***
 
-## Olaf 
+## Olaf 
 
 ### Statistics
 
 * **[Hit]** Warm Boots
-* **[Miss]**  Rain Clouds
+* **[Miss]**  Rain Clouds
 * **[Specialty]** Snow
 
 ### Daily Strengths (D2D)
@@ -649,12 +647,12 @@ Rachel doesn't not take luck damage to her on top of +1 base repairs in her d2d.
 
 * Rain Penalty {Owned Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * +1 Movement {owned units}
 * [+10/+0] in snow {owned units}
 
-###  Blizzard (COP) [3*]
+###  Blizzard (COP) [3*]
 
 * Current weather is set to Snow (1 Day)
 * [+0/+10] {owned units}
@@ -672,7 +670,7 @@ Rachel doesn't not take luck damage to her on top of +1 base repairs in her d2d.
 * Vision: 2
 * Fuel: 60
 * Defense: Same as a Tank
-##### Weapon 1: 
+##### Weapon 1: 
 * Name: (Cryro Command)
 * Ammo: 3
 * Range: 0-5
@@ -686,7 +684,7 @@ Rachel doesn't not take luck damage to her on top of +1 base repairs in her d2d.
 * Hidden in Snow
 * All fire abilities are replaced with ice.
 #### Summary
-Olaf's own unit takes from the flame tank former flare and gives it ice abilities and will freeze tiles. Frozen tiles cause -75% countattack but also allows movment on rivers giving them road abilities. This makes for unique play for Olaf a useful support unit. 
+Olaf's own unit takes from the flame tank former flare and gives it ice abilities and will freeze tiles. Frozen tiles cause -75% countattack but also allows movment on rivers giving them road abilities. This makes for unique play for Olaf a useful support unit. 
 
 ### Synergy
 
@@ -704,7 +702,7 @@ Olaf is pretty bland, but now in d2d he gets +1 Movement. In his CO zone units s
 
 * **[Hit]** Cats
 * **[Miss]** Rats
-* **[Specialty]** Indirect-Combat 
+* **[Specialty]** Indirect-Combat 
 
 ### Daily Strengths (D2D)
 
@@ -716,8 +714,7 @@ Olaf is pretty bland, but now in d2d he gets +1 Movement. In his CO zone units s
 
 * [-20/+0] [non-soldier direct units]
 
-
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * -1 blind spot range (minimum 1) {owned indirect units}
 * HP Reduction doesn't affect damage output {owned indirect units}
@@ -761,7 +758,7 @@ Grit's special unit is a siege cannon with highest range of any unit goes to 10.
 * [Olaf] Snow Patrol [1*]
 
 ### Comments
-Grit is very broke so he returns to AW1 D2D of only +1 Range, he keeps his AW2 weakness of non-soldier directs getting less firepower. His CO zone he now increase the range of his blind spot, his lower range instead of the upper range like in d2d. Worse unit damaging his indirect does not reduce his firepower in his CO zone only.  HIs power and super are the same just that he has lower firepower bonus for his power. When Grit reaches his vet rank he uses CWT's unique action called assist twice. Which means using something like apc moving it next to an enemy and  using the assit command twice. He also regains his aw2 d2d boost of 20% firepower. 
+Grit is very broke so he returns to AW1 D2D of only +1 Range, he keeps his AW2 weakness of non-soldier directs getting less firepower. His CO zone he now increase the range of his blind spot, his lower range instead of the upper range like in d2d. Worse unit damaging his indirect does not reduce his firepower in his CO zone only.  HIs power and super are the same just that he has lower firepower bonus for his power. When Grit reaches his vet rank he uses CWT's unique action called assist twice. Which means using something like apc moving it next to an enemy and  using the assit command twice. He also regains his aw2 d2d boost of 20% firepower. 
 
 ***
 
@@ -775,7 +772,6 @@ Grit is very broke so he returns to AW1 D2D of only +1 Range, he keeps his AW2 w
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Increases deployment funds by 25% during powers
 * -20% Unit Price {Owned Units}
 * Free Upgrade Cost {Owned Units}
 
@@ -783,18 +779,20 @@ Grit is very broke so he returns to AW1 D2D of only +1 Range, he keeps his AW2 w
 
 * [-10/-10] {Owned Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * [+10/+10] {Owned Units}
-* 50% of the damage by the unit's worth in funds will be added to the player's funds
+* +50% Conversion of Damage to Funds {owned units}
 
-###  Gold Rush (COP) [2*]
+###  Gold Rush (COP) [2*]
 
-* The quantity of funds available is multiplied by 1.25x
+* **[Veteran Rank]** Increases deployment funds by +25%
+* Increases deployment funds by +25%
 
 ### (SCOP) Power of Money [6*]
 
-* [+1/0] per 300G of funds. 
+* **[Veteran Rank]** Increases deployment funds by +25%
+* [+1/0] per 300G of funds. 
 
 ### Leader Unit - Partisan (from Infantry)
 #### Traits
@@ -817,7 +815,7 @@ Grit is very broke so he returns to AW1 D2D of only +1 Range, he keeps his AW2 w
 * 2x Morale Bar gain {this unit}
 * +50% Capture Rate
 #### Summary
-Colin's special unit is a specialized infantry that can capture like Sami's infantry does. It also can gain double morale bar gain valuue but it has limited attack against vehicles and poor damage against most units. 
+Colin's special unit is a specialized infantry that can capture like Sami's infantry does. It also can gain double morale bar gain valuue but it has limited attack against vehicles and poor damage against most units. 
 
 ### Synergy
 
@@ -838,26 +836,26 @@ Colin is another broke co. So he now gets weakened defense on top of firepower d
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** Cannot charge Morale during activation of her powers {enemy players}
 * +10% income {owned properties}
 
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~ 2 Range]
 
 * -25% morale bar charge rate {enemy units}
 
-###  Market Crash (COP) [2*]
+###  Market Crash (COP) [2*]
 
-* Moral Bar Drain [(Current Funds / 50,000) x 100] {Enemy Players}
+* **[Veteran Rank]** Morale bar can't charge {enemy players}
+* Morale Bar Drain [(Current Funds / 50,000) x 100] {Enemy Players}
 
 ### War Bonds (SCOP) [6*]
 
-* +100% Conversion of Damage to Funds  
-* [+((Current Funds / 50,000) x 50)/+0] {Owned Units}
-
+* **[Veteran Rank]** Morale bar can't charge {enemy players}
+* +100% Conversion of Damage to Funds
+* [+1/0] per 500G of funds. 
 
 ### Leader Unit - Howitzer (from Rockets)
 #### Traits
@@ -865,19 +863,19 @@ Colin is another broke co. So he now gets weakened defense on top of firepower d
 * Move Type: Treads
 * Vision: 3
 * Fuel: 50
-* Defense: Same as Artillery 
+* Defense: Same as Artillery 
 ##### Weapon 1:
 * Name: Rocket Cannon
 * Ammo: 6
 * Range: 3-6
-* Damage: Same as Rockets. 
+* Damage: Same as Rockets. 
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* [+20/+0] Vs Enemy units on 1 Star terrain or less. 
+* [+20/+0] Vs Enemy units on 1 Star terrain or less. 
 #### Comments
 Sasha's special unit is a daring artillery with same range and damage as rockets. It also will get a firepower bonus against units on terrain less than 2 terrain stars.
 
@@ -886,7 +884,7 @@ Sasha's special unit is a daring artillery with same range and damage as rockets
 * [Colin] Trust Fund [3*]
 
 ### Comments
-Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1/4 less charge value their. Her super is now reworked using the formula for CO power but now turned to firepower but is multipled by 50 instead of 100 to tamp down on it going out of control. This gives Sasha a nice pusher choose instead of spaming her power. Also can earn cash threw combat at full 100% Rate. When she reaches her vet rank she makes enemies miserable by not allowing enemies to charge when she has actived her power or super. 
+Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1/4 less charge value their. Her super is now reworked using the formula for CO power but now turned to firepower but is multipled by 50 instead of 100 to tamp down on it going out of control. This gives Sasha a nice pusher choose instead of spaming her power. Also can earn cash threw combat at full 100% Rate. When she reaches her vet rank she makes enemies miserable by not allowing enemies to charge when she has actived her power or super. 
 
 
 ***
