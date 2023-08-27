@@ -2671,32 +2671,32 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 
 * **[Hit]** Power
 * **[Miss]** Insubordinates
-* **[Specialty]** Tech Units
+* **[Specialty]** Tech & Naval Units
 
-* **[Veteran Rank]** 
 
 ### Daily Strengths (D2D)
 
+* **[Veteran Rank]** Extra -2 Daily Fuel {all enemy units}
+* **[Veteran Rank]** Enemy units at 0 fuel are destroyed
 * [+20/+0] {owned units that cost more than 10000G}
 * [+0/+20] {naval & copter units}
 
 ### Daily Weaknesses (D2D)
-*
+* [+0/-10] {owned soldier units}
+
 
 
 ### Commander Zone (COZ) [0~3 Range]
-
-* 
+* +1 HP Heal {owned indirects}
 
 ###  Mobilize (COP) [2*]
 
 * Restores Full (Owned Units)
 * Free Repairs {owned Units}
-* +1 Movement {owned units}
 
 ### High Command (SCOP) [6*]
 
-* 
+* Allows units that can carry other units to produce the kind of units they can carry for full cost. They’re added to the contents of the unit as a free action, and if dropped off, they can move immediately (Owned Units}
 
 ### Leader Unit - Prime Battleship (from Destroyer)
 #### Traits
@@ -2722,6 +2722,9 @@ Greyfield's special unit is his Prime Battleship, This battleship like destroyer
 
 ### Synergy
 * None
+### Commments
+Greyfield is naval madman. D2D, He gets +20% firepower for units above 10000 price and gets +20% defense for his naval and copters. He mistreats his soldiers so gets -10% defense. His CO zone he can heal his indirects for +1 HP. His Power, refuels and makes resupplies free. His super turns his transport units into production facilites for a turn. When he reaches Vet he inceases enemy daily fuel cost and makes so if the enemy runs out of fuel they are destroyed. 
+
 
 ***
 # Intelligent Defense Systems
@@ -2800,52 +2803,59 @@ Penny is the weather COs. I liked the idea she gets perfect movement at the cost
 * **[Miss]** Weakness
 * **[Specialty]** Very High Firepower
 
-* **[Veteran Rank]** 
-
 ### Daily Strengths (D2D)
 
-* [+30/+30] {owned units that cost more than 10000G}
+* [+20/+20] {owned units that cost more than 10000G}
 
 ### Daily Weaknesses (D2D)
 
-* 
+* [-10/-10] {owned units that cost less than 11000G}
 
 ### Commander Zone (COZ) [0~0 Range]
 
-* [Original] [+50/+50] (All Units)
+* [+20/+20] (Owned Units)
+* **[Veteran Rank]** +1 HP Heal
 
-###  (COP) [?*]
+###  Bombardment (COP) [5*]
 
-* 
+* [+20/+0] {Owned units}
+*  1 [0~2] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x) {Enemy Units}
 
 ### Firestorm (SCOP) [9*]
 
-* 1 [0~2] range 4 HP damage bomb (highest combined HP, gunboat mult 0.5x).
-* 
+* 1 [0~2] range 4 HP damage bomb (highest combined HP, gunboat mult 0.5x) {Enemy Units}
+* All tiles hit are turned into fire.
+* [+40/+0] {owned units}
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Albatross  (from Fighter)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 4
+* Move Type: Air
+* Vision: 4
+* Fuel: 99
+* Defense: 50% stronger than bomber. 
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Gun Turrets
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Mech (Vs Soldiers), Anti-Air (vs vehicles), 1/2 anti-air (vs air)
 #### Abilities
-*
+* Can transport land units
+* can resupply and repair transported units
+* each unit is repaired by 2 HP but cost funds
+* only 1 can be built.
+### Summary
+* Tabitha's unit is the Albatross. A specialized air unit that can transport, resupply and repair land units. You lucky only 1 can be built.
 
 ### Synergy
-
-* 
+* None
+### Comments
+* Tabitha is self abosrbed CO. D2D Her higher tech units (units 11000 and above) get +20% firepower and defense, but her units under 11000 suffer a -10% firepwer and defense. Her CO zone she gives herself +20% firepower and defense. Her CO power does sturm like damage of 2 HP and increases her firepoweer by 20%. Her Super does 4 HP now and sets the tiles on fire and boosts her units by 40% firepower. When she reaches her vet rank she empowers herself to heal herself +1 HP per turn. 
 
 
 ***
