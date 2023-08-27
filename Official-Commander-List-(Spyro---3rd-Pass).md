@@ -1526,70 +1526,7 @@ Sturm is the most broke CO. Lot of people like so called Defensive Sturm but the
 
 ***
 
-## Faust
 
-### Statistics
-
-* **[Hit]** Completing his masters goals. 
-* **[Miss]** Ladybugs (They are Scary)
-* **[Specialty]** 
-
-
-### Daily Strengths (D2D)
-
-* **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units} 
-*Free Repairs {Owned Units}
-* 50% Build Rate to Temp Buildings {Owned Units}
-* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}
-
-### Daily Weaknesses (D2D)
-
-* None
-
-### Commander Zone (COZ) [0~? Range]
-
-* +1 HP Heal {Owned Units}
-
-###  Hyper Repair (COP) [3*]
-
-* +3 HP Heal {Owned Units}
-
-### Hyper Upgrade (SCOP) [6*]
-
-* +5 HP Heal {Owned Units}
-* [+20/0] {Owned Units}
-* +1 movement {Owned Units}
-
-### Leader Unit - Robotic Infantry (from Infantry)
-#### Traits
-* Move: 6
-* Move Type: Mud Tires
-* Vision: 2
-* Fuel:  70
-* Defense: Same as a Tank
-##### Weapon 1: 
-* Name: None
-* Ammo: N/A
-* Range: N/A
-* Damage: N/A
-##### Weapon 2:
-* Name: Autocannon
-* Ammo: Infinite
-* Range: 1-1
-* Damage: Tank Secondary (Vs infantry, mechs, bikes & copters), Tank primary vs (other ground, and naval)
-#### Abilities
-* Has 20% chance of negating air attacks.
-* Has +20% Capture Rate. 
-#### Summary
-Faust's personal unit is the Robotic Infantry these are fully machines. They have 1/5 chance of negating air attacks. They have 20% increase capture rate due to being machine based without an organic controling them. They are equal to a Tank.  
-
-
-### Synergy
-
-* ???
-
-
-***
 
 ## Flak
 
@@ -2738,7 +2675,6 @@ Greyfield is naval madman. D2D, He gets +20% firepower for units above 10000 pri
 * **[Miss]** Broken Toys
 * **[Specialty]** Weather
 
-* **[Veteran Rank]** 
 ### Daily Strengths (D2D)
 
 * Perfect Movement [All Weather] {Owned Units}
@@ -2922,3 +2858,130 @@ Caulder's unit is the Pulsatrix a mini-great owl. It can heal 1 HP every turn to
 
 ### Comments
 Caulder is pure evil, He gets superior +20% Firepower and Defense but his CO zone does not grow but he has a hidden weakness of you draining his funds of repairs. His CO zone has a repair heal of +2. Like sturm and von bolt he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super called Miasma releases a poison cloud!. It triggers fog of war for his enemy but not him. On top it does 4 HP worth of damage and increases his enemies terrain costs by 1. When Caulder reaches his vet he now gets +1 HP Repair heal on non-propteries! 
+
+***
+# Honor COs
+***
+
+## Faust - Black Hole
+
+### Statistics
+
+* **[Hit]** Completing his masters goals. 
+* **[Miss]** Ladybugs (They are Scary)
+* **[Specialty]** 
+
+
+### Daily Strengths (D2D)
+
+* **[Veteran Rank]** Repairs & HP Heal give additional +1 Heal {owned units} 
+*Free Repairs {Owned Units}
+* 50% Build Rate to Temp Buildings {Owned Units}
+* Can Repair for +1 HP on neutral and enemy properties but Repairs cost as normal and not free {Owned Units}
+
+### Daily Weaknesses (D2D)
+
+* None
+
+### Commander Zone (COZ) [0~? Range]
+
+* +1 HP Heal {Owned Units}
+
+###  Hyper Repair (COP) [3*]
+
+* +3 HP Heal {Owned Units}
+
+### Hyper Upgrade (SCOP) [6*]
+
+* +5 HP Heal {Owned Units}
+* [+20/0] {Owned Units}
+* +1 movement {Owned Units}
+
+### Leader Unit - Robotic Infantry (from Infantry)
+#### Traits
+* Move: 6
+* Move Type: Mud Tires
+* Vision: 2
+* Fuel:  70
+* Defense: Same as a Tank
+##### Weapon 1: 
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
+##### Weapon 2:
+* Name: Autocannon
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Tank Secondary (Vs infantry, mechs, bikes & copters), Tank primary vs (other ground, and naval)
+#### Abilities
+* Has 20% chance of negating air attacks.
+* Has +20% Capture Rate. 
+#### Summary
+Faust's personal unit is the Robotic Infantry these are fully machines. They have 1/5 chance of negating air attacks. They have 20% increase capture rate due to being machine based without an organic controling them. They are equal to a Tank.  
+
+
+### Synergy
+
+* ???
+
+
+***
+
+## Cyrus
+
+### Statistic
+
+* **[Hit]** 
+* **[Miss]**
+* **[Specialty]** Sabotage
+
+### Daily Strengths (D2D)
+* **[Veteran Rank]** Hidden HP {owned Units}
+* 10% of damage recieved is reflected on the enemy {owned units}
+* All Partial HP is rounded Down {enemy units}
+
+### Daily Weaknesses (D2D)
+* [+0/-10] {Owned Units}
+
+### Commander Zone (COZ) [0~2 Range]
+* Attacking/Counterattacking with primary ammo destroys all ammmo the enemy and disables them to be resupplied till next turn {owned units}
+
+###  Sabatoge (COP) [3*]
+
+* 30% of damage recieved is reflected on the enemy {owned units}
+* Attacks cost 2x Ammo & Fuel {Enemy units}
+
+### Explosive Heroism (SCOP) [7*]
+
+* [+20/+0] regardless of HP of your units {owned units}
+* 50% of damage recieved is reflected on the enemy {owned units}
+
+
+### Leader Unit - Hydra Tank (from Recon)
+#### Traits
+* Move: 7
+* Move Type: Treads
+* Vision: 2
+* Fuel: 70
+* Defense: Same as a Tank
+##### Weapon 1:
+* Name: Light Cannon
+* Ammo: 6
+* Range: 1-1
+* Damage: 10% less than a Tank
+##### Weapon 2:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as a Recon
+#### Abilities
+* Move again for 1/2 movement.
+#### Summary
+Penny's special unit is the Hydra Tank, which not as powerful as normal Tank has slighty better movement and can move again after attacking to repostion. 
+
+### Synergy
+* None
+### Commments
+
+***
