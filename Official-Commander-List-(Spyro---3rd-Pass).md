@@ -1933,7 +1933,7 @@ Jugger is too much like flak so he another co that I cannot keep the same and re
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** (+10/+10) {vs. enemy units with higher defense stars}
+* **[Veteran Rank]** (+10/+0) {vs. enemy units with higher defense stars}
 * [+0/+20] Units on ROAD & BRDG Tiles {Owned Units}
 * Weather Immunity {owned units}
 
@@ -1976,9 +1976,9 @@ Jugger is too much like flak so he another co that I cannot keep the same and re
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Can move 1/2 movement after attacking
+* Steal Terrain Defense from enemy when  attacked.
 #### Summary
-Koal's special unit is the Hot Tank. It tears up the pavement (roads/bridges) on pavement with 12 movement and 7 movement on other legal tiies. It can move again after attack sacraficing half it's movement. 
+Koal's special unit is the Hot Tank. It tears up the pavement (roads/bridges) on pavement with 12 movement and 7 movement on other legal tiies. It can also steal the terrain defense from the enemy when attacked.
 
 ### Synergy
 
@@ -1988,7 +1988,7 @@ Koal's special unit is the Hot Tank. It tears up the pavement (roads/bridges) on
 
 ### Comments
 Koal is a master of many things. D2D he gets 20% def bonus on pavement and being such skilled warrior he is immune to weather effects.  
-His CO Zone, he gets 20% firepower bonus and can first-strike counterattack but only on the pavement. His power he now gets a 3% firepower bonus per movement but has to be the longest streak in a single direction. He gets 10% firepower bonus on pavement and his +1 movement bonus. His super bumps it up to a 5% firepower bonus per movement but has to be the longest streak in a single direction. He gets 20% firepower bonus on pavement and 2 movement. When Koal reaches his vet rank he gets a 10% firepower and defense bonus against enemies those with higher terrain stars.
+His CO Zone, he gets 20% firepower bonus and can first-strike counterattack but only on the pavement. His power he now gets a 3% firepower bonus per movement but has to be the longest streak in a single direction. He gets 10% firepower bonus on pavement and his +1 movement bonus. His super bumps it up to a 5% firepower bonus per movement but has to be the longest streak in a single direction. He gets 20% firepower bonus on pavement and 2 movement. When Koal reaches his vet rank he gets a 10% firepower bonus against enemies those with higher terrain stars.
 
 ***
 
@@ -2681,51 +2681,50 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 * [+0/+20] {naval & copter units}
 
 ### Daily Weaknesses (D2D)
-* No Terrain Defense {owned soldier units}
-
+*
 
 
 ### Commander Zone (COZ) [0~3 Range]
 
 * 
 
-###  Supply Chain (COP) [?*]
+###  Mobilize (COP) [2*]
 
-* Restores all fuel, ammmo, etc. (All Units)
+* Restores Full (Owned Units)
+* Free Repairs {owned Units}
+* +1 Movement {owned units}
 
-### (SCOP) [?*]
+### High Command (SCOP) [6*]
 
 * 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Prime Battleship (from Destroyer)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 5
+* Move Type: Ship
+* Vision: 2
+* Fuel: 99
+* Defense: Same as Battleship
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Cannon
+* Ammo: 5
+* Range: 2-6
+* Damage: 10% more than a Battleship
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: None
+* Ammo: N/A
+* Range: N/A
+* Damage: N/A
 #### Abilities
-*
+* Has Ballastic Movement
+#### Summary
+Greyfield's special unit is his Prime Battleship, This battleship like destroyer has ballastic movement and is stronger in combat than a battleship.
 
 ### Synergy
-
-* 
+* None
 
 ***
-
 # Intelligent Defense Systems
-
-
 ***
 
 ## Penny
@@ -2749,43 +2748,47 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 
 ### Commander Zone (COZ) [0~3 Range]
 
-* +1 HP Repair Heal {Owned Units}
+* +1 HP Repair Heal at +50% Cost {Owned Units}
 
 ###  Stormfront (COP) [2*]
 
+* **[Veteran Rank]** 1 HP Damage {Enemy units}
 * Random Weather for 1 days.
 
-### Enigma (SCOP) [6*]
+### Enigma (SCOP) [7*]
 
+* **[Veteran Rank]** 1 HP Damage {Enemy units}
 * Random Weather for 3 days.
 * [+10/+10] {Owned Units}
 
 
-### Leader Unit -  (from Recon)
+### Leader Unit - Hydra Tank (from Recon)
 #### Traits
-* Move:
-* Move Type:
-* Vision: 
-* Fuel: 
-* Defense
+* Move: 7
+* Move Type: Treads
+* Vision: 2
+* Fuel: 70
+* Defense: Same as a Tank
 ##### Weapon 1:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Light Cannon
+* Ammo: 6
+* Range: 1-1
+* Damage: 10% less than a Tank
 ##### Weapon 2:
-* Name:
-* Ammo:
-* Range:
-* Damage:
+* Name: Machine Gun
+* Ammo: Infinite
+* Range: 1-1
+* Damage: Same as a Recon
 #### Abilities
-*
+* Move again for 1/2 movement.
+#### Summary
+Penny's special unit is the Hydra Tank, which not as powerful as normal Tank has slighty better movement and can move again after attacking to repostion. 
 
 ### Synergy
 * None
 
 ### Commments
-
+Penny is the weather COs. I liked the idea she gets perfect movement at the cost of 10% firepower and defense. Her CO Zone gives you +1 Hp Repair Heal but also at +50% cost increase, this is help balance that perfect movement. Her CO power grants you 1 day of random weather. Her super gives you nice 10% firepower & defense boost to push, along with 3 days of random weather. When penny reaches her vet rank now her powers triggers 1 Hp damage to enemy units.
 
 ***
 
