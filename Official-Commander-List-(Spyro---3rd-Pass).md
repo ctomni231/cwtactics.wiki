@@ -2958,30 +2958,43 @@ Faust's personal unit is the Robotic Infantry these are fully machines. They hav
 * 50% of damage recieved is reflected on the enemy {owned units}
 
 
-### Leader Unit - Hydra Tank (from Recon)
+### Leader Unit - ??? (from None)
 #### Traits
-* Move: 7
-* Move Type: Treads
-* Vision: 2
-* Fuel: 70
-* Defense: Same as a Tank
+* Move: 
+* Move Type: 
+* Vision: 
+* Fuel: 
+* Defense: 
 ##### Weapon 1:
-* Name: Light Cannon
-* Ammo: 6
-* Range: 1-1
-* Damage: 10% less than a Tank
+* Name: 
+* Ammo: 
+* Range: 
+* Damage: 
 ##### Weapon 2:
-* Name: Machine Gun
-* Ammo: Infinite
-* Range: 1-1
-* Damage: Same as a Recon
+* Name:
+* Ammo: 
+* Range: 
+* Damage: 
 #### Abilities
-* Move again for 1/2 movement.
+* .
 #### Summary
-Penny's special unit is the Hydra Tank, which not as powerful as normal Tank has slighty better movement and can move again after attacking to repostion. 
 
 ### Synergy
 * None
 ### Commments
 
 ***
+Davis
+
+* **[Hit]** 
+* **[Miss]**
+* **[Specialty]** False Courge & Panic Attacks
+
+
+Drakov/The Beast
+
+* **[Hit]** 
+* **[Miss]**
+* **[Specialty]** Merciless & Stealing
+
+
