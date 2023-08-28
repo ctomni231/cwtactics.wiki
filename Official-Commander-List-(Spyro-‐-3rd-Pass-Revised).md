@@ -896,8 +896,8 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 ### Statistics
 
 * **[Hit]** Lucky googles
-* **[Miss]** Swimming 
-* **[Specialty]** Air Superiority 
+* **[Miss]** Swimming 
+* **[Specialty]** Air Superiority 
 
 ### Daily Strengths (D2D)
 
@@ -909,15 +909,15 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 
 * [-20/+0] {Owned Naval Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* [+0/+20] (Vs. Air-Def units)
-*  Perfect Movement [Clear] {Non-foot soldier units}
+* [+0/+20] vs. enemy units that fire into high-air {owned units}
+*  Perfect Movement [Clear] {Non-foot soldier units}
 
 ### Lightning Drive (COP) [4*]
 
 * [+5/+10] {Owned Air Units}
-* 2 Movement {Owned Non-Foot Soldiers Units}
+* +2 Movement {Owned Non-Foot Soldiers Units}
 
 ### Lightning Drive (SCOP) [9*]
 
@@ -930,7 +930,7 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 * Move Type: Air
 * Vision: 5
 * Fuel: 99
-* Defense: 20% more than a fighter. 
+* Defense: 20% more than a fighter. 
 ##### Weapon 1:
 * Name: Omni-Missiles
 * Ammo: 6
@@ -944,9 +944,9 @@ Sasha keeps her d2d & power the same. Her CO zone makes it so that enemies get 1
 #### Abilities
 * +100% Moral Charge with kills {This Unit}
 * [+20/+0] {Vs. Enemy Air Units}
-* Can use Assist Command against any unit. 
+* Can always use Assist Command
 #### Summary
-This is Eagle's special fighter. Which has superior damage against all unit types. It gains 100% charge with each kill it makes. It gets a firepower bonus against other units. It can also call upon allied indirects with assist against any unit. 
+This is Eagle's special fighter. Which has superior damage against all unit types. It gains 100% charge with each kill it makes. It gets a firepower bonus against other units. It can also call upon allied indirects with assist against any unit. 
 
 ### Synergy
 
@@ -963,9 +963,9 @@ Eagle D2D is like his AW2 Self. Eagle's CO ZOne his air units gain reistant to u
 
 ### Statistics
 
-* **[Hit]**  The sea
+* **[Hit]**  The sea
 * **[Miss]** Heights
-* **[Specialty]** Naval & Rain 
+* **[Specialty]** Naval & Rain 
 
 ### Daily Strengths (D2D)
 
@@ -979,23 +979,23 @@ Eagle D2D is like his AW2 Self. Eagle's CO ZOne his air units gain reistant to u
 
 * [-20/+0] {Owned Air Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * +2 Terrain Stars {Owned Ground & Naval}
-* Income transfers to you {enemy properties}
+* Steals enemy income {enemy properties}
 
-###  Tempest (synonym to squall but cooler sounding) (COP) [4*]
+###  Tempest (synonym to squall but cooler sounding) Tsunami (COP) [4*]
 
+* **[Veteran Rank]** +1 Vision {Owned Units}
 * +1 HP Damage {Enemy Units}
 * Enemy units lose 50% Fuel {Enemy Units}
-* **[Veteran Rank]** +1 Vision {Owned Units}
 
 ### Typhoon (SCOP) [7*]
 
+* **[Veteran Rank]** +1 Vision & Piercing Vison {Owned Units}
 * Deals 2 HP Damage {Enemy Units}
 * Enemy units lose 50% Fuel {Enemy Units}
-* Causes Rain for 1 day 
-* **[Veteran Rank]**  +1 Vision  & Piercing Vison {Owned Units}
+* Causes Rain for 1 day 
 
 ### Leader Unit - Missile Sub (from Sub)
 #### Traits
@@ -1008,7 +1008,7 @@ Eagle D2D is like his AW2 Self. Eagle's CO ZOne his air units gain reistant to u
 * Name: Missile
 * Ammo: 5
 * Range: 3-8
-* Damage: Same as a Battleship 
+* Damage: Same as a Battleship 
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
@@ -1016,13 +1016,13 @@ Eagle D2D is like his AW2 Self. Eagle's CO ZOne his air units gain reistant to u
 * Damage: N/A
 #### Abilities
 * Can see hidden subs within it's vision Range
-* Cannot attack when Dived. 
+* Cannot attack when Dived. 
 #### Summary
-Drake's special unit is the missile sub, it's attack strength and range of a battleship. It can also see hidden subs with it's vision range. It cannot attack when divded. 
+Drake's special unit is the missile sub, it's attack strength and range of a battleship. It can also see hidden subs with it's vision range. It cannot attack when divded. 
 
 ### Synergy
 
-* [Eagle] Stormwatch [2*] 
+* [Eagle] Stormwatch [2*] 
 
 ### Comments
 Drake improves his naval units defensively and it's movement. In rain he gains a minor firepower bonus. In his CO Zone, he gets +2 terrain star for naval & ground units. He also steals incomes of enemy cities to dip into his pirate ties. His powers are the same. When Drake reaches his vet Rank he turns all weather to rain but he gains vision in his powers and pirecing vision in his super this is give him superiority in the rain during his vet rank.
@@ -1048,7 +1048,7 @@ Drake improves his naval units defensively and it's movement. In rain he gains a
 
 * [-10/+0] {Owned Naval & Air Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * [+20/+0] when attacking (owned non-bike vehicle units}
 * +1 Movement {Owned non-bike vehicles Units}
@@ -1108,10 +1108,9 @@ Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [+0/+20] {owned units}
-*  [+0/+10] {owned units}
-*  [+0/+20] VS. Indirect Attacks {Owned Units}
-*  [+10/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
-
+*  [+0/+10] {owned units}
+*  [+0/+20] vs. Indirect Attacks {Owned Units}
+*  [+10/+0] {owned direct vehicles units who used all movement points}
 
 ### Daily Weaknesses (D2D)
 
@@ -1122,14 +1121,14 @@ Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability
 * Assist can't target in zone {owned units}
 * [+0%/+20%] {owned non-moved units}
 
-###  Iron Shield (COP) [3*]
+###  Iron Shield (COP) [3*]
 
 * [+20/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
 * [+0/+20] Vs. Indirect Attacks {Owned Units}
 
 ### Royal Charge (SCOP) [6*]
 
-* [+40/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
+* [+40/+0] {owned direct vehicles units who used all movement points}
 * [+5%/+0%] per movement used {owned non-direct vehicle units}
 * [+0/+60] VS. Indirect attacks {owned Units}
 
@@ -1140,7 +1139,7 @@ Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability
 * Move Type: Tread
 * Vision: 2
 * Fuel: 60
-* Defense: Same as Tank
+* Defense: Same as Tank, becomes ballistic unit
 ##### Weapon 1:
 * Name: Gatling
 * Ammo: 6
@@ -1152,8 +1151,8 @@ Jess is more her DS self than AW2 D2D and powers. Jess D2D now gives the ability
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Can reduce an enemy's attack power by their own unit strength once per enemy turn.
-* Can negate any indirect attack within its range.
+* Reduces enemy firepower by owned units firepower during combat {owned units} 
+* Can negate any enemy indirect attack within its vision range.
 #### Summary
 The Chaperon is Javier's special Unit that helps shot down air attacks, by reducing attack power by their own strenght. It can also negate any indirect attack within its range.
 
@@ -1163,14 +1162,13 @@ The Chaperon is Javier's special Unit that helps shot down air attacks, by reduc
 * [Jess] Green Flash [1*]
 
 ### Comments
-Javier on paper with COM Towers just won't work. It affects the balance of the COs and even the balance of COM Towers. So now he is redone based on being a knight. D2D he gets a small defense boost. He keeps is boost vs indirect units. Now he newly gains direct attack bonus if he moves fully before attacking a charge mechanic like Calvary in Wargroove for direct vehicles. In his CO zone the Assist command is disable for enemies and he gains a defense bonus for non-moving units. His power now called Iron Shield, adds on to this charge mechanic and his indirect attack defense. His super is called Royal Charge, it now grant full charge for his direct vehicles of 150%. In addition for non direct vehicles get attack bonus based on movement. Furthermore he still boosts his defense against indirect attacks.  Javier when he reaches his vet rank becomes AW2 Kanbei level defense. 
+Javier on paper with COM Towers just won't work. It affects the balance of the COs and even the balance of COM Towers. So now he is redone based on being a knight. D2D he gets a small defense boost. He keeps is boost vs indirect units. Now he newly gains direct attack bonus if he moves fully before attacking a charge mechanic like Calvary in Wargroove for direct vehicles. In his CO zone the Assist command is disable for enemies and he gains a defense bonus for non-moving units. His power now called Iron Shield, adds on to this charge mechanic and his indirect attack defense. His super is called Royal Charge, it now grant full charge for his direct vehicles of 150%. In addition for non direct vehicles get attack bonus based on movement. Furthermore he still boosts his defense against indirect attacks.  Javier when he reaches his vet rank becomes AW2 Kanbei level defense. 
 
 ***
 
 # Yellow/Gold Comet
 
 ***
-
 ## Kanbei
 
 ### Statistics
@@ -1188,7 +1186,7 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 
 * +20% Unit Price
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * Steals enemy Terrain Defense Stars during combat {Owned Units}
 
@@ -1219,7 +1217,7 @@ Javier on paper with COM Towers just won't work. It affects the balance of the C
 * Range: 1-1
 * Damage: Same as MD Tank
 #### Abilities
-* Counterattacks are increased by 1.5. 
+* Counterattacks are increased by 1.5. 
 #### Summary
 Kanbei's personal unit is his Royal guard. They do increased counterattacks.
 
@@ -1229,7 +1227,7 @@ Kanbei's personal unit is his Royal guard. They do increased counterattacks.
 * [Javier] Code of Honor [1*]
 
 ### Summary
-Kanbei AW2 is broke so he is lowered D2D to his AW1/DS level d2d. His CO zone he can steal his enemies' terrain stars  dropping them to zero and adding them to his own. His power and super are not changed, but his super has x2 counterattacks. When her reaches his vet rank he becomes AW2 Kanbei d2d. 
+Kanbei AW2 is broke so he is lowered D2D to his AW1/DS level d2d. His CO zone he can steal his enemies' terrain stars  dropping them to zero and adding them to his own. His power and super are not changed, but his super has x2 counterattacks. When her reaches his vet rank he becomes AW2 Kanbei d2d. 
 
 
 ***
@@ -1249,42 +1247,36 @@ Kanbei AW2 is broke so he is lowered D2D to his AW1/DS level d2d. His CO zone he
 * Hidden HP {Owned Units}
 * +1 Vision {Owned Units}
 
-
 ### Daily Weaknesses (D2D)
 
 * [-5/+0] Luck {Owned Units}
 
+### Commander Zone (COZ) [0~2 Range]
 
-### Commander Zone (COZ) [0~? Range]
-
-* [+0/+10] Luck {Owned Units}
+* +10 positive base luck {Owned Units}
 * +50% Counterattacks {Owned Units}
-* [+50/+0] when first-strike counterattacks is active. {Owned Units}
-
-
 
 ### Enhanced Vision (COP) [3*]
 
 * Terrain Stars is reduced by 2 with min of 0 {Enemy Units}
 * +50% Counterattacks {Owned Units}
 * +1 Vision {Owned Units}
-* Piecing Vision {Owned Units}
-
+* Piercing Vision {Owned Units}
 
 ### Counter Break (SCOP) [5*]
 
 * Terrain Stars is reduced by 3 with min of 0 {Enemy Units}
-*  First-strike counterattacks (no counterattack bonus). {owned units}
+*  First-strike counterattacks {owned units}
 * +1 Vision {Owned Units}
-* Piecing Vision {Owned Units}
+* Piercing Vision {Owned Units}
 
 ### Leader Unit - Spyplane (from Duster)
 #### Traits
 * Move: 8
-* Move Type: Air 
+* Move Type: Air 
 * Vision: 5
 * Fuel: 70
-* Defense: Same as a bomber. 
+* Defense: Same as a bomber. 
 ##### Weapon 1:
 * Name: Machine Guns
 * Ammo: 9
@@ -1296,12 +1288,12 @@ Kanbei AW2 is broke so he is lowered D2D to his AW1/DS level d2d. His CO zone he
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Can detect where units are hiding. In woods or reefs during Fog of War that you can't see into, if an enemy unit is present a little arrow marker appears on the square to show this. 
-* Can be built from Temp Airports at upgrade price. 
-* Spotted Enemies lose all terrain stars and [-10/-10]
+* Can detect where units are hiding. In woods or reefs during Fog of War that you can't see into, if an enemy unit is present a little arrow marker appears on the square to show this. 
+* Can be built from Temp Airports at upgrade price. 
+* Spotted Enemies lose all terrain stars and [-10/-10] {enemy units}
 
 #### Summary
-Sonja's unique leader unit is the Spyplane a modified duster that can show were units are hiding. In addition unlike other leader units they can be built from Temp Airports but at the  cost of the upgrade price. So even if their is no airports you can use an APC to build a temp airport to produce a spylane. Futhermore any spotted enemies will lose their terrain stars and lose 10% firepower and defense. 
+Sonja's unique leader unit is the Spyplane a modified duster that can show were units are hiding. In addition unlike other leader units they can be built from Temp Airports but at the  cost of the upgrade price. So even if their is no airports you can use an APC to build a temp airport to produce a spylane. Futhermore any spotted enemies will lose their terrain stars and lose 10% firepower and defense. 
 
 ### Synergy
 
@@ -1311,7 +1303,6 @@ Sonja's unique leader unit is the Spyplane a modified duster that can show were 
 
 ### Summary
 Sonja's d2d reduces enemies terrain star by 1. It also hides her own HP and grants her 1 HP. She stil has bad luck but it's at DS level. Her CO zone brings back her AW2 50% counterattack but when her super it becomes firepower instead of being loss giving a 50% firepower boost. Her power, lowers enemy terrain stars by 2. In addtion it gives 50% counterattacks, additional vision and able to see hiding places. Her Super is the same making first-strike counterattack which make counterattacks useless and reduces enemy terrains stars by 3. When she reaches her vet Rank makes her units hidden to the enemy outside of the enemies vison range changing the battlefield.
-
 
 ***
 
@@ -1335,12 +1326,12 @@ Sonja's d2d reduces enemies terrain star by 1. It also hides her own HP and gran
 
 * {-10/+0} {Owned Vehicle & Naval Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * +30% Capture Rate {Owned Units}
 * (+0/+20) {owned transport units}
 
-###  Copter Command (COP) [3*]
+###  Copter Command (COP) [3*]
 
 * Can build 9HP Infantry on all owned cities for full price
 * {+20/+0} {Owned B-Copters}
@@ -1353,7 +1344,7 @@ Sonja's d2d reduces enemies terrain star by 1. It also hides her own HP and gran
 * {+20/+0} {Owned B-Copters}
 * +1 Movement {Owned Copters}
 
-### Leader Unit - Mobile Helipad  (from APC)
+### Leader Unit - Mobile Helipad  (from APC)
 #### Traits
 * Move: 4
 * Move Type: Tread
@@ -1375,7 +1366,7 @@ Sonja's d2d reduces enemies terrain star by 1. It also hides her own HP and gran
 * Resupplied and repairs transported unit
 * Can Build Copter Units at (Normal Cost + 2000) funds
 #### Summary
-Sensei unit the mobile helipad not affected by his power is a useful support unit as it allows him acces to to his copters even when their is no airports on a map or deployment  properties. They can also limited transport a copter and act like a mini-carrier by resupplying and repairing it. They do cost more than a normal battle copter to build but it's worth it for easier access to copters.
+Sensei unit the mobile helipad not affected by his power is a useful support unit as it allows him acces to to his copters even when their is no airports on a map or deployment  properties. They can also limited transport a copter and act like a mini-carrier by resupplying and repairing it. They do cost more than a normal battle copter to build but it's worth it for easier access to copters.
 
 ### Synergy
 
@@ -1383,7 +1374,7 @@ Sensei unit the mobile helipad not affected by his power is a useful support uni
 * [Grimm] Rolling Thunder [1*]
 
 ### Comments
-Sensei is broke in his powers due to spawning infantry so some changes are needed. His d2d his foot soldiers are same strength as sami but his copter remain their 50% firewpower strength. His CO zone allows for 30% capture rate & gives defense to his transport copters. His power, boosts copters firepower and movement but allows you to BUILD your own 9HP infantry at full price on cities. His super does the same but he can build mechs. He is the teacher of Kanbei and Hachi so him building from cites makes sense it also lesses the brokeness of spawning but it now costs you. When sense reaches his vet rank his copters gain 2 movement and more firepower. 
+Sensei is broke in his powers due to spawning infantry so some changes are needed. His d2d his foot soldiers are same strength as sami but his copter remain their 50% firewpower strength. His CO zone allows for 30% capture rate & gives defense to his transport copters. His power, boosts copters firepower and movement but allows you to BUILD your own 9HP infantry at full price on cities. His super does the same but he can build mechs. He is the teacher of Kanbei and Hachi so him building from cites makes sense it also lesses the brokeness of spawning but it now costs you. When sense reaches his vet rank his copters gain 2 movement and more firepower. 
 
 ***
 
@@ -1399,17 +1390,16 @@ Sensei is broke in his powers due to spawning infantry so some changes are neede
 
 * **[Veteran Rank]** First-Strike Counterattacks {Owned Units}
 * [+30/+0] {Owned Units}
-* +1 Movement {Owned Units}
+* +1 Movement {Owned non-soldier Units}
 
 ### Daily Weaknesses (D2D)
 
 * [+0/-20] {All Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * [+0/+20] Vs. Direct Attacks {Owned Units}
 * Enemy can't counterattack {Enemy Units}
-
 
 ### Knuckleduster (COP) [3*]
 
@@ -1437,7 +1427,7 @@ Sensei is broke in his powers due to spawning infantry so some changes are neede
 * Range: N/A
 * Damage: N/A
 #### Abilities
-*  None
+*  None
 #### Summary
 Grimm's special unit is AT Cycle is a cheap full force Anti-Armor unit that can capture but they cannot defend themselves if they lose their ammo.
 
@@ -1460,12 +1450,13 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 
 * **[Hit]** Invasion
 * **[Miss]** Peace
-* **[Specialty]** Domination 
+* **[Specialty]** Domination 
 
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** [Shadow] Units can move through any enemy or allied unit as though it is allied {Owned Units}
-* **[Veteran Rank]**  [+20/+0] when attacking enemy units with less HP. {Owned Units}
+* **[Veteran Rank]** [+20/+0] when attacking enemy units with less HP. {Owned Units}
+* **[Boss Passive]** [+10/+10] if Morale Bar is 2* or higher {owned units}
 * [+20/+0] {Owned Units}
 * Perfect Movement [Clear & Rain] {Owned Units}
 
@@ -1477,19 +1468,19 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 ### Commander Zone (COZ) [0~0 Range]
 * [+0/+30] {Owned Units}
 
-### Passive Ability [Starts at 2*]
-* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
+### None (COP) [0*]
+
+* So powerful, he doesn't need a CO Power
 
 ### Meteor Strike (SCOP) [10*]
 
-* [+20/+0] {Owned Units}
-* Meteor can damage friendly units. 
+* [+20/+0] {Owned Units} 
 * 1 [0~2] range 6 HP damage meteor [Picks highest HP total or highest combined unit value, or highest combined unit value with indirect units have a 2x multiplier depending on which will give the most damage]
 
 ### Leader Unit - Juggernaught (from Neotank)
 #### Traits
 * Move: 5
-* Move Type: Robot
+* Move Type: Robot (can move over all types, like air, but has some slowdown on mountains and water tiles)
 * Vision: 1
 * Fuel: 99
 * Defense: Same as Megatank
@@ -1504,10 +1495,10 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Can move on mountains, water tiles for 2 movement cost. 
+* Can move on mountains, water tiles for 2 movement cost. 
 * No Terrain Defense
-* Can move after attacking if it kills a unit. 
-* Only 3 can be on the battlefield at a time. 
+* Can move after attacking if it kills a unit. 
+* Only 3 can be on the battlefield at a time. 
 #### Summary
 * Sturm's personal unit is the Juggernaut a walking death machine robot. It's defnse is strong as a megatank, and does the best damage other than megatank on all types. More scary, they can move on mountains and water tiles for 2 movement cost that means they can cross oceans! Lucky for you they get no terrain defense bonuses, but unlucky if they kill a unit it can move again! You lucky Sturm can only have 3 of these on a battlefield at a time.
 
@@ -1517,7 +1508,7 @@ Grimm's nickname is Lightning Grimm and most people play him wrong, which result
 * None
 
 ### Comments
-Sturm is the most broke CO. Lot of people like so called Defensive Sturm but the problem is yes it's balanced but it's not fun and it doesn't fit his personality it is bad to sacrafice the character of CO for balance sake. D2D he gets 20% firepower and perfect movement in clear or rainy weather. He has -10% defense and his CO ZOne cannot grow and it's set to zone 0. His co zone he becomes his AW2 self. He doesn't have a Power but gains power daily bonus of [+10/+10] when his is above 2 star but it will end when he goes below 2 star morale charge or uses his super.  His super is the same bonus as games but his Meteor is dropped to 6 HP a nice mid point between camapaign and aw1 sturm meteor damage. WHen sturm reaches his vet rank watch out his units can move threw enemy units like they are his own units or allied becoming like a shadow. In addition when he is vetted up he gains a firepower bonus when attacking enemy units with less HP than his unit to fullfill his bloodythirsty nature. 
+Sturm is the most broke CO. Lot of people like so called Defensive Sturm but the problem is yes it's balanced but it's not fun and it doesn't fit his personality it is bad to sacrafice the character of CO for balance sake. D2D he gets 20% firepower and perfect movement in clear or rainy weather. He has -10% defense and his CO ZOne cannot grow and it's set to zone 0. His co zone he becomes his AW2 self. He doesn't have a Power but gains power daily bonus of [+10/+10] when his is above 2 star but it will end when he goes below 2 star morale charge or uses his super.  His super is the same bonus as games but his Meteor is dropped to 6 HP a nice mid point between camapaign and aw1 sturm meteor damage. WHen sturm reaches his vet rank watch out his units can move threw enemy units like they are his own units or allied becoming like a shadow. In addition when he is vetted up he gains a firepower bonus when attacking enemy units with less HP than his unit to fullfill his bloodythirsty nature. 
 
 ***
 
@@ -1540,11 +1531,11 @@ Sturm is the most broke CO. Lot of people like so called Defensive Sturm but the
 
 * [-10/+0] Luck
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * D2D Values are doubled. {Owned Units}
 
-###  Brute Force (COP) [3*]
+###  Brute Force (COP) [3*]
 
 * [+20/+0] {Owned Units}
 
@@ -1573,7 +1564,7 @@ Sturm is the most broke CO. Lot of people like so called Defensive Sturm but the
 #### Abilities
 * Damage can ignore terrain defense.
 #### Summary
-Flak is brute and like to use cool toys his speciality unit is the Onyx Copter it has a mini verson of the laser based on the Black Onyx. This copter can target mid air units like seaplanes & dusters but still cannot reach higher air units like the bombers and fighters. His damage can pierce right threw terrain defense as if it was 0 stars. 
+Flak is brute and like to use cool toys his speciality unit is the Onyx Copter it has a mini verson of the laser based on the Black Onyx. This copter can target mid air units like seaplanes & dusters but still cannot reach higher air units like the bombers and fighters. His damage can pierce right threw terrain defense as if it was 0 stars. 
 
 ### Synergy
 
@@ -1598,17 +1589,16 @@ Flak is low rank character due to bad luck. D2D he gets 5% more luck than Nell t
 * [+10/+0] per terrain star {Owned Ground & Naval Units}
 * [+5/+0] per Terrain Star {Owned Air Units}
 
-
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * HP Reduction doesn't affect terrain defense {owned units}
 * Terrain Stars cannot be reduced {owned units}
 
-###  Terrain Tactics (COP) [3*]
+###  Terrain Tactics (COP) [3*]
 
 * Perfect Movement {All Weather}
 
@@ -1620,8 +1610,8 @@ Flak is low rank character due to bad luck. D2D he gets 5% more luck than Nell t
 ### Leader Unit - Spider Tank (from Tank)
 #### Traits
 * Move: 5
-* Move Type: Infantry 
-* Vision: 2 (3+ on mountains) 
+* Move Type: Infantry 
+* Vision: 2 (3+ on mountains) 
 * Fuel: 70
 * Defense: Same a Ruin MD Tank
 ##### Weapon 1:
@@ -1635,9 +1625,9 @@ Flak is low rank character due to bad luck. D2D he gets 5% more luck than Nell t
 * Range: 1-1
 * Damage: Same as Ruin MD Tank
 #### Abilities
-* Limited to 5. 
+* Limited to 5. 
 #### Summary
-Lash's specical unit is the Spider Tank that has same movement as infantry and is able to go onto mountains. It's bit stronger than a normal Tank. She is limited to 5 on the battlefield. 
+Lash's specical unit is the Spider Tank that has same movement as infantry and is able to go onto mountains. It's bit stronger than a normal Tank. She is limited to 5 on the battlefield. 
 
 ### Synergy
 
@@ -1646,7 +1636,7 @@ Lash's specical unit is the Spider Tank that has same movement as infantry and i
 * [Sonja] Brainstorm [1*]
 
 ### Comments
-Lash appears good but has weakness due to units losing defnese as they lose HP. Lash is improved she can now affect air units but at her DS level of 5% instead of 10. Her CO zone gets rid of the weakness but treating all units as full HP on terrain defense no matter their actual HP. In addition in her zone flame tanks cannot reduce her terrain stars. Her powers are unchanged but her CO power is just reduced in cost. Her vet doubles her terrain firepower. 
+Lash appears good but has weakness due to units losing defnese as they lose HP. Lash is improved she can now affect air units but at her DS level of 5% instead of 10. Her CO zone gets rid of the weakness but treating all units as full HP on terrain defense no matter their actual HP. In addition in her zone flame tanks cannot reduce her terrain stars. Her powers are unchanged but her CO power is just reduced in cost. Her vet doubles her terrain firepower. 
 
 
 ***
@@ -1662,17 +1652,17 @@ Lash appears good but has weakness due to units losing defnese as they lose HP. 
 ### Daily Strengths (D2D)
 
 * **[Veteran Rank]** +50% Morale Bar charge {Owned Units}
-* Morale Cost after use is reduced by 10% {Owned Units}
+* Morale Cost after power use is reduced by 10% {Owned Units}
 
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * **[Acid]** Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​
 
-###  Sideslip (COP) [2*]
+###  Sideslip (COP) [2*]
 
 * +1 Movement {All Units}
 
@@ -1692,23 +1682,23 @@ Lash appears good but has weakness due to units losing defnese as they lose HP. 
 * Name: Bombs
 * Ammo: 6
 * Range: 1-1
-* Damage: Same as a bomber 
+* Damage: Same as a bomber 
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Anti-Air type attacks  (anti-air, missiles etc) is 25% less effective
+* Anti-Air type attacks  (anti-air, missiles etc) is 25% less effective
 #### Summary
-Adder's unit is the Spirit is basically same as a Stealth but bomber based instead of fight. In additiion anti-air is 25% less effective. 
+Adder's unit is the Spirit is basically same as a Stealth but bomber based instead of fight. In additiion anti-air is 25% less effective. 
 
 ### Synergy
 
 * [Koal] Creepy Crawly [1*]
 
 ### Comments
-Adder is bland but not as low it plagues with not playing right. D2D ability makes power recharge penalty at 10% instead of 20% normally. His CO Zone, is posion like that damage rounds down to the nereast 0.1 HP after combat. His powers are unchange but get firepower bonus now in his super. When Adder gets his Vet rank he gets 50% morale boost charge. 
+Adder is bland but not as low it plagues with not playing right. D2D ability makes power recharge penalty at 10% instead of 20% normally. His CO Zone, is posion like that damage rounds down to the nereast 0.1 HP after combat. His powers are unchange but get firepower bonus now in his super. When Adder gets his Vet rank he gets 50% morale boost charge. 
 
 ***
 
@@ -1717,12 +1707,12 @@ Adder is bland but not as low it plagues with not playing right. D2D ability mak
 ### Statistics
 
 * **[Hit]** Black Coffee
-* **[Miss]** Incompetence 
+* **[Miss]** Incompetence 
 * **[Specialty]** Everything
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +20% Morale Charge Speed  {owned units}
+* **[Veteran Rank]** +20% Morale Charge Speed  {owned units}
 * [+10/+0] {Owned Units}
 * +50% Counterattack {Owned Units} (from AW Returns to help compete but not push over the brink)
 
@@ -1730,19 +1720,19 @@ Adder is bland but not as low it plagues with not playing right. D2D ability mak
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * HP Reduction doesn't affect damage output {owned units}
 
 ### Black Wave (COP) [5*]
 
-* * +1 HP Damage {Enemy Units}
-* * +1 HP Heal {Owned Units}
+* +1 HP Damage {Enemy Units}
+* +1 HP Heal {Owned Units}
 
 ### Black Storm (SCOP) [9*]
 
-*  +2 HP Damage {Enemy Units}
-*  +2 HP Heal {Owned Units}
+*  +2 HP Damage {Enemy Units}
+*  +2 HP Heal {Owned Units}
 
 ### Leader Unit - Drone (from APC)
 #### Traits
@@ -1750,7 +1740,7 @@ Adder is bland but not as low it plagues with not playing right. D2D ability mak
 * Move Type: Air
 * Vision: 5
 * Fuel: 99
-* Defense: Same as a Duster.  
+* Defense: Same as a Duster.  
 ##### Weapon 1:
 * Name: None
 * Ammo: N/A
@@ -1765,10 +1755,10 @@ Adder is bland but not as low it plagues with not playing right. D2D ability mak
 * Adds +1 Range in vision range {owned indirect units}
 * Adds +1 Movement in vision range {owned direct Units}
 * [+10/+0] in vision range {owned Units}
-* Can still transport 1 Foot Soldier. 
+* Can still transport 1 Foot Soldier. 
 * loses all temp building properties.
 #### Summary
-Hawke's special unit the Drone, helps his units by giving them a firepower bonus, a movement bonus for direct-combat  and a range bonus for indirects-combat, but the catch it is in it's vision range. Further more than can still transport foot soldiers too. 
+Hawke's special unit the Drone, helps his units by giving them a firepower bonus, a movement bonus for direct-combat  and a range bonus for indirects-combat, but the catch it is in it's vision range. Further more than can still transport foot soldiers too. 
 
 ### Synergy
 
@@ -1785,48 +1775,44 @@ Hawke is very balanced he has minor changes. D2D to help out a bit he gains +50%
 ### Statistics
 
 * **[Hit]** Energy
-* **[Miss]** Static Electricity 
-* **[Specialty]** Mechanical Warfare 
-
+* **[Miss]** Static Electricity 
+* **[Specialty]** Mechanical Warfare 
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** [+0/+20] to Terrain Defense {Owned Units}
+* **[Veteran Rank]** +2 Terrain Stars {Owned Units}
 * [+0/+5] Base Luck {Owned Units}
-*  [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
+*  [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
 * [-5/+0] Base Luck {Enemy Units}
 
 ### Daily Weaknesses (D2D)
 
 * [-15/+0] Base Luck {Owned Units}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * Base Luck is set to 0 {Owned Units}
 * [+10/+10] {Owned Units}
 * Hidden HP {owned Units}
 
-
 ### Overclock (COP) [3*]
 
 * Base Luck is set to 0 {Owned Units}
 * [+20/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
-* Units can move after being built for 1/2 movement {non-foot soldiers units}
+* 1/2 movement reanimate {non-foot soldiers units on properties}
 * [-5/+0] Base Luck {Enemy Units}
 
 ### System Crash (SCOP) [7*]
 
 * Base Luck is set to 0 {Owned Units}
 * [+40/0] Units that have been resupplied or refueled at start of turn {owned non-foot soldier units}
-* Units can move after being built {non-foot soldiers units}
+* Movement reanimate {non-foot soldiers units on properties}
 * [-15/+0] Base Luck {Enemy Units}
-
-
 
 ### Leader Unit - Auto Tank (from Tank)
 #### Traits
 * Move:6
-* Move Type: Treadd
+* Move Type: Tread
 * Vision: 3
 * Fuel: 80
 * Defense: Same as Ruin MD Tank
@@ -1841,7 +1827,9 @@ Hawke is very balanced he has minor changes. D2D to help out a bit he gains +50%
 * Range: 1-1
 * Damage: Same as a Tank
 #### Abilities
-*  Once per turn counterattack is automatically actived when enmy unit moves into or through an adjacent space. 
+* Automatically first-strike counterattacks any enemy unit that drives into its attack range, enemy loses counterattack.
+* Enemy unit still continues in its path
+* Only one per turn
 #### Summary
 Jugger's special unit is a robot tank based on his robot brain. They can automatically counterattack any enemy that moves into or threw an adjacent space.
 
@@ -1851,7 +1839,7 @@ Jugger's special unit is a robot tank based on his robot brain. They can automat
 * [Koal] Power Surge [2*]
 
 ### Summary
-Jugger is too much like flak so he another co that I cannot keep the same and redisgned. Jugger has same luck as AW2 Flak but his own same bad luck. This is to reprisent him being less smart. He also weakness the enemy luck by 5%. In addition, any unit that has been resupplied or refueled that turn gets 20% firepowr bonus for non-foot soldiers. His commander zone he is like his prototype Epoch in CW. His luck is set to 0. He gains 10% firepower and defense and hides his HP only in the zone the rest of the battlefield does not have hidden hp. His power is now adjusted, luck is set to 0 and he gains another 20% firepoweer for units that has been resupplied or refuled that turn for non-foot soldiers. He also reduced enemy luck by another 5%. After building units during his power they can only move 1/2 as much. His super, sets luck to 0 and he gains another 40% firepoweer for units that has been resupplied or refuled that turn for non-foot soldiers. He reduces enemy luck by another 15% now. In addition any non-foot soldier he builds can move again fully. When jugger reaches his Vet Rank, adds 20% defense to terrain defense. 
+Jugger is too much like flak so he another co that I cannot keep the same and redisgned. Jugger has same luck as AW2 Flak but his own same bad luck. This is to reprisent him being less smart. He also weakness the enemy luck by 5%. In addition, any unit that has been resupplied or refueled that turn gets 20% firepowr bonus for non-foot soldiers. His commander zone he is like his prototype Epoch in CW. His luck is set to 0. He gains 10% firepower and defense and hides his HP only in the zone the rest of the battlefield does not have hidden hp. His power is now adjusted, luck is set to 0 and he gains another 20% firepoweer for units that has been resupplied or refuled that turn for non-foot soldiers. He also reduced enemy luck by another 5%. After building units during his power they can only move 1/2 as much. His super, sets luck to 0 and he gains another 40% firepoweer for units that has been resupplied or refuled that turn for non-foot soldiers. He reduces enemy luck by another 15% now. In addition any non-foot soldier he builds can move again fully. When jugger reaches his Vet Rank, adds 20% defense to terrain defense. 
 
 ***
 
@@ -1873,7 +1861,7 @@ Jugger is too much like flak so he another co that I cannot keep the same and re
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * [+20/+0] Units on ROAD & BRDG Tiles {Owned Units}
 * First-strike counterattacks on ROAD & BRDGE Tiles {owned units}
@@ -1908,7 +1896,7 @@ Jugger is too much like flak so he another co that I cannot keep the same and re
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Steal Terrain Defense from enemy when  attacked.
+* Steal Terrain Defense from enemy when  attacked.
 #### Summary
 Koal's special unit is the Hot Tank. It tears up the pavement (roads/bridges) on pavement with 12 movement and 7 movement on other legal tiies. It can also steal the terrain defense from the enemy when attacked.
 
@@ -1919,7 +1907,7 @@ Koal's special unit is the Hot Tank. It tears up the pavement (roads/bridges) on
 * [Adder] Creepy Crawly [1*]
 
 ### Comments
-Koal is a master of many things. D2D he gets 20% def bonus on pavement and being such skilled warrior he is immune to weather effects.  
+Koal is a master of many things. D2D he gets 20% def bonus on pavement and being such skilled warrior he is immune to weather effects.  
 His CO Zone, he gets 20% firepower bonus and can first-strike counterattack but only on the pavement. His power he now gets a 3% firepower bonus per movement but has to be the longest streak in a single direction. He gets 10% firepower bonus on pavement and his +1 movement bonus. His super bumps it up to a 5% firepower bonus per movement but has to be the longest streak in a single direction. He gets 20% firepower bonus on pavement and 2 movement. When Koal reaches his vet rank he gets a 10% firepower bonus against enemies those with higher terrain stars.
 
 ***
@@ -1928,35 +1916,34 @@ His CO Zone, he gets 20% firepower bonus and can first-strike counterattack but 
 
 ### Statistics
 
-* **[Hit]**  Anything Chic
+* **[Hit]**  Anything Chic
 * **[Miss]** Anything passé
 * **[Specialty]** Urban warfare
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +2 Terrain Stars to Propteries {owned units}
-* [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
+* **[Veteran Rank]** +2 Terrain Stars to Properties {owned units}
+* [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 
 
 ### Daily Weaknesses (D2D)
 
 * None
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
-* [+1/+0] x total amount of CITY Tiles {owned units} 
+* [+1/+0] x total amount of CITY Tiles {owned units} 
 * [+10/+0] {owned units that cost more than 10000G}
 
-###  Urban Blight (COP) [3*]
+###  Urban Blight (COP) [3*]
 
-* [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
+* [+40%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 * -3 HP damage on HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {enemy units}
 
 ### High Society (SCOP) [6*]
 
-
-* [+3/+0] x total amount of  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {owned units} 
-* [+80%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
+* [+3/+0] x total amount of  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {owned units} 
+* [+80%] on  HQTR, CITY, BASE, APRT, PORT, RDAR, TAPT, TSPT, LABS, QURY, ORIG & PSTN Tiles {Owned Units}
 
 ### Leader Unit - Hover Artillery (from Anti-Tank)
 #### Traits
@@ -1976,10 +1963,10 @@ His CO Zone, he gets 20% firepower bonus and can first-strike counterattack but 
 * Range: N/A
 * Damage:
 #### Abilities
-* All Terrain costs is 1. 
-* Cannot cross sea or mountains. 
+* All Terrain costs is 1. 
+* Cannot cross mountains. 
 #### Descprition
-Hover Artillery is based from the piperunner but with heavier armor. They use hover movement which alows all terrain costs to be 1. They cannot csubstain movement over mountains or the sea but they otherwise have perfect movement. They do have the strength and range of a piperunner and can even attack air unlike normal artillery, and they also have the armor of an anti-tank.  
+Hover Artillery is based from the piperunner but with heavier armor. They use hover movement which alows all terrain costs to be 1. They cannot csubstain movement over mountains or the sea but they otherwise have perfect movement. They do have the strength and range of a piperunner and can even attack air unlike normal artillery, and they also have the armor of an anti-tank.  
 
 ### Synergy
 
@@ -1987,8 +1974,7 @@ Hover Artillery is based from the piperunner but with heavier armor. They use ho
 * [Koal] Flash Point [1*]
 
 ### Comments
-Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city and she gets 10% bonus for higher tech units. Her power and super are unchanged. Her vet rank adds +2 terrain stars to cities. 
-
+Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city and she gets 10% bonus for higher tech units. Her power and super are unchanged. Her vet rank adds +2 terrain stars to cities. 
 ***
 
 ## Von Bolt
@@ -2009,12 +1995,12 @@ Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city a
 * Cannnot Counterattack {owned units}
 * -1 Move {owned units that cost more than 10000G}
 
-### Commander Zone (COZ) [0~? Range]
+### Commander Zone (COZ) [0~2 Range]
 
 * +1 Repair HP {Owned Units}
 
 ### Passive Ability [Starts at 2*]
-* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
+* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
 
 ### Ex Machina (SCOP) [10*]
 
@@ -2031,23 +2017,23 @@ Kindle keeps her D2D of boosting urban terrain. Her CO zone boosts 1% per city a
 * Name: Crystal Cannon
 * Ammo: Infinite
 * Range: 1-1
-* Damage:  Same as MD Tank (Infantry & Vehicle)
+* Damage:  Same as MD Tank (Infantry & Vehicle)
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Attacks Heal same amount as damage delt to enemies. 
+* Attacks Heal same amount as damage delt to enemies. 
 #### Comments
-Von Bolt's special unit is a tank that can sap enemy HP. It can heal the same ammount as it damaged delt to enemies. 
+Von Bolt's special unit is a tank that can sap enemy HP. It can heal the same ammount as it damaged delt to enemies. 
 
 ### Synergy
 
 * None
 
 ### Comments
-Von Bolt keeps his D2D the same but cannot counterattack and units that are 11000 unit price or greater lose 1 movement. His CO zone is 1 HP repair heal so he has to pay for it.  Like sturm he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super is improved only by that damage is now 5 HP instead of 3 HP. When Von bolt reaches his vet rank his cities become like mini black crystals healing units for 1 HP.
+Von Bolt keeps his D2D the same but cannot counterattack and units that are 11000 unit price or greater lose 1 movement. His CO zone is 1 HP repair heal so he has to pay for it.  Like sturm he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super is improved only by that damage is now 5 HP instead of 3 HP. When Von bolt reaches his vet rank his cities become like mini black crystals healing units for 1 HP.
 
 ***
 # 12th Battalion
@@ -2060,7 +2046,7 @@ Von Bolt keeps his D2D the same but cannot counterattack and units that are 1100
 
 * **[Hit]** Hope
 * **[Miss]** Dispair
-* **[Specialty]** Direct-Attack Ground & firepower against higher-priced units. 
+* **[Specialty]** Direct-Attack Ground & firepower against higher-priced units. 
 
 ### Daily Strengths (D2D)
 
@@ -2079,12 +2065,12 @@ Von Bolt keeps his D2D the same but cannot counterattack and units that are 1100
 * (+5/+0) per morale star charged {owned CO units}
 
 
-###  Inspire (COP) [3*]
+###  Inspire (COP) [3*]
 
 * [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
 * + 1 Movement {Direct-Ground Units}
 
-### Rally Cry (SCOP) [7*] 
+### Rally Cry (SCOP) [7*] 
 
 * [+20/+0] {Direct-Ground Units}
 * [+40/+0] Vs enemy unit cost > player unit cost {Owned Units}
@@ -2119,7 +2105,7 @@ Will's unit is the Victory Tank. This unique that it is already at Vet level and
 * None
 
 #### Commments
-Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly boosts Direct-Ground combat. He does well enemy units that are higher-priced than him. He is weak with non-direct ground combat. His CO zone is based from Ceaser from Wargroove. Non-CO Units that do their first wait in the zone get reanimated at cost of 20% defense and if they wait a 2nd time in the zone they will go into wait mode and the defense loss resets. Will's CO & leader units also gains +5% firepower per charged moral star.  Will's power Inspire he boosts his direct-ground movement and gets more firepower against higher-priced enemies and a 1 movement bonus. Will's Super Rally cry he rallys his troops give 2 movement bonus. He gets even more firepower against higher-priced enemies and now gets bonus for his direct-ground. When he reaches his vet rank he gains 10% luck bonus on higher priced enemy units.
+Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly boosts Direct-Ground combat. He does well enemy units that are higher-priced than him. He is weak with non-direct ground combat. His CO zone is based from Ceaser from Wargroove. Non-CO Units that do their first wait in the zone get reanimated at cost of 20% defense and if they wait a 2nd time in the zone they will go into wait mode and the defense loss resets. Will's CO & leader units also gains +5% firepower per charged moral star.  Will's power Inspire he boosts his direct-ground movement and gets more firepower against higher-priced enemies and a 1 movement bonus. Will's Super Rally cry he rallys his troops give 2 movement bonus. He gets even more firepower against higher-priced enemies and now gets bonus for his direct-ground. When he reaches his vet rank he gains 10% luck bonus on higher priced enemy units.
 
 ***
 
@@ -2146,9 +2132,9 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 * +1 HP Repair Rate {Owned Units}
 * Free Repairs {Owned Units}
 
-###  Reinforce (COP) [3*]
+###  Reinforce (COP) [3*]
 
-* +1 HP Heal (All Units)
+* +1 HP Heal (Owned Units)
 * [+0/+30] {Owned Units}
 
 ### Lifeline (SCOP) [6*]
@@ -2176,7 +2162,7 @@ Wiil likes to motivate his troops and the student of Brenner. His D2d he minorly
 * Damage: Same as a Tank.
 #### Abilities
 * Medic Strike does [0~2] +2 HP Heal {owned units}
-* All Flame Abilities are removed. 
+* All Flame Abilities are removed. 
 #### Summary
 Brenner's leader unit is the Medic Tank, he converts the Flame Tank to a ranged healing support. It loses all flame abilities and weapons but it's secondary has tank strength machine gun at least.
 
@@ -2184,7 +2170,7 @@ Brenner's leader unit is the Medic Tank, he converts the Flame Tank to a ranged 
 * None
 
 ### Comments
-Brenner is alike Andy but he is more rugged and more focused. Brennner in his d2d only boosts all units with 10% defense. Brenner's CO zone is his main focus. He like Andy can give +1 Heal to his units, but unlike Andy he adds on to his repair rate and it costs all free but only in his zone. Brenner power's Reinforce can only heal for +1 and increases his defense by 30%. Brenner's super Lifeline heals for +3 HP and raises Defense by 50% but small increase of 10% firepower and +1 movement also. When Brenner reaches his vet rank he can be immune to non-combat damage during powers. 
+Brenner is alike Andy but he is more rugged and more focused. Brennner in his d2d only boosts all units with 10% defense. Brenner's CO zone is his main focus. He like Andy can give +1 Heal to his units, but unlike Andy he adds on to his repair rate and it costs all free but only in his zone. Brenner power's Reinforce can only heal for +1 and increases his defense by 30%. Brenner's super Lifeline heals for +3 HP and raises Defense by 50% but small increase of 10% firepower and +1 movement also. When Brenner reaches his vet rank he can be immune to non-combat damage during powers. 
 
 ***
 
@@ -2204,8 +2190,7 @@ Brenner is alike Andy but he is more rugged and more focused. Brennner in his d2
 
 ### Daily Weaknesses (D2D)
 
-*  [-20/+0] {Owned Air Units}
-
+*  [-20/+0] {Owned Air Units}
 
 ### Commander Zone (COZ) [0~1 Range]
 
@@ -2216,14 +2201,14 @@ Brenner is alike Andy but he is more rugged and more focused. Brennner in his d2
 **[Veteran Rank]** Hides units like they are in hiding places {owned units}
 * Causes 1 Day of Fog of War
 * Piercing Vision {owned ground units}
-* [+20/+0]% if the opponent couldn’t see the unit before it moved/attacked {owned ground units}
+* [+20/+0]% {owned hidden ground units}
 
-###  Espionage (SCOP) [7*]
+###  Espionage (SCOP) [7*]
 
 **[Veteran Rank]** Hides units like they are in hiding places {owned units}
 * Causes 1 Day of Fog of War
 * Piercing Vision {owned ground units}
-* [+20/+0]% if the opponent couldn’t see the unit before it moved/attacked {owned ground units}
+* [+20/+0]% {owned hidden ground units}
 * [+20/+0] {owned ground units}
 
 ### Leader Unit - Intel Truck (from Recon)
@@ -2246,15 +2231,15 @@ Brenner is alike Andy but he is more rugged and more focused. Brennner in his d2
 #### Abilities
 * Deploy Command triggers AFoW (Artificial Fog of War) field
 * AFoW (Artificial Fog of War) Tiles act like Forests Tiles in FoW
-* AFoW Tiles can still be effected by the Flame Tank. 
+* AFoW Tiles can still be effected by the Flame Tank. 
 #### Summary
-Lin is like Sonja an intel specialist but she is very much in deception. Lin's intel truck can deploy a field of artifical fog of war and they act as field of hiding places which completement her powers. Yet it can be still effected by the Flame Tank's abilities. 
+Lin is like Sonja an intel specialist but she is very much in deception. Lin's intel truck can deploy a field of artifical fog of war and they act as field of hiding places which completement her powers. Yet it can be still effected by the Flame Tank's abilities. 
 
 ### Synergy
 * None
 
 ### Summary
-Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 20% firepower when attacking from hiding places. Lin is ground specialist and gets 10% firepower bonus along with +2 to her ground vision. Lin is not-skilled with air so gets 20% firepower reduction. Lin's CO zone gives 10% defense to her ground units.  her power night vision gives pirecing vision and triggers fog of war to the field. She gets 20% firepower bonus if her ground units were not in enemy sight after she triggers her fog of war.  Her super Esponiage, brings all from her power but adds a base 20% firepower bonus for her ground units on top of it. Lin when she reaches her vet rank will now hide her units during powers. 
+Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 20% firepower when attacking from hiding places. Lin is ground specialist and gets 10% firepower bonus along with +2 to her ground vision. Lin is not-skilled with air so gets 20% firepower reduction. Lin's CO zone gives 10% defense to her ground units.  her power night vision gives pirecing vision and triggers fog of war to the field. She gets 20% firepower bonus if her ground units were not in enemy sight after she triggers her fog of war.  Her super Esponiage, brings all from her power but adds a base 20% firepower bonus for her ground units on top of it. Lin when she reaches her vet rank will now hide her units during powers. 
 
 ***
 
@@ -2279,7 +2264,7 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 ### Commander Zone (COZ) [0~2 Range]
 * [+10/+0] Vs enemy unit cost > player unit cost {Owned Units}
 
-###  Deep Strike (COP) [4*]
+###  Super Strike (COP) [4*]
 
 * +1 Movement (Owned non-indirect units)
 * +1 Range (Owned Indirect units)
@@ -2294,7 +2279,7 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 #### Traits
 * Move: 6
 * Move Type: Tread
-* Vision: 1 
+* Vision: 1 
 * Fuel: 99
 * Defense: Same as APC
 ##### Weapon 1:
@@ -2308,10 +2293,10 @@ Lin is a soft counter to Sonja in intel and master of fog of war. Lin D2D gets 2
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Can heal adjacent units by 1 HP but it costs funds. 
-* Can transport two infantry or mech units. 
+* Can heal adjacent units by 1 HP but it costs funds. 
+* Can transport two infantry or mech units. 
 * Can instantly build temp buildings.
-*  Can reduce adjacent ememy properties by 5 capture points.
+*  Can reduce adjacent ememy properties by 5 capture points.
 #### Summary
 Isabella's special units is the Mobile Workshop. This unit can heal adjacent units by 1 HP but it cost funds. It is able to carry 1 extra foot soldier and can instantly build temp buildings. Futhermore, it can reduce adjacent enemy properties by 5 capture points to help the capturing phase.
 
@@ -2319,7 +2304,7 @@ Isabella's special units is the Mobile Workshop. This unit can heal adjacent uni
 * None
 
 ### Comments
-Isabella's D2D give 10% firepower and defense like Von Bolt at cost of 10% capture rate and base luck is set to 0. Her CO Zone she gets 10% firepower against units that are higher price than hers like Will does. Her power Deep strike increases movement and indirect range by 1. Her super Hyper strike increaese 10% firepower and defense and boosts movement and range of units by 2. When isabella reaches her vet rank she sets all her terrain to 2 stars unless the terrain has higher terrain stars. 
+Isabella's D2D give 10% firepower and defense like Von Bolt at cost of 10% capture rate and base luck is set to 0. Her CO Zone she gets 10% firepower against units that are higher price than hers like Will does. Her power Deep strike increases movement and indirect range by 1. Her super Hyper strike increaese 10% firepower and defense and boosts movement and range of units by 2. When isabella reaches her vet rank she sets all her terrain to 2 stars unless the terrain has higher terrain stars. 
 
 ***
 # Lazurian Army
@@ -2352,7 +2337,7 @@ Isabella's D2D give 10% firepower and defense like Von Bolt at cost of 10% captu
 * Can't Counterattack {attacked enemy units}
 
 
-###  Sonic Boom (COP) [3*]
+###  Sonic Boom (COP) [3*]
 
 * +1 movement {owned Units}
 * Counter-attacks are performed as if with full HP at all times {owned units}
@@ -2367,7 +2352,7 @@ Isabella's D2D give 10% firepower and defense like Von Bolt at cost of 10% captu
 ### Leader Unit - Fortress (from Duster)
 #### Traits
 * Move: 5
-* Move Type: Air 
+* Move Type: Air 
 * Vision: 2
 * Fuel: 99
 * Defense: Same as Bomber
@@ -2382,7 +2367,7 @@ Isabella's D2D give 10% firepower and defense like Von Bolt at cost of 10% captu
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Does 20% more damage to units on property tiles. 
+* Does 20% more damage to units on property tiles. 
 * [+0/+10] (Vs. Air-Def units)
 * 2x counterattack against Air-Def
 ### Summary
@@ -2391,7 +2376,7 @@ Tasha's unit is the Fortress it unique upgrades from duster to compete with bomb
 ### Synergy
 * None
 ### Comments
-Tasha is master of revenge. Her d2d she gets 30% firepower for her air units. She gets 10% firepower bonus on non-retaliating enemy units. As her enemies charge up their morale bar she gains +3% firepower per star on them. She gets reckless as she charges her own morale bar and gers -3% defense per star. Her CO Zone disables repairs & counteratacks for enemy units. Her power Sonic Boom, gives +1 Movement and makes it so counterattacks do same strength as full HP no matter the HP of the unit. Her super Shock Wave builds up on that add another 1 movement to all units and she her attacks now do same strnegth as full HP no matter the HP of the units.  Her vet rank she now gains addoitonal +30% firepower bonus on units that cannot retaliate on her. 
+Tasha is master of revenge. Her d2d she gets 30% firepower for her air units. She gets 10% firepower bonus on non-retaliating enemy units. As her enemies charge up their morale bar she gains +3% firepower per star on them. She gets reckless as she charges her own morale bar and gers -3% defense per star. Her CO Zone disables repairs & counteratacks for enemy units. Her power Sonic Boom, gives +1 Movement and makes it so counterattacks do same strength as full HP no matter the HP of the unit. Her super Shock Wave builds up on that add another 1 movement to all units and she her attacks now do same strnegth as full HP no matter the HP of the units.  Her vet rank she now gains addoitonal +30% firepower bonus on units that cannot retaliate on her. 
 
 ***
 
@@ -2405,10 +2390,9 @@ Tasha is master of revenge. Her d2d she gets 30% firepower for her air units. Sh
 
 ### Daily Strengths (D2D)
 * **[Veteran Rank]** +2 Range before movement if unit moves loses range {owned direct units}
-*  [+3/+0] per tile unit is seperated from it's target {owned indirect units}
+*  [+3/+0] per tile unit is seperated from it's target {owned indirect units}
 * [+0/+20] Hiding Places Tiles {owned units}
-*  +1 Movement {Owned indirects & Naval}
-
+*  +1 Movement {Owned indirects & Naval}
 
 ### Daily Weaknesses (D2D)
 
@@ -2417,20 +2401,20 @@ Tasha is master of revenge. Her d2d she gets 30% firepower for her air units. Sh
 ### Commander Zone (COZ) [0~2 Range]
 
 * [+20/+0] {owned indirects & Naval}
-*  Pefect Vision (Piercing Vision + Vision cannot be reduced) {owned units}
+*  Perfect Piercing Vision (Piercing Vision + Vision cannot be reduced) {owned units}
 
 
-###   Quick Shot (COP) [2*]
+###   Quick Shot (COP) [2*]
 * +1 Range {Owned Indirects}
 * First Indirect gets +5 Range {owned indirects}
 
-###  Long Shot (SCOP) [7*]
+###  Long Shot (SCOP) [7*]
 * Indirect Range is set to 8. {owned non-carrier indirect units}
 * +2 Range {Owned carrier units}
 * [+20/+0] {owned indirects & Naval}
 
 
-### Leader Unit - Aegis Warship (from Gunboat)
+### Leader Unit - Aegis Warship (from Lander)
 #### Traits
 * Move: 6
 * Move Type: Transport
@@ -2448,11 +2432,10 @@ Tasha is master of revenge. Her d2d she gets 30% firepower for her air units. Sh
 * Range: N/A
 * Damage: N/A
 #### Abilities
-* Upgrade is 2x cost instead of 1.5x
-* Can transport 2 land units. 
+None
 
 #### Summary
-Gage's special unit is the Aegis Warship. It unlike other fighting ships can transport 2 land units. It mean the upgrade cost is double not 1.5 times like other COs. Aegis Warship is very vulerable to Subs and Air which it cannot fire upon. 
+Gage's special unit is the Aegis Warship. It unlike other fighting ships can transport 2 land units. It mean the upgrade cost is double not 1.5 times like other COs. Aegis Warship is very vulerable to Subs and Air which it cannot fire upon. 
 
 
 ### Synergy
@@ -2460,7 +2443,7 @@ Gage's special unit is the Aegis Warship. It unlike other fighting ships can tra
 * None
 
 ### Comments
-Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each tile away from it's target. Gage gets 20% defense bonus if he puts units into hiding places. In addition his indirects & naval units get +1 movement for easier setups. Gage is not good with direct-attack vehicles & air so it gets reduced 20% firepwoer. Gage's CO zone he gets 20% firepower bonus to his indirects & naval units and they get Perfect Vision, which means they can see into hiding places and cannot have their vision reduced. Gage's power Quick shot increases his indirects by 1 range and the first indirect can fire by crazy 5 range. Gage's super long shot set's all indirects to 8 range like a carrier and the carrier get +2 range. In addition his indirects & Naval get 20% firepower bonus. When Gage reaches his vet rank, he allows his directs +2 range but only at start of turn before moving.  
+Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each tile away from it's target. Gage gets 20% defense bonus if he puts units into hiding places. In addition his indirects & naval units get +1 movement for easier setups. Gage is not good with direct-attack vehicles & air so it gets reduced 20% firepwoer. Gage's CO zone he gets 20% firepower bonus to his indirects & naval units and they get Perfect Vision, which means they can see into hiding places and cannot have their vision reduced. Gage's power Quick shot increases his indirects by 1 range and the first indirect can fire by crazy 5 range. Gage's super long shot set's all indirects to 8 range like a carrier and the carrier get +2 range. In addition his indirects & Naval get 20% firepower bonus. When Gage reaches his vet rank, he allows his directs +2 range but only at start of turn before moving.  
 
 
 ***
@@ -2477,7 +2460,7 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 
 * **[Verteran Rank]** None replaced by Ace Rank.
 * All units start at Guard Rank. {owned units}
-* Gets Access to Ace Rank. {Player}
+* Gets Access to Ace Rank. {owned units}
 * 50% CO & Leader Unit Cost {Owned units}
 * Leader unit limit is doubled.
 
@@ -2499,7 +2482,7 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 * [+10/+10] {Owned Units}
 * First-strike counterattacks (no counterattack bonus). {owned units}
 
-### Leader Unit 1 - Sniper (from Infantry)
+### Leader Unit - Sniper (from Infantry)
 #### Traits
 * Move:3
 * Move Type: Infantry
@@ -2510,7 +2493,7 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 * Name: Anti-Tank Rifle
 * Ammo: 3
 * Range: 1-2
-* Damage: Ruin MD Tank {Vs Soldiers & Copters} A-Air {Vs non-armor vehicle), 1/2 Anti-tank {Vs armor}, 
+* Damage: Ruin MD Tank {Vs Soldiers & Copters} A-Air {Vs non-armor vehicle), 1/2 Anti-tank {Vs armor}, 
 ##### Weapon 2:
 * Name: None
 * Ammo: N/A
@@ -2519,13 +2502,12 @@ Gage is more a sniper  than marksman like Grit. Gage D2D gains +3 firepower each
 #### Abilities
 * First-strike counterattacks vs. soldiers
 #### Summary
-Forsythe's cares about his soldiers so he deploys a specialized indirect unit called the Sniper. The Sniper is effective but has limited ammo and no secondary. 
+Forsythe's cares about his soldiers so he deploys a specialized indirect unit called the Sniper. The Sniper is effective but has limited ammo and no secondary. 
 
 ### Synergy
 * None
-### Comments 
+### Comments 
 Forsythe is a legendary general he is not like other COs. All his units start at the Guard Rank or Rank 1. It takes 50% less cost to build a CO unit or a leader unit. He gets access to the Ace Rank. Leader unit limit is doubled. His CO zone does not grow. IN his CO zone his CO zone unit starts at the Elite Rank or Rank 2. It takes triple the amount of kills to reach next rank. His power is called braveheart that gives 10% firepower bonus. His super gives 10% firepwoer & defense and allows for first-strike counterattacks like sonja. He does not have vet rank ability it is repalced by Ace Rank.
-
 
 ***
 
@@ -2538,12 +2520,12 @@ Forsythe is a legendary general he is not like other COs. All his units start at
 ### Statistics
 
 * **[Hit]** Living the Good Life
-* **[Miss]** Responsiblity  
+* **[Miss]** Responsiblity  
 * **[Specialty]** Air Defense & Cheating
 
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]**  Owned Air Units benefit from terrain bonuses {owned units}
+* **[Veteran Rank]**  Owned Air Units benefit from terrain bonuses {owned units}
 * [+0/+30] {owned air units}
 * [+10/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
@@ -2556,15 +2538,15 @@ Forsythe is a legendary general he is not like other COs. All his units start at
 * (+20/+0) vs. enemy units of different type {owned units}
 * Morale Bar doesn't reset on CO Unit Death
 
-###  Wingman (COP) [4*]
+###  Wingman (COP) [4*]
 
 * [+0/+30] {Owned Air Units}
 * [+20/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
-###  Fallen Angel (SCOP) [7*]
+###  Fallen Angel (SCOP) [7*]
 
 * [+0/+60] {Owned Air Units}
-* [+40/+0] Vs enemy unit cost < player unit cost {Owned Units} 
+* [+40/+0] Vs enemy unit cost < player unit cost {Owned Units} 
 
 ### Leader Unit - Zeppelin (from Battle Copter)
 #### Traits
@@ -2592,12 +2574,11 @@ Forsythe is a legendary general he is not like other COs. All his units start at
 * None
 
 ### Comments
-Waylon is a cheat and mean. D2D he gets 30% defense to air units and against units with lower unit price than his he gets 10% firepower. Dude his own troops not liking him he gets -10% moral charge speed.  His CO zone he gets more cruel, he now gets 20% firepower bonus against units of a different type. Inaddition, when his CO unit dies he keeps his morale charge. When His power Wingman increase air defense by 30% and 20% firepower against enemy units that cost less. His super fallen angel his air defense increases by 60% and he gains 40% firepower against enemy units that cost less. When he reaches he vet rank it enables his air units to gain terrain defense.
-
+Waylon is a cheat and mean. D2D he gets 30% defense to air units and against units with lower unit price than his he gets 10% firepower. Dude his own troops not liking him he gets -10% moral charge speed.  His CO zone he gets more cruel, he now gets 20% firepower bonus against units of a different type. Inaddition, when his CO unit dies he keeps his morale charge. When His power Wingman increase air defense by 30% and 20% firepower against enemy units that cost less. His super fallen angel his air defense increases by 60% and he gains 40% firepower against enemy units that cost less. When he reaches he vet rank it enables his air units to gain terrain defense.
 
 ***
 
-## Greyfield
+## Greyfield {Probably needs a bit more}
 
 ### Statistics
 
@@ -2616,19 +2597,18 @@ Waylon is a cheat and mean. D2D he gets 30% defense to air units and against uni
 ### Daily Weaknesses (D2D)
 * [+0/-10] {owned soldier units}
 
-
-
 ### Commander Zone (COZ) [0~3 Range]
 * +1 HP Heal {owned indirects}
 
-###  Mobilize (COP) [2*]
+###  Mobilize (COP) [2*]
 
 * Restores Full (Owned Units)
 * Free Repairs {owned Units}
 
 ### High Command (SCOP) [6*]
 
-* Allows units that can carry other units to produce the kind of units they can carry for full cost. They’re added to the contents of the unit as a free action, and if dropped off, they can move immediately (Owned Units}
+* Units with load capacity can build units that they can carry within them {owned units}
+* Unload command is replace with the Aircraft Carrier launch command {owned loaded units}
 
 ### Leader Unit - Prime Battleship (from Destroyer)
 #### Traits
@@ -2655,7 +2635,7 @@ Greyfield's special unit is his Prime Battleship, This battleship like destroyer
 ### Synergy
 * None
 ### Commments
-Greyfield is naval madman. D2D, He gets +20% firepower for units above 10000 price and gets +20% defense for his naval and copters. He mistreats his soldiers so gets -10% defense. His CO zone he can heal his indirects for +1 HP. His Power, refuels and makes resupplies free. His super turns his transport units into production facilites for a turn. When he reaches Vet he inceases enemy daily fuel cost and makes so if the enemy runs out of fuel they are destroyed. 
+Greyfield is naval madman. D2D, He gets +20% firepower for units above 10000 price and gets +20% defense for his naval and copters. He mistreats his soldiers so gets -10% defense. His CO zone he can heal his indirects for +1 HP. His Power, refuels and makes resupplies free. His super turns his transport units into production facilites for a turn. When he reaches Vet he inceases enemy daily fuel cost and makes so if the enemy runs out of fuel they are destroyed. 
 
 
 ***
@@ -2674,7 +2654,7 @@ Greyfield is naval madman. D2D, He gets +20% firepower for units above 10000 pri
 
 * Perfect Movement [All Weather] {Owned Units}
 * Weather Immunity
-* Non Weather chance is doubled. 
+* Non Weather chance is doubled. 
 
 ### Daily Weaknesses (D2D)
 
@@ -2684,7 +2664,7 @@ Greyfield is naval madman. D2D, He gets +20% firepower for units above 10000 pri
 
 * +1 HP Repair Heal at +50% Cost {Owned Units}
 
-###  Stormfront (COP) [2*]
+###  Stormfront (COP) [2*]
 
 * **[Veteran Rank]** 1 HP Damage {Enemy units}
 * Random Weather for 1 days.
@@ -2714,9 +2694,9 @@ Greyfield is naval madman. D2D, He gets +20% firepower for units above 10000 pri
 * Range: 1-1
 * Damage: Same as a Recon
 #### Abilities
-* Move again for 1/2 movement.
+* Move again for 1/2 movement after attacking, but can't attack again
 #### Summary
-Penny's special unit is the Hydra Tank, which not as powerful as normal Tank has slighty better movement and can move again after attacking to repostion. 
+Penny's special unit is the Hydra Tank, which not as powerful as normal Tank has slighty better movement and can move again after attacking to repostion. 
 
 ### Synergy
 * None
@@ -2747,10 +2727,10 @@ Penny is the weather COs. I liked the idea she gets perfect movement at the cost
 * [+20/+20] (Owned Units)
 * **[Veteran Rank]** +1 HP Heal
 
-###  Bombardment (COP) [5*]
+###  Bombardment (COP) [5*]
 
 * [+20/+0] {Owned units}
-*  1 [0~2] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x) {Enemy Units}
+*  1 [0~2] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x) {Enemy Units}
 
 ### Firestorm (SCOP) [9*]
 
@@ -2758,13 +2738,13 @@ Penny is the weather COs. I liked the idea she gets perfect movement at the cost
 * All tiles hit are turned into fire.
 * [+40/+0] {owned units}
 
-### Leader Unit - Albatross  (from Fighter)
+### Leader Unit - Albatross  (from Fighter)
 #### Traits
 * Move: 4
 * Move Type: Air
 * Vision: 4
 * Fuel: 99
-* Defense: 50% stronger than bomber. 
+* Defense: 50% stronger than bomber. 
 ##### Weapon 1:
 * Name: None
 * Ammo: N/A
@@ -2786,8 +2766,7 @@ Penny is the weather COs. I liked the idea she gets perfect movement at the cost
 ### Synergy
 * None
 ### Comments
-* Tabitha is self abosrbed CO. D2D Her higher tech units (units 11000 and above) get +20% firepower and defense, but her units under 11000 suffer a -10% firepwer and defense. Her CO zone she gives herself +20% firepower and defense. Her CO power does sturm like damage of 2 HP and increases her firepoweer by 20%. Her Super does 4 HP now and sets the tiles on fire and boosts her units by 40% firepower. When she reaches her vet rank she empowers herself to heal herself +1 HP per turn. 
-
+* Tabitha is self abosrbed CO. D2D Her higher tech units (units 11000 and above) get +20% firepower and defense, but her units under 11000 suffer a -10% firepwer and defense. Her CO zone she gives herself +20% firepower and defense. Her CO power does sturm like damage of 2 HP and increases her firepoweer by 20%. Her Super does 4 HP now and sets the tiles on fire and boosts her units by 40% firepower. When she reaches her vet rank she empowers herself to heal herself +1 HP per turn. 
 
 ***
 
@@ -2799,12 +2778,10 @@ Penny is the weather COs. I liked the idea she gets perfect movement at the cost
 * **[Miss]** Ethics
 * **[Specialty]** Repair Heal
 
-
-
 ### Daily Strengths (D2D)
 
-* **[Veteran Rank]** +1 HP Repair Heal on non-properties {owned units} 
-* [+20/+20] {Owned Units} 
+* **[Veteran Rank]** +1 HP Repair Heal on non-properties {owned units} 
+* [+20/+20] {Owned Units} 
 
 ### Daily Weaknesses (D2D)
 * CO Zone does not Grow
@@ -2816,9 +2793,9 @@ Penny is the weather COs. I liked the idea she gets perfect movement at the cost
 * +2 Repair Heal {Owned Units}
 
 ### Passive Ability [Starts at 2*]
-* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
+* Gains CO Power Bonus D2D too. Resets after use of Super or morale charge falls under 2*. 
 
-###  Miasma (SCOP) [10*]
+###  Miasma (SCOP) [10*]
 * The whole battle field turns green like a toxic cloud. {animation}
 * Fog of War {Enemy Units}
 * -4 HP Damage {Enemy Units}
@@ -2846,13 +2823,13 @@ Penny is the weather COs. I liked the idea she gets perfect movement at the cost
 * Only 1 can be Built
 * +1 HP Heal to itself and adjacent units.
 #### Summary
-Caulder's unit is the Pulsatrix a mini-great owl. It can heal 1 HP every turn to itself and adjacent units on top of any heals he gets on the battlefield. It does the same damage as a Megatank against ground & same as a bomber against Naval. You can only build 1. 
+Caulder's unit is the Pulsatrix a mini-great owl. It can heal 1 HP every turn to itself and adjacent units on top of any heals he gets on the battlefield. It does the same damage as a Megatank against ground & same as a bomber against Naval. You can only build 1. 
 
 ### Synergy
 * None
 
 ### Comments
-Caulder is pure evil, He gets superior +20% Firepower and Defense but his CO zone does not grow but he has a hidden weakness of you draining his funds of repairs. His CO zone has a repair heal of +2. Like sturm and von bolt he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super called Miasma releases a poison cloud!. It triggers fog of war for his enemy but not him. On top it does 4 HP worth of damage and increases his enemies terrain costs by 1. When Caulder reaches his vet he now gets +1 HP Repair heal on non-propteries! 
+Caulder is pure evil, He gets superior +20% Firepower and Defense but his CO zone does not grow but he has a hidden weakness of you draining his funds of repairs. His CO zone has a repair heal of +2. Like sturm and von bolt he at 2 stars he gains his CO powe bonus of 10/10 but loses if he drops below or activates his super. His super called Miasma releases a poison cloud!. It triggers fog of war for his enemy but not him. On top it does 4 HP worth of damage and increases his enemies terrain costs by 1. When Caulder reaches his vet he now gets +1 HP Repair heal on non-propteries! 
 
 ***
 # Honor COs
