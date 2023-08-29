@@ -76,7 +76,7 @@
 9* | 5%  | 28% | 16%
 10* | 0% | 27% | 13%
 
-Stars | AW2 | AWDoR | CWT
+Stars | AW2 | AWDoR | CWT |
 --- | --- | --- | --- 
 0* | 55% | 100/100 (0) | 55%
 1* | 49% | 100/111 (1)  | 49%
@@ -94,107 +94,52 @@ Stars | AW2 | AWDoR | CWT
 10* | 0% | 100/10000 (990*) | 13%
 
 
-Unit Types - Direct Land
+### Unit Types 
+| Direct Land | Indirect Land | Air | Sea |
+--- | --- | --- | --- | 
+INFT = Infantry | ATNK = Anti-Tank | TCTR = Transport-Helicopter | BSHP = Battleship
+MECH = Mech | ARTY = Artillery | BCTR = Battle-Helicopter | CRUS = Cruiser
+BIKE = Bike | RCKT = Rockets | FGTR = Jet Fighter | SUBM = Submarine
+RECN = Recon | MISS = Missiles | BMBR = Bomber | LNDR = Lander
+FTNK = Flame Tank | PRNR = Piperunner | STLH = Stealth | BKBT = Black Patrol-Boat
+AAIR = Anti-Air | | SEAP = Seaplane | ACAR = Aircraft-Carrier
+APCR = APC Rig | | DUST = Duster | GNBT = Gunboat
+TANK = Tank | | | DSYR = Destroyer
+MDTK = Medium Tank | | |
+NTNK = Neotank | | |
+WTNK = Mega Wartank | | |
+TYDR = Tank Destroyer | | |
+APCR = APC Rig  | | |
+OOZM = Oozium | | |
 
-    INFT = Infantry
-    MECH = Mech
-    BIKE = Bike
-    RECN = Recon
-    FTNK = Flame Tank
-    AAIR = Anti-Air
-    APCR = APC Rig
-    TANK = Tank
-    MDTK = Medium Tank
-    NTNK = Neotank
-    WTNK = Mega Wartank
-    TYDR = Tank Destroyer
-    APCR = APC Rig
-    OOZM = Oozium
-   
-
-Unit Types - Indirect Land
-    
-    ATNK = Anti-Tank
-    ARTY = Artillery
-    RCKT = Rockets
-    MISS = Missiles
-    PRNR = Piperunner
-  
-
-Unit Types - Air
-
-    TCTR = Transport-Helicopter
-    BCTR = Battle-Helicopter
-    FGTR = Jet Fighter
-    BMBR = Bomber
-    STLH = Stealth
-    SEAP = Seaplane
-    DUST = Duster
-
-Unit Types - Sea
-
-    BSHP = Battleship
-    CRUS = Cruiser
-    SUBM = Submarine
-    LNDR = Lander
-    BKBT = Black Patrol-Boat
-    ACAR = Aircraft-Carrier
-    GNBT = Gunboat
-    DSYR = Battle Cruiser
-
-Terrain Types
-
-    PLIN = Plain
-    FRST = Forest
-    MNTN = Mountain
-    RIVR = River
-    ROAD = Road
-    BRDG = Bridge
-    REEF = Reef
-    WTLD = Wasteland
-    RUIN = Ruins
-    SHOA = Shoals
-    SEAS = Seas
-    METR = Meteor
-    PLSM = Plasma
-    PLSP = Plasma Pipe
-    PSPS = Plasma Pipeseam
-    PIPE = Pipe
-    PIPR = Piperail
-    SWMP = Swamp
-    MIST = Mist
-    RSEA = Rough Seas
-    FIRE = Fire
-    LAVA = Meteor Lava
-    SKYS = Sky
-    SBRG = Suspension Bridge
-    NULL = Null
-
-Property Types
-
-    HQTR = Headquarters
-    CITY = City
-    BASE = Factory
-    APRT = Airport
-    PORT = Seaport
-    CMTR = Communication-Tower
-    SILO = Missile Silo
-    PLTF = Missile Silo Platform
-    RDAR = Radar
-    TAPT = Temporary Airport
-    TSPT = Temporary Seaport
-    RUBL = Rubble
-    PIPS = Pipeseam
-    STRH = Stronghold
-    LABS = Lab
-    QURY = Query
-    ORIG = Oil Rig
-    PSTN = Pipestation
-    WALL = Wall
-
-# Orange Star
-
-***
+### Terrain Types
+| Normal | Property |
+--- | --- 
+PLIN = Plain | HQTR = Headquarters
+FRST = Forest | CITY = City
+MNTN = Mountain | BASE = Factory
+RIVR = River | APRT = Airport
+ROAD = Road | PORT = Seaport
+BRDG = Bridge | CMTR = Communication-Tower
+REEF = Reef | SILO = Missile Silo
+WTLD = Wasteland | PLTF = Missile Silo Platform
+RUIN = Ruins | RDAR = Radar
+SHOA = Shoals | TAPT = Temporary Airport
+SEAS = Seas | TSPT = Temporary Seaport
+METR = Meteor | RUBL = Rubble
+PLSM = Plasma | PIPS = Pipeseam
+PLSP = Plasma Pipe | STRH = Stronghold
+PSPS = Plasma Pipeseam | LABS = Lab
+PIPE = Pipe | QURY = Query
+PIPR = Piperail | ORIG = Oil Rig
+SWMP = Swamp | PSTN = Pipestation
+MIST = Mist | WALL = Wall
+RSEA = Rough Seas |
+FIRE = Fire |
+LAVA = Meteor Lava |
+SKYS = Sky |
+SBRG = Suspension Bridge |
+NULL = Null |
 
 ***
 
@@ -202,46 +147,45 @@ Property Types
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** 
-* **[Specialty]** 
-* **[Veteran Rank]** 
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-* 
+*  4 limit
 
 ### Commander Zone (COZ) [0~2 Range]
 
 *
 
 ###  ??? (COP) [?*]
-
 * 
 
-### Hyper Upgrade (SCOP) [?*]
-
+### ??? (SCOP) [?*]
 *
 
-### Leader Unit - Repair Tank (from APC)
+### Comments/Description 
+
+### Leader Unit - ??? (from ???)
 #### Traits
-* Move: 6
-* Move Type: Tread
-* Vision : 1 
-* Fuel: 70
-* Defense: Same as APC
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
 ##### Weapon 1:
-* Name: None
-* Ammo: N/A
-* Range: N/A
-* Damage: N/A
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
 ##### Weapon 2:
-* Name: None
-* Ammo: N/A
-* Range: N/A
-* Damage: N/A
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
 #### Abilities
-* +1 HP Repair Heal {owned units adjacent to this unit}
+* 
 #### Summary
-Andy is the repair sepcialist of Orange Star and it makes sense for his unit to be the Repair Tank. Repair Tank can provide support to units in the field by bother resupply and healing friendly troops.
+*
+
+
 
