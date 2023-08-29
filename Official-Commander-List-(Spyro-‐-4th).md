@@ -218,8 +218,8 @@ NULL = Null |
 * +2 HP Heal {Owned Units}
 
 ### Hyper Upgrade (SCOP) [6*]
-*+5 HP Heal {Owned Units}
-*[+20/0] {Owned Units}
+* +5 HP Heal {Owned Units}
+* [+20/0] {Owned Units}
 * +1 movement {Owned Units}
 
 ### Comments/Description 
@@ -248,47 +248,33 @@ None | N/A | N/A | N/A |
 * ???
 ***
 
-Carla (2nd)
-
-Known for being the feisty one, Carla has always been obsessed with her fuel draining vehicle modifications. When it comes to repairing, her skills are second-to-none.
-
--1 Daily Fuel {owned land units}
-(+20/+0) owned repaired units
-Owned land units are destroyed if they run out of fuel
-
-Horsepower 3*
-
-Full resupply {owned units adjacent to owned vehicle or air units}
-+1 move {owned tread and air units}
-(+20/+0) {owned repaired units}
-
-Hybrid Eccentric 7* 
-
-Full resupply {owned units adjacent to owned vehicle or air units}
-+2 move {owned tread and air units}
-(+20/+20) {owned repaired units}
-
-## Carla
+## Carla [New]
 
 ### Statistics
 
-* **[Hit]** Custom Vehicles
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** Machines
+* **[Miss]** Waking up late
+* **[Specialty]** Repaired units 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* -1 Daily Fuel {owned land & air units}
+* [+20/+0] {owned repaired units}
+
 
 ### Commander Zone (COZ) [0~2 Range]
 *
 
-###  ??? (COP) [?*]
-* 
+###  Horsepower (COP) [3*]
+* Full resupply {owned units adjacent to owned vehicle or air units}
+* +1 move {owned tread and air units}
+* [+20/+0] {owned repaired units}
 
-### ??? (SCOP) [?*]
-*
+### Hybrid Eccentric (SCOP) [7*]
+*Full resupply {owned units adjacent to owned vehicle or air units}
+* +2 move {owned tread and air units}
+* [+20/+20] {owned repaired units}
 
 ### Description 
 
