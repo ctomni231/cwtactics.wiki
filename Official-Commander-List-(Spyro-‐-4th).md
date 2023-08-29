@@ -248,4 +248,70 @@ None | N/A | N/A | N/A |
 * ???
 ***
 
+Carla (2nd)
+
+Known for being the feisty one, Carla has always been obsessed with her fuel draining vehicle modifications. When it comes to repairing, her skills are second-to-none.
+
+-1 Daily Fuel {owned land units}
+(+20/+0) owned repaired units
+Owned land units are destroyed if they run out of fuel
+
+Horsepower 3*
+
+Full resupply {owned units adjacent to owned vehicle or air units}
++1 move {owned tread and air units}
+(+20/+0) {owned repaired units}
+
+Hybrid Eccentric 7* 
+
+Full resupply {owned units adjacent to owned vehicle or air units}
++2 move {owned tread and air units}
+(+20/+20) {owned repaired units}
+
+## Carla
+
+### Statistics
+
+* **[Hit]** Custom Vehicles
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+#### Abilities
+* 
+#### Summary
+*
+### Synergy
+*
+
 
