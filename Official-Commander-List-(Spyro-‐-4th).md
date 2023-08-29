@@ -190,7 +190,9 @@ NULL = Null |
 *
 
 ***
+
 # Orange Star
+
 ***
 
 ## ???
@@ -238,6 +240,6 @@ NULL = Null |
 *
 ### Synergy
 *
-
+***
 
 
