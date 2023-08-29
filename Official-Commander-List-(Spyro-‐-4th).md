@@ -157,7 +157,6 @@ NULL = Null |
 *  4 limit
 
 ### Commander Zone (COZ) [0~2 Range]
-
 *
 
 ###  ??? (COP) [?*]
@@ -166,7 +165,8 @@ NULL = Null |
 ### ??? (SCOP) [?*]
 *
 
-### Comments/Description 
+### Description 
+
 
 ### Leader Unit - ??? (from ???)
 #### Traits
@@ -195,51 +195,57 @@ NULL = Null |
 
 ***
 
-## ???
+## Andy
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
-* **[Veteran Rank]** 2 limit
+* **[Hit]** Mechanics
+* **[Miss]** Waking up early
+* **[Specialty]** Heals & Repair
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* **[Veteran Rank]** +1 HP to all healing sources {owned units}
+*  Free Repair Cost {owned units}
+* + 50% Build Rate to Temp Buildings {Owned Units}
+*  Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
 
-*
+* +1 HP Heal {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Hyper Repair (COP) [2*]
+* +2 HP Heal {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Hyper Upgrade (SCOP) [6*]
+*+5 HP Heal {Owned Units}
+*[+20/0] {Owned Units}
+* +1 movement {Owned Units}
 
 ### Comments/Description 
+* Andy is a mechanical boy wonder to represent this he gets some daily abilties. He is the only co that gets free repair costs and makes sense bing mechanical boy wonder. He also does Sami like boost of +50% Build Rate to constructing Temp Buildings. Unlike other commmanders he can also heal on neutral and enemy propteries at 1 HP rate. Andy's CO zone he gets 1 HP Heal rate. I dropped the star rate from 3 to 2 for his Hyper Repair as even if I bumped it up to 3 HP people will still choose Hyper Upgrade but at a 2 star power this give more of an option. Hyper Upgrade has no changes. When Andy obtains vet he increases 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Repair Tank (from APC)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Tread | 1 | 70 | 100% to the APC Unit 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 #### Abilities
-* 
+* Loses ability to transport foot soldiers {owned unit}
+* +1 HP to adjacant units. {owned units}
 #### Summary
-*
+* Andy's special unit is the Repair Tank. The Repair Tank loses the ability to transport foot soldiers but in it's place it can do +1 HP Heal to adjacent units like a Black Boat.
 ### Synergy
-*
+* ???
 ***
 
 
