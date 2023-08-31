@@ -219,7 +219,7 @@ NULL = Null |
 
 ### Hyper Upgrade (SCOP) [6*]
 * +5 HP Heal {Owned Units}
-* [+20/0] {Owned Units}
+* [+20/0]% {Owned Units}
 * +1 movement {Owned Units}
 
 ### Comments/Description 
@@ -260,7 +260,7 @@ None | N/A | N/A | N/A |
 ### Daily Ability (D2D)
 
 * -1 Daily Fuel {owned land & air units}
-* [+20/+0] {owned repaired units}
+* [+20/+0]% {owned repaired units}
 
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -309,23 +309,27 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
+* **[Hit]** Helping others
+* **[Miss]** Dishonor
 * **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
-
-### Commander Zone (COZ) [0~2 Range]
+* [+0/+10]% {Owned Units}
 *
 
-###  ??? (COP) [?*]
-* 
-
-### ??? (SCOP) [?*]
+### Commander Zone (COZ) [0~3 Range]
 *
+
+###  Reinforce (COP) [3*]
+* [+0/+20]% {Owned Units}
+* +3 HP Heal {Owned Units}
+
+### Lifeline (SCOP) [?*]
+* [+0/+40]% {Owned Units}
+* **[Cheat Death]** Units greater than .1HP remain at .1HP, ignoring destruction 
+* +3 HP Heal {Owned Units}
 
 ### Description 
 
