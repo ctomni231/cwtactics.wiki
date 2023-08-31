@@ -299,5 +299,54 @@ None | N/A | N/A | N/A |
 *
 ### Synergy
 *
+***
+
+# 12th Battalion
+
+***
+
+## Brenner
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
 
 
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+#### Abilities
+* 
+#### Summary
+*
+### Synergy
+*
