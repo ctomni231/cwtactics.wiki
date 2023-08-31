@@ -311,23 +311,25 @@ None | N/A | N/A | N/A |
 
 * **[Hit]** Helping others
 * **[Miss]** Dishonor
-* **[Specialty]** ??? 
-* **[Veteran Rank]** 2 limit
+* **[Specialty]** Defense.
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** During powers, immune to non-combat damage {owned units}
 * [+0/+10]% {Owned Units}
-*
+* Owned temp properties repair for 1 HP. {owned units}
+* +1 move {owned loaded units}
+
 
 ### Commander Zone (COZ) [0~3 Range]
-*
+* +2 HP repair rate {owned units}
+* Free Repairs {owned units}
 
 ###  Reinforce (COP) [3*]
-* [+0/+20]% {Owned Units}
 * +3 HP Heal {Owned Units}
 
-### Lifeline (SCOP) [?*]
-* [+0/+40]% {Owned Units}
+### Lifeline (SCOP) [7*]
+* [+10/+10]% {Owned Units}
 * **[Cheat Death]** Units greater than .1HP remain at .1HP, ignoring destruction 
 * +3 HP Heal {Owned Units}
 
