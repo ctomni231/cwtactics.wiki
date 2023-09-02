@@ -619,7 +619,60 @@ None | N/A | N/A | N/A |
 
 # Blue Moon
 
+
 ***
+
+## Olaf
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
 
 ## Grit
 
@@ -665,6 +718,1057 @@ None | N/A | N/A | N/A |
 * 
 #### Summary
 *
+### Synergy
+*
+
+
+***
+
+## Colin
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Sasha
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+# Green Earth
+
+
+***
+
+## Eagle
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Drake
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Jess
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Javier
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+# Yellow Comet/Gold Comet
+
+
+***
+
+## Kanbei
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Sonja
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Sensei
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Grimm
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+# Black Hole
+
+
+***
+
+## Sturm
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Faust [New]
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+## Flak
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Lash
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Adder
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Hawke
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Von Bolt
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Jugger
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Koal
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Kindle
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
 ### Synergy
 *
 
@@ -725,3 +1829,593 @@ None | N/A | N/A | N/A |
 *
 ### Synergy
 *
+
+
+***
+
+## Lin
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Will
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Isabella
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+# Lazurian Army
+
+
+***
+
+## Forsythe
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Gage
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Tasha
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+# New Rubinelle Army
+
+
+***
+
+## Greyfield
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Waylon
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+# Intellgent Defense Systems
+
+
+
+***
+
+## Caulder
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Tabitha
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Penny
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+
+
