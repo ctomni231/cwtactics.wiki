@@ -201,7 +201,7 @@ NULL = Null |
 * **[Hit]** Willful students
 * **[Miss]** Downtime
 * **[Specialty]** Luck 
-* **[Veteran Rank]** 2 limit
+* **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
 *  +10% positive base luck {owned units}
@@ -232,12 +232,14 @@ NULL = Null |
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
 ??? | ??? | ??? | ??? | 
+
 #### Abilities
 * 
+
 #### Summary
 *
 ### Synergy
-*
+* [Rachel] Windfall [3*]
 
 ***
 ## Andy
@@ -249,14 +251,12 @@ NULL = Null |
 * **[Specialty]** Heals & Repair
 
 ### Daily Ability (D2D)
-
 * **[Veteran Rank]** +1 HP to all healing sources {owned units}
 *  Free Repair Cost {owned units}
 * + 50% Build Rate to Temp Buildings {Owned Units}
 *  Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-
 * +1 HP Heal {Owned Units}
 
 ###  Hyper Repair (COP) [2*]
@@ -284,13 +284,19 @@ None | N/A | N/A | N/A |
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
 None | N/A | N/A | N/A | 
+
 #### Abilities
 * Loses ability to transport foot soldiers {owned unit}
 * +1 HP to adjacant units. {owned units}
+
 #### Summary
 * Andy's special unit is the Repair Tank. The Repair Tank loses the ability to transport foot soldiers but in it's place it can do +1 HP Heal to adjacent units like a Black Boat.
+
 ### Synergy
-* ???
+* [Hawke] Shaky Alliance [1*]
+* [Max] Power Wrench [1*]
+* [Eagle] Air Lift [2*]
+
 
 ## Sami
 
@@ -299,20 +305,24 @@ None | N/A | N/A | N/A |
 * **[Hit]** ???
 * **[Miss]** ???
 * **[Specialty]** ??? 
-* **[Veteran Rank]** 2 limit
+* **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
-
-*
+* +50% Capture Rate {Owned Soldier Units}
+* [+30/+0] {Owned Soldier Units}
+* [-10/+0] {Owned non-soldier direct Units}
+* =1 Movement {Owned Transports}
 
 ### Commander Zone (COZ) [0~2 Range]
 * [+0/+10] {Owned non-direct Units}
 
-###  ??? (COP) [?*]
-* 
+###  Double Time (COP) [3*]
+* [+20/+10] & +1 Movement {Owned Soldier Units}
+* Pefect Movement [All Weather] {Owned Soldier Units}
 
-### ??? (SCOP) [?*]
-*
+### Victory March (SCOP) [8*]
+* +2000% Capture Rate {Owned Soldier Units}
+* [+50/+10] & +2 Movement {Owned Soldier Units}
 
 ### Description 
 
