@@ -182,10 +182,13 @@ NULL = Null |
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
 ??? | ??? | ??? | ??? | 
+
 #### Abilities
 * 
+
 #### Summary
 *
+
 ### Synergy
 *
 
@@ -242,6 +245,7 @@ NULL = Null |
 * [Rachel] Windfall [3*]
 
 ***
+
 ## Andy
 
 ### Statistics
@@ -297,6 +301,57 @@ None | N/A | N/A | N/A |
 * [Max] Power Wrench [1*]
 * [Eagle] Air Lift [2*]
 
+***
+
+## Max
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
 
 ## Sami
 
@@ -348,7 +403,165 @@ None | N/A | N/A | N/A |
 ### Synergy
 *
 
+
 ***
+
+## Hachi
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Jake
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+
+***
+
+## Rachel
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*  4 limit
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
+
+
 
 ## Carla [New]
 
