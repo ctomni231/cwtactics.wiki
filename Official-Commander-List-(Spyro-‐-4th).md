@@ -62,6 +62,30 @@
 * Veteran (V): (+20/+20)
 * Ace (A): (+30/+30) Pocket CO Zone {Boss Commanders Only}
 
+| Tier 1 [A]  - Overpowered Tier | Tier 2 [B+] - Balanced | Tier 2 [B] - Balanced | Tier 2 [B-] - Balanced | Tier 3 [C] - Underpowered
+--- | --- | --- | --- | ---
+Sturm | Kindle {AWBW} | Hawke {Balance Stick} | Clone Andy | Jess 
+Hachi | Rachel {AWBW} | Nell {Luck Based} | Olaf | Flak {Luck based}
+Grit | | Andy | Eagle | Sami  | Jake {AWBW}
+Colin | | Drake | Lash | Adder | Javier {AWBW - No Towers}
+Kanbei | | Sonja | Sasha {AWBW} | Jugger {AWBW}
+Sensei | | Max | | Koal {AWBW}
+Javier {AWBW - 1 Tower} | | Sturm {AWBW} | |
+Von Bolt {AWBW} | | Grimm {AWBW} | |
+
+
+
+Tier 3 [C] - Underpowered
+Jess [C]
+Flak {Luck based} [C]
+Jake {AWBW} [C]
+Javier {AWBW - No Towers} [C]
+Jugger {AWBW} [C]
+Koal {AWBW} [C]
+
+
+
+
 | Stars | AW2 | AWDOR | CWT
 ---| --- | --- | ---
 0* | 55% | 55% | 55%
@@ -306,14 +330,14 @@ None | N/A | N/A | N/A |
 ## Max
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
-* **[Veteran Rank]** 2 limit
+* **[Hit]** Weight Training
+* **[Miss]** Studying
+* **[Specialty]** Direct-Combat 
+* **[Veteran Rank]**
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* 
 
 ### Commander Zone (COZ) [0~2 Range]
 *
