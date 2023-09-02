@@ -238,6 +238,8 @@ NULL = Null |
 *
 ### Synergy
 *
+
+***
 ## Andy
 
 ### Statistics
@@ -289,6 +291,53 @@ None | N/A | N/A | N/A |
 * Andy's special unit is the Repair Tank. The Repair Tank loses the ability to transport foot soldiers but in it's place it can do +1 HP Heal to adjacent units like a Black Boat.
 ### Synergy
 * ???
+
+## Sami
+
+### Statistics
+
+* **[Hit]** ???
+* **[Miss]** ???
+* **[Specialty]** ??? 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+*
+
+### Commander Zone (COZ) [0~2 Range]
+* [+0/+10] {Owned non-direct Units}
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+#### Abilities
+* 
+#### Summary
+*
+### Synergy
+*
+
 ***
 
 ## Carla [New]
@@ -342,6 +391,60 @@ None | N/A | N/A | N/A |
 *
 ### Synergy
 *
+
+***
+
+# Blue Moon
+
+***
+
+## Grit
+
+### Statistics
+
+* **[Hit]** Cats
+* **[Miss]** Rats
+* **[Specialty]** Indirect
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+* +1 Range {owned indirect units}
+* [-20/+0] {owned direct units}
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  ??? (COP) [?*]
+* 
+
+### ??? (SCOP) [?*]
+*
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+#### Abilities
+* 
+#### Summary
+*
+### Synergy
+*
+
 ***
 
 # 12th Battalion
