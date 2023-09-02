@@ -194,7 +194,50 @@ NULL = Null |
 # Orange Star
 
 ***
+## Nell
 
+### Statistics
+
+* **[Hit]** Willful students
+* **[Miss]** Downtime
+* **[Specialty]** Luck 
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+*  +10% positive base luck {owned units}
+
+### Commander Zone (COZ) [0~1 Range]
+* **[Cheat Death 50%]** Units greater than .1HP has 50% chance of remaining at .1HP, ignoring destruction
+
+###  Lucky Star (COP) [3*]
+* +40% positive base luck {owned units}
+
+### Lady Luck (SCOP) [6*]
+* +80% positive base luck {owned units}
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+#### Abilities
+* 
+#### Summary
+*
+### Synergy
+*
 ## Andy
 
 ### Statistics
@@ -315,7 +358,7 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-* **[Veteran Rank]** During powers, immune to non-combat damage {owned units}
+* **[Veteran Rank]** 
 * [+0/+10]% {Owned Units}
 * Owned temp properties repair for 1 HP. {owned units}
 * +1 move {owned loaded units}
