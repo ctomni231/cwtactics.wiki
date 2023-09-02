@@ -73,19 +73,6 @@ Sensei | | Max | | Koal {AWBW}
 Javier {AWBW - 1 Tower} | | Sturm {AWBW} | |
 Von Bolt {AWBW} | | Grimm {AWBW} | |
 
-
-
-Tier 3 [C] - Underpowered
-Jess [C]
-Flak {Luck based} [C]
-Jake {AWBW} [C]
-Javier {AWBW - No Towers} [C]
-Jugger {AWBW} [C]
-Koal {AWBW} [C]
-
-
-
-
 | Stars | AW2 | AWDOR | CWT
 ---| --- | --- | ---
 0* | 55% | 55% | 55%
