@@ -214,7 +214,7 @@ NULL = Null |
 
 * **[Hit]** Willful students
 * **[Miss]** Downtime
-* **[Specialty]** Luck 
+* **[Specialty]** High Luck 
 * **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
@@ -329,7 +329,7 @@ None | N/A | N/A | N/A |
 * -1 Range {Owned Indirect Units}
 
 ### Commander Zone (COZ) [0~1 Range]
-* [+30/+0]  {Owned Direct Vehicle Units]
+* [+30/+0]  {Owned Non-bike Direct Vehicle Units]
 
 ###  Max Force (COP) [3*]
 * [+20/+0} {Owned Non-soldier Direct Units}
@@ -544,7 +544,7 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
+* **[Hit]** 
 * **[Miss]** ???
 * **[Specialty]** Base Repairs
 * **[Veteran Rank]** 2 limit
@@ -558,18 +558,16 @@ None | N/A | N/A | N/A |
 
 ### Commander Zone (COZ) [0~3 Range]
 * **[Cheat Death 25%]** Units greater than .1HP has 50% chance of remaining at .1HP, ignoring destruction
-* Enemy Targeted Non-Lethal Projectiles does 50% damage inside her zone {Owned units}
+*  +5% positve Luck per terrain Star {Owned units}
 
 ###  Lucky Lass (COP) [3*]
 * [+0/+30] Luck {Owned Units}
-* [+10/+10] {Owned Units}
-* +1 Movement {Owned Units}
 
 ### Covering Fire (SCOP) [7*]
 * Missiles can damage friendly targets
-1 [0~2] range 2 HP damage missile [highest HP total, soldiers have a 2x multiplier, capturing soldiers have a 8x multiplier]
-1 [0~2] range 2 HP damage missile [highest combined unit value]
-1 [0~2] range 2 HP damage missile [highest combined HP
+* 1 [0~2] range 2 HP damage missile [highest HP total, soldiers have a 2x multiplier, capturing soldiers have a 8x multiplier]
+* 1 [0~2] range 2 HP damage missile [highest combined unit value]
+* 1 [0~2] range 2 HP damage missile [highest combined HP]
 
 ### Description 
 
@@ -596,7 +594,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Jake] Orange Crush [2*]
+* [Nell] Windfall [3*]
 
 ***
 
@@ -665,23 +664,29 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** Warm Boots
+* **[Miss]** Rain Clouds
+* **[Specialty]** Snow
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* +1 Movement when in Snow {Owned Units}
+* Snow Immunity {owned Units}
+* Rain Penalty {owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* +1 Movement {Owned Units}
+* [+10/+0] when in snow {owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Blizzard (COP) [3*]
+* Current weather is set to Snow
+* [+0/+10] {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Wintury Fury (SCOP) [7*]
+* -2 HP Damage {Enemy Units}
+* Current weather is set to Snow
+* [+0/+10] {Owned Units}
 
 ### Description 
 
@@ -708,7 +713,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Grit] Snow Patrol [1*]
 
 ***
 
@@ -719,22 +724,24 @@ None | N/A | N/A | N/A |
 
 * **[Hit]** Cats
 * **[Miss]** Rats
-* **[Specialty]** Indirect
+* **[Specialty]** Indirect-Combat
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
 * +1 Range {owned indirect units}
-* [-20/+0] {owned direct units}
+* [-20/+0] {Owned non-indirect units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* -1 blind spot range (minimum 1) {owned indirect units}
 
-###  ??? (COP) [?*]
-* 
+###  Snipe Attack (COP) [3*]
+* [+30/+0] {owned indirect units}
+* +1 Range {owned indirect units}
 
-### ??? (SCOP) [?*]
-*
+### Super Snipe (SCOP) [6*]
+* [+50/+0] {owned indirect units}
+* +2 Range {owned indirect units}
 
 ### Description 
 
@@ -758,7 +765,8 @@ None | N/A | N/A | N/A |
 #### Summary
 *
 ### Synergy
-*
+* [Olaf] Snow Patrol [1*]
+* [Max] Big Country [2*]
 
 
 ***
@@ -767,23 +775,24 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** Olaf and Grit
+* **[Miss]** Black Hole
+* **[Specialty]** Money 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* -20% Unit Price {owned Units}
+* [-10/-10] {Owned Units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+### Commander Zone (COZ) [0~1 Range]
+* [+1/+1] per 1000G deployment funds
 
-###  ??? (COP) [?*]
-* 
+###  Gold Rush (COP) [2*]
+* Available Funds increased by 25%
 
 ### ??? (SCOP) [?*]
-*
+* [+1/+0] per 300G deployment funds
 
 ### Description 
 
@@ -810,7 +819,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Sasga] Trust Fund [3*]
 
 
 ***
@@ -819,23 +828,24 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
+* **[Hit]** Truffles
+* **[Miss]** Pork rinds
 * **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
-*  4 limit
+* +100G Income per day
+* +20% Conversion of Damage to Funds
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* -25% morale bar charge rate {enemy units}
 
-###  ??? (COP) [?*]
-* 
+###  Market Crash (COP) [2*]
+* Moral Bar Drain [(Current Funds / 50,000) x 100] {Enemy Players}
 
-### ??? (SCOP) [?*]
-*
+### War Bonds (SCOP) [6*]
+*+100% Conversion of Damage to Funds
+[+((Current Funds / 50,000) x 100)/+0] {Owned Units}
 
 ### Description 
 
