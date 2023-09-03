@@ -546,21 +546,30 @@ None | N/A | N/A | N/A |
 
 * **[Hit]** ???
 * **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Base Repairs
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  
+* -50% Repair Cost {Owned Units}
+*  +2 Repair Rate {Owned Units}
+* Can Repair on Netural Propteries at set 100% Repair Cost & +50% Repair Rate {owned units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
 
-###  ??? (COP) [?*]
-* 
+### Commander Zone (COZ) [0~3 Range]
+* **[Cheat Death 25%]** Units greater than .1HP has 50% chance of remaining at .1HP, ignoring destruction
+* Enemy Targeted Non-Lethal Projectiles does 50% damage inside her zone {Owned units}
 
-### ??? (SCOP) [?*]
-*
+###  Lucky Lass (COP) [3*]
+* [+0/+30] Luck {Owned Units}
+* [+10/+10] {Owned Units}
+* +1 Movement {Owned Units}
+
+### Covering Fire (SCOP) [7*]
+* Missiles can damage friendly targets
+1 [0~2] range 2 HP damage missile [highest HP total, soldiers have a 2x multiplier, capturing soldiers have a 8x multiplier]
+1 [0~2] range 2 HP damage missile [highest combined unit value]
+1 [0~2] range 2 HP damage missile [highest combined HP
 
 ### Description 
 
