@@ -324,16 +324,17 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-* 
+* [+20/+0} {Owned Non-soldier Direct-Combat Units}
+* [-10/+0] & -1 Range {Owned Indirect-Combat Units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+### Commander Zone (COZ) [0~1 Range]
+* [+30/+0]  {Owned Direct Vehicle Units]
 
-###  ??? (COP) [?*]
-* 
+###  Max Force (COP) [3*]
+* [+20/+0} & 1 Movement {Owned Non-soldier Direct-Combat Units}
 
-### ??? (SCOP) [?*]
-*
+### Max Blast (SCOP) [6*]
+* [+40/+0} & 2 Movement {Owned Non-soldier Direct-Combat Units}
 
 ### Description 
 
@@ -360,7 +361,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Andy] Power Wrench [1*]
+* [Grit] Big Country [2*]
 
 ***
 
@@ -412,7 +414,8 @@ None | N/A | N/A | N/A |
 #### Summary
 *
 ### Synergy
-*
+* [Sonja]  Girl Power [1*]
+* [Eagle] Earth and Sky [3*]
 
 
 ***
@@ -421,23 +424,26 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** Tea
+* **[Miss]** Medicine
+* **[Specialty]** Price Reduction 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+*  -10% Unit Price {owned Units}
+* [+0/-10] {Owned Units} 
+* +30% Capture Rate {Enemy Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* Unit Price is converted to firepower {owned units}
 
-###  ??? (COP) [?*]
-* 
 
-### ??? (SCOP) [?*]
-*
+###  Barter (COP) [3*]
+* -20% Unit Price {Owned Units}
+
+### Merchant Union (SCOP) [6*]
+* City Deployment at set 100% Unit Price {owned units}
 
 ### Description 
 
@@ -464,7 +470,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Sensei] Grizzled Vets [2*]
 
 
 ***
@@ -473,8 +479,8 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
+* **[Hit]** Clubbin'
+* **[Miss]** Easy Listening 
 * **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
