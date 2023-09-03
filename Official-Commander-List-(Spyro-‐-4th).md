@@ -885,14 +885,17 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** Lucky googles
+* **[Miss]** Swimming
+* **[Specialty]** Air Surprmacy 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+*  -2 fuel cost {Owned Air Units}
+* [+20/+10] {Owned Air Units}
+* [-20/+0] {Owned Naval Units}
+*
 
 ### Commander Zone (COZ) [0~2 Range]
 *
