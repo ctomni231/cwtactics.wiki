@@ -268,7 +268,7 @@ NULL = Null |
 ### Daily Ability (D2D)
 * **[Veteran Rank]** +1 HP to all healing sources {owned units}
 *  Free Repair Cost {owned units}
-* + 50% Build Rate to Temp Buildings {Owned Units}
+* +50% Build Rate to Temp Buildings {Owned Units}
 *  Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -324,17 +324,20 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-* [+20/+0} {Owned Non-soldier Direct-Combat Units}
-* [-10/+0] & -1 Range {Owned Indirect-Combat Units}
+* [+20/+0} {Owned Non-soldier Direct Units}
+* [-10/+0] {Owned Indirect Units}
+* -1 Range {Owned Indirect Units}
 
 ### Commander Zone (COZ) [0~1 Range]
 * [+30/+0]  {Owned Direct Vehicle Units]
 
 ###  Max Force (COP) [3*]
-* [+20/+0} & 1 Movement {Owned Non-soldier Direct-Combat Units}
+* [+20/+0} {Owned Non-soldier Direct Units}
+* 1 Movement {Owned Non-soldier Direct Units}
 
 ### Max Blast (SCOP) [6*]
-* [+40/+0} & 2 Movement {Owned Non-soldier Direct-Combat Units}
+* [+40/+0} {Owned Non-soldier Direct Units}
+* 2 Movement {Owned Non-soldier Direct Units}
 
 ### Description 
 
@@ -379,18 +382,21 @@ None | N/A | N/A | N/A |
 * +50% Capture Rate {Owned Soldier Units}
 * [+30/+0] {Owned Soldier Units}
 * [-10/+0] {Owned non-soldier direct Units}
-* =1 Movement {Owned Transports}
+* +1 Movement {Owned Transports}
 
 ### Commander Zone (COZ) [0~2 Range]
 * [+0/+10] {Owned non-direct Units}
+* Cannot be counter-attacked {Owned Soldier units}
 
 ###  Double Time (COP) [3*]
-* [+20/+10] & +1 Movement {Owned Soldier Units}
+* [+20/+10] {Owned Soldier Units}
+* +1 Movement {Owned Soldier Units}
 * Pefect Movement [All Weather] {Owned Soldier Units}
 
 ### Victory March (SCOP) [8*]
 * +2000% Capture Rate {Owned Soldier Units}
-* [+50/+10] & +2 Movement {Owned Soldier Units}
+* [+50/+10] {Owned Soldier Units}
+* +2 Movement {Owned Soldier Units}
 
 ### Description 
 
@@ -431,7 +437,7 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  -10% Unit Price {owned Units}
+* -10% Unit Price {owned Units}
 * [+0/-10] {Owned Units} 
 * +30% Capture Rate {Enemy Units}
 
@@ -486,16 +492,22 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+20/+10] on Plains & Wastelands Tiles {Owned Units}
+* [+10/+0] {owned non-bike Vehicle units}
+* Perfect Movement [All Weather]  on [PLIN] & [WTLD] Tiles {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* +1 Range {Ground Indirect Units}
+* +1 Movement {owned non-bike Vehicles}
 
-###  ??? (COP) [?*]
-* 
+###  Beat Down (COP) [3*]
+* [+20/+0] on [PLIN] & [WTLD] Tiles
+* +1 Range {Ground Indirect Units}
 
-### ??? (SCOP) [?*]
-*
+### Block Rock (SCOP) [6*]
+* [+30/+0] on [PLIN] & [WTLD] Tiles
+* +1 Range {Ground Indirect Units}
+* +2 Movement {Owned non-bike Vehicles units}
 
 ### Description 
 
@@ -522,7 +534,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Jess] Heavy Metal [1*]
+* [Rachel] Orange Crush [2*]
 
 
 ***
@@ -538,7 +551,7 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+*  
 
 ### Commander Zone (COZ) [0~2 Range]
 *
