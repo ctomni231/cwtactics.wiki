@@ -391,7 +391,7 @@ None | N/A | N/A | N/A |
 ###  Double Time (COP) [3*]
 * [+20/+10] {Owned Soldier Units}
 * +1 Movement {Owned Soldier Units}
-* Pefect Movement [All Weather] {Owned Soldier Units}
+* Perfect Movement [All Weather] {Owned Soldier Units}
 
 ### Victory March (SCOP) [8*]
 * +2000% Capture Rate {Owned Soldier Units}
@@ -819,7 +819,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-* [Sasga] Trust Fund [3*]
+* [Sasha] Trust Fund [3*]
 
 
 ***
@@ -872,7 +872,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Colin] Trust Fund [3*]
 
 ***
 
@@ -892,19 +892,22 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  -2 fuel cost {Owned Air Units}
+* -2 fuel cost {Owned Air Units}
 * [+20/+10] {Owned Air Units}
 * [-20/+0] {Owned Naval Units}
-*
+
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* Daily Fuel Drain Disabled {owned units}
+* Perfect Movement [All Weather] {Non-foot soldier units}
 
-###  ??? (COP) [?*]
-* 
+###  Lightning Drive (COP) [4*]
+* [+0/+10] {Owned Air Units}
+* +2 Movement {Owned Non-Foot Soldiers}
 
-### ??? (SCOP) [?*]
-*
+### Lightning Strike (SCOP) [9*]
+* [+0/+10] {Owned Air Units}
+* Reanimation {Owned non-foot soldier units}
 
 ### Description 
 
@@ -931,7 +934,9 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Drake] Stormwatch [2*]
+* [Andy] Air Lift [2*]
+* [Sami] Earth and Sky [3*]
 
 
 ***
@@ -940,23 +945,31 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** The Sea
+* **[Miss]** Heights
+* **[Specialty]** Naval Suprmacy 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+20/+20] {Owned Naval Units}
+* +1 Movement {owned Naval Units}
+* Rain Immunity {owned units}
+* [-20/+0] {Owned Air Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* +1 movement {owned ground & Naval units}
+* [+20/+0] VS Air Units {owned Units}
+* Steals income {enemy properties}
 
-###  ??? (COP) [?*]
-* 
+###  Tempest (COP) [4*]
+* -1 HP Damage {Enemy Units}
+* -50% remaining fuel drain {enemy units}
 
-### ??? (SCOP) [?*]
-*
+### Typhoon (SCOP) [7*]
+* Current weather is set to Snow
+* -2 HP Damage {Enemy Units}
+* -50% remaining fuel drain {enemy units}
 
 ### Description 
 
@@ -983,7 +996,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Eagle] Stormwatch [2*]
 
 
 ***
@@ -992,23 +1005,30 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** Dandelions 
+* **[Miss]** Unfit COs
+* **[Specialty]** Vehicle-Combat
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+20/+10] {Owned non-bike vehicles]
+* [-10/+0] {Owned Navy & Air Units}
+* Ignores Enemy CO Zone Abilities {Owned Units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
 
-###  ??? (COP) [?*]
-* 
+### Commander Zone (COZ) [0~3 Range]
+* [+20/+0] when attacking {Owned non-bike vehicles]
+* +1 Movement {owned non-CO & non-bike vehicles}
+* +3 Movement {owned CO Unit}
 
-### ??? (SCOP) [?*]
-*
+###  Turbo Charge (COP) [3*]
+* [+20/+0] when attacking {Owned non-bike vehicles]
+* +1 Movement {owned non-CO & non-bike vehicles}
+
+### Overdrive (SCOP) [6*]
+* [+40/+0] when attacking {Owned non-bike vehicles]
+* +2 Movement {owned non-CO & non-bike vehicles}
 
 ### Description 
 
@@ -1035,7 +1055,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Javier] Green Flash [1*]
+* [Jake] Heavy Metal [1*]
 
 
 ***
@@ -1044,23 +1065,30 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Hit]** Honor
+* **[Miss]** Retreating
+* **[Specialty]** Indirect Defense and Movement-Based Attacks
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+0/+10] {Owned Units}
+* [+0/+20] (Vs indirect atacks) {owned units}
+* [+20/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
+* [-10/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+*Assist can't target in zone {owned units}
+* [+0%/+20%] {owned non-moved units}
 
-###  ??? (COP) [?*]
-* 
+###  Iron Shield (COP) [3*]
+* [+20/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
+* [+0/+40] Vs. Indirect Attacks {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Royal Charge (SCOP) [6*]
+* [+20/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
+* [+5%/+0%] per movement used {owned non-direct vehicle units}
+* [+0/+60] VS. Indirect attacks {owned Units}
 
 ### Description 
 
@@ -1087,7 +1115,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Jess] Green Flash [1*] 
+* [Kanbei] Code of Honor [1*]
 
 ***
 
@@ -1100,23 +1129,25 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
+* **[Hit]** Sonja
+* **[Miss]** Computers
 * **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+20/+20] {Owned Units}
+* +20% Unit Price {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* Cannot Counterattack {Enemy Units}
 
-###  ??? (COP) [?*]
-* 
+###  Morale Boost (COP) [4*]
+* [+20/+0] {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Samuari Spirit (SCOP) [7*]
+* [+20/+20] {owned Units}
+* 2x Counterattacks {Owned units}
 
 ### Description 
 
@@ -1143,7 +1174,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Javier] Code of Honor [1*]
+* [Sonja] Battle Standard [3*]
 
 
 ***
@@ -1152,23 +1184,31 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
+* **[Hit]** Computers
+* **[Miss]** Bugs
 * **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* +1 Vision {Owned Units}
+* Hidden HP {Owned Units}
+* -1 terrain star {Enemy Units}
+* -5% negative luck {Owend Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* +50% Counterattacks {owned Units}
+* [+50/+0] when First-strike counterattacks is active {owned units}
+[Note: First-strike counterattacks removes any counterattack increase or decrease even in CO Zone.] 
 
-###  ??? (COP) [?*]
-* 
+###  Enchanced Vision (COP) [3*]
+* +2 Piercing Vision {owned Units}
+* -1 terrain star {Enemy Units}
 
-### ??? (SCOP) [?*]
-*
+### Counter Break (SCOP) [5*]
+* +2 Piercing Vision {owned Units}
+* -2 terrain star {Enemy Units}
+* First-strike counterattacks (100% set counterattack power).
 
 ### Description 
 
@@ -1195,7 +1235,9 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Sami] Girl Power [1*]
+* [Lash] Brainstorm [1*]
+* [Kanbei] Battle Standard [3*]
 
 
 ***
