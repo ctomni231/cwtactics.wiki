@@ -1305,23 +1305,24 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
 * **[Specialty]** ??? 
+* **[Hit]** Doughnuts
+* **[Miss]** Planning
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+*  [+50/-20] {Owned Units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+### Commander Zone (COZ) [0~3 Range]
+* [+0/+10] Vs. Direct Attacks {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Knuckleduster (COP) [3*]
+* [+40/-10] {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Haymaker (SCOP) [6*]
+* [+40/-10] {Owned Units}
+* +1 Movement {Owned Units}
 
 ### Description 
 
@@ -1348,7 +1349,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Sensei] Rolling Thunder [1*]
 
 ***
 
@@ -1361,23 +1362,27 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Domination 
+* **[Hit]** Invasion
+* **[Miss]** Peace
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+20/-10] {Owned Units}
+* Perfect Movement [Clear & Rain] {Owned Non-foot soldier Units} 
 
-### Commander Zone (COZ) [0~2 Range]
-*
+### Commander Zone (COZ) [0~0 Range]
+* [+0/+30] All units
+* CO Zone does not grow.
 
-###  ??? (COP) [?*]
-* 
+###  None (COP) [0*]
+* So powerful, he doesn't need a CO Power.
 
-### ??? (SCOP) [?*]
-*
+### Meteor Strike (SCOP) [10*]
+* [+20/+0] {Owned Units}
+* Meteor can damage friendly units.
+* 1 [0~2] range 6 HP damage meteor [Picks highest HP total or highest combined unit value, or highest combined unit value with indirect units have a 2x multiplier depending on which will give the most damage]
 
 ### Description 
 
