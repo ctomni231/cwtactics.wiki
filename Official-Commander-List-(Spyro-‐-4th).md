@@ -1146,7 +1146,7 @@ None | N/A | N/A | N/A |
 
 ### Samuari Spirit (SCOP) [7*]
 * [+20/+20] {owned Units}
-* 2x Counterattacks {Owned units}
+* 1.5x Counterattacks {Owned units}
 
 ### Description 
 
@@ -1252,19 +1252,23 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-* [+10/+0] {Owned Foot Soldier Units} 
-*
-*
-*
+* [+20/+0] {Owned Foot Soldier Units} 
+* [+50/+0] {Owned Copter Units}
+* [-10/+0] {Owned Vehicle & Naval units}
+* +1 Movement {Owned Transport Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* [+0/+20] {Owned Foot Soldiers & Copter Units}
 
-###  ??? (COP) [?*]
-* 
+###  Copter Command (COP) [3*]
+* [+30/+0] {Owned Copter Units}
+* Can build 9HP Infantry on all owned cities for full price
+* +1 Movement {Owned Copter Units}
 
-### ??? (SCOP) [?*]
-*
+### Airborn Assault (SCOP) [7*]
+* [+30/+0] {Owned Copter Units}
+* Can build 9HP Mech on all owned cities for full price
+* +2 Movement {Owned Copter Units}
 
 ### Description 
 
@@ -1291,7 +1295,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Grimm] Roling Thunder [1*]
+* [Hachi] Grizzled Vets [2*]
 
 
 ***
