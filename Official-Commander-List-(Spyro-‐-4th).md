@@ -212,9 +212,9 @@ NULL = Null |
 
 ### Statistics
 
+* **[Specialty]** High Luck 
 * **[Hit]** Willful students
 * **[Miss]** Downtime
-* **[Specialty]** High Luck 
 * **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
@@ -261,9 +261,9 @@ NULL = Null |
 
 ### Statistics
 
+* **[Specialty]** Fixing
 * **[Hit]** Mechanics
 * **[Miss]** Waking up early
-* **[Specialty]** Heals & Repair
 
 ### Daily Ability (D2D)
 * **[Veteran Rank]** +1 HP to all healing sources {owned units}
@@ -317,9 +317,9 @@ None | N/A | N/A | N/A |
 ## Max
 ### Statistics
 
+* **[Specialty]** Non-soldier Direct Combat units
 * **[Hit]** Weight Training
 * **[Miss]** Studying
-* **[Specialty]** Direct-Combat 
 * **[Veteran Rank]**
 
 ### Daily Ability (D2D)
@@ -373,9 +373,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Soldiers
+* **[Hit]** Chocolate
+* **[Miss]** Cowards
 * **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
@@ -430,9 +430,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Price Reduction
 * **[Hit]** Tea
 * **[Miss]** Medicine
-* **[Specialty]** Price Reduction 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -485,9 +485,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Plains & Wastelands 
 * **[Hit]** Clubbin'
 * **[Miss]** Easy Listening 
-* **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -544,9 +544,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** 
-* **[Miss]** ???
 * **[Specialty]** Base Repairs
+* **[Hit]** Hard Work
+* **[Miss]** Excuses
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -557,7 +557,7 @@ None | N/A | N/A | N/A |
 
 
 ### Commander Zone (COZ) [0~3 Range]
-* **[Cheat Death 25%]** Units greater than .1HP has 50% chance of remaining at .1HP, ignoring destruction
+* **[Cheat Death 25%]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
 *  +5% positve Luck per terrain Star {Owned units}
 
 ###  Lucky Lass (COP) [3*]
@@ -605,9 +605,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Repaired units 
 * **[Hit]** Machines
 * **[Miss]** Waking up late
-* **[Specialty]** Repaired units 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -664,9 +664,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Snow
 * **[Hit]** Warm Boots
 * **[Miss]** Rain Clouds
-* **[Specialty]** Snow
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -722,9 +722,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Indirect Combat
 * **[Hit]** Cats
 * **[Miss]** Rats
-* **[Specialty]** Indirect-Combat
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -775,9 +775,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Cheap Units
 * **[Hit]** Olaf and Grit
 * **[Miss]** Black Hole
-* **[Specialty]** Money 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -791,7 +791,7 @@ None | N/A | N/A | N/A |
 ###  Gold Rush (COP) [2*]
 * Available Funds increased by 25%
 
-### ??? (SCOP) [?*]
+### Power of Money (SCOP) [6*]
 * [+1/+0] per 300G deployment funds
 
 ### Description 
@@ -828,9 +828,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Extra War Funds
 * **[Hit]** Truffles
 * **[Miss]** Pork rinds
-* **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -885,9 +885,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Air Unit Surprmacy 
 * **[Hit]** Lucky googles
 * **[Miss]** Swimming
-* **[Specialty]** Air Surprmacy 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -945,9 +945,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** The Sea
+* **[Specialty]** Naval Unit Suprmacy 
+* **[Hit]** The sea
 * **[Miss]** Heights
-* **[Specialty]** Naval Suprmacy 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1005,9 +1005,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Ground Units
 * **[Hit]** Dandelions 
 * **[Miss]** Unfit COs
-* **[Specialty]** Vehicle-Combat
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1065,9 +1065,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Indirect Defense
 * **[Hit]** Honor
 * **[Miss]** Retreating
-* **[Specialty]** Indirect Defense and Movement-Based Attacks
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1129,13 +1129,12 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** High quality units
 * **[Hit]** Sonja
 * **[Miss]** Computers
-* **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
 * [+20/+20] {Owned Units}
 * +20% Unit Price {Owned Units}
 
@@ -1184,9 +1183,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Hidden HP & enhanced counterfire
 * **[Hit]** Computers
 * **[Miss]** Bugs
-* **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1246,14 +1245,17 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Foot Soldiers & Helicopters 
+* **[Hit]** Lazy, rainy days
+* **[Miss]** Busy malls
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+10/+0] {Owned Foot Soldier Units} 
+*
+*
+*
 
 ### Commander Zone (COZ) [0~2 Range]
 *
