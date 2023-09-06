@@ -1472,25 +1472,27 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
 * **[Specialty]** ??? 
+* **[Hit]** Meat
+* **[Miss]** Veggies
+* **[Specialty]** 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
 *  +15 positive & -10 negative base luck {Owned units}
 
 
 ### Commander Zone (COZ) [0~2 Range]
-* When attacks has 50% chance to attack with [+50/+0], is applied before luck., {Owned Units}
+* When attacks has 50% chance to attack with [+50/+0], is applied before luck. {Owned Units}
 
 ###  Brute Force (COP) [3*]
 * [+20/+0] {Owned Units}
+* +1 Movement {Tank Units}
 
 ### Barbaric Blow (SCOP) [6*]
 * [+40/+0] {Owned Units}
 * +15 positive & -10 negative base luck {Owned units}
+* * +2 Movement {Tank Units}
 
 ### Description 
 
