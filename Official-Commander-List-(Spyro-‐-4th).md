@@ -1533,10 +1533,11 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* Units gain 10% offense per terrain star. {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* Terrain Stars can only be reduced by 50% (rounded down) {owned units}
+* 
 
 ###  ??? (COP) [?*]
 * 
