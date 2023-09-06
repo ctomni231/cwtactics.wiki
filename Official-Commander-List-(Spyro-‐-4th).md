@@ -558,10 +558,10 @@ None | N/A | N/A | N/A |
 
 ### Commander Zone (COZ) [0~3 Range]
 * **[Cheat Death 25%]** Units greater than .1HP has 25% chance of remaining at .1HP, ignoring destruction
-*  +5% positve Luck per terrain Star {Owned units}
+*  +5% positve Base Luck per terrain Star {Owned units}
 
 ###  Lucky Lass (COP) [3*]
-* [+0/+30] Luck {Owned Units}
+* [+0/+30] Base Luck {Owned Units}
 
 ### Covering Fire (SCOP) [7*]
 * Missiles can damage friendly targets
@@ -1193,7 +1193,7 @@ None | N/A | N/A | N/A |
 * +1 Vision {Owned Units}
 * Hidden HP {Owned Units}
 * -1 terrain star {Enemy Units}
-* -5% negative luck {Owend Units}
+* -5% negative base luck {Owend Units}
 
 ### Commander Zone (COZ) [0~2 Range]
 * +50% Counterattacks {owned Units}
@@ -1418,23 +1418,26 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
-* **[Veteran Rank]** 2 limit
+* **[Specialty]** ???
+* **[Hit]** Anything his master wants
+* **[Miss]** Ladybugs (They are scary}
 
 ### Daily Ability (D2D)
-
-*  4 limit
+* **[Veteran Rank]** +1 HP to all healing sources {owned units}
+*  Free Repair Cost {owned units}
+* +50% Build Rate to Temp Buildings {Owned Units}
+*  Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* +1 HP Heal {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Hyper Repair (COP) [2*]
+* +2 HP Heal {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Hyper Upgrade (SCOP) [6*]
+* +5 HP Heal {Owned Units}
+* [+20/0]% {Owned Units}
+* +1 movement {Owned Units}
 
 ### Description 
 
@@ -1476,16 +1479,18 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+*  +15 positive & -10 negative base luck {Owned units}
+
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* When attacks has 50% chance to attack with [+50/+0], is applied before luck., {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Brute Force (COP) [3*]
+* [+20/+0] {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Barbaric Blow (SCOP) [6*]
+* [+40/+0] {Owned Units}
+* +15 positive & -10 negative base luck {Owned units}
 
 ### Description 
 
@@ -1521,9 +1526,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Increased Firepower based on [Terrain](https://advancewars.fandom.com/wiki/Terrain) defense
+* **[Hit]** Getting her way
+* **[Miss]** Not getting it
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1573,9 +1578,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Extra movement & Fast CO Gauge
+* **[Hit]** His face
+* **[Miss]** Dirty things
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1625,9 +1630,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Everything
+* **[Hit]** Black coffee
+* **[Miss]** Incompetence
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1677,9 +1682,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Siphon 
+* **[Hit]** Immortality
+* **[Miss]** Young uns'
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1729,9 +1734,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Disperation of firepower
+* **[Hit]** Energy
+* **[Miss]** Static electricity
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1781,9 +1786,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Roads
+* **[Hit]** Proverbs, Ramen
+* **[Miss]** Fondue
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1833,9 +1838,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Urban Warfare
+* **[Hit]** Anything Chic
+* **[Miss]** Anything Passe
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1888,9 +1893,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
+* **[Specialty]** Defense.
 * **[Hit]** Helping others
 * **[Miss]** Dishonor
-* **[Specialty]** Defense.
 
 ### Daily Ability (D2D)
 
@@ -1943,9 +1948,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Ground Units
+* **[Hit]** Teasing Will
+* **[Miss]** Flying
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -1995,9 +2000,10 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Direct-Attack Ground Units
+* **[Hit]** Hope
+* **[Miss]** Despair
+
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2047,9 +2053,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Everything
+* **[Hit]** Flowers
+* **[Miss]** Amnesia
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2103,9 +2109,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Large CO Zone, High Firepower 
+* **[Hit]** Honor
+* **[Miss]** Killers
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2155,9 +2161,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Indirect and Naval-Combat Units
+* **[Hit]** Getting things done
+* **[Miss]** Talking
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2207,9 +2213,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Air Attack
+* **[Hit]** Revenge
+* **[Miss]** Not getting it
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2263,9 +2269,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Naval, Copters & High Tech units
+* **[Hit]** Power
+* **[Miss]** Insubordinates
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2315,9 +2321,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Air Defense 
+* **[Hit]** Living the good life
+* **[Miss]** Responsiblity 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2372,9 +2378,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Repair Heals
+* **[Hit]** Unrestricted experiments
+* **[Miss]** Ethics 
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2424,9 +2430,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
+* **[Specialty]** Very High Firepower
+* **[Hit]** Breakfeast in bed
+* **[Miss]** Stupid weak people
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
@@ -2476,8 +2482,9 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Hit]** ???
-* **[Miss]** ???
+* **[Specialty]**  Weather 
+* **[Hit]** Mr. Bear
+* **[Miss]** Broken toys
 * **[Specialty]** ??? 
 * **[Veteran Rank]** 2 limit
 
