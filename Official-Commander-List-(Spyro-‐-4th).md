@@ -1756,7 +1756,7 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* 
 
 ### Commander Zone (COZ) [0~2 Range]
 *
