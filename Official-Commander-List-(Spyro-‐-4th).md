@@ -1369,7 +1369,8 @@ None | N/A | N/A | N/A |
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-*  +15 positive & -10 negative base luck {Owned units}
+*  +15 positive base luck {Owned units}
+* -10 negative base luck {Owned units}
 
 
 ### Commander Zone (COZ) [0~2 Range]
@@ -1381,7 +1382,8 @@ None | N/A | N/A | N/A |
 
 ### Barbaric Blow (SCOP) [6*]
 * [+40/+0] {Owned Units}
-* +15 positive & -10 negative base luck {Owned units}
+* +15 positive base luck {Owned units}
+* -10 negative base luck {Owned units}
 * * +2 Movement {Tank Units}
 
 ### Description 
@@ -1638,30 +1640,30 @@ None | N/A | N/A | N/A |
 
 ***
 
-## Jugger
+## Jugger (Will need serious work this is base and will need discussion)
 
 ### Statistics
 
-* **[Specialty]** Disperation of firepower
+* **[Specialty]** ???
 * **[Hit]** Energy
 * **[Miss]** Static electricity
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
-* [+30/+0] 
-*
-
+* [+10/+0] only when attacking {owned units}
+* [+0/+10] only when defending {owned units}
+* Luck is set to 0 {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* HP Hidden {owned units}
 
 ###  Overclock (COP) [3*]
-* 
+* [+20/+0] only when attacking {owned units}
+* [+0/+20] only when defending {owned units}
 
 ### System Crash (SCOP) [7*]
-* 
-*
+* [+40/+0] only when attacking {owned units}
+* [+0/+40] only when defending {owned units}
 
 ### Description 
 
@@ -1688,7 +1690,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Kindle] Fireowrks [1*]
+* [Koal] Power Surge [2*]
 
 
 ***
@@ -1703,17 +1706,22 @@ None | N/A | N/A | N/A |
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* [+20/+20] Units on Pavement Tiles {Owned Units}
+* When at 0 move, his units may move an additional 1 space {Owned Units on pavement}
 
-*  4 limit
+Commander Zone (COZ) [0~2 Range]
+* Weather Immunity {owned units}
+* First-strike counterattacks {owned units on pavement}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+Forced March (COP) [3*]
+* [+3/+0] per movement in single direction, takes longest streak {owned units}
+* [+10/+0] Units on Pavement Tiles {Owned Units}
+* +1 Movement {Owned Units}
 
-###  ??? (COP) [?*]
-* 
-
-### ??? (SCOP) [?*]
-*
+Trial of Woe (SCOP) [5*]
+* [+5/+0] per movement in single direction, takes longest streak {owned units}
+* [+30/+0] Units on Pavement Tiles {Owned Units}
+* +2 Movement {Owned Units}
 
 ### Description 
 
@@ -1740,12 +1748,14 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Kindle] Flash Point [1*]
+* [Adder] Creepy Crawly [1*]
+* [Jugger] Power Surge [2*]
 
 
 ***
 
-## Kindle
+## Kindle (will need some adjustments)
 
 ### Statistics
 
@@ -1755,17 +1765,19 @@ None | N/A | N/A | N/A |
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
-* 
+* [+40/+0] on Urban Tiles {Owned units}
+* [-10/+0] on Plains & Pavement {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* [+0/+1] per city {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Urban Blight (COP) [3*]
+* -3 HP damage {enemy units on properties}
+* [+40/+0] on Urban Tiles {Owned units} 
 
-### ??? (SCOP) [?*]
-*
+### High Society (SCOP) [6*]
+* [+90/+0] on Urban Tiles {Owned units}
+* [+5/+0] per city {Owned Units}
 
 ### Description 
 
@@ -1792,7 +1804,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Jugger] Fireworks [1*]
+* [Koal] Flash Point [1*]
 
 ***
 
@@ -1804,7 +1817,7 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Specialty]** Defense.
+* **[Specialty]** Defense
 * **[Hit]** Helping others
 * **[Miss]** Dishonor
 
