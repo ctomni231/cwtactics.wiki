@@ -1973,6 +1973,7 @@ Green Earth
 ### Synergy
 
 * **[???]** ? [?*]
+***
 
 ## 2nd Pass
 ***
