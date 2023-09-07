@@ -1519,7 +1519,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Lash] Bruise Cruise [1*]
 
 
 ***
@@ -1528,24 +1528,27 @@ None | N/A | N/A | N/A |
 
 ### Statistics
 
-* **[Specialty]** Increased Firepower based on [Terrain](https://advancewars.fandom.com/wiki/Terrain) defense
+* **[Specialty]** Increased Firepower based on Terrain
 * **[Hit]** Getting her way
 * **[Miss]** Not getting it
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* Units gain 10% offense per terrain star. {Owned Units (includes air)}
 
-* Units gain 10% offense per terrain star. {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
 * Terrain Stars can only be reduced by 50% (rounded down) {owned units}
-* 
+* HP Reduction doesn't affect terrain defense {owned units}
 
-###  ??? (COP) [?*]
-* 
+###  Terrain Tactics (COP) [3*]
+* Perfect Movement [Clear & Rain] {Owned Units} 
+* +1 Terrain Star
 
-### ??? (SCOP) [?*]
-*
+### Prime Tactics (SCOP) [7*]
+* Perfect Movement [Clear & Rain] {Owned Units} 
+* Double Terrain Stars {Owned Units}
+* 0 Star Terrain becomes 1 Star Terrain {owned Units}
 
 ### Description 
 
@@ -1572,7 +1575,9 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Hawke] Rebel Yell [1*]
+* [Flak] Bruise Cruise [1*]
+* [Sonja] Brainstorm [1*]
 
 
 ***
@@ -1588,16 +1593,19 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+*  -10% to Cost Multipier after CO power use {Owned Units} 
+* **[Acid]** Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* [(+1 x Current Day or Turn} +10/+0] {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Sideslip (COP) [2*]
+* +1 Movement {Owned Units}
+* [+10/+0] {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Sidewinder (SCOP) [5*]
+* +1 Movement {Owned Units}
+* [+20/+0] {Owned Units}
 
 ### Description 
 
@@ -1624,7 +1632,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Koal] Creepy Crawly [1*]
 
 
 ***
@@ -1640,16 +1648,19 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+10/+0] {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* HP Reduction doesn't affect damage output {owned units}
+* Luck is maximum {owned units}
 
-###  ??? (COP) [?*]
-* 
+###  Black Wave (COP) [5*]
+* +1 HP Damage {Enemy Units}
+* +1 HP Heal (Own Units}
 
-### ??? (SCOP) [?*]
-*
+### Black Storm (SCOP) [9*]
+* +2 HP Damage {Enemy Units}
+* +2 HP Heal (Own Units}
 
 ### Description 
 
@@ -1676,7 +1687,8 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* [Lash] Rebel Yell [1*]
+* [Andy] Shaky Alliance [1*]
 
 
 ***
@@ -1692,10 +1704,12 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+*  [+10/+0] {Ownbed Units}
+* -1 Daily Repair {Owned Units}
+* **[Life Drain]** End of Damage Calculations you gain 1/10 HP Back. (needs to equal 10% defense) {owned Units} 
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* +1 Repair Heal {Owned Units}
 
 ###  ??? (COP) [?*]
 * 
