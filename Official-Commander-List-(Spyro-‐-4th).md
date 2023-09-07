@@ -599,62 +599,6 @@ None | N/A | N/A | N/A |
 
 ***
 
-
-
-## Carla [New]
-
-### Statistics
-
-* **[Specialty]** Repaired units 
-* **[Hit]** Machines
-* **[Miss]** Waking up late
-* **[Veteran Rank]** 2 limit
-
-### Daily Ability (D2D)
-
-* -1 Daily Fuel {owned land & air units}
-* [+20/+0]% {owned repaired units}
-
-
-### Commander Zone (COZ) [0~2 Range]
-*
-
-###  Horsepower (COP) [3*]
-* Full resupply {owned units adjacent to owned vehicle or air units}
-* +1 move {owned tread and air units}
-* [+20/+0] {owned repaired units}
-
-### Hybrid Eccentric (SCOP) [7*]
-*Full resupply {owned units adjacent to owned vehicle or air units}
-* +2 move {owned tread and air units}
-* [+20/+20] {owned repaired units}
-
-### Description 
-
-
-### Leader Unit - ??? (from ???)
-#### Traits
-| Move | Move Type | Vision | Fuel | Defense Estimate |
-| --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
-##### Weapon 1:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-##### Weapon 2:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-#### Abilities
-* 
-#### Summary
-*
-### Synergy
-*
-
-***
-
 # Blue Moon
 
 
@@ -1414,60 +1358,6 @@ None | N/A | N/A | N/A |
 
 ***
 
-## Faust [New]
-
-### Statistics
-
-* **[Specialty]** ???
-* **[Hit]** Anything his master wants
-* **[Miss]** Ladybugs (They are scary}
-
-### Daily Ability (D2D)
-* **[Veteran Rank]** +1 HP to all healing sources {owned units}
-*  Free Repair Cost {owned units}
-* +50% Build Rate to Temp Buildings {Owned Units}
-*  Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
-
-### Commander Zone (COZ) [0~2 Range]
-* +1 HP Heal {Owned Units}
-
-###  Hyper Repair (COP) [2*]
-* +2 HP Heal {Owned Units}
-
-### Hyper Upgrade (SCOP) [6*]
-* +5 HP Heal {Owned Units}
-* [+20/0]% {Owned Units}
-* +1 movement {Owned Units}
-
-### Description 
-
-
-### Leader Unit - ??? (from ???)
-#### Traits
-| Move | Move Type | Vision | Fuel | Defense Estimate |
-| --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
-##### Weapon 1:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-##### Weapon 2:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-#### Abilities
-* 
-
-#### Summary
-*
-
-### Synergy
-*
-
-***
-
 ## Flak
 
 ### Statistics
@@ -1706,16 +1596,17 @@ None | N/A | N/A | N/A |
 
 *  [+10/+0] {Ownbed Units}
 * -1 Daily Repair {Owned Units}
-* **[Life Drain]** End of Damage Calculations you gain 1/10 HP Back. (needs to equal 10% defense) {owned Units} 
+* **[Life Drain]** End of Damage Calculations you gain 1/10 HP Back. (needs to equal 10% defense) {owned Units}. 
 
 ### Commander Zone (COZ) [0~2 Range]
-* +1 Repair Heal {Owned Units}
+*  2/10 HP absorb heal per 1 HP when damage is lethal (will need adjusted to d2d) {Owned Units}
+* +1 HP Repair Heal {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  None (COP) [0*]
+* So powerful, he doesn't need a CO Power.
 
-### ??? (SCOP) [?*]
-*
+### Ex Machina (SCOP) [10*]
+* 1 [0~3] range 5 HP damage crippling bolt (highest combined HP or highest funds value)
 
 ### Description 
 
@@ -1742,7 +1633,7 @@ None | N/A | N/A | N/A |
 *
 
 ### Synergy
-*
+* None
 
 
 ***
@@ -1758,15 +1649,18 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+30/+0] 
+*
+
 
 ### Commander Zone (COZ) [0~2 Range]
 *
 
-###  ??? (COP) [?*]
+###  Overclock (COP) [3*]
 * 
 
-### ??? (SCOP) [?*]
+### System Crash (SCOP) [7*]
+* 
 *
 
 ### Description 
@@ -2547,5 +2441,116 @@ None | N/A | N/A | N/A |
 
 ***
 
+## Freelance
 
+***
+
+## Carla [New]
+
+### Statistics
+
+* **[Specialty]** Repaired units 
+* **[Faction]** Orange Star
+* **[Hit]** Machines
+* **[Miss]** Waking up late
+* **[Veteran Rank]** 2 limit
+
+### Daily Ability (D2D)
+
+* -1 Daily Fuel {owned land & air units}
+* [+20/+0]% {owned repaired units}
+
+
+### Commander Zone (COZ) [0~2 Range]
+*
+
+###  Horsepower (COP) [3*]
+* Full resupply {owned units adjacent to owned vehicle or air units}
+* +1 move {owned tread and air units}
+* [+20/+0] {owned repaired units}
+
+### Hybrid Eccentric (SCOP) [7*]
+*Full resupply {owned units adjacent to owned vehicle or air units}
+* +2 move {owned tread and air units}
+* [+20/+20] {owned repaired units}
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+#### Abilities
+* 
+#### Summary
+*
+### Synergy
+*
+
+
+## Faust [New]
+
+### Statistics
+
+* **[Specialty]** ???
+* **[Faction]** Enemy
+* **[Hit]** Anything his master wants
+* **[Miss]** Ladybugs (They are scary}
+
+### Daily Ability (D2D)
+* **[Veteran Rank]** +1 HP to all healing sources {owned units}
+*  Free Repair Cost {owned units}
+* +50% Build Rate to Temp Buildings {Owned Units}
+*  Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
+
+### Commander Zone (COZ) [0~2 Range]
+* +1 HP Heal {Owned Units}
+
+###  Hyper Repair (COP) [2*]
+* +2 HP Heal {Owned Units}
+
+### Hyper Upgrade (SCOP) [6*]
+* +5 HP Heal {Owned Units}
+* [+20/0]% {Owned Units}
+* +1 movement {Owned Units}
+
+### Description 
+
+
+### Leader Unit - ??? (from ???)
+#### Traits
+| Move | Move Type | Vision | Fuel | Defense Estimate |
+| --- | --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | ??? 
+##### Weapon 1:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+##### Weapon 2:
+| Name | Ammo | Range | Damage Estimate |
+| --- | --- | --- | --- | 
+??? | ??? | ??? | ??? | 
+
+#### Abilities
+* 
+
+#### Summary
+*
+
+### Synergy
+*
+
+***
 
