@@ -2049,23 +2049,28 @@ Rally Cry (SCOP) [7*]
 
 ### Statistics
 
-* **[Specialty]** Large CO Zone, High Firepower 
+* **[Specialty]** Large CO Zone
 * **[Hit]** Honor
 * **[Miss]** Killers
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* **[Veteran Rank]** None replaced by Ace Rank
+* Gets Access to Ace Rank. {Player}
+*  Zone does not Grow
+* Morale Bar doesn't reset on CO Unit Death {Player}
+* Units lose morale when killed {owned units}
 
-*  4 limit
 
 ### Commander Zone (COZ) [0~5 Range]
-*
+* [+10/+10] {Owned Units}
+* Owned units can rank up outside CO Zone {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  Encourge (COP) [3*]
+* [+10/+10] {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Braveheart (SCOP) [5*]
+* [+10/+10] {Owned Units}
+* First-strike counterattacks (vs. more expensive enemy units) {owned units}
 
 ### Description 
 
@@ -2107,17 +2112,25 @@ Rally Cry (SCOP) [7*]
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
-*  4 limit
+* [+20/+0] {Owned Indirects Units}
+* [-20/+0] {Owned Direct Vehicle & Air Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* [+0/+10] {Owned Indirects}
+* Pefect Vision (Piercing Vision + Vision cannot be reduced) {owned units}
+* Hidden in Forests, Ruins and Reefs {owned Non-CO indirect units}
 
-###  ??? (COP) [?*]
-* 
 
-### ??? (SCOP) [?*]
-*
+###  Trick Shot (COP) [3*]
+* +1 Range {Owned Indirects}
+* [+5/+0] per tile unit is seperated from it's target {owned indirect units}
+* First Indirect to  fire gets +5 Range {owned indirects}
+
+### Long Shot (SCOP) [7*]
+* Max Range set to 8 {owned non-carrier indirects}
+* +2 Range to carrier {owned carriers}
+* [+5/+0] per tile unit is seperated from it's target {owned indirect units}
+
 
 ### Description 
 
@@ -2160,16 +2173,22 @@ Rally Cry (SCOP) [7*]
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+30/+0] {Owned Air Units}
+* [+0/-10] {Owned Units}
+* Units only lose half as much firepower from damage {Owned Units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+### Commander Zone (COZ) [0~1 Range]
+* (+50/+0) vs. non-retaliating enemy units {owned units}
+* +10% counterattack for each owned destroyed unit this turn {owned units}
 
-###  ??? (COP) [?*]
-* 
+###  Sonic Boom (COP) [3*]
+* +1 movement {owned Units}
+* Counter-attacks are performed as if with full HP at all times {owned units}
 
-### ??? (SCOP) [?*]
-*
+### Shock Wave (SCOP) [7*]
+* +2 movement {owned Units}
+* -1 HP Damage {Enemy Units}
+* HP Reduction doesn't affect damage output {owned unit
 
 ### Description 
 
