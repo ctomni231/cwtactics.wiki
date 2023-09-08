@@ -2224,7 +2224,7 @@ Rally Cry (SCOP) [7*]
 
 ***
 
-## Greyfield (This one will need to be worked on)
+## Greyfield (will need ajdustment)
 
 ### Statistics
 
@@ -2236,6 +2236,7 @@ Rally Cry (SCOP) [7*]
 ### Daily Ability (D2D)
 
 * [+20/+0]% {owned units that cost more than 10000G}
+
 * [+0/+20]% {Owned Copter & Naval units}
 * [+0/-10]% {owned soldiers}
 
@@ -2247,13 +2248,17 @@ Rally Cry (SCOP) [7*]
 * +2 HP Heal {owned indirects} or all {owned units} 
 * (His CO zone is supposed act like a mobile carrier for all units)
 
-###  High Command (COP) [3*]
+###  Supply Raid (COP) [3*]
 * Restores Full (Owned Units)
-* 
+* [+20/+0]% {owned units that cost more than 10000G}
+* [+0/+20]% {Owned Copter & Naval units}
 
-### Holy Wraith (SCOP) [7*]
-* Light Beams does 2 HP damage to 1 out of ever 5 units (highest funds HP, x10 capturing infantry, capture mechs x5) {Enemy units}
-*
+
+### High Command (SCOP) [7*]
+* Restores Full (Owned Units)
+* Bombs rain on the field does 2 HP damage to 1 out of ever 5 units (highest funds HP, x10 capturing infantry, x5 capturing mechs) {Enemy units}
+* [+40/+0]% {owned units that cost more than 10000G}
+*[+0/+40]% {Owned Copter & Naval units}
 
 ### Description 
 
