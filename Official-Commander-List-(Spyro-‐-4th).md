@@ -2224,7 +2224,7 @@ Rally Cry (SCOP) [7*]
 
 ***
 
-## Greyfield
+## Greyfield (This one will need to be worked on)
 
 ### Statistics
 
@@ -2241,12 +2241,18 @@ Rally Cry (SCOP) [7*]
 
 
 ### Commander Zone (COZ) [0~3 Range]
-*
+* Resupply Full {owned units}
+* Loaded units drop cargo if on legal tile (1 unit only)
+* Spawned units are ready to move {owned units}
+* +2 HP Heal {owned indirects} or all {owned units} 
+* (His CO zone is supposed act like a mobile carrier for all units)
 
-###  ??? (COP) [?*]
+###  High Command (COP) [3*]
+* Restores Full (Owned Units)
 * 
 
-### ??? (SCOP) [?*]
+### Holy Wraith (SCOP) [7*]
+* Light Beams does 2 HP damage to 1 out of ever 5 units (highest funds HP, x10 capturing infantry, capture mechs x5) {Enemy units}
 *
 
 ### Description 
@@ -2517,60 +2523,6 @@ Rally Cry (SCOP) [7*]
 
 ***
 
-## Carla [New]
-
-### Statistics
-
-* **[Specialty]** Repaired units 
-* **[Faction]** Orange Star
-* **[Hit]** Machines
-* **[Miss]** Waking up late
-* **[Veteran Rank]** 2 limit
-
-### Daily Ability (D2D)
-
-* -1 Daily Fuel {owned land & air units}
-* [+20/+0]% {owned repaired units}
-
-
-### Commander Zone (COZ) [0~2 Range]
-*
-
-###  Horsepower (COP) [3*]
-* Full resupply {owned units adjacent to owned vehicle or air units}
-* +1 move {owned tread and air units}
-* [+20/+0] {owned repaired units}
-
-### Hybrid Eccentric (SCOP) [7*]
-*Full resupply {owned units adjacent to owned vehicle or air units}
-* +2 move {owned tread and air units}
-* [+20/+20] {owned repaired units}
-
-### Description 
-
-
-### Leader Unit - ??? (from ???)
-#### Traits
-| Move | Move Type | Vision | Fuel | Defense Estimate |
-| --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
-##### Weapon 1:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-##### Weapon 2:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-#### Abilities
-* 
-#### Summary
-*
-### Synergy
-*
-
-
 ## Faust [New]
 
 ### Statistics
@@ -2625,4 +2577,5 @@ Rally Cry (SCOP) [7*]
 *
 
 ***
+
 
