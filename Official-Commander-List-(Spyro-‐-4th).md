@@ -2235,9 +2235,12 @@ Rally Cry (SCOP) [7*]
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+20/+0]% {owned units that cost more than 10000G}
+* [+0/+20]% {Owned Copter & Naval units}
+* [+0/-10]% {owned soldiers}
 
-### Commander Zone (COZ) [0~2 Range]
+
+### Commander Zone (COZ) [0~3 Range]
 *
 
 ###  ??? (COP) [?*]
@@ -2286,17 +2289,21 @@ Rally Cry (SCOP) [7*]
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
-*  4 limit
+* [+0/+30] {owned air units}
+* [+20/+0] Vs enemy unit cost < player unit cost {Owned Units}
+* -10% morale charge speed {owned units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* Air units have access to Ground Terrain Stars {owned units}
+* (+0/+20) vs. enemy units of different type {owned units} 
 
-###  ??? (COP) [?*]
-* 
+###  Wingman (COP) [4*]
+* [+0/+30] {Owned Air Units}
+* [+20/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
-### ??? (SCOP) [?*]
-*
+### Bad Company (SCOP) [7*]
+*[+0/+60] {Owned Air Units}
+*[+40/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
 ### Description 
 
@@ -2344,16 +2351,23 @@ Rally Cry (SCOP) [7*]
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* [+20/+20] {Owned Units}
+* Non-propety tiles repair for 1 HP  {owned Units}
+* Zone does not grow
 
-### Commander Zone (COZ) [0~2 Range]
-*
+### Commander Zone (COZ) [0~1 Range]
+* +2 Repair Heal {Owned Units}
 
-###  ??? (COP) [?*]
-* 
+###  None (COP) [0*]
+* So powerful, he doesn't need a CO Power.
 
-### ??? (SCOP) [?*]
-*
+
+### Miasma (SCOP) [10*]
+* The whole battle field turns green like a toxic cloud. {animation not ability} 
+* [+10/+10] {owned units}
+* -3 HP Damage non-properties {enemy units}
+* Properties Disabled {enemy units}
+* Fog of War {Enemy Units}
 
 ### Description 
 
@@ -2395,17 +2409,21 @@ Rally Cry (SCOP) [7*]
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* None she focus all her strength in CO Zone and powers. 
 
-*  4 limit
+### Commander Zone (COZ) [0~0 Range]
+* [+40/+30] {Owned Units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+###  Infero Strike (COP) [5*]
+*  1 [0~3] range 4 HP damage bomb (highest combined HP, gunboat mult 0.5x) {Enemy Units}
+* Tiles impacted are set on fire.
+* [+30/+0] {Owned Units} 
 
-###  ??? (COP) [?*]
-* 
-
-### ??? (SCOP) [?*]
-*
+### Firestorm (SCOP) [9*]
+* 4 [0~3] range 2 HP damage bomb (highest combined HP, gunboat mult 0.5x) {Enemy Units}
+* The next damage bomb cannot overlap with the first. {Enemy Units}
+* Tiles impacted are set on fire.
+* [+50/+0] {Owned Units}  
 
 ### Description 
 
@@ -2449,16 +2467,22 @@ Rally Cry (SCOP) [7*]
 
 ### Daily Ability (D2D)
 
-*  4 limit
+* Perfect Movement [All Weather] {Owned Units}
+* [-10/-10] {Owned Units}
+* Weather Immunity {owned units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+### Commander Zone (COZ) [0~3 Range]
+* [+20/+0] {Owned Units}
+* +1 Repair Heal in clear weather {Owned Units}
+* +1 HP Heal in non-clear weather {owned Units}
 
-###  ??? (COP) [?*]
-* 
 
-### ??? (SCOP) [?*]
-*
+###  Stormfront (COP) [3*]
+* Random Weather for 1 Day {Battlefield}
+
+### Enigma (SCOP) [7*]
+* Random Weather for 3 Day {Battlefield}
+* +1 Movement {Owned Units}
 
 ### Description 
 
