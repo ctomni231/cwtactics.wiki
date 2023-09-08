@@ -1872,23 +1872,28 @@ Trial of Woe (SCOP) [5*]
 
 ### Statistics
 
-* **[Specialty]** Ground Units
+* **[Specialty]** Ground Units & Fog of War
 * **[Hit]** Teasing Will
 * **[Miss]** Flying
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* [+20/+0] in Hiding Places {Owned Units}
+* [-10/+0] {Owned Air Units}
 
-*  4 limit
+### Commander Zone (COZ) [0~1 Range]
+* [+20/+20] {owned Ground Units}
+* Set to 2 Terrain Stars unless terrain naturally has more {owned ground units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+###  Night Vision (COP) [3*]
+* +1 Percing Vison {owned ground units}
+* Causes 1 Day of Fog of War {battlefleld}
+* [+20/+0]% if the opponent couldn’t see the unit before it moved/attacked {owned ground units}
 
-###  ??? (COP) [?*]
-* 
-
-### ??? (SCOP) [?*]
-*
+### Espionage (SCOP) [7*]
+* +2 Percing Vison {owned ground units}
+* [+40/+0]% if the opponent couldn’t see the unit before it moved/attacked {owned ground units}
+* [+20/+0]% {owned ground units}
 
 ### Description 
 
@@ -1931,17 +1936,23 @@ Trial of Woe (SCOP) [5*]
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* [+10/+0] {Owned Direct-Ground Units}
+* [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
+* [-20/+0] {Non-Direct Ground Units}
 
-*  4 limit
+Commander Zone (COZ) [0~2 Range]
+* If ally unit waits inside zone, they can move again, but waiting a second time makes them go into wait move. {Owned non-CO & Leader Units}
+* [+0/-20] Reanimated units when not in wait {owned non-CO units}
+* (+5/+0) per morale star charged {owned CO units}
 
-### Commander Zone (COZ) [0~2 Range]
-*
+Inspire (COP) [3*]
+* [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
+* 1 Movement {Direct-Ground Units}
 
-###  ??? (COP) [?*]
-* 
-
-### ??? (SCOP) [?*]
-*
+Rally Cry (SCOP) [7*]
+* [+20/+0] {Direct-Ground Units}
+* [+40/+0] Vs enemy unit cost > player unit cost {Owned Units}
+* +2 Movement (Direct-Ground units)
 
 ### Description 
 
@@ -1983,17 +1994,22 @@ Trial of Woe (SCOP) [5*]
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
-*  4 limit
+* [+10/+10] {Owned Units}
+* -10% Capture Rate {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*
+* +[10/+0] on non-properties {owned units}
+* +[20/+0] units with 5 vision (your scouts) {owned units}
 
-###  ??? (COP) [?*]
-* 
+###  Deep Strike (COP) [4*]
+* [+10/+10] {Owned Units}
+* +1 Movements {Owned Units}
+* +1 Range {Owned Indirect Units} 
 
-### ??? (SCOP) [?*]
-*
+### Mega Strike (SCOP) [7*]
+* [+20/+20] {Owned Units}
+* +2 Movements {Owned Units}
+* +2 Range {Owned Indirect Units} 
 
 ### Description 
 
@@ -2042,7 +2058,7 @@ Trial of Woe (SCOP) [5*]
 
 *  4 limit
 
-### Commander Zone (COZ) [0~2 Range]
+### Commander Zone (COZ) [0~5 Range]
 *
 
 ###  ??? (COP) [?*]
