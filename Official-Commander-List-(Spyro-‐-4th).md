@@ -183,6 +183,8 @@ None | N/A | N/A | N/A |
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** [+30/+0] {owned non-soldier direct units}
+* **[Veteran Rank]** [+0/-20] {vs. enemy indirect attacks}
 * [+20/+0} {Owned Non-soldier Direct Units}
 * [-10/+0] {Owned Indirect Units}
 * -1 Range {Owned Indirect Units}
@@ -201,23 +203,24 @@ None | N/A | N/A | N/A |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Calvary Tank (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+8 | Treads | 2 | 70 | 100% as Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cannon | 6 | 1-1 | 100% as Tank | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as Tank | 
 
 #### Abilities
-* 
+* Perfect Movement [Clear] for non-river tiles.
+* Cannot benefit from Terrain Defense.
 
 #### Summary
 *
