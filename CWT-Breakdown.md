@@ -49,7 +49,7 @@ The damage formula of Custom Wars Tactics is a 50/50 blend of both the Advance W
 This was made to convert AWDoR defense values into the literal damage percentages for AW2. It is my quick reference for handling how many stars certain defensive values is in AWDoR. For instance, AWDoR Commander Waylon has 410 defense, so that would translate to about 7.5* (100 atk / 175 def) when converting to Advance Wars 2. This chart helps with those types of conversions.
 
 | Stars | AW2 | AWDoR | CWT |
-| :---: | | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: |
 | 0* | 55% | 100/100 (0*) | 55% |
 | 1* | 49% | 100/111 (1*) | 49% |
 | 2* | 44% | 100/125 (2*) | 44% |
@@ -64,6 +64,8 @@ This was made to convert AWDoR defense values into the literal damage percentage
 | 9* | 5% | 100/1000 (90*) | 16% |
 | 9.9* | 1% | 100/2000 (190*) | 14% |
 | 10* | 0% | 100/10000 (990*) | 13% |
+
+
 
 Design Document Information
 
