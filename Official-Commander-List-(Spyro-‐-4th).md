@@ -261,7 +261,7 @@ None | N/A | N/A | N/A |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Commmando (from Mech)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
@@ -351,10 +351,10 @@ Machine Gun | Infinite | 1-1 | 100% as Recon |
 * **[Specialty]** Plains & Wastelands 
 * **[Hit]** Clubbin'
 * **[Miss]** Easy Listening 
-* **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** Upon enemy power activation, cripples enemy units on plains or wastelands
 * [+20/+10] on Plains & Wastelands Tiles {Owned Units}
 * [+10/+0] {owned non-bike Vehicle units}
 * Perfect Movement [All Weather]  on [PLIN] & [WTLD] Tiles {Owned Units}
@@ -410,10 +410,10 @@ None | N/A | N/A | N/A | N/A
 * **[Specialty]** Base Repairs
 * **[Hit]** Hard Work
 * **[Miss]** Excuses
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** Targeted Non-Lethal Projectile Range +1 [Ex: 0~2 -> 0~3]
 * -50% Repair Cost {Owned Units}
 *  +2 Repair Rate {Owned Units}
 * Can Repair on Netural Propteries at set 100% Repair Cost & +50% Repair Rate {owned units}
@@ -435,23 +435,23 @@ None | N/A | N/A | N/A | N/A
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Radar Missiles (from Missiles)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Mud/Bike Tires | 5 | 50 | 100% as Missiles 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Scud Missiles | 6 | 3-8 | 100% as Missiles | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Reduces air damage by 50% within it's vision range.
 
 #### Summary
 *
@@ -474,10 +474,11 @@ None | N/A | N/A | N/A | N/A
 * **[Specialty]** Snow
 * **[Hit]** Warm Boots
 * **[Miss]** Rain Clouds
-* **[Veteran Rank]** 2 limit
+
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** Weather during powers last 1 extra day​​
 * +1 Movement when in Snow {Owned Units}
 * Snow Immunity {owned Units}
 * Rain Penalty {owned Units}
@@ -498,23 +499,23 @@ None | N/A | N/A | N/A | N/A
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Frost Tank (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Treads | 2 | 60 | 100% as Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+(Cryro Command) | 3 | 0-5 | N/A | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cryo Grenades | Infinite | 1-1 | 100% as Incenary Grenades | 
 
 #### Abilities
-* 
+* All fire abilities are replaced with ice.
 
 #### Summary
 *
@@ -532,10 +533,10 @@ None | N/A | N/A | N/A | N/A
 * **[Specialty]** Indirect Combat
 * **[Hit]** Cats
 * **[Miss]** Rats
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** [Veteran Rank] [+20/+0] {owned indirect units}
 * +1 Range {owned indirect units}
 * [-20/+0] {Owned non-indirect units}
 
@@ -553,22 +554,24 @@ None | N/A | N/A | N/A | N/A
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Siege Cannon (from Anti-Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+3 | Tread | 1 | 30 | 100% as Anti-Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Heavy Cannon | 3 | 3-10 | 100% as Rockets | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 #### Abilities
-* 
+* Does not gain Range from D2D, COZ or Powers
+* [+5/+0] Base Luck per additional Range from D2D, CoZ, and Powers
+
 #### Summary
 *
 ### Synergy
@@ -585,10 +588,9 @@ None | N/A | N/A | N/A | N/A
 * **[Specialty]** Cheap Units
 * **[Hit]** Olaf and Grit
 * **[Miss]** Black Hole
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
+* **[Veteran Rank]** Increases deployment funds by 25% during powers
 * -20% Unit Price {owned Units}
 * [-10/-10] {Owned Units}
 
@@ -604,20 +606,20 @@ None | N/A | N/A | N/A | N/A
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Partisan (from Infantry)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+3 | Mech | 2 | 99 | 100% as a Mech 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Firebomb | 1 | 1-1 | 100% as Artilery (Vs Soldiers) & Same as Mech (Vs Vehicles) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Rifle | Infinite | 1-1 | 90% of Infantry | 
 
 #### Abilities
 * 
@@ -638,9 +640,9 @@ None | N/A | N/A | N/A | N/A
 * **[Specialty]** Extra War Funds
 * **[Hit]** Truffles
 * **[Miss]** Pork rinds
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+**[Veteran Rank]** Cannot charge Morale during activation of her powers {enemy players}
 * +100G Income per day
 * +20% Conversion of Damage to Funds
 
