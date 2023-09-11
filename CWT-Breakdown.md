@@ -75,7 +75,7 @@ I want this to be an iterative process, the goal is to slowly chip away at any b
 
 Without further delay, I’ll be laying out all design elements into chapters for organization purposes. When completed, I will probably create a table of contents for quick browsing of the material until we can get a final draft completed of the data. This document will cover the first initial drafts of what the game play of Custom Wars Tactics will consist of.
 
-0.1 Game philosophy
+# 0.1 Game philosophy
 
 Before going to in-depth, I want you to know my yardstick for improving Advance Wars. Every game has problems, but I feel the closest game comparator to Advance Wars is Chess. This brings in some pretty distinct philosophies when improving the game from a multiplayer setting.
 
@@ -85,19 +85,19 @@ The map must be constant, and items within it must have clear distinction
 
 In short, when making any choice regarding this game, I ask myself if such a concept would work for chess before proceeding to implement it. Chess gives us toys with a simple moveset, but the amount of complexity comes with how those toys interact. That essence is a major part of what I feel is the ‘core of Advance Wars’, and each decision made I try not to detract too much with what made Advance Wars the game we know and love today.
 
-0.2 Rules of Engagement
+# 0.2 Rules of Engagement
 
 This document was a long time coming and was created to outline the direction of Custom Wars Tactics. To keep things concise, the plan is to make a game that will encompass the universes of Advance Wars 2, Advance Wars DS and Advance Wars Days or Ruin. Our goal is to expand and streamlining the experience without over-complicating the game
 
-0.2a - This game will not attempt to compromise the ability to create Advance Wars 2, Advance Wars Dual Strike, or Advance Wars Days of Ruin within the engine
+* 0.2a - This game will not attempt to compromise the ability to create Advance Wars 2, Advance Wars Dual Strike, or Advance Wars Days of Ruin within the engine
 
 We will try to encompass all the Advance Wars games and their mechanics under the engine roof to the best of our ability. Even if this game idea doesn’t hold up, we can always fall back to the base games and build up from there.
 
-0.2b - This engine will attempt to host custom elements
+* 0.2b - This engine will attempt to host custom elements
 
 Our engine will be built from parts used to create custom elements in the game. With enough time and interest, people can build their own custom elements in the game. The process of creation is not guaranteed to have a user interface, but it’ll most likely need a text editor for simple changes, and some scripting knowledge in JavaScript for bigger changes.
 
-0.2c - This engine will try to cover as many architectures as possible
+* 0.2c - This engine will try to cover as many architectures as possible
 
 We will try and build as close to the metal in JavaScript to cover as many architectures as possible. In short, we’ll have an interface that works for the following:
 
@@ -107,48 +107,48 @@ Macintosh PC
 Android Phones and Tablets
 Apple Phones and Tablets
 
-0.2d - This engine will try to tackle Versus/Multiplayer first, and build on single player experiences second
+* 0.2d - This engine will try to tackle Versus/Multiplayer first, and build on single player experiences second
 
 This is more of order of operations, but the game base we are working on has to be as smooth and functional as possible before moving on to anything bigger. The game has to work well, and all core features (basic game play, unit functionality, graphics, menus) should be in before moving on to any bigger features (campaigns, in-game lobbies, war rooms, etc).
 
-1.0 Unit List
+# 1.0 Unit List
 
 The core of the game lies in the units, and it is a primary focus of Custom Wars Tactics. Of the units, there are ones that I’d like to refer to as Core units, which reduces the list to a main roster of units that’ll be always available in the game. The job of the core units is to represent the Advance Wars games of AW2, AWDS, and AWDoR, while giving each unit a distinct role in the game. Underlined units are the ones that are representative of their class in AW.
 
-Infantry - Cheap, quick, low damaging, captures buildings
-Mech - Heavier, slow but consistent, moderate damage, capture buildings
-Bike - Quick, low damage, capture buildings
-Recon - Quick, good in Fog Of War, spot, uniquely can fire and use assist, early harassment
-Flame Tank (Flare) - Quick, aids in Fog Of War, anti-terrain defense, mid-game harassment, flamethrower unit
-Anti-Air - Excellent against air and infantry, slightly weak against vehicles and other tanks
-Tank - Well balanced ground offensive and defensive option, great vs vehicles and inf
-Medium Tank - Stronger than tank with a little less movement
-Heavy Tank - Stronger that Md. tank with the least movement
-NeoTank - Stronger than Heavy tank with a little more movement
-Artillery - Indirect unit with tiny range, cheap ground attacker
-Anti-tank - Indirect unit with tiny range, strong contender vs Tanks and copters
-Rockets - Indirect unit with moderate range, strong contender vs Naval
-Missiles - Indirect unit with moderate range, strong contender vs Stealth
-Piperunner - Indirect unit only capable of running on pipes, can fire on all unit types
-APC (Rig) - Made for repairing units, ferrying soldiers, and building temporary facilities
-Interceptor (Fighter) - Direct unit based on air to air combat, king of the skies?
-Bomber - Direct unit based on air to ground combat
-Stealth - Air unit that can hide and fire on all unit types
-Duster (Lt. Fighter) - Direct air unit based on ground and air harassment
-Striker (Seaplane) - Direct air unit made for heavy harassment
-Black Bomb (Nuke) - An exploding missile that weakens (but doesn’t kill) units in range
-Battle Copter - Air unit for harassing ground units, strength comparable to Tank
-Transport Copter - An air unit made for ferrying soldiers
-Battleship - AWDS driven, boasts largest indirect range with great damage
-Destroyer - AWDoR Battleship with a disadvantage against ships, move and fire
-Carrier - AWDS Carrier able to produce, launch, and load air units, indirect anti-air
-Submarine - Capable of diving, menace to landers, battleships, and destroyers
-Cruiser - Direct unit menace to air units and submarines
-Lander - Ferries Land units
-Black Boat - Builds buildings, heals and repairs units for little HP
-Gun Boat - One shot weapon, ferries foot soldiers
+* Infantry - Cheap, quick, low damaging, captures buildings
+* Mech - Heavier, slow but consistent, moderate damage, capture buildings
+* Bike - Quick, low damage, capture buildings
+* Recon - Quick, good in Fog Of War, spot, uniquely can fire and use assist, early harassment
+* Flame Tank (Flare) - Quick, aids in Fog Of War, anti-terrain defense, mid-game harassment, flamethrower unit
+* Anti-Air - Excellent against air and infantry, slightly weak against vehicles and other tanks
+* Tank - Well balanced ground offensive and defensive option, great vs vehicles and inf
+* Medium Tank - Stronger than tank with a little less movement
+* Heavy Tank - Stronger that Md. tank with the least movement
+* NeoTank - Stronger than Heavy tank with a little more movement
+* Artillery - Indirect unit with tiny range, cheap ground attacker
+* Anti-tank - Indirect unit with tiny range, strong contender vs Tanks and copters
+* Rockets - Indirect unit with moderate range, strong contender vs Naval
+* Missiles - Indirect unit with moderate range, strong contender vs Stealth
+* Piperunner - Indirect unit only capable of running on pipes, can fire on all unit types
+* APC (Rig) - Made for repairing units, ferrying soldiers, and building temporary facilities
+* Interceptor (Fighter) - Direct unit based on air to air combat, king of the skies?
+* Bomber - Direct unit based on air to ground combat
+* Stealth - Air unit that can hide and fire on all unit types
+* Duster (Lt. Fighter) - Direct air unit based on ground and air harassment
+* Striker (Seaplane) - Direct air unit made for heavy harassment
+* Black Bomb (Nuke) - An exploding missile that weakens (but doesn’t kill) units in range
+* Battle Copter - Air unit for harassing ground units, strength comparable to Tank
+* Transport Copter - An air unit made for ferrying soldiers
+* Battleship - AWDS driven, boasts largest indirect range with great damage
+* Destroyer - AWDoR Battleship with a disadvantage against ships, move and fire
+* Carrier - AWDS Carrier able to produce, launch, and load air units, indirect anti-air
+* Submarine - Capable of diving, menace to landers, battleships, and destroyers
+* Cruiser - Direct unit menace to air units and submarines
+* Lander - Ferries Land units
+* Black Boat - Builds buildings, heals and repairs units for little HP
+* Gun Boat - One shot weapon, ferries foot soldiers
 
-1.0a - Unit Attributes
+_1.0a - Unit Attributes_
 
 Attributes for a unit is the little icons that show up for a unit, split into ailments and static
 
@@ -163,7 +163,7 @@ Load - How many units are currently garrisoned within this unit
 Rank - The amount of rank your unit has amassed, either by kills or usage of CO powers in the game. Ranks currently are I (+5 atk/+5 def), II (+10 atk/+10 def), Veteran (+20 atk/+20 def) and Ace (+20 atk/+20 def) [x2 CO Zone Range]
 CO Unit - Shows when your unit is a commanding officer unit, which has the added bonus of emitting a Commanding Officer Zone which boosts stats for unit further.
 
-1.0b - Unit Movement Types
+_**1.0b - Unit Movement Types**_
 
 Infantry - Movement type of foot soldiers, able to traverse all terrain but sea but has difficulty passing rough terrain.
 Mech - Movement type of foot soldiers, able to traverse all terrain but sea equally
@@ -178,7 +178,7 @@ H.Air - Movement of jets - Unhindered movement over all terrain
 M.Air - Movement of bi-planes - Unhindered movement over all terrain
 L.Air - Movement of helicopters - Unhindered movement over all terrain
 
-1.1 Unit Abilities
+# 1.1 Unit Abilities
 
 This is a small look into abilities that exist for units both passive and impassive
 
@@ -255,7 +255,7 @@ Initially designed for Leader Units or the transport Copter, It deploys a 3HP no
 
 This ability is tied to mercenary units (and possibly neutral units). You can Recruit mercenary Units by sitting them on an allied property, and selecting recruit. Recruiting costs the full price of the unit, causes it to wait, and removes the mercenary status of the unit.
 
-1.2 Classic Unit Abilities
+# 1.2 Classic Unit Abilities
 
 This is a look into the classic abilities porting over from the original Advance Wars
 
@@ -339,7 +339,7 @@ This allows a unit to destroy itself, but the unit cannot be waiting for this to
 
 This allows a unit to heal a unit by a certain amount of HP, usually targeted but can also be in a radius around a unit.
 
-1.3 Damage Formulas
+# 1.3 Damage Formulas
 
 This section is for explaining the damage formulas within Custom Wars Tactics. CWT uses a combined damage formula capable of performing both games damage calculations.
 
@@ -347,16 +347,16 @@ This section is for explaining the damage formulas within Custom Wars Tactics. C
 
 A key of terms for describing damage formulas
 
-DMG% - Total Damage (expressed as a percentage)
-B - Base Damage (in damage chart) [Default: 55%]
-ATK% - Attacking CO attack value (130 for Kanbei) [Default: 100%]
-R - Random percentage (0% - 9%) [Default: 0%]
-ATKHP - HP of attacker - [Default: 10HP]
-AW2DEF% - AW2 Defending CO Defense Value (80 for Grimm) - [Default: 100%]
-AW2DTS - AW2 Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
-AW4DEF% - AWDoR Defending CO Defense Value (80 for Grimm) - [Default: 100%]
-AW4DTS - AWDoR Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
-DEFHP - HP of defender - [Default: 10HP]
+* DMG% - Total Damage (expressed as a percentage)
+* B - Base Damage (in damage chart) [Default: 55%]
+* ATK% - Attacking CO attack value (130 for Kanbei) [Default: 100%]
+* R - Random percentage (0% - 9%) [Default: 0%]
+* ATKHP - HP of attacker - [Default: 10HP]
+* AW2DEF% - AW2 Defending CO Defense Value (80 for Grimm) - [Default: 100%]
+* AW2DTS - AW2 Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
+* AW4DEF% - AWDoR Defending CO Defense Value (80 for Grimm) - [Default: 100%]
+* AW4DTS - AWDoR Defending Terrain Stars (plain = 1, wood = 2) - [Default: 0TS]
+* DEFHP - HP of defender - [Default: 10HP]
 
 1.3b - AW2 (Advance Wars - Black Hole Rising) Damage Formula
 
@@ -370,7 +370,7 @@ DMG% = [B * (ATKHP / 10) * ATK%] / (DEF% + DTS * DEFHP / 10)
 
 DMG% = [(B * ATK% + R%) * ATKHP] * [200 - (AW2DEF% + AW2DTS * DEFHP)] / [1000 * (AW4DEF% + AW4DTS * DEFHP)]
 
-2.0 Terrain
+# 2.0 Terrain
 
 Terrain is the traversable land mass in Advance Wars. Terrain can either be traversable, destructible, or impassable. Determining which terrain affects which unit is done by the terrain cost mechanic, which tells you how much movement points is needed for a unit to cross a particular terrain. The other element of terrain is terrain stars, which tells you how much defense a unit will get on a particular traversable tile. Destructible terrain is always impassable until it is destroyed, in which it’ll turn into a passable tile. The two major factors which affect a terrain cost and terrain stars are CO abilities, weather, and in CWT, anything that casts fire on a tile.
 
@@ -401,7 +401,7 @@ Fire/Lava (FIRE) - A cracked tile revealing lava which causes a permanent fire e
 Wall (WALL) - A structure that blocks movement for all ground-units expect foot soldiers.
 Null/Void (NULL) - A tile that has 0 movement cost and is all black [created in AWBW]
 
-2.1 Terrain Abilities
+# 2.1 Terrain Abilities
 
 These are abilities of the terrain that specifically affect the tile itself and the operation of that tile
 
@@ -438,7 +438,7 @@ Rain - Rain prevents fire from settling on the tiles, negating all passive fire 
 Heatwave - Fire remains on board until heatwave ends
 Wind - Creates a spreading effect that will have fire spread to adjacent tiles
 
-3.0 Properties
+# 3.0 Properties
 
 Properties are an extension of terrain, and therefore share a lot of qualities with terrain and terrain type. One of the biggest defining features of properties is that they are the way the player interacts with the map. Properties can allow the player to retrieve funds, heal units, damage units, or build new units into the map. Some properties are destructible and have an Hit Point Value and a place on the damage table list. Below is a list of properties in the various games, and their function.
 
@@ -474,13 +474,13 @@ Capture Points - How much time a building takes in order to be captured and/or b
 Terrain Stars - Borrowed from terrain, it is the amount of defense a building gives a unit
 Funds - Certain properties give funds to a player each turn, which can be used to build, upgrade, and repair units.
 
-3.1 Inventions
+# 3.1 Inventions
 
 Inventions are special properties that allow special function on a turn by turn basis. They are mostly used for campaign in order to give an extra varied challenge and majority of invention take up more than 1x1 tiles of space on the board. Whether it be a natural barrier, or a cannon bent on destruction, inventions help make campaigns memorable.
 
 They aren’t important currently, but they will be later and will be listed at that point.
 
-3.2 Property Abilities
+# 3.2 Property Abilities
 
 This is the abilities that properties have within the game
 
@@ -492,7 +492,7 @@ This ability allows properties to build units of a certain type or group of type
 
 Firing allows an invention to fire a non-lethal danaging shot on an unsuspecting enemy unit. Firing can also be automatic, and will occur at the start of a turn.
 
-4.0 Commanding Officers
+# 4.0 Commanding Officers
 
 This sheet will go over the abilities and attributes associated with Commanding Officers, rather than talking about the commanding officers themselves. That topic is so broad, it’ll probably warrant its own sheet.
 
@@ -592,7 +592,7 @@ Losing your CO Unit for any reason will end the game in Defeat
 
 Anomaly Power can be described as being drawn from dimensional energy, and could be based on either an element or emotion.
 
-5.0 Menu
+# 5.0 Menu
 
 These go over the menu options for each screen
 
