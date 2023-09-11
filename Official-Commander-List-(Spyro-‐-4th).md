@@ -622,7 +622,8 @@ Firebomb | 1 | 1-1 | 100% as Artilery (Vs Soldiers) & Same as Mech (Vs Vehicles)
 Rifle | Infinite | 1-1 | 90% of Infantry | 
 
 #### Abilities
-* 
+* 2x Morale Bar gain {this unit}
+* +50% Capture Rate
 
 #### Summary
 *
@@ -659,23 +660,25 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Logi-Artillery (from Anti-Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Treads | 3 | 50 | 100% as Artillery 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Long Cannon | 6 | 2-5 | 100% as Artillery | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* [APC] Can resupply like apc {Owned Units}
+* Produces 100 gold per supply & 250 gold per ammo {Owned units]
+* [+10/+0] Vs Enemy units on 1 Star terrain or less.
 
 #### Summary
 *
@@ -697,10 +700,10 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** Air Unit Surprmacy 
 * **[Hit]** Lucky googles
 * **[Miss]** Swimming
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** Enemy can't counterattack {owned air units}
 * -2 fuel cost {Owned Air Units}
 * [+20/+10] {Owned Air Units}
 * [-20/+0] {Owned Naval Units}
@@ -721,23 +724,24 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Storm Fighter (from Fighter)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+9 | Air | 5 | 99 | 120% of Fighter 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Omni-Missiles | 6 | 1-1 | 100% of Fighter (Vs Air), 100% of Stealth (Vs Ground), Seaplane (Vs Naval) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* +100% Moral Charge with kills {This Unit}
+* Can use Assist Command against any unit.
 
 #### Summary
 *
@@ -761,6 +765,7 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** When an enemy power is activated, causes rain at end of turn
 * [+20/+20] {Owned Naval Units}
 * +1 Movement {owned Naval Units}
 * Rain Immunity {owned units}
@@ -774,32 +779,35 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ###  Tempest (COP) [4*]
 * -1 HP Damage {Enemy Units}
 * -50% remaining fuel drain {enemy units}
+* +1 Piercing Vision {Owned Units}
 
 ### Typhoon (SCOP) [7*]
-* Current weather is set to Snow
+* Current weather is set to Rain {Battlefield}
 * -2 HP Damage {Enemy Units}
 * -50% remaining fuel drain {enemy units}
+* +1 Piercing Vision {Owned Units}
 
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Missile Sub (from Sub)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Ship | 5 | 60 | 120% as Sub 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Missile | 5 | 3-8 | 100% as Battleship | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Can see hidden subs within it's vision Range
+* Cannot attack when Dived.
 
 #### Summary
 *
@@ -817,10 +825,10 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** Ground Units
 * **[Hit]** Dandelions 
 * **[Miss]** Unfit COs
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-
+* **[Veteran Rank]** +1 movement {owned vehicle direct units}
+* **[Veteran Rank]** +1 range {owned vehicle indirect units
 * [+20/+10] {Owned non-bike vehicles]
 * [-10/+0] {Owned Navy & Air Units}
 * Ignores Enemy CO Zone Abilities {Owned Units}
@@ -842,20 +850,20 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Tank Hunter (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Treads | 1 | 50 | 100% as MD Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+AP Cannon | 5 | 1-1 | 100% as Anti-Tank (Vs Tanks), 100% as MD Tank (Vs all but tanks) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as Md Tank | 
 
 #### Abilities
 * 
@@ -881,13 +889,14 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** 25% chance of indirect fire immunity during combat
 * [+0/+10] {Owned Units}
 * [+0/+20] (Vs indirect atacks) {owned units}
 * [+20/+0] if the unit has moved its full movement away from its starting space before attacking. {owned direct vehicles units}
 * [-10/+0] Vs enemy unit cost < player unit cost {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-*Assist can't target in zone {owned units}
+* Assist can't target in zone {owned units}
 * [+0%/+20%] {owned non-moved units}
 
 ###  Iron Shield (COP) [3*]
@@ -902,23 +911,24 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Chaperon (from Anti-Air)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Tread | 2 | 60 | 100% as Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Gatling | 6 | 1-3 | 100% as Anti-Air (VS Non-Air), 100% as Missiles (Vs Air) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Can reduce an enemy's attack power by their own unit strength once per enemy turn.
+* Can negate any indirect attack within its range.
 
 #### Summary
 *
@@ -941,9 +951,11 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** High quality units
 * **[Hit]** Sonja
 * **[Miss]** Computers
-* **[Veteran Rank]** 2 limit
+
 
 ### Daily Ability (D2D)
+
+* **[Veteran Rank]** [+10/+10] {Owned Units}
 * [+20/+20] {Owned Units}
 * +20% Unit Price {Owned Units}
 
@@ -960,23 +972,23 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Royal Guard (from MD Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Tread | 2 | 60 | 100% as Md Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cannon | 6 | 1-1 | 100% as Md Tank | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as MD Tank | 
 
 #### Abilities
-* 
+* +50% Counterattacks {owned Units}
 
 #### Summary
 *
@@ -995,10 +1007,10 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** Hidden HP & enhanced counterfire
 * **[Hit]** Computers
 * **[Miss]** Bugs
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** Mist of War {Enemy Units}
 * +1 Vision {Owned Units}
 * Hidden HP {Owned Units}
 * -1 terrain star {Enemy Units}
@@ -1021,23 +1033,25 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Spyplane (from Duster)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+8 | Air | 5 | 70 | 100% as Bomber 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A |  
 
 #### Abilities
-* 
+* Can detect where units are hiding. In woods or reefs during Fog of War that you can't see into, if an enemy unit is present a little arrow marker appears on the square to show this.
+* Can be built from Temp Airports at full prtice of duster.
+* Spotted Enemies lose all terrain stars.
 
 #### Summary
 *
@@ -1057,10 +1071,11 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** Foot Soldiers & Helicopters 
 * **[Hit]** Lazy, rainy days
 * **[Miss]** Busy malls
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **Veteran Rank]** (+20/+0) {owned copter units}
+* **[Veteran Rank]** +2 Movement {owned copter units}
 * [+20/+0] {Owned Foot Soldier Units} 
 * [+50/+0] {Owned Copter Units}
 * [-10/+0] {Owned Vehicle & Naval units}
@@ -1082,20 +1097,20 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Mobile Helipad (from APC)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+4 | Tread | 1 | 50 | 100% as APC 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A |  
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A |  
 
 #### Abilities
 * 
@@ -1114,13 +1129,13 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 
 ### Statistics
 
-* **[Specialty]** ??? 
+* **[Specialty]** High Firepower 
 * **[Hit]** Doughnuts
 * **[Miss]** Planning
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** +1 Movement {Owned Units}
 *  [+50/-20] {Owned Units}
 
 ### Commander Zone (COZ) [0~3 Range]
@@ -1136,23 +1151,24 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - AT Cycle (from Bike)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+8 | Mud/Bike | 3 | 50 | 100% as Bike 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cannon | 5 | 1-1 | 100% to Md Tank  | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A |  
+
 
 #### Abilities
-* 
+* None
 
 #### Summary
 *
@@ -1174,10 +1190,10 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** Domination 
 * **[Hit]** Invasion
 * **[Miss]** Peace
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** [+30/+0] when attacking enemy with less HP {owned units}
 * [+20/-10] {Owned Units}
 * Perfect Movement [Clear & Rain] {Owned Non-foot soldier Units} 
 
@@ -1196,23 +1212,24 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Robotic Infantry (from Infantry)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Mud/Bike Tires | 2 | 70 | 100% as Tank
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Autocannon | Infinite | 1-1 | Tank Secondary (Vs Soldiers & Copters), Tank Primary (Vehicles & Naval) | 
 
 #### Abilities
-* 
+* Has 20% chance of negating air attacks.
+*Has +20% Capture Rate.
 
 #### Summary
 *
@@ -1254,23 +1271,23 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Spitfire (from Bomber)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Air | 5 | 60 | 100% as Stealth 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Bombs | 6 | 1-2 | 100% as Bomber | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* [1~2] ballistic range
 
 #### Summary
 *
@@ -1310,20 +1327,20 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Spider Tank (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Infantry | 2 (3+ Mountains) | 70 | Same as MD Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cannon | 6 | 1-1 | Same as MD Tank | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | Same as MD Tank | 
 
 #### Abilities
 * 
@@ -1346,10 +1363,10 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** Extra movement & Fast CO Gauge
 * **[Hit]** His face
 * **[Miss]** Dirty things
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** +50% Morale Bar charge {Owned Units}
 *  -10% to Cost Multipier after CO power use {Owned Units} 
 * **[Acid]** Damage rounds down to nearest .1 HP after combat {enemy units}​​​​​​
 
@@ -1367,23 +1384,23 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Onyx Copter (from Copter)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Air | 3 | 99 | 120% as Copter 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Mini-Onyx Laser | 3 | 1-1 | 100% as Piperunner (Vs all but High Air) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 120% as Copter | 
 
 #### Abilities
-* 
+* Damage can ignore terrain defense.
 
 #### Summary
 *
@@ -1422,23 +1439,27 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Drone (from APC)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+8 | Air | 5 | 99 | 100% as Duster 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Adds +1 Range in vision range {owned indirect units}
+* Adds +1 Movement in vision range {owned direct Units}
+* [+10/+0] in vision range {owned Units}
+* Can still transport 1 Foot Soldier.
+* loses all temp building properties.
 
 #### Summary
 *
@@ -1461,12 +1482,13 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** Steals +1 HP per day {enemy units adjacent to owned properties}
 *  [+10/+0] {Ownbed Units}
 * -1 Daily Repair {Owned Units}
-* **[Life Drain]** End of Damage Calculations you gain 1/10 HP Back. (needs to equal 10% defense) {owned Units}. 
+* **[Life Drain]** End of Damage Calculations you gain 1/10 HP Back. {owned Units}. 
 
 ### Commander Zone (COZ) [0~2 Range]
-*  2/10 HP absorb heal per 1 HP when damage is lethal (will need adjusted to d2d) {Owned Units}
+*  2/10 HP absorb heal per 1 HP when damage is lethal  {Owned Units}
 * +1 HP Repair Heal {Owned Units}
 
 ###  None (COP) [0*]
@@ -1478,23 +1500,23 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Prism Tank (from MD Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+4 | Treads | 1 | 50 | 100% as MD Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Crystal Cannon | Infinite | 1-1 | 100% as MD Tank (VS Ground) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Attacks Heal same amount as damage delt to enemies.
 
 #### Summary
 *
@@ -1505,51 +1527,55 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 
 ***
 
-## Jugger (Will need serious work this is base and will need discussion)
+## Jugger
 
 ### Statistics
 
-* **[Specialty]** ???
+* **[Specialty]** Ammo Control
 * **[Hit]** Energy
 * **[Miss]** Static electricity
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-* [+10/+0] only when attacking {owned units}
-* [+0/+10] only when defending {owned units}
-* Luck is set to 0 {owned units}
+* [+30/+0] on primary weapons {Owned units}
+* +1 to ammo use {Owned units}
+* +20 Positve Base Luck {Owned Units}
+* -5 Negative Base Luck {Owned Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-* HP Hidden {owned units}
+* Positive luck is converted to defense {Owned Units}
+* Negative Base Luck drops to 0 {Owned Units}
 
 ###  Overclock (COP) [3*]
-* [+20/+0] only when attacking {owned units}
-* [+0/+20] only when defending {owned units}
+* Base Luck is set to 0 {Owned Units}
+* [+20/+0] on primary weapons {Owned units}
+* Units burn 10 fuel when they fire {Owned Units}
 
 ### System Crash (SCOP) [7*]
-* [+40/+0] only when attacking {owned units}
-* [+0/+40] only when defending {owned units}
+* Base Luck is set to 0 {Owned Units}
+* [+80/+0] on primary weapons {Owned units}
+* Units burn 20 fuel when they fire {Owned Units}
 
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Auto Tank (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Tread | 3 | 80 | 100% as MD Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Auto-Cannon | 5 | 1-1 | 100% as MD Tank  | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as MD Tank  | 
 
 #### Abilities
-* 
+* Once per turn counterattack is automatically actived when enmy unit moves into or through an adjacent space.
 
 #### Summary
 *
@@ -1568,9 +1594,9 @@ Rifle | Infinite | 1-1 | 90% of Infantry |
 * **[Specialty]** Roads
 * **[Hit]** Proverbs, Ramen
 * **[Miss]** Fondue
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* **[Veteran Rank]**  (+10/+0) {vs. enemy units with higher defense stars}
 * [+20/+20] Units on Pavement Tiles {Owned Units}
 * When at 0 move, his units may move an additional 1 space {Owned Units on pavement}
 
@@ -1591,20 +1617,20 @@ Trial of Woe (SCOP) [5*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Hot Tank (from Recon)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+12 [On ROAD Tiles] & 7 [Other legal tiles]| Tread | 2 | 80 | 100% as Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Laser Cannon | 9 | 1-1 | 120% as Tank (VS Ground) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
 * 
@@ -1620,7 +1646,7 @@ Trial of Woe (SCOP) [5*]
 
 ***
 
-## Kindle (will need some adjustments)
+## Kindle
 
 ### Statistics
 
@@ -1630,6 +1656,7 @@ Trial of Woe (SCOP) [5*]
 * **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+**[Veteran Rank]** +2 Terrain Stars to Propteries {owned units}
 * [+40/+0] on Urban Tiles {Owned units}
 * [-10/+0] on Plains & Pavement {owned units}
 
@@ -1647,23 +1674,25 @@ Trial of Woe (SCOP) [5*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Hover Artillery (from Anti-Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Hover | 5 | 50 | 100% as Anti-Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Pipe Cannon | 6 | 2-5 | 100% as Piperunner | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* All Terrain costs is 1.
+* 3 movement across water tiles
+* Cannot cross mountains
 
 #### Summary
 *
@@ -1688,7 +1717,7 @@ Trial of Woe (SCOP) [5*]
 
 ### Daily Ability (D2D)
 
-* **[Veteran Rank]** 
+* **[Veteran Rank]** During powers, immune to non-combat damage {owned units}
 * [+0/+10]% {Owned Units}
 * Owned temp properties repair for 1 HP. {owned units}
 * +1 move {owned loaded units}
@@ -1709,22 +1738,23 @@ Trial of Woe (SCOP) [5*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Medic Tank (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Tread | 2 | 60 | 100% as Flame Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+[Medic Strike Command] | 3 | 0-5 | None | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as Tank | 
 #### Abilities
-* 
+* Medic Strike does [0~2] +2 HP Heal {owned units}
+* All Flame Abilities are removed.
 #### Summary
 *
 ### Synergy
@@ -1740,9 +1770,9 @@ Trial of Woe (SCOP) [5*]
 * **[Specialty]** Ground Units & Fog of War
 * **[Hit]** Teasing Will
 * **[Miss]** Flying
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* **[Veteran Rank]** 1 extra day of Fog of War during powers {owned Units}
 * [+20/+0] in Hiding Places {Owned Units}
 * [-10/+0] {Owned Air Units}
 
@@ -1763,23 +1793,25 @@ Trial of Woe (SCOP) [5*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Intel Truck (from Recon)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Mud/Bike Tires | 3 | 50 | 100% as Recon 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+(CommJammer) | N/A | 1-3 | None | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+N/A | None | None | None | 
 
 #### Abilities
-* 
+* Deploy Command triggers AFoW (Artificial Fog of War) field
+* AFoW (Artificial Fog of War) Tiles act like Forests Tiles in FoW
+* AFoW Tiles can still be effected by the Flame Tank.
 
 #### Summary
 *
@@ -1798,9 +1830,8 @@ Trial of Woe (SCOP) [5*]
 * **[Hit]** Hope
 * **[Miss]** Despair
 
-* **[Veteran Rank]** 2 limit
-
 ### Daily Ability (D2D)
+* **[Veteran Rank]** +100% Counterattacks {Owned Direct-Ground Units}
 * [+10/+0] {Owned Direct-Ground Units}
 * [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
 * [-20/+0] {Non-Direct Ground Units}
@@ -1814,6 +1845,7 @@ Inspire (COP) [3*]
 * [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
 * 1 Movement {Direct-Ground Units}
 
+
 Rally Cry (SCOP) [7*]
 * [+20/+0] {Direct-Ground Units}
 * [+40/+0] Vs enemy unit cost > player unit cost {Owned Units}
@@ -1822,23 +1854,25 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Victory Tank (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Tread | 2 | 50 | 100% as MD Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cannon | 5 | 1-1 | 100% as MD Tank | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as MD Tank | 
 
 #### Abilities
-* 
+* Starts at Vet Rank Automatically
+* Ability to gain Vet Rank Ability
+* Cannot get benefits from CO zone abilities.
 
 #### Summary
 *
@@ -1856,15 +1890,14 @@ Rally Cry (SCOP) [7*]
 * **[Specialty]** Everything
 * **[Hit]** Flowers
 * **[Miss]** Amnesia
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
-* [+10/+10] {Owned Units}
-* -10% Capture Rate {Owned Units}
-
-### Commander Zone (COZ) [0~2 Range]
+* **[Veteran Rank]** [+20/+0] Vs enemy unit cost > player unit cost {Owned Units}
 * +[10/+0] on non-properties {owned units}
 * +[20/+0] units with 5 vision (your scouts) {owned units}
+
+### Commander Zone (COZ) [0~2 Range]
+* [+10/+10] {Owned Units}
 
 ###  Deep Strike (COP) [4*]
 * [+10/+10] {Owned Units}
@@ -1879,23 +1912,23 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Buggy (from Recon)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+7 | Bikes/Mud Tires | 5 | 50 | 100% as Recon 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+AT Missiles | 3 | 1-1 | 100% as Mech (Vs non-Tank Ground) ,100% Anti-Tank (Vs Tanks) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as Recon | 
 
 #### Abilities
-* 
+* Can heal adjacent units by 1 HP but it costs funds
 
 #### Summary
 *
@@ -1921,14 +1954,15 @@ Rally Cry (SCOP) [7*]
 ### Daily Ability (D2D)
 * **[Veteran Rank]** None replaced by Ace Rank
 * Gets Access to Ace Rank. {Player}
-*  Zone does not Grow
 * Morale Bar doesn't reset on CO Unit Death {Player}
 * Units lose morale when killed {owned units}
+
 
 
 ### Commander Zone (COZ) [0~5 Range]
 * [+10/+10] {Owned Units}
 * Owned units can rank up outside CO Zone {Owned Units}
+* CO Zone does not Grow
 
 ###  Encourge (COP) [3*]
 * [+10/+10] {Owned Units}
@@ -1940,23 +1974,23 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Sniper (from Infantry)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+3 | Infantry | 2 | 99 | 100% as Mech 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Anti-Tank Rifle | 3 | 1-2 | 110% as (Vs Soldiers & Copters), A-Air {Vs Non-Tank vehicle), 50% of Anti-Tank (Vs Tanks) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* First-strike counterattacks vs. soldiers
 
 #### Summary
 *
@@ -1974,9 +2008,9 @@ Rally Cry (SCOP) [7*]
 * **[Specialty]** Indirect and Naval-Combat Units
 * **[Hit]** Getting things done
 * **[Miss]** Talking
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* **[Veteran Rank]** +1 Range {owned indrect units}
 * [+20/+0] {Owned Indirects Units}
 * [-20/+0] {Owned Direct Vehicle & Air Units}
 
@@ -2000,23 +2034,24 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Aegis Warship (from Gunboat)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Transport | 3 | 99 | Same as Destroyer 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Anti-Ship Missiles | 6 | 3-6 | 100% as Destroyer | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Upgrade is 2x cost instead of 1.5x
+* Can transport 2 land units.
 
 #### Summary
 *
@@ -2034,10 +2069,10 @@ Rally Cry (SCOP) [7*]
 * **[Specialty]** Air Attack
 * **[Hit]** Revenge
 * **[Miss]** Not getting it
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** (+30/+0) vs. non-retaliating enemy units {owned units}
 * [+30/+0] {Owned Air Units}
 * [+0/-10] {Owned Units}
 * Units only lose half as much firepower from damage {Owned Units}
@@ -2058,20 +2093,20 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Fortress (from Duster)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Air | 2 | 99 | 100% as Bomber
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Bombs | 5 | 1-1 | Damage: 10% more firepower than a Bomber | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
 * 
@@ -2128,23 +2163,23 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Prime Battleship (from Battleship)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Ship | 2 | 99 | 100% as Battleship 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cannon | 5 | 2-6 | 110% as Battleship | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Has Ballastic Movement
 
 #### Summary
 *
@@ -2162,9 +2197,9 @@ Rally Cry (SCOP) [7*]
 * **[Specialty]** Air Defense 
 * **[Hit]** Living the good life
 * **[Miss]** Responsiblity 
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+* **[Veteran Rank]** Morale Bar always charges {Owned Units}
 * [+0/+30] {owned air units}
 * [+20/+0] Vs enemy unit cost < player unit cost {Owned Units}
 * -10% morale charge speed {owned units}
@@ -2184,23 +2219,23 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Zeppelin (from Battle Copter)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Air | 2 | 70 | 100% as Duster 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Seekler Missiles | 6 | 2-4 | 70% as Stealth | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* It can see and target hidden units.
 
 #### Summary
 *
@@ -2248,23 +2283,26 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Pulsatrix (from Bomber)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+4 | Air | 5 | 99 | 150% as Bomber 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+(Bombard Command) | 5 | 0 | None | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Gun Turrets | Infinite | 1-1 | 100% as Mech (Vs Soldiers), 100% as Anti-Air (vs vehicles), 50% of anti-air (vs air) | 
 
 #### Abilities
-* 
+* Bombard Command does [0~3] 2 HP. 
+* Can transport land units.
+* Resupply, and repair for 2 HP (cost funds) Land units.
+*  Only one can be built
 
 #### Summary
 *
@@ -2282,9 +2320,10 @@ Rally Cry (SCOP) [7*]
 * **[Specialty]** Very High Firepower
 * **[Hit]** Breakfeast in bed
 * **[Miss]** Stupid weak people
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
+
+* **[Veteran Rank]** [+10/+10] {Owned Units}
 * None she focus all her strength in CO Zone and powers. 
 
 ### Commander Zone (COZ) [0~0 Range]
@@ -2304,23 +2343,24 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Battle Suit (from Mech)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+4 | Mech | 2 | 50 | 120% of Mech 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Minigun | 5 | 1-1 | 100% of Anti-Air (Vs Gound, Low & Mid Air) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | 
 
 #### Abilities
-* 
+* Loss of HP doesn't affect firepower
+* First-strike counterattacks
 
 #### Summary
 *
@@ -2339,10 +2379,10 @@ Rally Cry (SCOP) [7*]
 * **[Hit]** Mr. Bear
 * **[Miss]** Broken toys
 * **[Specialty]** ??? 
-* **[Veteran Rank]** 2 limit
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** When any power activates, ​​​​​​​1 HP Damage {enemy units}
 * Perfect Movement [All Weather] {Owned Units}
 * [-10/-10] {Owned Units}
 * Weather Immunity {owned units}
@@ -2363,23 +2403,23 @@ Rally Cry (SCOP) [7*]
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Hydra Tank (from Recon)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+7 | Treads | 2 | 70 | 100% as Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Light Cannon | 6 | 1-1 | 90% as Tank | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as Recon | 
 
 #### Abilities
-* 
+* Move again for 1/2 movement.
 
 #### Summary
 *
@@ -2387,65 +2427,6 @@ Rally Cry (SCOP) [7*]
 ### Synergy
 *
 
-***
 
-## Freelance
-
-***
-
-## Faust [New]
-
-### Statistics
-
-* **[Specialty]** ???
-* **[Faction]** Enemy
-* **[Hit]** Anything his master wants
-* **[Miss]** Ladybugs (They are scary}
-
-### Daily Ability (D2D)
-* **[Veteran Rank]** +1 HP to all healing sources {owned units}
-*  Free Repair Cost {owned units}
-* +50% Build Rate to Temp Buildings {Owned Units}
-*  Can Repair for +1 HP on neutral and enemy properties. {Owned Units}
-
-### Commander Zone (COZ) [0~2 Range]
-* +1 HP Heal {Owned Units}
-
-###  Hyper Repair (COP) [2*]
-* +2 HP Heal {Owned Units}
-
-### Hyper Upgrade (SCOP) [6*]
-* +5 HP Heal {Owned Units}
-* [+20/0]% {Owned Units}
-* +1 movement {Owned Units}
-
-### Description 
-
-
-### Leader Unit - ??? (from ???)
-#### Traits
-| Move | Move Type | Vision | Fuel | Defense Estimate |
-| --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
-##### Weapon 1:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-##### Weapon 2:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-#### Abilities
-* 
-
-#### Summary
-*
-
-### Synergy
-*
-
-***
 
 
