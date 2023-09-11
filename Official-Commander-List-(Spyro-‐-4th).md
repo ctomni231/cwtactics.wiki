@@ -62,147 +62,6 @@
 * Veteran (V): (+20/+20)
 * Ace (A): (+30/+30) Pocket CO Zone {Boss Commanders Only}
 
-| Tier 1 [A]  - Overpowered Tier | Tier 2 [B+] - Balanced | Tier 2 [B] - Balanced | Tier 2 [B-] - Balanced | Tier 3 [C] - Underpowered
---- | --- | --- | --- | ---
-Sturm | Kindle {AWBW} | Hawke {Balance Stick} | Clone Andy | Jess 
-Hachi | Rachel {AWBW} | Nell {Luck Based} | Olaf | Flak {Luck based}
-Grit | | Andy | Eagle | Sami  | Jake {AWBW}
-Colin | | Drake | Lash | Adder | Javier {AWBW - No Towers}
-Kanbei | | Sonja | Sasha {AWBW} | Jugger {AWBW}
-Sensei | | Max | | Koal {AWBW}
-Javier {AWBW - 1 Tower} | | Sturm {AWBW} | |
-Von Bolt {AWBW} | | Grimm {AWBW} | |
-
-| Stars | AW2 | AWDOR | CWT
----| --- | --- | ---
-0* | 55% | 55% | 55%
-1* | 49% | 50% | 49%
-2* | 44% | 45% | 44%
-3* | 38% | 42% | 39%
-4* | 33% | 39% | 35%
-5* | 27% | 36% | 31%
-6* | 22% | 34% | 27%
-7* | 16% | 32% | 23%
-8* | 11% | 30% | 19%
-9* | 5%  | 28% | 16%
-10* | 0% | 27% | 13%
-
-Stars | AW2 | AWDoR | CWT |
---- | --- | --- | --- 
-0* | 55% | 100/100 (0) | 55%
-1* | 49% | 100/111 (1)  | 49%
-2* | 44% | 100/125 (2) | 44%
-3* | 38% | 100/142 (4) | 39%
-4* | 33% | 100/166 (6) | 35%
-4.5* | 30% | 100/181 (8) | 33%
-5* | 27% | 100/200 (10) | 31%
-6* | 22% | 100/250 (15) | 27%
-7* | 16% | 100/333 (23) | 23%
-7.5* | 13% | 100/400 (30) | 21%
-8* | 11% | 100/500 (40) | 19%
-9* | 5% | 100/1000 (90) | 16%
-9.9* | 1% | 100/2000 (190) | 14%
-10* | 0% | 100/10000 (990*) | 13%
-
-
-### Unit Types 
-| Direct Land | Indirect Land | Air | Sea |
---- | --- | --- | --- | 
-INFT = Infantry | ATNK = Anti-Tank | TCTR = Transport-Helicopter | BSHP = Battleship
-MECH = Mech | ARTY = Artillery | BCTR = Battle-Helicopter | CRUS = Cruiser
-BIKE = Bike | RCKT = Rockets | FGTR = Jet Fighter | SUBM = Submarine
-RECN = Recon | MISS = Missiles | BMBR = Bomber | LNDR = Lander
-FTNK = Flame Tank | PRNR = Piperunner | STLH = Stealth | BKBT = Black Patrol-Boat
-AAIR = Anti-Air | | SEAP = Seaplane | ACAR = Aircraft-Carrier
-APCR = APC Rig | | DUST = Duster | GNBT = Gunboat
-TANK = Tank | | | DSYR = Destroyer
-MDTK = Medium Tank | | |
-NTNK = Neotank | | |
-WTNK = Mega Wartank | | |
-TYDR = Tank Destroyer | | |
-APCR = APC Rig  | | |
-OOZM = Oozium | | |
-
-### Terrain Types
-| Normal | Property |
---- | --- 
-PLIN = Plain | HQTR = Headquarters
-FRST = Forest | CITY = City
-MNTN = Mountain | BASE = Factory
-RIVR = River | APRT = Airport
-ROAD = Road | PORT = Seaport
-BRDG = Bridge | CMTR = Communication-Tower
-REEF = Reef | SILO = Missile Silo
-WTLD = Wasteland | PLTF = Missile Silo Platform
-RUIN = Ruins | RDAR = Radar
-SHOA = Shoals | TAPT = Temporary Airport
-SEAS = Seas | TSPT = Temporary Seaport
-METR = Meteor | RUBL = Rubble
-PLSM = Plasma | PIPS = Pipeseam
-PLSP = Plasma Pipe | STRH = Stronghold
-PSPS = Plasma Pipeseam | LABS = Lab
-PIPE = Pipe | QURY = Query
-PIPR = Piperail | ORIG = Oil Rig
-SWMP = Swamp | PSTN = Pipestation
-MIST = Mist | WALL = Wall
-RSEA = Rough Seas |
-FIRE = Fire |
-LAVA = Meteor Lava |
-SKYS = Sky |
-SBRG = Suspension Bridge |
-NULL = Null |
-
-***
-
-## ???
-
-### Statistics
-
-* **[Hit]** ???
-* **[Miss]** ???
-* **[Specialty]** ??? 
-* **[Veteran Rank]** 2 limit
-
-### Daily Ability (D2D)
-
-*  4 limit
-
-### Commander Zone (COZ) [0~2 Range]
-*
-
-###  ??? (COP) [?*]
-* 
-
-### ??? (SCOP) [?*]
-*
-
-### Description 
-
-
-### Leader Unit - ??? (from ???)
-#### Traits
-| Move | Move Type | Vision | Fuel | Defense Estimate |
-| --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
-##### Weapon 1:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-##### Weapon 2:
-| Name | Ammo | Range | Damage Estimate |
-| --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
-
-#### Abilities
-* 
-
-#### Summary
-*
-
-### Synergy
-*
-
 ***
 
 # Orange Star
@@ -215,9 +74,9 @@ NULL = Null |
 * **[Specialty]** High Luck 
 * **[Hit]** Willful students
 * **[Miss]** Downtime
-* **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
+**[Veteran Rank]** Allied and Enemy CO Zones also count as Nell's CO Zone
 *  +10% positive base luck {owned units}
 
 ### Commander Zone (COZ) [0~1 Range]
@@ -232,23 +91,23 @@ NULL = Null |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Jinx (from Tank)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Tread | 3 | 70 | 100% as Tank 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Cannon | 6 | 1 | 100% as Tank  | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1 | 100% as Tank | 
 
 #### Abilities
-* 
+* **[Jinx]** Adds negative luck to enemy equal to this units positive luck when in combat
 
 #### Summary
 *
@@ -376,9 +235,10 @@ None | N/A | N/A | N/A |
 * **[Specialty]** Soldiers
 * **[Hit]** Chocolate
 * **[Miss]** Cowards
-* **[Veteran Rank]** 
+
 
 ### Daily Ability (D2D)
+* **[Veteran Rank]** **[Revival]** 25% chance a Killed unit can revive at full HP at nearest allied property {Owned Soldier units}
 * +50% Capture Rate {Owned Soldier Units}
 * [+30/+0] {Owned Soldier Units}
 * [-10/+0] {Owned non-soldier direct Units}
@@ -405,18 +265,19 @@ None | N/A | N/A | N/A |
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+4 | Mech | 3 | 99 | 100% as Mech 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Satchel Charge | 3 | 1-1 | 100% as Artillery (vehicles only) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Hvy. Machine Gun | Infinite | 1-1 | 100% as Recon | 
 #### Abilities
-* 
+* Is automatically hidden only on [FRST] & [MNTN] Tiles.
+
 #### Summary
 *
 ### Synergy
@@ -433,16 +294,17 @@ None | N/A | N/A | N/A |
 * **[Specialty]** Price Reduction
 * **[Hit]** Tea
 * **[Miss]** Medicine
-* **[Veteran Rank]** 2 limit
+
 
 ### Daily Ability (D2D)
 
+* **[Veteran Rank]** -20% Unit Price during powers {owned units}
 * -10% Unit Price {owned Units}
 * [+0/-10] {Owned Units} 
 * +30% Capture Rate {Enemy Units}
 
 ### Commander Zone (COZ) [0~2 Range]
-* Unit Price is converted to firepower {owned units}
+* Unit Price Discount is converted to firepower {owned units}
 
 
 ###  Barter (COP) [3*]
@@ -454,23 +316,24 @@ None | N/A | N/A | N/A |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Smuggler (from Recon)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+6 | Mud/Bike Tires | 4 | 70 | 100% APC Defense 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+TOW Missile | 1 | 1-1 |  100% as Artillery (Vehicles only) | 
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Machine Gun | Infinite | 1-1 | 100% as Recon | 
 
 #### Abilities
-* 
+* [APC] Resupply with a limit of 1 before needs to be resupplied
+* Can resupply and repair from any property
 
 #### Summary
 *
@@ -488,7 +351,7 @@ None | N/A | N/A | N/A |
 * **[Specialty]** Plains & Wastelands 
 * **[Hit]** Clubbin'
 * **[Miss]** Easy Listening 
-* **[Veteran Rank]** 2 limit
+* **[Veteran Rank]** 
 
 ### Daily Ability (D2D)
 
@@ -512,23 +375,23 @@ None | N/A | N/A | N/A |
 ### Description 
 
 
-### Leader Unit - ??? (from ???)
+### Leader Unit - Rocket Battery (from Rocket)
 #### Traits
 | Move | Move Type | Vision | Fuel | Defense Estimate |
 | --- | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | ??? 
+5 | Mud/Bike Tires | 5 | 50 | 100% as Artillery 
 ##### Weapon 1:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+Heavy Rockets | 5 | 2-6 | 100% as Bomber (all ground but anti-air) & 100% as Rockets (all naval and anti-air)
 
 ##### Weapon 2:
 | Name | Ammo | Range | Damage Estimate |
 | --- | --- | --- | --- | 
-??? | ??? | ??? | ??? | 
+None | N/A | N/A | N/A | N/A
 
 #### Abilities
-* 
+* +1 Range if starting on [PLIN] & [WTLD] Tiles
 
 #### Summary
 *
