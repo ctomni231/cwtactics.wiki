@@ -40,34 +40,7 @@ The damage formula of Custom Wars Tactics is a 50/50 blend of both the Advance W
 | 9* | 5% | 28% | 16% |
 | 10* | 0% | 27% | 13% |
 
-
-
-# Miscellaneous Information 
-
-## Damage Conversion #2
-
-This was made to convert AWDoR defense values into the literal damage percentages for AW2. It is my quick reference for handling how many stars certain defensive values is in AWDoR. For instance, AWDoR Commander Waylon has 410 defense, so that would translate to about 7.5* (100 atk / 175 def) when converting to Advance Wars 2. This chart helps with those types of conversions.
-
-| Stars | AW2 | AWDoR | CWT |
-| :---: | :---: | :---: | :---: |
-| 0* | 55% | 100/100 (0*) | 55% |
-| 1* | 49% | 100/111 (1*) | 49% |
-| 2* | 44% | 100/125 (2*) | 44% |
-| 3* | 38% | 100/142 (4*) | 39% |
-| 4* | 33% | 100/166 (6*) | 35% |
-| 4.5* | 30% | 100/181 (8*) | 33% |
-| 5* | 27% | 100/200 (10*) | 31% |
-| 6* | 22% | 100/250 (15*) | 27% |
-| 7* | 16% | 100/333 (23*) | 23% |
-| 7.5* | 13% | 100/400 (30*) | 21% |
-| 8* | 11% | 100/500 (40*) | 19% |
-| 9* | 5% | 100/1000 (90*) | 16% |
-| 9.9* | 1% | 100/2000 (190*) | 14% |
-| 10* | 0% | 100/10000 (990*) | 13% |
-
-
-
-Design Document Information
+# Design Document Information - Version 0.2
 
 Hello CWT Team,
 
@@ -154,31 +127,31 @@ The core of the game lies in the units, and it is a primary focus of Custom Wars
 
 Attributes for a unit is the little icons that show up for a unit, split into ailments and static
 
-Hit Points - How much Hit Points a unit has, can be healed by property, unit, or CO Power. CO Powers, terrain abilities, or units can also lower HP directly.
-Movement - How much a unit is allowed to move in a map, replenishes daily
-Movement Type - Affects how a unit is hindered by terrain
-Fuel/Rations (Foot Soldiers) - A unit has a limited amount and it’s depleted by either movement, daily rations, or weather. Running out means death for air and sea, and land units will not be able to move. Replenished by supplying on a property or using an APC. As an ailment, it shows when you have 33% or less fuel.
-Ammo - A unit cannot fire primary weapons without ammo. Is depleted when an enemy fires or counterattacks. Can be replenished by properties or an APC. As an ailment, it shows when you have 33% or less ammo.
-Materials (optional) - Used for limiting the amount of an item you can build from a unit, like temporary airports and temporary seaports.
-Disabled (ailment) - Shown when your unit is forced to use the Wait command at the start of a turn.
-Load - How many units are currently garrisoned within this unit
-Rank - The amount of rank your unit has amassed, either by kills or usage of CO powers in the game. Ranks currently are I (+5 atk/+5 def), II (+10 atk/+10 def), Veteran (+20 atk/+20 def) and Ace (+20 atk/+20 def) [x2 CO Zone Range]
-CO Unit - Shows when your unit is a commanding officer unit, which has the added bonus of emitting a Commanding Officer Zone which boosts stats for unit further.
+* Hit Points - How much Hit Points a unit has, can be healed by property, unit, or CO Power. CO Powers, terrain abilities, or units can also lower HP directly.
+* Movement - How much a unit is allowed to move in a map, replenishes daily
+* Movement Type - Affects how a unit is hindered by terrain
+* Fuel/Rations (Foot Soldiers) - A unit has a limited amount and it’s depleted by either movement, daily rations, or weather. Running out means death for air and sea, and land units will not be able to move. Replenished by supplying on a property or using an APC. As an ailment, it shows when you have 33% or less fuel.
+* Ammo - A unit cannot fire primary weapons without ammo. Is depleted when an enemy fires or counterattacks. Can be replenished by properties or an APC. As an ailment, it shows when you have 33% or less ammo.
+* Materials (optional) - Used for limiting the amount of an item you can build from a unit, like temporary airports and temporary seaports.
+* Disabled (ailment) - Shown when your unit is forced to use the Wait command at the start of a turn.
+* Load - How many units are currently garrisoned within this unit
+* Rank - The amount of rank your unit has amassed, either by kills or usage of CO powers in the game. Ranks currently are I (+5 atk/+5 def), II (+10 atk/+10 def), Veteran (+20 atk/+20 def) and Ace (+20 atk/+20 def) [x2 CO Zone Range]
+* CO Unit - Shows when your unit is a commanding officer unit, which has the added bonus of emitting a Commanding Officer Zone which boosts stats for unit further.
 
 ## 1.0b - Unit Movement Types
 
-Infantry - Movement type of foot soldiers, able to traverse all terrain but sea but has difficulty passing rough terrain.
-Mech - Movement type of foot soldiers, able to traverse all terrain but sea equally
-Tires (Tire A) - Movement of  most Vehicles, decent movement on all terrain except water and mountain tiles. Exceedingly slow movement on forest tiles.
-Bike (Tire B) - Movement of Bike and Anti-Tank Vehicles, decent movement on all terrain but water and mountain tiles
-Tread - Movement of tanks, decent movement on all terrain except water and mountain tiles
-Oozium - Movement of Oozium, able to traverse all terrain but sea
-Pipeline - Movement of Piperunners - Perfect movement on Pipes and Factories only
-Transport (Lander) - Movement of landing units allowing traversal of sea and shoals
-Sea - Movement of Ships allowing traversal of sea and sea bridges
-H.Air - Movement of jets - Unhindered movement over all terrain
-M.Air - Movement of bi-planes - Unhindered movement over all terrain
-L.Air - Movement of helicopters - Unhindered movement over all terrain
+* Infantry - Movement type of foot soldiers, able to traverse all terrain but sea but has difficulty passing rough terrain.
+* Mech - Movement type of foot soldiers, able to traverse all terrain but sea equally
+* Tires (Tire A) - Movement of  most Vehicles, decent movement on all terrain except water and mountain tiles. Exceedingly slow movement on forest tiles.
+* Bike (Tire B) - Movement of Bike and Anti-Tank Vehicles, decent movement on all terrain but water and mountain tiles
+* Tread - Movement of tanks, decent movement on all terrain except water and mountain tiles
+* Oozium - Movement of Oozium, able to traverse all terrain but sea
+* Pipeline - Movement of Piperunners - Perfect movement on Pipes and Factories only
+* Transport (Lander) - Movement of landing units allowing traversal of sea and shoals
+* Sea - Movement of Ships allowing traversal of sea and sea bridges
+* H.Air - Movement of jets - Unhindered movement over all terrain
+* M.Air - Movement of bi-planes - Unhindered movement over all terrain
+* L.Air - Movement of helicopters - Unhindered movement over all terrain
 
 # 1.1 Unit Abilities
 
@@ -188,44 +161,43 @@ This is a small look into abilities that exist for units both passive and impass
 
 This ability enables an allied direct unit to call aid from allied indirect units able to fire upon the unit being targeted, given the direct unit wasn’t able to fire upon this unit themselves. Doing so will cause the direct unit to wait and the indirect unit to use an ammo.
 
-Black Bomb - Can’t use assist
-Recon - Can use assist/fire at the same time
-Hide/Dive - Assist cannot be used on hidden units, even if an enemy is next to them
+* Black Bomb - Can’t use assist
+* Recon - Can use assist/fire at the same time
+* Hide/Dive - Assist cannot be used on hidden units, even if an enemy is next to them
 
 ## 1.1b - Siege
 
 This ability enables units to have a passive ability in battle. Created as a way to make sea units have a better price justification for their abilities. These abilities are automatic at the start of each turn. Below will have a list of Siege Abilities the units have. 
 
 The Siege range is: [1~<The maximum firing range of the unit + 1>] (Deprecated)
-Siege Command - One shot ability that can be targeted anywhere on the map 
+* Siege Command - One shot ability that can be targeted anywhere on the map 
 
-Resupply [R] (APC Rig) - Resupplies allied units
-Barrage [R] (Battleship) - Prevents enemy capture
-Ballistic [S] (Destroyer) - Able to Move and Fire indirectly
-Air Support [S] (Carrier) - Able to build air units
-Espionage [R] (Submarine) - Able to stop enemy passive abilities
-Scramble [R] (Cruiser) - Able to stop Property production 
-Buyback [S] (Lander) - ½ funds returned from sunk loaded units
-Restore [R] (Black Boat) - Repair heals and supplies allied units in 2x2 range
-Raid [S] (Gun Boat) - Can capture temp properties
-Old Ability [R] - [Stops loading and joining, ½ enemy funds and repairs]
+* Resupply [R] (APC Rig) - Resupplies allied units
+* Barrage [R] (Battleship) - Prevents enemy capture
+* Ballistic [S] (Destroyer) - Able to Move and Fire indirectly
+* Air Support [S] (Carrier) - Able to build air units
+* Espionage [R] (Submarine) - Able to stop enemy passive abilities
+* Scramble [R] (Cruiser) - Able to stop Property production 
+* Buyback [S] (Lander) - ½ funds returned from sunk loaded units
+* Restore [R] (Black Boat) - Repair heals and supplies allied units in 2x2 range
+* Raid [S] (Gun Boat) - Can capture temp properties
+* Old Ability [R] - [Stops loading and joining, ½ enemy funds and repairs]
 
 ## 1.1c - Leader Unit (Upgrade)
 
 A Leader Unit is a unique unit that is only available to a single Commanding Officer. These units are made to help balance a Commanding Officer, but also to add something unique to the battlefield that only that commander can give. These units are made to be strong, and many of them can change the game. 
 
-Megatank - Honorary Leader Unit given to all players available for an expensive price
+* Megatank - Honorary Leader Unit given to all players available for an expensive price
 
 A unit is allowed to upgrade to a Commanding Officer Leader Unit if it meets the following requirements.
 
-You have ½ the funds of the unit required to upgrade
-The unit you are trying to upgrade is within the Commanding Officer Zone
-Costs one rank to build the unit or upgrade a basic unit to a leader unit
+* You have ½ the funds of the unit required to upgrade
+* The unit you are trying to upgrade is within the Commanding Officer Zone
+* Costs one rank to build the unit or upgrade a basic unit to a leader unit
 
 Leader Units can also be produced from a corresponding base, airport, or seaport for the full price of the unit without being in the commanding officer zone. Losing the commanding officer does not mean losing the leader unit.
 
 Placing a CO within a leader unit will unlock the Ace Rank, which doubles the CO Zone
-
 
 ## 1.1d - [Mid-Air](https://cwtactics.blogspot.com/2018/08/off-grid-mid-air-materials.html)
 
@@ -378,30 +350,30 @@ Terrain is the traversable land mass in Advance Wars. Terrain can either be trav
 
 In Fog of War (FOW), terrain tiles are only visible if within a units vision range. Certain tiles require units to be adjacent to them in order to view those tiles. Piercing vision allows units not to have to be adjacent to a tile in order to see into it.
 
-Plain (PLIN) - A grass or desert tile that allows little hindered traversal for land units
-Forest (FRST) - A difficult land traversal tile great for hiding land units in FOW
-Mountain (MNTN) - A foot soldier traversal tile with really high defense
-River (RIVR) - A foot soldier traversal tile with really low defense
-Road (ROAD) - A easy land traversal imperative for moving all land units quickly
-Bridge (BRDG) - Allows traversal of land units over seas and rivers
-Reef (REEF) - A sea tile that gives little defense for sea units
-Wasteland (WTLD) - A destroyed piece of land, minimal defensive properties
-Ruins (RUIN) - A destroyed building, provides a bit of defense
-Shoals/ Beaches (SHOA) - A tile that allows landers to drop off and pick up land units.
-Marsh (MRSH) - Shallow seas which allows lander or (all naval but sub[possibly]), hover, tread, and foot soldier movement
-Seas (SEAS) - A deep sea tile for traversal of sea and undersea units
-Meteor (METR) - Destructible terrain that conducts plasma pathways
-Plasma (PLZM) - Indestructible terrain that blocks unit movement
-Plasma Pipe (PLZP) - Indestructible tile that conducts plasma and blocks movement
-Plasma Pipeseam (PZPS) - Destructible tile that conducts plasma & blocks movement
-Pipe (PIPE) - Indestructible tile that blocks movement
-Piperail (PIPR) - Traversable terrain that allows all land units to cross it
-Swamp (SWMP) - Forest terrain located within a marsh/ river tile for foot soldiers
-Mist (MIST) - Forest like terrain found in seas that allow sea units to hide
-Rough Sea (RSEA) - A sea with a little bit of a higher movement cost
-Fire/Lava (FIRE) - A cracked tile revealing lava which causes a permanent fire effect
-Wall (WALL) - A structure that blocks movement for all ground-units expect foot soldiers.
-Null/Void (NULL) - A tile that has 0 movement cost and is all black [created in AWBW]
+* Plain (PLIN) - A grass or desert tile that allows little hindered traversal for land units
+* Forest (FRST) - A difficult land traversal tile great for hiding land units in FOW
+* Mountain (MNTN) - A foot soldier traversal tile with really high defense
+* River (RIVR) - A foot soldier traversal tile with really low defense
+* Road (ROAD) - A easy land traversal imperative for moving all land units quickly
+* Bridge (BRDG) - Allows traversal of land units over seas and rivers
+* Reef (REEF) - A sea tile that gives little defense for sea units
+* Wasteland (WTLD) - A destroyed piece of land, minimal defensive properties
+* Ruins (RUIN) - A destroyed building, provides a bit of defense
+* Shoals/ Beaches (SHOA) - A tile that allows landers to drop off and pick up land units.
+* Marsh (MRSH) - Shallow seas which allows lander or (all naval but sub[possibly]), hover, tread, and foot soldier movement
+* Seas (SEAS) - A deep sea tile for traversal of sea and undersea units
+* Meteor (METR) - Destructible terrain that conducts plasma pathways
+* Plasma (PLZM) - Indestructible terrain that blocks unit movement
+* Plasma Pipe (PLZP) - Indestructible tile that conducts plasma and blocks movement
+* Plasma Pipeseam (PZPS) - Destructible tile that conducts plasma & blocks movement
+* Pipe (PIPE) - Indestructible tile that blocks movement
+* Piperail (PIPR) - Traversable terrain that allows all land units to cross it
+* Swamp (SWMP) - Forest terrain located within a marsh/ river tile for foot soldiers
+* Mist (MIST) - Forest like terrain found in seas that allow sea units to hide
+* Rough Sea (RSEA) - A sea with a little bit of a higher movement cost
+* Fire/Lava (FIRE) - A cracked tile revealing lava which causes a permanent fire effect
+* Wall (WALL) - A structure that blocks movement for all ground-units expect foot soldiers.
+* Null/Void (NULL) - A tile that has 0 movement cost and is all black [created in AWBW]
 
 # 2.1 Terrain Abilities
 
@@ -427,18 +399,18 @@ Mist of War is a weaker Fog of War that allows players to see into the tiles whe
 
 A tile set on fire has the following attributes:
 
-Defense stars on the tile will be set to 0
-Piercing vision is on the tile
-Tiles within 2x2 range has vision for all players
-Tile is traversable, and units sitting on the tile can’t be hurt by the tile
-A tile set on fire lasts for one full day, until start of next turn of player who started it
+* Defense stars on the tile will be set to 0
+* Piercing vision is on the tile
+* Tiles within 2x2 range has vision for all players
+* Tile is traversable, and units sitting on the tile can’t be hurt by the tile
+* A tile set on fire lasts for one full day, until start of next turn of player who started it
 
 Weather affects fire
 
-Snow - Fire negates snow bonuses when sitting on the tile
-Rain - Rain prevents fire from settling on the tiles, negating all passive fire effects
-Heatwave - Fire remains on board until heatwave ends
-Wind - Creates a spreading effect that will have fire spread to adjacent tiles
+* Snow - Fire negates snow bonuses when sitting on the tile
+* Rain - Rain prevents fire from settling on the tiles, negating all passive fire effects
+* Heatwave - Fire remains on board until heatwave ends
+* Wind - Creates a spreading effect that will have fire spread to adjacent tiles
 
 # 3.0 Properties
 
@@ -446,35 +418,35 @@ Properties are an extension of terrain, and therefore share a lot of qualities w
 
 A ‘Player Funding Property’ will give a player funds each and every turn. It’ll also repairs and resupplies units of a particular type, depending on the building it is.
 
-Headquarters (HQTR) - Player funding property where capture leads to defeat
-City (CITY) - Most common player funding property
-Factory (BASE) - Player funding property used to build land units
-Airport (APRT) - Player funding property used to build air units
-Seaport (PORT) - Player funding property used to build sea units
-Communication Tower (CMTR) - Property used to increase unit combat capabilities
-Missile Silo (SILO) - Neutral property used for firing a non-lethal damaging missile
-Missile Silo Platform (PLTF) - Neutral property after firing a Silo missile
-Radar (RADR) - Neutral property for improving Line of Sight in a map
-Temporary Airport (TAPT) - Property for repairing and resupplying air units
-Temporary Seaport (TSPT) - Property for repairing and resupplying sea units
-Rubble (RUBL) - Neutral property representing a burned out building
-Pipeseam (PIPS) - Destructible Property representing points of weak pipe
-Fort or Stronghold (FORT) - Property for heavily defending land units
-Research Lab (LABS) - Player funding factory for unit research, defeat if all captured
-Oil Rig (ORIG) - Player property for improving funds of properties, resupplies sea units
-Gate (GATE) - A capture property that allows movement for all players when neutral but when controlled by a side only that side can move threw it.
-Capture Point (CPNT) - A place that hold strategic value in the area of the map or control of structures in an area.
-Flag (FLAG) -  Capture of this leads to defeat acts as HQ.
-Sea Fort (SEAF) - Property for defending sea units and repairing sea and copters
+* Headquarters (HQTR) - Player funding property where capture leads to defeat
+* City (CITY) - Most common player funding property
+* Factory (BASE) - Player funding property used to build land units
+* Airport (APRT) - Player funding property used to build air units
+* Seaport (PORT) - Player funding property used to build sea units
+* Communication Tower (CMTR) - Property used to increase unit combat capabilities
+* Missile Silo (SILO) - Neutral property used for firing a non-lethal damaging missile
+* Missile Silo Platform (PLTF) - Neutral property after firing a Silo missile
+* Radar (RADR) - Neutral property for improving Line of Sight in a map
+* Temporary Airport (TAPT) - Property for repairing and resupplying air units
+* Temporary Seaport (TSPT) - Property for repairing and resupplying sea units
+* Rubble (RUBL) - Neutral property representing a burned out building
+* Pipeseam (PIPS) - Destructible Property representing points of weak pipe
+* Fort or Stronghold (FORT) - Property for heavily defending land units
+* Research Lab (LABS) - Player funding factory for unit research, defeat if all captured
+* Oil Rig (ORIG) - Player property for improving funds of properties, resupplies sea units
+* Gate (GATE) - A capture property that allows movement for all players when neutral but when controlled by a side only that side can move threw it.
+* Capture Point (CPNT) - A place that hold strategic value in the area of the map or control of structures in an area.
+* Flag (FLAG) -  Capture of this leads to defeat acts as HQ.
+* Sea Fort (SEAF) - Property for defending sea units and repairing sea and copters
 
 ## 3.0a - Property Attributes
 
 Attributes for player properties and destructible properties
 
-Hit Points - How much Hit Points a property has, usually can’t be repaired once damaged
-Capture Points - How much time a building takes in order to be captured and/or built. Most buildings have 20 Capture Points, which means they have 2 days to get captured by a full health unit. Units with less HP take longer to capture, as capture speed is determined by remaining HP
-Terrain Stars - Borrowed from terrain, it is the amount of defense a building gives a unit
-Funds - Certain properties give funds to a player each turn, which can be used to build, upgrade, and repair units.
+* Hit Points - How much Hit Points a property has, usually can’t be repaired once damaged
+* Capture Points - How much time a building takes in order to be captured and/or built. Most buildings have 20 Capture Points, which means they have 2 days to get captured by a full health unit. Units with less HP take longer to capture, as capture speed is determined by remaining HP
+* Terrain Stars - Borrowed from terrain, it is the amount of defense a building gives a unit
+* Funds - Certain properties give funds to a player each turn, which can be used to build, upgrade, and repair units.
 
 # 3.1 Inventions
 
@@ -492,7 +464,7 @@ This ability allows properties to build units of a certain type or group of type
 
 ## 3.2a - Fire
 
-Firing allows an invention to fire a non-lethal danaging shot on an unsuspecting enemy unit. Firing can also be automatic, and will occur at the start of a turn.
+Firing allows an invention to fire a non-lethal damaging shot on an unsuspecting enemy unit. Firing can also be automatic, and will occur at the start of a turn.
 
 # 4.0 Commanding Officers
 
@@ -500,25 +472,25 @@ This sheet will go over the abilities and attributes associated with Commanding 
 
 Each Commanding Officer has a Morale Bar, which is the amount of damage output is taken by a Commanding Officer before they are allowed to use a super powered turn. The amount of charge varies depending on the Commanding Officer.
 
-AW2
+## AW2
 
 Each star is 9000G, and increased by 20% for each use. After 10 uses, each star is then reduced to 18000G (200%) permanently.
 
-AWDS
+## AWDS
 
 Same as AW2, except the value is determined by star values, which vary depending on the type of unit
 
-Light Units = 0.4
-Medium Units = 0.6
-Heavy Units = 0.8
-Armored Units = 1.0
-Heavy Armored Units = 1.2
+* Light Units = 0.4
+* Medium Units = 0.6
+* Heavy Units = 0.8
+* Armored Units = 1.0
+* Heavy Armored Units = 1.2
 
-AWDoR
+## AWDoR
 
 Destroyed units gained experience, which ranked up units and also allowed them to fill up the Commanding Officer bar. Kills from a CO Unit netted double the amount than kills from units within the zone. 10 kills gave a free power (or 5 if using just a CO Unit)
 
-CWT
+## CWT
 
 This game will use a hybrid of the AW2 and AWDS systems for charging. AW2 outside the CO Zone, and AWDS within the CO Zone. Unit Ranking is the only thing determined by kills, and units can’t rank above the CO Unit Rank
 
@@ -584,13 +556,13 @@ Unlike yield, this lets the player quit without seeing any defeat quotes and sen
 
 This is a CO ability created to allow boss CO’s to be able to use a final form when in a normal game mode. The anomaly is a powered up version of a super power, but relegated only for boss CO’s to retain their true power. It is triggered when using the CO Super when your CO unit is out and either of these conditions are met:
 
-When an enemy unit is capturing your HQ (Panic Button)
+* When an enemy unit is capturing your HQ (Panic Button)
 
 The anomaly power will then be an option which will permanently give you these effects:
 
-Your Commanding Officer Zone permanently covers the entire map
-Your Super Power will always be the Anomaly version
-Losing your CO Unit for any reason will end the game in Defeat
+* Your Commanding Officer Zone permanently covers the entire map
+* Your Super Power will always be the Anomaly version
+* Losing your CO Unit for any reason will end the game in Defeat
 
 Anomaly Power can be described as being drawn from dimensional energy, and could be based on either an element or emotion.
 
@@ -602,19 +574,42 @@ These go over the menu options for each screen
 
 The title screen just displays the title of the game, with a press start icon for testing.
 
-Enter - Sends you to Main Menu
+* Enter - Sends you to Main Menu
 
 ## 5.0b - Main Menu
 
 The Main Menu will have items specific for the main game. This list will expand as need for more menu items becomes necessary
 
-Versus - Starts a typical versus map (currently for 2 players and no AI)
-Back - Sends a user back to the title screen
+* Versus - Starts a typical versus map (currently for 2 players and no AI)
+* Back - Sends a user back to the title screen
 
 ## 5.0c - Versus Menu
 
 This is the place where the game happens, and where we will test out the various abilities of the game itself. For brevity, there will be nothing listed in this section, as it is pretty much covered by all the other sections and below.
 
-To be expanded as more abilities and rules become available. Still have to list:
+## To be expanded as more abilities and rules become available. Still have to list:
 
 Map changes, if any
+
+# Miscellaneous Information 
+
+## Damage Conversion #2
+
+This was made to convert AWDoR defense values into the literal damage percentages for AW2. It is my quick reference for handling how many stars certain defensive values is in AWDoR. For instance, AWDoR Commander Waylon has 410 defense, so that would translate to about 7.5* (100 atk / 175 def) when converting to Advance Wars 2. This chart helps with those types of conversions.
+
+| Stars | AW2 | AWDoR | CWT |
+| :---: | :---: | :---: | :---: |
+| 0* | 55% | 100/100 (0*) | 55% |
+| 1* | 49% | 100/111 (1*) | 49% |
+| 2* | 44% | 100/125 (2*) | 44% |
+| 3* | 38% | 100/142 (4*) | 39% |
+| 4* | 33% | 100/166 (6*) | 35% |
+| 4.5* | 30% | 100/181 (8*) | 33% |
+| 5* | 27% | 100/200 (10*) | 31% |
+| 6* | 22% | 100/250 (15*) | 27% |
+| 7* | 16% | 100/333 (23*) | 23% |
+| 7.5* | 13% | 100/400 (30*) | 21% |
+| 8* | 11% | 100/500 (40*) | 19% |
+| 9* | 5% | 100/1000 (90*) | 16% |
+| 9.9* | 1% | 100/2000 (190*) | 14% |
+| 10* | 0% | 100/10000 (990*) | 13% |
