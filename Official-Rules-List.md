@@ -151,6 +151,10 @@
 * Upgrading on an owned property causes the upgraded Leader Unit to wait
 * Upgrading anywhere else requires the CO Unit to use the 'Upgrade' command, causing the CO Unit to wait
 
+* Only 3 on the battlefield, one per rank up
+* Ability Inspire: Owned units get non -stacking 10% firepower boost
+* Can be built from build properties for 150% base cost after discounts
+
 ## Dual Commanders and Upgrades 
 
 * If both CO Units are on the battlefield, both Commanders can use either upgrade choice
