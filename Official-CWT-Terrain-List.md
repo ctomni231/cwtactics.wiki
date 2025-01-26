@@ -119,3 +119,13 @@ A tile that has 0 movement cost and is all black [created in AWBW]
 **Name** | **Info/Value**
  ---| ---
 Terrain Stars | 0
+
+# Unit Normal Movement
+
+**Terrain** | **INFT** | **MECH** | **TREAD** | **TIRE A** | **TIRE B** | **PIPE** | **TRANSPORT** | **SEA** | **HOVER**
+--- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+PLIN | X | X | X | X | X | X | X | X | X
+FRST | X | X | X | X | X | X | X | X | X
+MNTN | X | X | X | X | X | X | X | X | X
+RIVR | X | X | X | X | X | X | X | X | X
+ROAD | X | X | X | X | X | X | X | X | X
