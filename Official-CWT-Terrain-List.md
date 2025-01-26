@@ -35,7 +35,13 @@ A easy land traversal imperative for moving all land units quickly
 Terrain Stars | 0
 
 ## BRDG - Bridge
-Allows traversal of land units over seas and rivers
+Allows traversal of land units over rivers
+**Name** | **Info/Value**
+ ---| ---
+Terrain Stars | 0
+
+## SBRG - Suspension Bridge
+Allows traversal of land units over seas
 **Name** | **Info/Value**
  ---| ---
 Terrain Stars | 0
@@ -51,7 +57,7 @@ Hide | Sea
 A destroyed piece of land, minimal defensive properties
 **Name** | **Info/Value**
  ---| ---
-Terrain Stars | 1
+Terrain Stars | 2
 
 ## RUIN - Ruins
 A destroyed building, provides a bit of defense
@@ -83,7 +89,7 @@ Indestructible tile that blocks movement
  ---| ---
 Terrain Stars | 0
 
-## PIPE - Piperail
+## PIPR - Piperail
 Traversable terrain that allows all non-sea units to cross it
 **Name** | **Info/Value**
  ---| ---
@@ -114,6 +120,12 @@ A cracked tile revealing lava which causes a permanent fire effect
 Terrain Stars | 0
 Vision | 0~3
 
+## SKYS - Sky
+A tile only traversable by planes
+**Name** | **Info/Value**
+ ---| ---
+Terrain Stars | 0
+
 ## NULL - Null Void
 A tile that has 0 movement cost and is all black [created in AWBW]
 **Name** | **Info/Value**
@@ -122,10 +134,25 @@ Terrain Stars | 0
 
 # Unit Normal Movement
 
-**Terrain** | **INFT** | **MECH** | **TREAD** | **TIRE A** | **TIRE B** | **PIPE** | **TRANSPORT** | **SEA** | **HOVER**
---- | --- | --- | --- | --- | --- | --- | --- | --- | ---
-PLIN | X | X | X | X | X | X | X | X | X
-FRST | X | X | X | X | X | X | X | X | X
-MNTN | X | X | X | X | X | X | X | X | X
-RIVR | X | X | X | X | X | X | X | X | X
-ROAD | X | X | X | X | X | X | X | X | X
+**Terrain** | **INFT** | **MECH** | **TREAD** | **TIRE A** | **TIRE B** |  **AIR** | **TRANSPORT** | **SEA** | **PIPE** | **HOVER**
+--- | --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
+PLIN | 1 | 1 | 1 | 2 | 1 | 1 | x | X | X | 1
+FRST | 1 | 1 | 2 | 3 | 3 | 1 | X | X | X | 4
+MNTN | 2 | 1 | X | X | X | 1 | X | X | X | X
+RIVR | 2 | 1 | X | X | X | 1 | X | X | X | 1
+ROAD | 1 | 1 | 1 | 1 | 1 | 1 | X | X | X | 1
+BRDG | 1 | 1 | 1 | 1 | 1 | 1 | X | X | X | 1
+SBRG | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | X | 1
+REEF | X | X | X | X | X | 1 | 2 | 2 | X | 3
+WTLD | 1 | 1 | 2 | 3 | 3 | 1 | X | X | X | 4
+RUIN | 1 | 1 | 1 | 2 | 1 | 1 | X | X | X | 3
+SHOA | 1 | 1 | 1 | 1 | 1 | 1 | 1 | X | X | 1
+MRSH | 1 | 1 | 1 | 1 | 1 | 1 | 1 | X | X | 1
+PIPE | X | X | X | X | X | X | X | X | 1 | X
+PIPR | 1 | 1 | 1 | 1 | 1 | 1 | X | X | 1 | 1
+SWMP | 2 | 2 | 3 | 4 | 4 | 1 | 2 | X | X | 4
+MIST | X | X | X | X | X | 1 | 1 | 1 | X | 1
+RSEA | X | X | X | X | X | 1 | 2 | 2 | X | 2
+LAVA | 1 | 1 | 1 | 1 | 1 | 1 | X | X | X | X
+SKYS | X | X | X | X | X | 1 | X | X | X | X
+NULL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | X | 0
