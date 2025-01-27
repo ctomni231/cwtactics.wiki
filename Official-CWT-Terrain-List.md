@@ -50,7 +50,7 @@ Terrain Stars | 0
 A sea tile that gives boosted defense for sea units
 **Name** | **Info/Value**
  ---| ---
-Terrain Stars | 2
+Terrain Stars | 1
 Hide | Sea
 
 ## WTLD - Wasteland
@@ -111,7 +111,7 @@ Terrain Stars | 1
 A sea with a little bit of a higher movement cost
 **Name** | **Info/Value**
  ---| ---
-Terrain Stars | 0
+Terrain Stars | 2
 
 ## LAVA - Lava
 A cracked tile revealing lava which causes a permanent fire effect
