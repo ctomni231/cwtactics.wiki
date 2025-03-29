@@ -102,6 +102,7 @@
 * [C] First-strike counterattack (Trapped enemy units) - 0.625*
 * [C] [Barrage] Indirect units can counterattack enemy indirect units - 2.7*
 * [C] +10 Base Damage - 2* [Gamebreaking]
+* [C] (+10/+0) per unique unit type - 0.15*
 
 ## Defense
 
