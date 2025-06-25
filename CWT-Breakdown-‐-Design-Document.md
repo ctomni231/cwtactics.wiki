@@ -334,7 +334,7 @@ A key of terms for describing damage formulas
 
 ## 1.3b - AW2 (Advance Wars - Black Hole Rising) Damage Formula
 
-DMG% = {[B * ATK% / 100] + R%} * (ATKHP / 10) * {[200 - (DEF% + DTS * DEFHP) / 10] / 100}
+DMG% = {[B * ATK% / 100] + R%} * (ATKHP / 10) * {[200 - (DEF% + DTS * DEFHP)] / 100}
 
 ## 1.3c - AW4 (Advance Wars Days of Ruin) Damage Formula
 
