@@ -44,7 +44,7 @@ I realize there is a few ways we can handle organizing the files, so for now I'l
 Nothing is really stopping us from employing all of these methods, but I'm listing them all here so we can discuss which is the best way to handle it for our system.
 
 # Map File
-**(Version 0.999 - Release Candidate 3 [RC3])**
+**(Version 0.999 - Release Candidate 3 [RC4])**
 
 ## A Complete Example
 
@@ -54,7 +54,7 @@ Below follows a complete example of a valid map file representing the map shown 
 
 ```JSON
 {
-    "data": {
+    "AW1": {
         "type": "map",
         "mod": "AW1",
         "auth": "Nintendo",
@@ -165,12 +165,14 @@ Below follows a complete example of a valid map file representing the map shown 
 
 This block of data contains most of the information defining the map itself. Listed below will be the elements present in this block.
 
+* `"mod": "AW1"` - Contains the game this map belongs to. One of ["AW1", "AW2", "AW3", "AW4", "AWBW", "CW", "CWT"]
+
+Note: The "data" block will now be the "mod" name, so we can fit multiple map variations in one file
 
 ### Required Elements
 
 The following elements are required to provide metadata about the map.
 * `"type": "map"` - Contains the type of file this is to distinguish it from the [scenario](#scenario-file) and [campaign](#campaign-file) files defined elsewhere in this document. All map files should contain this key-value pair set to `"map"`.
-* `"mod": "AW1"` - Contains the game this map belongs to. One of ["AW1", "AW2", "AW3", "AW4", "AWBW", "CW", "CWT"]
 * `"mpw": 22` - The width of the map.
 * `"mph": 13` - The height of the map.
 * `"player": 2` - The number of players present in the map.
@@ -182,6 +184,7 @@ The following elements actually define the map itself.
 
 ### Optional Elements
 
+* `"mod": "AW1"` - Contains the game this map belongs to. One of ["AW1", "AW2", "AW3", "AW4", "AWBW", "CW", "CWT"]
 * `"auth": "Nintendo"` - Contains the name of the map's author.
 * `"tags": ["Small", <...>]` - An array that contains the categories and sub-categories where this map will appear, based on map features automatically detected by the map editor software.
 * `"folders": ["Versus/Casual", <...>]` - An array that contains the categories and sub-categories where this map will appear, based on choices made by the map author.
@@ -192,8 +195,6 @@ The following elements actually define the map itself.
 * `"skinMap": [ { "type": "C", "skin": "retro" }, { "type": "S" } ]` - An array of strings, each of which defines a tileset (and optionally also skin) present in the map. Used in conjunction with `"skin"`.
 * `"skin": [ [0,0,0, <...>], [0,1,0, <...>], <...>]` - A 2-dimensional array of integers similar to the `"map"` array. The integers refer to the index of the tileset in the `"skinMap"` array, so in this case 0 would be Clear, 1 would be Snow, etc. This is only necessary in maps where multiple tilesets are present, if the whole map is one tileset this can be specified in the [Rules](#rules).
 * `"seed": 41546971` - The seed value for the pseudorandom number generator, used to determine the layout of tile variants based on randomness (eg. AW4 PLIN tile variants).
-
-
 
 ### Type Map
 ```JSON
