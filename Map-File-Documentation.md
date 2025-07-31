@@ -56,7 +56,7 @@ Below follows a complete example of a valid map file representing the map shown 
 {
     "AW1": {
         "type": "map",
-        "mod": "AW1",
+        "mod": ["AW1"],
         "auth": "Nintendo",
         "tags": [
             "Small",
@@ -165,7 +165,7 @@ Below follows a complete example of a valid map file representing the map shown 
 
 This block of data contains most of the information defining the map itself. Listed below will be the elements present in this block.
 
-* `"mod": "AW1"` - Contains the game this map belongs to. One of ["AW1", "AW2", "AW3", "AW4", "AWBW", "CW", "CWT"]
+* `"mod": ["AW1"]` - Contains the game this map belongs to. One of ["AW1", "AW2", "AW3", "AW4", "AWBW", "CW", "CWT"]
 
 Note: The "data" block will now be the "mod" name, so we can fit multiple map variations in one file
 
@@ -184,7 +184,7 @@ The following elements actually define the map itself.
 
 ### Optional Elements
 
-* `"mod": "AW1"` - Contains the game this map belongs to. One of ["AW1", "AW2", "AW3", "AW4", "AWBW", "CW", "CWT"]
+* `"mod": ["AW1"]` - Contains the game this map belongs to. One of ["AW1", "AW2", "AW3", "AW4", "AWBW", "CW", "CWT"]
 * `"auth": "Nintendo"` - Contains the name of the map's author.
 * `"tags": ["Small", <...>]` - An array that contains the categories and sub-categories where this map will appear, based on map features automatically detected by the map editor software.
 * `"folders": ["Versus/Casual", <...>]` - An array that contains the categories and sub-categories where this map will appear, based on choices made by the map author.
