@@ -73,7 +73,7 @@ Below follows a complete example of a valid map file representing the map shown 
         "rules": {
             "tile": { "type": "C" }
         },
-        "typeMap": [
+        "typemap": [
             {"type": "SEAS"},
             {"type": "REEF"},
             {"type": "SHOA"},
@@ -178,7 +178,7 @@ The following elements are required to provide metadata about the map.
 * `"player": 2` - The number of players present in the map.
 
 The following elements actually define the map itself.
-* `"typeMap": [ {"type": "SEAS"}, <...> ]` - An array of objects, each of which defines a terrain present in the map. See the [Type Map](#type-map) section below for details.
+* `"typemap": [ {"type": "SEAS"}, <...> ]` - An array of objects, each of which defines a terrain present in the map. See the [Type Map](#type-map) section below for details.
 * `"map": [ [0,0,0, <...>], [0,1,0, <...>], <...>]` - A 2-dimensional array of integers representing the map data itself. The integers refer to the index of the tile in the `"typeMap"` array, so in this case 0 would be a SEAS tile, 1 would be a SHOA tile, etc.
 
 
