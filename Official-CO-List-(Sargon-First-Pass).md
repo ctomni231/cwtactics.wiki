@@ -118,7 +118,7 @@
 
 * Bland.
 
-### C) Zone (COZ) [0~3 Range]
+### CO Zone (COZ) [0~3 Range]
 
 * Bland
 
