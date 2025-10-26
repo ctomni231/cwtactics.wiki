@@ -67,8 +67,8 @@ Below follows a complete example of a valid map file representing the map shown 
         "folders": [
             "Versus/Casual"
         ],
-        "mpw": 22,
-        "mph": 13,
+        "width": 22,
+        "height": 13,
         "player": 2,
         "rules": {
             "tile": { "type": "C" }
@@ -173,8 +173,8 @@ Note: The "data" block will now be the "mod" name, so we can fit multiple map va
 
 The following elements are required to provide metadata about the map.
 * `"type": "map"` - Contains the type of file this is to distinguish it from the [scenario](#scenario-file) and [campaign](#campaign-file) files defined elsewhere in this document. All map files should contain this key-value pair set to `"map"`.
-* `"mpw": 22` - The width of the map.
-* `"mph": 13` - The height of the map.
+* `"width": 22` - The width of the map.
+* `"height": 13` - The height of the map.
 * `"player": 2` - The number of players present in the map.
 
 The following elements actually define the map itself.
