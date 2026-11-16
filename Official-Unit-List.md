@@ -43,7 +43,7 @@ Weapon 2 [ID]: | [MGUN] Machine Gun | 1-1 | Direct | Infinite
 **Name** | **Info/Value** | **(Extra Info/Values)**
  ---| --- | ---
 Competitive Name (Tags): | Troops: Niche | (Direct [AI], Land, Vehicle Soldier, Bike)
-Cost (Build): | 3000 G. | (Base/Factory)
+Cost (Build): | 2500 G. | (Base/Factory)
 Movement (Type): | 5 | (Mud Tire [Tire B])
 Vision (Extra): | 2 | 
 Fuel (Extra):| 70 | 
@@ -338,7 +338,7 @@ Weapon 2 [ID]: | [NONE] None |  |  |
  ---| --- | ---
 Competitive Name (Tags): | Tech | (Direct [AI], Scout, Air, Biplane)
 Cost (Build): | 13000 G. | (Airport)
-Movement (Type): | 7 | (Biplane/Mid Air)
+Movement (Type): | 8 | (Biplane/Mid Air)
 Vision (Extra): | 5 | 
 Fuel (Extra): | 99 | (-5 Daily)
 Star Value (Points/50 Points = 1 Star Value): | 70 Points | (1.4)
